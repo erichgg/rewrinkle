@@ -1,0 +1,921 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "based": "The order starts from England's national curriculum for English up to grade 10, is checked against Australia's curriculum, version 9, and is our own for arguments with a hole, charts, and everything at college level.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "reading-what-happened",
+          "name": "What happened, and in what order",
+          "about": "You'll be able to read a short passage from a story and say who did what, where, and in what order.",
+          "needs": [],
+          "matches": "England, Year 2 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-1",
+          "also": [
+            {
+              "who": "Australia, Year 2 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-2"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to find who did what in a short passage",
+            "How to tell what happened first when the story doesn't go in order",
+            "Which words tell you when something happened",
+            "How to answer a question using only what the passage says"
+          ]
+        },
+        {
+          "id": "reading-finding-facts",
+          "name": "Finding a fact on a page",
+          "about": "You'll be able to find a stated fact on a page of information by using its headings, lists, and captions.",
+          "needs": [
+            "reading-what-happened"
+          ],
+          "matches": "England, Years 3 and 4 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-2",
+          "also": [
+            {
+              "who": "Australia, Year 2 English: Text structure and organisation",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-2"
+            },
+            {
+              "who": "England, Functional Skills English for adults, Entry Level 2: Reading",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How headings tell you where to look",
+            "How to find one fact without reading every word",
+            "What a caption tells you that the picture doesn't",
+            "How to tell that a page doesn't answer your question"
+          ]
+        },
+        {
+          "id": "reading-long-words",
+          "name": "Long words, piece by piece",
+          "about": "You'll be able to break a long word you don't know into parts you do know, and use the parts to read it and to guess what it means.",
+          "needs": [],
+          "matches": "England, Year 2 English: Reading - word reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---word-reading-1",
+          "also": [
+            {
+              "who": "Australia, Year 2 English: Phonic and word knowledge",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-2"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where a long word splits into syllables",
+            "What un-, re-, and dis- do to a word",
+            "What endings like -ful, -less, and -ness tell you",
+            "How to find the base word inside a long one",
+            "Why it pays to read every letter of a word that matters"
+          ]
+        },
+        {
+          "id": "reading-makes-sense",
+          "name": "Noticing when it stops making sense",
+          "about": "You'll be able to catch the moment a sentence stops making sense, and go back to find the word or line you misread.",
+          "needs": [
+            "reading-what-happened",
+            "reading-long-words"
+          ],
+          "matches": "England, Year 2 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-1",
+          "also": [
+            {
+              "who": "Australia, Year 2 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-2"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell that you've misread a word",
+            "What to do when a sentence doesn't fit the one before it",
+            "How unless, except, and only change what a sentence allows",
+            "How one small word like not changes a whole sentence"
+          ]
+        },
+        {
+          "id": "reading-why-it-happened",
+          "name": "Why it happened",
+          "about": "You'll be able to say why something in a passage happened, both when the writer tells you and when you have to work it out from what people say and do.",
+          "needs": [
+            "reading-what-happened"
+          ],
+          "matches": "England, Year 2 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-1",
+          "also": [
+            {
+              "who": "Australia, Year 2 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-2"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Which words point to a cause",
+            "How to work out a cause the writer doesn't state",
+            "How to tell what's likely to happen next",
+            "What separates a guess from something the passage supports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "reading-main-point",
+          "name": "The main point of a paragraph",
+          "about": "You'll be able to say in one sentence what a paragraph is mostly about, and tell that apart from its examples.",
+          "needs": [
+            "reading-what-happened",
+            "reading-finding-facts"
+          ],
+          "matches": "England, Years 3 and 4 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-2",
+          "also": [
+            {
+              "who": "Australia, Year 4 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-4"
+            },
+            {
+              "who": "England, Functional Skills English for adults, Entry Level 3: Reading",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell the main point from an example",
+            "Where the main point usually sits, and when it doesn't",
+            "What to do when no single sentence states the point",
+            "How to pick the title that fits a paragraph best"
+          ]
+        },
+        {
+          "id": "reading-key-details",
+          "name": "The details that hold a point up",
+          "about": "You'll be able to find the main point of a whole page and pick out the few details it depends on.",
+          "needs": [
+            "reading-main-point"
+          ],
+          "matches": "England, Years 5 and 6 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-3",
+          "also": [
+            {
+              "who": "Australia, Year 5 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-5"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to find the point of several paragraphs together",
+            "Which details a point can't do without",
+            "How to spot a detail that's interesting but beside the point",
+            "How to tell a good summary from one that's too wide or too narrow"
+          ]
+        },
+        {
+          "id": "reading-word-from-context",
+          "name": "A word from what's around it",
+          "about": "You'll be able to work out what an unfamiliar word means from the sentences around it and from its parts.",
+          "needs": [
+            "reading-long-words",
+            "reading-makes-sense"
+          ],
+          "matches": "England, Years 3 and 4 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-2",
+          "also": [
+            {
+              "who": "Australia, Year 3 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-3"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Which nearby words give a meaning away",
+            "How a contrast tells you what a word can't mean",
+            "How to choose between two meanings of the same word",
+            "How word parts and nearby words check each other",
+            "When to stop guessing and look the word up"
+          ]
+        },
+        {
+          "id": "reading-why-they-did-it",
+          "name": "Why a character did it",
+          "about": "You'll be able to say what a character wants or feels from what they do and say, and point to the line that shows it.",
+          "needs": [
+            "reading-why-it-happened"
+          ],
+          "matches": "England, Years 3 and 4 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-2",
+          "also": [
+            {
+              "who": "Australia, Year 3 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-3"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How actions show a feeling the writer never names",
+            "How to tell what a character wants",
+            "Which line proves your answer",
+            "What to do when a character says one thing and does another"
+          ]
+        },
+        {
+          "id": "reading-story-built",
+          "name": "How a story is built",
+          "about": "You'll be able to find the parts a story is made of: where and when it happens, what someone wants, what gets in the way, where it turns, and how it ends.",
+          "needs": [
+            "reading-why-they-did-it"
+          ],
+          "matches": "Australia, Year 4 English: Examining literature",
+          "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-4",
+          "also": [
+            {
+              "who": "England, Years 3 and 4 English: Writing - composition",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---composition-2"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where and when does it happen, and why does that matter?",
+            "How what the main character wants sets the story going",
+            "What gets in the way?",
+            "Where does the story turn?",
+            "How does the ending answer the beginning?"
+          ]
+        },
+        {
+          "id": "reading-what-its-for",
+          "name": "Telling, explaining, or persuading",
+          "about": "You'll be able to tell whether a piece of writing is there to tell a story, to explain something, or to change your mind, and say what gave it away.",
+          "needs": [
+            "reading-main-point"
+          ],
+          "matches": "Australia, Year 4 English: Analysing, interpreting and evaluating",
+          "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-4",
+          "also": [
+            {
+              "who": "England, Functional Skills English for adults, Entry Level 3: Reading",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What marks a piece as a story, an explanation, or a pitch",
+            "How to tell who a piece was written for",
+            "Which words show a writer wants you to agree",
+            "Why the same facts read differently in an ad and in a manual"
+          ]
+        },
+        {
+          "id": "reading-figurative",
+          "name": "Words that don't mean what they say",
+          "about": "You'll be able to tell when a writer means something other than the plain words, and say what a comparison adds.",
+          "needs": [
+            "reading-word-from-context"
+          ],
+          "matches": "England, Years 5 and 6 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-3",
+          "also": [
+            {
+              "who": "Australia, Year 5 English: Examining literature",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-5"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell a comparison from a plain statement",
+            "What a comparison adds that plain words don't",
+            "Why writers give things human feelings",
+            "What a common saying means when its words alone make no sense",
+            "How to tell when a writer is exaggerating on purpose"
+          ]
+        },
+        {
+          "id": "reading-fact-or-opinion",
+          "name": "Fact or opinion",
+          "about": "You'll be able to tell a statement that can be checked from one that's a judgment, including when you agree with it.",
+          "needs": [
+            "reading-what-its-for"
+          ],
+          "matches": "England, Years 5 and 6 English: Reading - comprehension",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#reading---comprehension-3",
+          "also": [
+            {
+              "who": "Australia, Year 4 English: Language for interacting with others",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-4"
+            },
+            {
+              "who": "England, Functional Skills English for adults, Level 1: Reading",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What makes a statement checkable",
+            "Why a false statement can still be a statement of fact",
+            "Which words signal a judgment",
+            "How to sort a statement you strongly agree or disagree with",
+            "What to do with a sentence that mixes both"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "reading-hints",
+          "name": "What the writer hints at",
+          "about": "You'll be able to say what a writer means but doesn't state, and quote the words that back you up.",
+          "needs": [
+            "reading-why-they-did-it",
+            "reading-figurative"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 7 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-7"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell what a writer thinks without being told",
+            "What separates a hint from your own guess",
+            "Which words to quote as proof",
+            "What a writer shows by leaving something out",
+            "How two readers can both be right, and when one is wrong"
+          ]
+        },
+        {
+          "id": "reading-word-choice",
+          "name": "Why that word, and not another",
+          "about": "You'll be able to say what changes when a writer picks one word over a near match, and what that choice does to you as a reader.",
+          "needs": [
+            "reading-figurative",
+            "reading-what-its-for"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 7 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-7"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What two words with the same meaning don't share",
+            "How a single word tilts a sentence for or against",
+            "Why a writer uses a long sentence here and a short one there",
+            "How to tell who a writer imagines is reading"
+          ]
+        },
+        {
+          "id": "reading-how-built",
+          "name": "How a piece is put together",
+          "about": "You'll be able to see how a piece of writing is organized, such as by time, by cause, or by comparison, and use that to follow it.",
+          "needs": [
+            "reading-key-details"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 7 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-7"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell whether a piece runs by time, by cause, or by comparison",
+            "What the first and last paragraphs are for",
+            "Which words signal a turn",
+            "How to sketch the shape of a piece in four lines"
+          ]
+        },
+        {
+          "id": "reading-theme",
+          "name": "What a story is really about",
+          "about": "You'll be able to say what a story is about underneath its events, and show how the people, the place, and the ending point to it.",
+          "needs": [
+            "reading-hints",
+            "reading-story-built"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 7 English: Examining literature",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-7"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a story's subject differs from what happens in it",
+            "How a change in a character shows what the story is about",
+            "What the setting adds to the meaning",
+            "How to back up a reading of a story with its own words"
+          ]
+        },
+        {
+          "id": "reading-narrator",
+          "name": "Who's telling the story",
+          "about": "You'll be able to say who's telling a story, what that teller can and can't know, and how the same events would read in another voice.",
+          "needs": [
+            "reading-story-built",
+            "reading-hints"
+          ],
+          "matches": "Australia, Year 5 English: Examining literature (taught younger)",
+          "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-5",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell whether the teller is inside the story or outside it",
+            "What a teller who says I can't know",
+            "How to tell whose thoughts you're being given",
+            "How the same event reads when someone else tells it",
+            "Why the person telling a story isn't the writer"
+          ]
+        },
+        {
+          "id": "reading-poem-form",
+          "name": "Rhyme, beat, and form",
+          "about": "You'll be able to mark a poem's rhyme scheme, count the syllables and beats in a line, and name its form, such as a haiku, a limerick, a ballad, or a sonnet.",
+          "needs": [
+            "reading-long-words"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 6 English: Examining literature",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-6"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to hear which line endings rhyme, and write the pattern in letters",
+            "How to count the syllables in a line",
+            "How to find the beats in a line",
+            "What a stanza is, and how to count its lines",
+            "What makes a poem a haiku, a limerick, a ballad, or a sonnet",
+            "What a poem with no rhyme still keeps"
+          ]
+        },
+        {
+          "id": "reading-poem",
+          "name": "Reading a poem",
+          "about": "You'll be able to read a short poem slowly, say what it's about, and explain what its line breaks, sounds, and comparisons add.",
+          "needs": [
+            "reading-word-choice",
+            "reading-figurative",
+            "reading-poem-form"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 7 English: Examining literature",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-7"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to read a poem by its sentences and not by its lines",
+            "What a line break does",
+            "What rhyme and rhythm add to the meaning",
+            "How to find where a poem turns",
+            "How to say what a poem is about without flattening it"
+          ]
+        },
+        {
+          "id": "reading-two-passages",
+          "name": "Two passages side by side",
+          "about": "You'll be able to compare two passages on the same subject and say where they agree, where they differ, and why.",
+          "needs": [
+            "reading-how-built",
+            "reading-word-choice",
+            "reading-fact-or-opinion"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 6 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-6"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to line up two passages point by point",
+            "How to tell a difference in facts from a difference in emphasis",
+            "Why two honest accounts of one event can differ",
+            "Who wrote each account, and what each had to gain",
+            "What each account leaves out, and who that helps",
+            "What bias is, and how to tell it from a plain mistake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "reading-tone",
+          "name": "Tone",
+          "about": "You'll be able to name a writer's attitude toward the subject and the reader, such as amused, bitter, or mocking, and show which words carry it.",
+          "needs": [
+            "reading-word-choice",
+            "reading-hints"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 9 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-9"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to hear a writer's attitude in the words alone",
+            "How to tell when a writer means the opposite of what's said",
+            "Which words carry the tone, and which only carry the facts",
+            "How tone shifts inside one piece"
+          ]
+        },
+        {
+          "id": "reading-older-english",
+          "name": "Older English",
+          "about": "You'll be able to read a passage written between about 1600 and 1900, with its older words and long sentences, and say plainly what it means.",
+          "needs": [
+            "reading-word-from-context",
+            "reading-poem"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Which common words have changed their meaning",
+            "How to untangle a sentence that saves its verb for the end",
+            "What thee, thou, and -eth mean",
+            "How to put an old passage into your own words without losing anything"
+          ]
+        },
+        {
+          "id": "reading-short-story",
+          "name": "A whole short story",
+          "about": "You'll be able to read a complete short story of a few pages and show how its opening, its teller, its turn, and its ending work together.",
+          "needs": [
+            "reading-theme",
+            "reading-narrator",
+            "reading-tone"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 10 English: Examining literature",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-10"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to keep hold of a whole story while you read it",
+            "What the opening sets up that the ending answers",
+            "Where does the writer slow down, and where does the writer skip ahead?",
+            "What has changed between the first page and the last?",
+            "How to back up what you think a story means with three of its lines"
+          ]
+        },
+        {
+          "id": "reading-poem-closely",
+          "name": "A poem, read closely",
+          "about": "You'll be able to read one poem line by line, follow its sentences, its form, and its turn, and say in plain words what it means and what the plain words leave out.",
+          "needs": [
+            "reading-poem",
+            "reading-older-english"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to read a poem three times, for three different things",
+            "How to follow a sentence that runs across many lines",
+            "What does the form make the poet do?",
+            "Where does the poem change direction, and what changes with it?",
+            "How to put a poem in plain words, and say what the plain words lose"
+          ]
+        },
+        {
+          "id": "reading-argument",
+          "name": "Following an argument",
+          "about": "You'll be able to pick out what a writer wants you to believe, the reasons given, and the evidence under each reason.",
+          "needs": [
+            "reading-how-built",
+            "reading-fact-or-opinion"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "England, Functional Skills English for adults, Level 2: Reading",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            },
+            {
+              "who": "Australia, Year 10 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-10"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to find the claim a writer is arguing for",
+            "How to tell a reason from the evidence for it",
+            "What a writer assumes without saying",
+            "How to map an argument on five lines",
+            "How to follow an argument you disagree with fairly"
+          ]
+        },
+        {
+          "id": "reading-evidence",
+          "name": "Weighing evidence",
+          "about": "You'll be able to judge how well a piece of evidence supports a claim, and tell a supported statement from a bare one.",
+          "needs": [
+            "reading-argument",
+            "reading-two-passages"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "England, Functional Skills English for adults, Level 2: Reading",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell a supported claim from a bare one",
+            "What one example can and can't show",
+            "Is this source in a position to know?",
+            "How to tell when evidence is real but beside the point",
+            "How a writer's stake in the answer changes what you check"
+          ]
+        },
+        {
+          "id": "reading-charts",
+          "name": "A chart beside the words",
+          "about": "You'll be able to read a chart or a table inside an article and check whether it shows what the words say it shows.",
+          "needs": [
+            "reading-evidence",
+            "reading-finding-facts",
+            "geography-number-maps"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What to read on a chart before you look at the bars",
+            "How to check a sentence against the chart next to it",
+            "How a cut-off axis makes a small change look big",
+            "What a table tells you that a chart hides"
+          ]
+        },
+        {
+          "id": "reading-news",
+          "name": "Reading the news",
+          "about": "You'll be able to tell a news report from an opinion piece, see what a story rests on, and notice what a headline adds or drops.",
+          "needs": [
+            "reading-fact-or-opinion",
+            "reading-evidence",
+            "reading-tone",
+            "reading-two-passages"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Reading",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 9 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-9"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell a news report from an opinion piece",
+            "Who is quoted, and how do they know?",
+            "What the headline says that the story doesn't",
+            "How two papers cover the same event differently",
+            "What a report can honestly say on the first day"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "reading-dense-prose",
+          "name": "Dense prose, one sentence at a time",
+          "about": "You'll be able to take a long, packed sentence apart, find who does what in it, and put it back in plain words.",
+          "needs": [
+            "reading-older-english",
+            "reading-argument"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to find the main verb in a sentence of sixty words",
+            "How to unpack a noun that hides an action",
+            "What to do with a sentence that keeps qualifying itself",
+            "How to restate a paragraph without losing its claim"
+          ]
+        },
+        {
+          "id": "reading-hole",
+          "name": "An argument with a hole in it",
+          "about": "You'll be able to find the step in an argument that doesn't follow, and say what's missing.",
+          "needs": [
+            "reading-evidence"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to find the step that doesn't follow",
+            "Why two things happening together doesn't show that one caused the other",
+            "How to spot a choice of two when there are more",
+            "What's wrong with answering the person and not the point",
+            "How to tell a weak argument from a wrong conclusion"
+          ]
+        },
+        {
+          "id": "reading-story-irony",
+          "name": "When a story means more than it says",
+          "about": "You'll be able to tell when a story's teller can't be trusted, when the reader knows more than a character does, and when an object stands for something larger.",
+          "needs": [
+            "reading-short-story",
+            "reading-tone"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell when the teller can't be trusted",
+            "What it means when the reader knows more than the character",
+            "How a sentence can slip into a character's thoughts without saying so",
+            "When does an object in a story stand for something more?"
+          ]
+        },
+        {
+          "id": "reading-long-argument",
+          "name": "An argument that runs for pages",
+          "about": "You'll be able to follow an essay's argument across many pages, including where it grants a point to the other side and where it turns.",
+          "needs": [
+            "reading-dense-prose",
+            "reading-hole"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to keep track of a claim across twenty paragraphs",
+            "How to tell the writer's view from a view the writer is describing",
+            "Where an essay gives ground, and why",
+            "How to sum up a long argument in five sentences"
+          ]
+        },
+        {
+          "id": "reading-study",
+          "name": "The parts of a study",
+          "about": "You'll be able to find your way around a research paper and say what was asked, who or what was studied, what was measured, and what was found.",
+          "needs": [
+            "reading-charts",
+            "reading-evidence"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What each part of a research paper is for",
+            "How to find what was measured, and on whom",
+            "What a comparison group is for",
+            "How to read a table of results",
+            "What the authors say their own study can't show"
+          ]
+        },
+        {
+          "id": "reading-study-limits",
+          "name": "What a study does and doesn't show",
+          "about": "You'll be able to say how far a study's result can be trusted and stretched, and check a headline against the study behind it.",
+          "needs": [
+            "reading-study",
+            "reading-hole",
+            "reading-news"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why one study rarely settles a question",
+            "How to tell a link from a cause in a result",
+            "Who was studied, and who does the result apply to?",
+            "How a headline grows past the study behind it",
+            "What a review of many studies adds"
+          ]
+        },
+        {
+          "id": "reading-sources-disagree",
+          "name": "Two sources that disagree",
+          "about": "You'll be able to set two sources that disagree side by side, find exactly where they part, and say what would settle it.",
+          "needs": [
+            "reading-two-passages",
+            "reading-long-argument",
+            "reading-study-limits"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to find the exact point where two sources part",
+            "How to tell a clash over facts from a clash over what matters",
+            "How to weigh sources that had different evidence in front of them",
+            "What you can say when you can't tell who's right"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "w19827221",
+ "title": "Arthropod",
+ "subject": "biology",
+ "kind": "invertebrate",
+ "hook": "Arthropods are invertebrates in the phylum Arthropoda.",
+ "hook_from": "first sentence",
+ "words": 626,
+ "intro_words": 479,
+ "photo": {
+  "file": "19827221-s.jpg",
+  "small": "19827221-s.jpg",
+  "alt": "Long bristles (setae) of a Tliltocatl albopilosus tarantula",
+  "caption": "Long bristles (setae) of a Tliltocatl albopilosus tarantula",
+  "w": 330,
+  "h": 248,
+  "by": "DigitalLem0n",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Tliltocatl_albopilosus_1.jpg",
+  "sha256": "ae3cca2ed4d8a6f19fdf09b04da3bb87a32509344c1bff5e6477f8bec35ed158",
+  "small_sha256": "ae3cca2ed4d8a6f19fdf09b04da3bb87a32509344c1bff5e6477f8bec35ed158"
+ },
+ "ideas": [
+  "Arthropods are invertebrates in the phylum Arthropoda.",
+  "Haemolymph is the analogue of blood for most arthropods.",
+  "Arthropods use combinations of compound eyes and pigment-pit ocelli for vision.",
+  "The evolutionary ancestry of arthropods dates back to the Cambrian period."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Arthropod",
+  "url": "https://en.wikipedia.org/wiki/Arthropod",
+  "revision": 1390047918,
+  "version": "https://en.wikipedia.org/w/index.php?title=Arthropod&oldid=1390047918",
+  "date": "2026-12-07",
+  "bytes": 147782,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "biology"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "92f8f35a4343b752225f08c6e52a1b96e3d05110130f5077076d4564edc8430d",
+ "described": "Phylum of invertebrates with jointed exoskeletons",
+ "intro": [
+  "Arthropods are invertebrates in the phylum Arthropoda. They possess an exoskeleton with a cuticle made of chitin, often mineralised with calcium carbonate, a body with differentiated (metameric) segments, and paired jointed appendages. In order to keep growing, they must go through stages of moulting, a process by which they shed their exoskeleton to reveal a new one. They form an extremely diverse group of up to ten million species.",
+  "Haemolymph is the analogue of blood for most arthropods. An arthropod has an open circulatory system, with a body cavity called a haemocoel through which haemolymph circulates to the interior organs. Like their exteriors, the internal organs of arthropods are generally built of repeated segments. They have ladder-like nervous systems, with paired ventral nerve cords running through all segments and forming paired ganglia in each segment. Their heads are formed by fusion of varying numbers of segments, and their brains are formed by fusion of the ganglia of these segments and encircle the esophagus. The respiratory and excretory systems of arthropods vary, depending as much on their environment as on the subphylum to which they belong.",
+  "Arthropods use combinations of compound eyes and pigment-pit ocelli for vision. In most species, the ocelli can only detect the direction from which light is coming, and the compound eyes are the main source of information; however, in spiders, the main eyes are ocelli that can form images and, in a few cases, can swivel to track prey. Arthropods also have a wide range of chemical and mechanical sensors, mostly based on modifications of the many bristles known as setae that project through their cuticles. Similarly, their reproduction and development are varied; all terrestrial species use internal fertilization, but this is sometimes by indirect transfer of the sperm via an appendage or the ground, rather than by direct injection. Aquatic species use either internal or external fertilization. Almost all arthropods lay eggs, with many species giving birth to live young after the eggs have hatched inside the mother. Still, a few are genuinely viviparous, such as aphids and scorpions. Arthropod hatchlings vary from miniature adults to grubs and caterpillars that lack jointed limbs and eventually undergo a total metamorphosis to produce the adult form. The level of maternal care for hatchlings varies from nonexistent to the prolonged care provided by social insects.",
+  "The evolutionary ancestry of arthropods dates back to the Cambrian period. The group is generally regarded as monophyletic, and many analyses support the placement of arthropods with cycloneuralians (or their constituent clades) in a superphylum Ecdysozoa. Overall, however, the basal relationships of animals are not yet well resolved. Likewise, the relationships between various arthropod groups are still actively debated. Today, arthropods contribute to the human food supply both directly as food and more importantly, indirectly as pollinators of crops. Some species are known to spread severe disease to humans, livestock, and crops."
+ ],
+ "rest": [
+  {
+   "h": "Etymology",
+   "text": [
+    "The word arthropod comes from the Greek ἄρθρον árthron 'joint', and πούς poús (gen. ποδός podós) 'foot' or 'leg', which together mean \"jointed leg\", with the word \"arthropodes\" initially used in anatomical descriptions by Barthélemy Charles Joseph Dumortier published in 1832. The designation \"Arthropoda\" appears to have been first used in 1843 by the German zoologist Johann Ludwig Christian Gravenhorst (1777–1857). The origin of the name has been the subject of considerable confusion, with credit often given erroneously to Pierre André Latreille or Karl Theodor Ernst von Siebold instead, among various others.",
+    "Terrestrial arthropods are often called bugs. The term is also occasionally extended to colloquial names for freshwater or marine crustaceans (e.g., Balmain bug, Moreton Bay bug, mudbug) and used by physicians and bacteriologists for disease-causing germs (e.g., superbugs), but entomologists reserve this term for a narrow category of \"true bugs\", insects of the order Hemiptera."
+   ]
+  }
+ ]
+}

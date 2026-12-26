@@ -1,0 +1,92 @@
+{
+ "id": "w1001430",
+ "title": "Bisphenol A",
+ "subject": "chemistry",
+ "kind": "chemical",
+ "hook": "Bisphenol A (BPA) is a chemical compound primarily used in the manufacturing of various plastics.",
+ "hook_from": "first sentence",
+ "words": 1254,
+ "intro_words": 318,
+ "photo": {
+  "file": "1001430.jpg",
+  "small": "1001430-s.jpg",
+  "alt": "Bisphenol A is primarily used to make plastics, such as this polycarbonate water bottle.",
+  "caption": "Bisphenol A is primarily used to make plastics, such as this polycarbonate water bottle.",
+  "w": 960,
+  "h": 1280,
+  "by": "Donmike10",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Polycarbonate_water_bottle.JPG",
+  "sha256": "7875c0afc061be73b6a7952bb49d821ccb41977a58a0eb2d49a48d0a5afd9d9b",
+  "small_sha256": "c6d232f6390cf98ec0831b6bd4b0b8744e5a85110172762a32d68a7af98ccf9d"
+ },
+ "ideas": [
+  "Bisphenol A (BPA) is a chemical compound primarily used in the manufacturing of various plastics.",
+  "BPA's largest single application is as a co-monomer in the production of polycarbonates, which accounts for 65–70% of all BPA production.",
+  "The health effects of BPA have been the subject of prolonged public and scientific debate.",
+  "While normal exposure is below the level currently associated with risk, several jurisdictions have taken steps to reduce exposure on a precautionary basis, in particular by banning BPA from baby bottles."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Bisphenol A",
+  "url": "https://en.wikipedia.org/wiki/Bisphenol_A",
+  "revision": 1388273991,
+  "version": "https://en.wikipedia.org/w/index.php?title=Bisphenol_A&oldid=1388273991",
+  "date": "2026-11-27",
+  "bytes": 69593,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "chemistry"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "891978fd8b8ccf372bdb5e43673ea57c8757396b3c59719038ff859a72769918",
+ "described": "Chemical used in plastics, xenoestrogen",
+ "intro": [
+  "Bisphenol A (BPA) is a chemical compound primarily used in the manufacturing of various plastics. It is a colourless solid which is soluble in most common organic solvents, but has very poor solubility in water. BPA is produced on an industrial scale by the condensation reaction of phenol and acetone. Global production in 2022 was estimated to be in the region of 10 million tonnes.",
+  "BPA's largest single application is as a co-monomer in the production of polycarbonates, which accounts for 65–70% of all BPA production. The manufacturing of epoxy resins and vinyl ester resins account for 25–30% of BPA use. The remaining 5% is used as a major component of several high-performance plastics, and as a minor additive in polyvinyl chloride (PVC), polyurethane, thermal paper, and several other materials. It is not a plasticizer, although it is often wrongly labelled as such.",
+  "The health effects of BPA have been the subject of prolonged public and scientific debate. BPA is a xenoestrogen, exhibiting hormone-like properties that mimic the effects of estrogen in the body. Although the effect is very weak, the pervasiveness of BPA-containing materials raises concerns, as exposure is effectively lifelong. Many BPA-containing materials are non-obvious but commonly encountered, and include coatings for the inside of food cans, clothing designs, shop receipts, dental fillings, and repair linings of water main pipes. BPA has been investigated by public health agencies in many countries, as well as by the World Health Organization.",
+  "While normal exposure is below the level currently associated with risk, several jurisdictions have taken steps to reduce exposure on a precautionary basis, in particular by banning BPA from baby bottles. There is some evidence that BPA exposure in infants has decreased as a result of this. BPA-free plastics have also been introduced, which are manufactured using alternative bisphenols such as bisphenol S and bisphenol F, but there is also controversy around whether these are actually safer."
+ ],
+ "rest": [
+  {
+   "h": "History",
+   "text": [
+    "Bisphenol A was first reported in 1891 by the Russian chemist Aleksandr Dianin.",
+    "In 1934, workers at I.G. Farbenindustrie reported the coupling of BPA and epichlorohydrin. Over the following decade, coatings and resins derived from similar materials were described by workers at the companies of DeTrey Freres in Switzerland and DeVoe and Raynolds in the US. This early work underpinned the development of epoxy resins, which in turn motivated production of BPA. The utilization of BPA further expanded with discoveries at Bayer and General Electric on polycarbonate plastics. These plastics first appeared in 1958, being produced by Mobay, General Electric, and Bayer.",
+    "The British biochemist Edward Charles Dodds tested BPA as an artificial estrogen in the early 1930s. Subsequent work found that it bound to estrogen receptors tens of thousands of times more weakly than estradiol, the major natural female sex hormone. Dodds eventually developed a structurally similar compound, diethylstilbestrol (DES), which was used as a synthetic estrogen drug in women and animals until it was banned due to its risk of causing cancer; the ban on use of DES in humans came in 1971 and in animals, in 1979. BPA was never used as a drug."
+   ]
+  },
+  {
+   "h": "Production",
+   "text": [
+    "The synthesis of BPA still follows Dianin's general method, with the fundamentals changing little in 130 years. The condensation of acetone (hence the suffix 'A' in the name) with two equivalents of phenol is catalyzed by a strong acid, such as concentrated hydrochloric acid, sulfuric acid, or a solid acid resin such as the sulfonic acid form of polystyrene sulfonate. An excess of phenol is used to ensure full condensation and to limit the formation of byproducts, such as Dianin's compound. BPA is fairly cheap to produce, as the synthesis benefits from a high atom economy and large amounts of both starting materials are available from the cumene process. As the only by-product is water, it may be considered an industrial example of green chemistry. Global production in 2022 was estimated to be in the region of 10 million tonnes.",
+    "Usually, the addition of acetone takes place at the para position on both phenols, however minor amounts of the ortho-para (up to 3%) and ortho-ortho isomers are also produced, along with several other minor by‑products. These are not always removed and are known impurities in commercial samples of BPA."
+   ]
+  },
+  {
+   "h": "Properties",
+   "text": [
+    "BPA has a fairly high melting point but can be easily dissolved in a broad range of organic solvents including toluene, ethanol and ethyl acetate. It may be purified by recrystallisation from acetic acid with water. Crystals form in the monoclinic space group P 2₁/n (where n indicates the glide plane); within this individual molecules of BPA are arranged with a 91.5° torsion angle between the phenol rings. Spectroscopic data is available from AIST."
+   ]
+  },
+  {
+   "h": "Uses and applications",
+   "text": [
+    "About 65–70% of all bisphenol A is used to make polycarbonate plastics, which can consist of nearly 90% BPA by mass. Polymerisation is achieved by a reaction with phosgene, conducted under biphasic conditions; the hydrochloric acid is scavenged with aqueous base. This process converts the individual molecules of BPA into large polymer chains, effectively trapping them.",
+    "About 25–30% of all BPA is used in the manufacture of epoxy resins and vinyl ester resins. For epoxy resin, it is first converted to its diglycidyl ether (usually abbreviated BADGE or DGEBA). This is achieved by a reaction with epichlorohydrin under basic conditions.",
+    "Some of this is further reacted with methacrylic acid to form bis-GMA, which is used to make vinyl ester resins. Alternatively, and to a much lesser extent, BPA may be ethoxylated and then converted to its diacrylate and dimethacrylate derivatives (bis-EMA, or EBPADMA). These may be incorporated at low levels in vinyl ester resins to change their physical properties and see common use in dental composites and sealants.",
+    "The remaining 5% of BPA is used in a wide range of applications, many of which involve plastic. BPA is a major component of several high-performance plastics, the production of these is low compared to other plastics but still equals several thousand tons a year. Comparatively minor amounts of BPA are also used as additives or modifiers in some commodity plastics. These materials are much more common but their BPA content will be low.",
+    "BPA is used to form a number of flame retardants used in plastics.",
+    "Bromination of BPA forms tetrabromobisphenol A (TBBPA), which is mainly used as a reactive component of polymers, meaning that it is incorporated into the polymer backbone. It is used to prepare fire-resistant polycarbonates by replacing some bisphenol A. Its epoxy derivative (TBBPA-DE) is used to prepare epoxy resins, used in printed circuit boards. TBBPA is also converted to TBBPA-BDBPE which can be used as a flame retardant in polypropylene. TBBPA-BDBPE is not chemically bonded to the polymer and can leach out into the environment. The use of these compounds is diminishing due to restrictions on brominated flame retardants. The reaction of BPA with phosphorus oxychloride and phenol forms BADP, which is used as a liquid flame retarder in some high performance polymer blends such as polycarbonate/ABS mixtures that are used to form the casings for household electronics."
+   ]
+  },
+  {
+   "h": "BPA substitutes",
+   "text": [
+    "Concerns about the health effects of BPA have led some manufacturers replacing it with other bisphenols, such as bisphenol S and bisphenol F. These are produced in a similar manner to BPA, by replacing acetone with other compounds, which undergo analogous condensation reactions. Thus, in bisphenol F, the F signifies formaldehyde. Health concerns have also been raised about these substitutes. Alternative polymers, such as tritan copolyester have been developed to give the same properties as polycarbonate (durable, clear) without using BPA or its analogues."
+   ]
+  }
+ ]
+}

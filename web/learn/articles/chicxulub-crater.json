@@ -1,0 +1,568 @@
+{
+ "id": "chicxulub-crater",
+ "title": "Chicxulub crater",
+ "subject": "Earth",
+ "hook": "Scientists hunted for years for the crater of the asteroid that ended the dinosaurs. Someone looking for oil had already found it.",
+ "photo": {
+  "file": "art-chicxulub.jpg",
+  "alt": "A relief map of the Yucatán Peninsula with a curved trough marked",
+  "shows": "Diagram: NASA radar elevation data of the Yucatán, colored by height, with the crater's edge and sinkholes labeled",
+  "by": "NASA/JPL-Caltech, modified by a Wikimedia Commons editor",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Yucatan_chix_crater.jpg"
+ },
+ "body": [
+  {
+   "h": "",
+   "text": [
+    "In 1981, scientists met at Snowbird, Utah, to work through the idea that a huge impact had hit Earth when the dinosaurs died out. They had evidence of a strike, but no known crater was the right age.",
+    "That same year, at a different meeting, two men who'd worked for an oil company described a strange buried structure in Mexico. It went almost unnoticed for nearly ten years."
+   ],
+   "sources": [
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "Brian Toon presented the results of their model study in September 1981"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "The meeting was held at the Snowbird"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "meeting held to consider the implications of large impacts on Earth"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "none of these were of the right age"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "an abstract published in 1981 by two scientists who had worked for Mexico’s state oil company, PEMEX"
+    },
+    {
+     "name": "Pope and others, on the crater's surface features, copy at NASA",
+     "url": "https://ntrs.nasa.gov/api/citations/19980211540/downloads/19980211540.pdf",
+     "quote": "51st Annual Meeting of the Society of Exploration Geophysicists"
+    },
+    {
+     "name": "Geological Society of America, Special Paper 307, copy at NASA",
+     "url": "https://ntrs.nasa.gov/api/citations/19970017018/downloads/19970017018.pdf",
+     "quote": "Chicxulub went virtually unnoticed for almost a decade"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2016",
+     "url": "https://www.jsg.utexas.edu/news/2016/10/drilling-into-dino-doomsday/",
+     "quote": "a finding that was presented at a Society of Exploration Geophysicists meeting in 1981"
+    },
+    {
+     "name": "UC Berkeley, Understanding Science, the eye of the storm",
+     "url": "https://undsci.berkeley.edu/asteroids-and-dinosaurs-unexpected-twists-and-an-unfinished-story/the-eye-of-the-storm/",
+     "quote": "since the discovery was made in the context of oil exploration, it was not widely publicized in the scientific literature"
+    }
+   ]
+  },
+  {
+   "h": "A strange layer of clay",
+   "text": [
+    "The search had started with a thin layer of clay in Italy. It marks the end of the Cretaceous, when about 75% of species died out, including every dinosaur except the birds.",
+    "Geologist Walter Alvarez and his father Luis, a Nobel Prize-winning scientist, reported with two colleagues that the clay held far more iridium than it should. Because iridium is rare in Earth's crust but more common in asteroids, they proposed that a giant impact had thrown up dust that spread around the whole planet. Similar iridium spikes turned up elsewhere in the world, but many paleontologists, who study fossils, still doubted that an impact caused the die-off."
+   ],
+   "photo": {
+    "file": "art-chicxulub-alvarez.jpg",
+    "alt": "Two men with their hands on tilted layers of rock",
+    "shows": "Luis Alvarez (left) and Walter Alvarez at the boundary layer in Italy",
+    "by": "U.S. Government",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:LWA_with_Walt.JPG"
+   },
+   "sources": [
+    {
+     "name": "UC Berkeley, Understanding Science",
+     "url": "https://undsci.berkeley.edu/lessons/pdfs/alvarez_hs.pdf",
+     "quote": "He examined rocks of the mountains in Italy"
+    },
+    {
+     "name": "UC Berkeley, Understanding Science",
+     "url": "https://undsci.berkeley.edu/lessons/pdfs/alvarez_hs.pdf",
+     "quote": "he kept finding an unusual layer of clay that marked the 65-million-year-old boundary"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2016",
+     "url": "https://www.jsg.utexas.edu/news/2016/10/drilling-into-dino-doomsday/",
+     "quote": "the thin geological section found across that planet that marks the extinction event and separates the Cretaceous from the Paleogene"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "Around 75% of Earth’s animals, including dinosaurs, suddenly died out at the same point in time"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2021",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "triggering the extinction of 75% of life on Earth, including all nonavian dinosaurs"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "All of the non-bird dinosaurs died out, but dinosaurs survived as birds."
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "In 1980, Nobel Prize-winning physicist Luis Walter Alvarez and his geologist son Walter published a theory that a historic layer of iridium-rich clay was caused by a large asteroid colliding with Earth"
+    },
+    {
+     "name": "UC Berkeley, Understanding Science",
+     "url": "https://undsci.berkeley.edu/lessons/pdfs/alvarez_hs.pdf",
+     "quote": "The father-son team recruited scientists Helen Michel and Frank Asaro to help them look for iridium in the clay layer"
+    },
+    {
+     "name": "UC Berkeley, Understanding Science",
+     "url": "https://undsci.berkeley.edu/lessons/pdfs/alvarez_hs.pdf",
+     "quote": "The team found more than 30 times the amount of iridium that regular meteorite dust might have caused"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2021",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "iridium – which is rare in the Earth’s crust, but present at elevated levels in certain types of asteroids"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "the element occurs more abundantly in meteorites"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2021",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "dust from the vaporized asteroid and rocks from impact circling the planet"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2021",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "An iridium spike in the geologic layer found all over the world is how the asteroid hypothesis was born."
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "many paleontologists were initially skeptical that the impact could be responsible for the mass extinction at all"
+    }
+   ]
+  },
+  {
+   "h": "The bullseye",
+   "text": [
+    "In the 1970s, Glen Penfield and Antonio Camargo surveyed the northern Yucatán area for Pemex, Mexico's state oil company. Magnetic and gravity maps showed a buried pattern of rings, about 180 kilometers (110 miles) across.",
+    "An earlier survey had concluded that the structure was probably volcanic, but Penfield and Camargo weren't convinced, and wondered whether it was an impact crater. Even when a Houston Chronicle reporter, Carlos Byars, put the idea on the front page, it didn't catch on."
+   ],
+   "sources": [
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "Antonio Camargo Zanoguera and Glen Penfield, had spent the mid-1970s resurveying the northern Yucatán area"
+    },
+    {
+     "name": "Pope and others, on the crater's surface features, copy at NASA",
+     "url": "https://ntrs.nasa.gov/api/citations/19980211540/downloads/19980211540.pdf",
+     "quote": "based upon the discovery of a concentric pattern of magnetic and gravimetric anomalies (Penfield and Camargo, 1981)"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2016",
+     "url": "https://www.jsg.utexas.edu/news/2016/10/drilling-into-dino-doomsday/",
+     "quote": "The ringed features on the data suggested that an area of the gulf had been shaped by a massive impact or a volcano"
+    },
+    {
+     "name": "Pope and others, on the crater's surface features, copy at NASA",
+     "url": "https://ntrs.nasa.gov/api/citations/19980211540/downloads/19980211540.pdf",
+     "quote": "the 180km proposed by Hildebrand et al. (1991), which was based on airborne geophysical data"
+    },
+    {
+     "name": "Imperial College London, on the 2010 review",
+     "url": "https://www.imperial.ac.uk/news/102084/morgan-collins-confirm-dinosaur-killer/",
+     "quote": "a 180 km wide buried crater"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "the crater was about 180 kilometers (110 miles) wide"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "The 1950s survey had concluded that the structure was likely to have been volcanic in origin."
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "Penfield and Camargo were not convinced of that conclusion, and they had wondered whether it was the remnant of an impact crater."
+    },
+    {
+     "name": "Geological Society of America, Special Paper 307, copy at NASA",
+     "url": "https://ntrs.nasa.gov/api/citations/19970017018/downloads/19970017018.pdf",
+     "quote": "Byars. C., 1981, Mexican site may be link to dinosaurs disappearance: Houston Chronicle, December 13, p. 1"
+    },
+    {
+     "name": "Geological Society of America, Special Paper 307, copy at NASA",
+     "url": "https://ntrs.nasa.gov/api/citations/19970017018/downloads/19970017018.pdf",
+     "quote": "It took the intervention of Carlos Byars, the reporter for the Houston Chronicle"
+    },
+    {
+     "name": "Geological Society of America, Special Paper 307, copy at NASA",
+     "url": "https://ntrs.nasa.gov/api/citations/19970017018/downloads/19970017018.pdf",
+     "quote": "Chicxulub went virtually unnoticed for almost a decade"
+    }
+   ]
+  },
+  {
+   "h": "Old rocks",
+   "text": [
+    "Meanwhile, a graduate student named Alan Hildebrand was hunting for the crater. Impact debris in Haiti told him it was somewhere nearby, in the Caribbean region, but he didn't hear about the Yucatán structure until 1990, from Byars.",
+    "Hildebrand started working with Penfield, and they soon located surviving samples from Pemex's old drilling, held in New Orleans. Inside was shocked quartz, which is quartz deformed by a powerful shock wave and a sign of an impact.",
+    "Another team, studying satellite images, had noticed that sinkholes in the Yucatán formed a semicircle that matched the buried rings."
+   ],
+   "sources": [
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "Hildebrand started graduate school at the University of Arizona in 1984"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "it was actually a piece of the ejecta blanket he was looking for"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "the impact site had to be relatively nearby"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "The impact, then, had to have occurred in the Caribbean"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "Hildebrand had only just heard of it, from a Houston Chronicle reporter"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "got a fuller discussion published in May 1990 in Science"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "started to work with Penfield to find other kinds of data"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "within a few months, Penfield and Hildebrand had located some surviving samples of a core called Yucatán 6"
+    },
+    {
+     "name": "Geological Society of America, Special Paper 307, copy at NASA",
+     "url": "https://ntrs.nasa.gov/api/citations/19970017018/downloads/19970017018.pdf",
+     "quote": "drill core samples were soon located"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "at the University of New Orleans"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "Hildebrand found shocked quartz in these samples, too"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2016",
+     "url": "https://www.jsg.utexas.edu/news/2016/10/drilling-into-dino-doomsday/",
+     "quote": "found shocked quartz, a mineral that’s present in only two places: nuclear bomb detonation sites and large impact craters"
+    },
+    {
+     "name": "UC Berkeley, Understanding Science",
+     "url": "https://undsci.berkeley.edu/lessons/pdfs/alvarez_hs.pdf",
+     "quote": "we would expect to find evidence of these shockwaves (like deformed quartz)"
+    },
+    {
+     "name": "NASA, A History of Near-Earth Objects Research, chapter 4",
+     "url": "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf",
+     "quote": "were arranged in a semicircle about 170 kilometers in diameter"
+    }
+   ]
+  },
+  {
+   "h": "What hit",
+   "text": [
+    "The asteroid was at least 10 kilometers (6 miles) wide, and where it landed made the damage worse. The spot was under a shallow sea, and because the rock there held plenty of sulfur, the blast released huge amounts of it along with dust and soot. That dimmed the sunlight and cooled the planet, so plants struggled and the food chain collapsed."
+   ],
+   "sources": [
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "The asteroid was about 10 kilometers (6 miles) wide"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "The asteroid is thought to have been between 10 and 15 kilometres wide"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2021",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "the 7-mile-wide asteroid that slammed into the planet"
+    },
+    {
+     "name": "Imperial College London, on the 2010 review",
+     "url": "https://www.imperial.ac.uk/news/102084/morgan-collins-confirm-dinosaur-killer/",
+     "quote": "the ultimate reason the Chicxulub impact was so destructive was the chance of its location"
+    },
+    {
+     "name": "GFZ Potsdam, on the 2001 drilling project, published by NASA",
+     "url": "https://science.nasa.gov/earth/deep-impact-and-the-mass-extinction-of-species-65-million-years-ago/",
+     "quote": "The asteroid with a diameter of more than 10 km impacted into a shallow ocean"
+    },
+    {
+     "name": "Imperial College London, on the 2010 review",
+     "url": "https://www.imperial.ac.uk/news/102084/morgan-collins-confirm-dinosaur-killer/",
+     "quote": "The impact occurred into a 3-4 km thick accumulation of carbonate and sulphate-rich rocks"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2021",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "the impact blew the original sulfur into the atmosphere"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "much larger volumes of sulfur, dust and soot were released in a much shorter time, leading to extreme environmental perturbations (such as darkening or cooling)"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "It sent soot travelling all around the world"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "it reduced the amount of light that reached the Earth’s surface. So it had an impact on plant growth."
+    },
+    {
+     "name": "Imperial College London, on the 2010 review",
+     "url": "https://www.imperial.ac.uk/news/102084/morgan-collins-confirm-dinosaur-killer/",
+     "quote": "This shrouded the planet in darkness and caused a global winter"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "this had knock-on effects up the food chain, causing the ecosystem to collapse"
+    }
+   ]
+  },
+  {
+   "h": "The verdict",
+   "text": [
+    "In 2010, a panel of 41 experts from many countries went through 20 years of research and concluded that this impact was the major cause of the mass extinction. A few scientists have argued for huge volcanic eruptions in what's now India instead.",
+    "You can't see the crater itself, because it's buried under about a kilometer of younger sediment. It's named Chicxulub after a nearby town."
+   ],
+   "sources": [
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "Experts Reaffirm Asteroid Impact Caused Mass Extinction March 4, 2010"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "a panel of 41 experts from Europe, the U.S., Mexico, Canada and Japan"
+    },
+    {
+     "name": "Imperial College London, on the 2010 review",
+     "url": "https://www.imperial.ac.uk/news/102084/morgan-collins-confirm-dinosaur-killer/",
+     "quote": "reviewed 20 years worth of research"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "a large asteroid impact 65 million years ago in modern-day Mexico was the major cause of the mass extinctions"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "they suggest the Deccan Traps —unusually active volcanoes in what is now India"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "in recent years, a few scientists have challenged this hypothesis"
+    },
+    {
+     "name": "GFZ Potsdam, on the 2001 drilling project, published by NASA",
+     "url": "https://science.nasa.gov/earth/deep-impact-and-the-mass-extinction-of-species-65-million-years-ago/",
+     "quote": "lay buried under approximately 1 km of Yucatan platform sediments"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2016",
+     "url": "https://www.jsg.utexas.edu/news/2016/10/drilling-into-dino-doomsday/",
+     "quote": "after a nearby town, is invisible from the surface"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2021",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "It is called Chicxulub after a nearby town."
+    }
+   ]
+  }
+ ],
+ "words": [
+  [
+   "Cretaceous",
+   "the last period of the age of the dinosaurs"
+  ],
+  [
+   "iridium",
+   "a rare metal"
+  ],
+  [
+   "sinkholes",
+   "holes where the ground has collapsed"
+  ]
+ ],
+ "source": {
+  "title": "Chicxulub crater",
+  "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+  "revision": 1392655709
+ },
+ "guess": "chicxulub-crater-1",
+ "questions": [
+  {
+   "id": "chicxulub-crater-1",
+   "type": "pick",
+   "ask": "Scientists searched for years for the crater of the asteroid that ended the dinosaurs. How had it first turned up?",
+   "options": [
+    "Astronauts spotted its round rim from orbit",
+    "Fossil hunters dug into its rim finding bones",
+    "People hunting for oil saw it buried underground",
+    "A submarine mapped it on the deep Pacific floor"
+   ],
+   "answer": 2,
+   "why": "Sediment had filled the crater in, so nobody could just look for a big bowl in the ground. Oil exploration turned it up in the Yucatán, buried out of sight.",
+   "sources": [
+    {
+     "name": "UC Berkeley, Understanding Science, the eye of the storm",
+     "url": "https://undsci.berkeley.edu/asteroids-and-dinosaurs-unexpected-twists-and-an-unfinished-story/the-eye-of-the-storm/",
+     "quote": "a Mexican oil company had identified Chicxulub as the site of a massive asteroid impact"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2016",
+     "url": "https://www.jsg.utexas.edu/news/2016/10/drilling-into-dino-doomsday/",
+     "quote": "signs of the Chicxulub crater were first detected two years before iridium was found in the K-Pg boundary during a gravity survey of the gulf by the Mexican oil company PEMEX"
+    },
+    {
+     "name": "GFZ Potsdam, on the 2001 drilling project, published by NASA",
+     "url": "https://science.nasa.gov/earth/deep-impact-and-the-mass-extinction-of-species-65-million-years-ago/",
+     "quote": "It had first been identified as a potential impact crater by geophysicists Antonio Camargo-Zanoguera and Glen Penfield while exploring the potential oil reserves of Yucatan for Pemex."
+    }
+   ]
+  },
+  {
+   "id": "chicxulub-crater-2",
+   "type": "recall",
+   "say": true,
+   "ask": "Before anyone had a crater, why did a thin layer of clay point to an asteroid?",
+   "answer": "The clay holds far more iridium than it should, and iridium is rare in Earth's crust but much more common in asteroids.",
+   "ideas": [
+    {
+     "text": "The layer has a lot of iridium",
+     "words": [
+      "iridium"
+     ]
+    },
+    {
+     "text": "Iridium is rare on Earth but common in asteroids",
+     "words": [
+      "asteroid|meteor|space"
+     ]
+    }
+   ],
+   "why": "The clay has far more of the metal than Earth's surface normally does, and it sits right at the line where the dinosaurs vanish.",
+   "sources": [
+    {
+     "name": "University of Texas, Jackson School of Geosciences",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "iridium – which is rare in the Earth’s crust, but present at elevated levels in certain types of asteroids"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "usually associated with extraterrestrial impacts, as the element occurs more abundantly in meteorites"
+    }
+   ]
+  },
+  {
+   "id": "chicxulub-crater-3",
+   "type": "recall",
+   "say": true,
+   "ask": "How could one strike in Mexico kill living things on the other side of the world?",
+   "answer": "It threw dust and soot into the air all around the planet, blocking sunlight. It got cold, plants struggled, and the food chain collapsed.",
+   "ideas": [
+    {
+     "text": "Material in the air blocked the sunlight everywhere",
+     "words": [
+      "\\bsun|light|\\bdark"
+     ]
+    },
+    {
+     "text": "The food chain collapsed",
+     "words": [
+      "\\bfood|plant|starv"
+     ]
+    }
+   ],
+   "why": "The blast itself only reached so far, but what it put in the sky spread around the world.",
+   "sources": [
+    {
+     "name": "University of Texas, Jackson School of Geosciences",
+     "url": "https://www.jsg.utexas.edu/news/2021/02/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/",
+     "quote": "Dust from the asteroid impact was blown into the atmosphere where it blocked out the sun"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "this had knock-on effects up the food chain, causing the ecosystem to collapse"
+    },
+    {
+     "name": "Natural History Museum, London",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+     "quote": "It sent soot travelling all around the world"
+    },
+    {
+     "name": "Imperial College London, on the 2010 review",
+     "url": "https://www.imperial.ac.uk/news/102084/morgan-collins-confirm-dinosaur-killer/",
+     "quote": "This shrouded the planet in darkness and caused a global winter"
+    },
+    {
+     "name": "University of Texas, Jackson School of Geosciences, 2010",
+     "url": "https://www.jsg.utexas.edu/news/2010/03/experts-reaffirm-asteroid-impact-caused-mass-extinction/",
+     "quote": "much larger volumes of sulfur, dust and soot were released in a much shorter time, leading to extreme environmental perturbations (such as darkening or cooling)"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

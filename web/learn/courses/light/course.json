@@ -1,0 +1,35 @@
+{
+ "id": "light",
+ "name": "Light and waves",
+ "subject": "Light",
+ "order": 3,
+ "about": "You'll understand what light is, why it bends and colors the sky, and how it tells us what the Sun is made of.",
+ "photo": {
+  "file": "light-prism.jpg",
+  "alt": "A glass prism splitting sunlight into a band of colors",
+  "shows": "Sunlight split into its colors by a glass prism",
+  "by": "Kelvinsong",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dispersive_prism.png"
+ },
+ "units": [
+  {
+   "name": "What light is",
+   "lessons": [
+    "light-waves",
+    "light-spectrum",
+    "light-color",
+    "light-speed"
+   ]
+  },
+  {
+   "name": "What light does",
+   "lessons": [
+    "light-bending",
+    "light-lenses",
+    "light-photons",
+    "light-fingerprints"
+   ]
+  }
+ ]
+}

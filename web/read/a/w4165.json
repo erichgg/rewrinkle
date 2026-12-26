@@ -1,0 +1,68 @@
+{
+ "id": "w4165",
+ "title": "Boeing 767",
+ "subject": "technology",
+ "kind": "family",
+ "hook": "The Boeing 767 is an American wide-body airliner developed and manufactured by Boeing Commercial Airplanes.",
+ "hook_from": "first sentence",
+ "odd": true,
+ "words": 1546,
+ "intro_words": 407,
+ "photo": {
+  "file": "4165.jpg",
+  "small": "4165-s.jpg",
+  "alt": "The first 767-200 built, N767BA, in flight near Mount Rainier c. 1982",
+  "caption": "The first 767-200 built, N767BA, in flight near Mount Rainier c. 1982",
+  "w": 960,
+  "h": 639,
+  "by": "Seattle Municipal Archives",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Boeing_767_over_Mount_Rainier,_circa_1980s.jpg",
+  "sha256": "dcb1167123e530aaff9877398d451a80f157a40045dd4afdb7f41d0d1e7d2cd5",
+  "small_sha256": "886fd50ac78772a5ce7fc1ec4d43ba1d686f08da40063bef836d8d5f9eb91458"
+ },
+ "ideas": [
+  "The Boeing 767 is an American wide-body airliner developed and manufactured by Boeing Commercial Airplanes.",
+  "Designed to complement the larger 747, it has a seven-abreast cross-section accommodating smaller LD2 ULD cargo containers.",
+  "The 159-foot-long (48.5 m) 767-200 typically seats 216 passengers over 3,900 nautical miles [nmi] (7,200 km; 4,500 mi), while the 767-200ER seats 181 over a 6,590 nmi (12,200 km; 7,580 mi) range.",
+  "Initially marketed for transcontinental routes, a loosening of ETOPS rules starting in 1985 allowed the aircraft to operate transatlantic flights."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Boeing 767",
+  "url": "https://en.wikipedia.org/wiki/Boeing_767",
+  "revision": 1390587468,
+  "version": "https://en.wikipedia.org/w/index.php?title=Boeing_767&oldid=1390587468",
+  "date": "2026-12-10",
+  "bytes": 149947,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Featured",
+  "topic": "engineering"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "c982fefcc7294bb83178064681c0d0f73577a1f3c41ed39e8446687cceec094c",
+ "described": "Twin-aisle airliner family",
+ "intro": [
+  "The Boeing 767 is an American wide-body airliner developed and manufactured by Boeing Commercial Airplanes. The airliner design was launched as the 7X7 program on July 14, 1978, the prototype first flew on September 26, 1981, and it was certified on July 30, 1982. The initial 767-200 variant entered service on September 8, 1982, with United Airlines, and the extended-range 767-200ER in 1984. It was stretched into the 767-300 in October 1986, followed by the extended-range 767-300ER in 1988, the most popular variant. The 767-300F, a production freighter version, debuted in October 1995. It was stretched again into the 767-400ER in September 2000.",
+  "Designed to complement the larger 747, it has a seven-abreast cross-section accommodating smaller LD2 ULD cargo containers. The 767 is Boeing's first wide-body twinjet, powered by General Electric CF6, Rolls-Royce RB211, or Pratt & Whitney JT9D turbofans. JT9D engines were eventually replaced by PW4000 engines. The aircraft has a conventional tail and a supercritical wing for reduced aerodynamic drag. Its two-crew glass cockpit, a first for a Boeing airliner, was developed jointly for the 757 − a narrow-body aircraft, allowing a common pilot type rating. Studies for a higher-capacity 767 in 1986 led Boeing to develop the larger 777 twinjet, introduced in June 1995.",
+  "The 159-foot-long (48.5 m) 767-200 typically seats 216 passengers over 3,900 nautical miles [nmi] (7,200 km; 4,500 mi), while the 767-200ER seats 181 over a 6,590 nmi (12,200 km; 7,580 mi) range. The 180-foot-long (54.9 m) 767-300 typically seats 269 passengers over 3,900 nmi (7,200 km; 4,500 mi), while the 767-300ER seats 218 over 5,980 nmi (11,070 km; 6,880 mi). The 767-300F can haul 116,000 lb (52.7 t) over 3,225 nmi (6,025 km; 3,711 mi), and the 201.3-foot-long (61.37 m) 767-400ER typically seats 245 passengers over 5,625 nmi (10,415 km; 6,473 mi). Military derivatives include the E-767 for surveillance and the KC-767 and KC-46 aerial tankers.",
+  "Initially marketed for transcontinental routes, a loosening of ETOPS rules starting in 1985 allowed the aircraft to operate transatlantic flights. A total of 742 of these aircraft were in service in July 2018, with Delta Air Lines being the largest operator with 77 aircraft in its fleet. As of November 2026, Boeing has received 1,468 orders from 74 customers, of which 1,384 airplanes have been delivered, while the remaining orders are for cargo or tanker variants. Competitors have included the Airbus A300, A310, and A330-200. Its successor, the 787 Dreamliner, entered service in 2011."
+ ],
+ "rest": [
+  {
+   "h": "Development",
+   "text": [
+    "In 1970, the 747 entered service as the first wide-body jetliner with a fuselage wide enough to feature a twin-aisle cabin. Two years later, the manufacturer began a development study, code-named 7X7, for a new wide-body jetliner intended to replace the 707 and other early generation narrow-body airliners. The aircraft would also provide twin-aisle seating, but in a smaller fuselage than the existing 747, McDonnell Douglas DC-10, and Lockheed L-1011 TriStar wide-bodies. To defray the high cost of development, Boeing signed risk-sharing agreements with Italian corporation Aeritalia and the Civil Transport Development Corporation (CTDC), a consortium of Japanese aerospace companies. This marked the manufacturer's first major international joint venture, and both Aeritalia and the CTDC received supply contracts in return for their early participation. The initial 7X7 was conceived as a short take-off and landing airliner intended for short-distance flights, but customers were unenthusiastic about the concept, leading to its redefinition as a mid-size, transcontinental-range airliner. At this stage the proposed aircraft featured two or three engines, with possible configurations including over-wing engines and a T-tail.",
+    "By 1976, a twinjet layout, similar to the one which had debuted on the Airbus A300, became the baseline configuration. The decision to use two engines reflected increased industry confidence in the reliability and economics of new-generation jet powerplants. While airline requirements for new wide-body aircraft remained ambiguous, the 7X7 was generally focused on mid-size, high-density markets. As such, it was intended to transport large numbers of passengers between major cities. Advancements in civil aerospace technology, including high-bypass-ratio turbofan engines, new flight deck systems, aerodynamic improvements, and more efficient lightweight designs were to be applied to the 7X7. Many of these features were also included in a parallel development effort for a new mid-size narrow-body airliner, code-named 7N7, which would become the 757. Work on both proposals proceeded through the airline industry upturn in the late 1970s.",
+    "In January 1978, Boeing announced a major extension of its Everett factory—which was then dedicated to manufacturing the 747—to accommodate its new wide-body family. In February 1978, the new jetliner received the 767 model designation, and three variants were planned: a 767-100 with 190 seats, a 767-200 with 210 seats, and a trijet 767MR/LR version with 200 seats intended for intercontinental routes. The 767MR/LR was subsequently renamed 777 for differentiation purposes. The 767 was officially launched on July 14, 1978, when United Airlines ordered 30 of the 767-200 variant, followed by 50 more 767-200 orders from American Airlines and Delta Air Lines later that year. The 767-100 was ultimately not offered for sale, as its capacity was too close to the 757's seating, while the 777 trijet was eventually dropped in favor of standardizing the twinjet configuration.",
+    "In the late 1970s, operating cost replaced capacity as the primary factor in airliner purchases. As a result, the 767's design process emphasized fuel efficiency from the outset. Boeing targeted a 20 to 30 percent cost saving over earlier aircraft, mainly through new engine and wing technology. As development progressed, engineers used computer-aided design for over a third of the 767's design drawings, and performed 26,000 hours of wind tunnel tests. Design work occurred concurrently with the 757 twinjet, leading Boeing to treat both as almost one program to reduce risk and cost. Both aircraft would ultimately receive shared design features, including avionics, flight management systems, instruments, and handling characteristics. Combined development costs were estimated at $3.5 to $4 billion.",
+    "Early 767 customers were given the choice of Pratt & Whitney JT9D or General Electric CF6 turbofans, marking the first time that Boeing had offered more than one engine option at the launch of a new airliner. Both jet engine models had a maximum output of 48,000 pounds-force (210 kN) of thrust. The engines were mounted approximately one-third the length of the wing from the fuselage, similar to previous wide-body trijets. The larger wings were designed using an aft-loaded shape which reduced aerodynamic drag and distributed lift more evenly across their surface span than any of the manufacturer's previous aircraft. The wings provided higher-altitude cruise performance, added fuel capacity, and expansion room for future stretched variants. The initial 767-200 was designed for sufficient range to fly across North America or across the northern Atlantic, and would be capable of operating routes up to 3,850 nautical miles (7,130 km; 4,430 mi).",
+    "The 767's fuselage width was set midway between that of the 707 and the 747 at 16.5 feet (5.03 m). While it was narrower than previous wide-body designs, seven abreast seating with two aisles could be fitted, and the reduced width produced less aerodynamic drag. The fuselage was not wide enough to accommodate two standard LD3 wide-body unit load devices side-by-side, so a smaller container, the LD2, was created specifically for the 767. Using a conventional tail design also allowed the rear fuselage to be tapered over a shorter section, providing for parallel aisles along the full length of the passenger cabin, and eliminating irregular seat rows toward the rear of the aircraft.",
+    "The 767 was the first Boeing wide-body to be designed with a two-crew digital glass cockpit. Cathode ray tube (CRT) color displays and new electronics replaced the role of the flight engineer by enabling the pilot and co-pilot to monitor aircraft systems directly. Despite the promise of reduced crew costs, United Airlines initially demanded a conventional three-person cockpit, citing concerns about the risks associated with introducing a new aircraft. The carrier maintained this position until July 1981, when a US presidential task force determined that a crew of two was safe for operating wide-body jets. A three-crew cockpit remained as an option and was fitted to the first production models. Ansett Australia ordered 767s with three-crew cockpits due to union demands; it was the only airline to operate 767s so configured. The 767's two-crew cockpit was also applied to the 757, allowing pilots to operate both aircraft after a short conversion course, and adding incentive for airlines to purchase both types.",
+    "To produce the 767, Boeing formed a network of subcontractors which included domestic suppliers and international contributions from Italy's Aeritalia and Japan's CTDC. The wings and cabin floor were produced in-house, while Aeritalia provided control surfaces, Boeing Vertol made the leading edge for the wings, and Boeing Wichita produced the forward fuselage. The CTDC provided multiple assemblies through its constituent companies, namely Fuji Heavy Industries (wing fairings and gear doors), Kawasaki Heavy Industries (center fuselage), and Mitsubishi Heavy Industries (rear fuselage, doors, and tail). Components were integrated during final assembly at the Everett factory. For expedited production of wing spars, the main structural member of aircraft wings, the Everett factory received robotic machinery to automate the process of drilling holes and inserting fasteners. This method of wing construction expanded on techniques developed for the 747. Final assembly of the first aircraft began in July 1979."
+   ]
+  }
+ ]
+}

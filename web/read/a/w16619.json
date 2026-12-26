@@ -1,0 +1,87 @@
+{
+ "id": "w16619",
+ "title": "Kilogram",
+ "subject": "physics",
+ "kind": "unit",
+ "hook": "The kilogram (also spelled kilogramme) is the base unit of mass in the International System of Units (SI), equal to one thousand grams.",
+ "hook_from": "first sentence",
+ "words": 1269,
+ "intro_words": 226,
+ "photo": {
+  "file": "16619.jpg",
+  "small": "16619-s.jpg",
+  "alt": "A series of 5, 2, 1, 0.5 and 0.2 kilogram weights, made of cast iron",
+  "caption": "A series of 5, 2, 1, 0.5 and 0.2 kilogram weights, made of cast iron",
+  "shows": "Kilogram",
+  "w": 960,
+  "h": 640,
+  "by": "Coyau",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Poids_fonte_5_kg_%C3%A0_2_hg_02.jpg",
+  "sha256": "dfc4405d9f63e62e644189d680cf973bca6bfd17dc1fc5141ea5f9a77046509e",
+  "small_sha256": "8e6813ecd14d7ed1ad269d04842b908b904038d572a761f49713f21bf69c542b"
+ },
+ "ideas": [
+  "The kilogram (also spelled kilogramme) is the base unit of mass in the International System of Units (SI), equal to one thousand grams.",
+  "It has the unit symbol kg.",
+  "The kilogram is an SI base unit, defined ultimately in terms of three defining constants of the SI, namely a specific transition frequency of the caesium-133 atom, the speed of light, and the Planck constant."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Kilogram",
+  "url": "https://en.wikipedia.org/wiki/Kilogram",
+  "revision": 1387002476,
+  "version": "https://en.wikipedia.org/w/index.php?title=Kilogram&oldid=1387002476",
+  "date": "2026-11-21",
+  "bytes": 39696,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "physics"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "b0941186cb816e30d3282efe76654936146c4dfae59b8467872b240ab3a55d5a",
+ "described": "Metric unit of mass",
+ "intro": [
+  "The kilogram (also spelled kilogramme) is the base unit of mass in the International System of Units (SI), equal to one thousand grams. It has the unit symbol kg. The word \"kilogram\" is formed from the combination of the metric prefix kilo- (meaning one thousand) and gram; it is commonly shortened to \"kilo\" (plural \"kilos\").",
+  "The kilogram is an SI base unit, defined ultimately in terms of three defining constants of the SI, namely a specific transition frequency of the caesium-133 atom, the speed of light, and the Planck constant. A properly equipped metrology laboratory can calibrate a mass measurement instrument such as a Kibble balance as a primary standard for the kilogram mass.",
+  "The kilogram was originally defined in 1795 during the French Revolution as the mass of one litre of water at 0 °C. This definition was later adjusted to the temperature at which water reaches its maximum density, approximately 4 °C. The current definition of a kilogram agrees with this original definition to within 30 parts per million (0.003%). In 1799, the platinum Kilogramme des Archives replaced it as the standard of mass. In 1889, a cylinder composed of platinum–iridium, the International Prototype of the Kilogram (IPK), became the standard of the unit of mass for the metric system and remained so for 130 years, before the current definition was adopted in 2019."
+ ],
+ "rest": [
+  {
+   "h": "Definition",
+   "text": [
+    "This definition is generally consistent with previous definitions: the kilogram remains within 30 parts per million (0.003%) of the mass of one litre of water at the temperature of its maximum density (approximately 4 °C), with the density of water at that temperature very close to 1 kg/L."
+   ]
+  },
+  {
+   "h": "Name and terminology",
+   "text": [
+    "The kilogram is the only base SI unit with an SI prefix (kilo) as part of its name. The word kilogramme or kilogram is derived from the French kilogramme, which itself was a learned coinage, prefixing the Greek stem of χίλιοι khilioi \"a thousand\" to gramma, a Late Latin term for \"a small weight\", itself from Greek γράμμα. The word kilogramme was written into French law in 1795, in the Decree of 18 Germinal, which revised the provisional system of units introduced by the French National Convention two years earlier, where the gravet had been defined as weight (poids) of a cubic centimetre of water, equal to 1/1000 of a grave. In the decree of 1795, the term gramme thus replaced gravet, and kilogramme replaced grave.",
+    "The French spelling was adopted in Great Britain when the word was used for the first time in English in 1795, with the spelling kilogram being adopted in the United States. In the United Kingdom both spellings are used, with \"kilogram\" having become by far the more common. UK law regulating the units to be used when trading by weight or measure does not prevent the use of either spelling.",
+    "In the 19th century the French word kilo, a shortening of kilogramme, was imported into the English language where it has been used to mean both kilogram and kilometre. While kilo as an alternative is acceptable, to The Economist for example, the Canadian government's Termium Plus system states that \"SI (International System of Units) usage, followed in scientific and technical writing\" does not allow its usage and it is described as \"a common informal name\" on Russ Rowlett's Dictionary of Units of Measurement. When the United States Congress gave the metric system legal status in 1866, it permitted the use of the word kilo as an alternative to the word kilogram, but in 1990 revoked the status of the word kilo.",
+    "The SI system was introduced in 1960 and in 1970 the BIPM started publishing the SI Brochure, which contains all relevant decisions and recommendations by the CGPM concerning units. The SI Brochure states that \"It is not permissible to use abbreviations for unit symbols or unit names ...\".",
+    "For use with east Asian character sets, the SI symbol is encoded as a single Unicode character, U+338F ㎏ SQUARE KG in the CJK Compatibility block."
+   ]
+  },
+  {
+   "h": "Redefinition based on fundamental constants",
+   "text": [
+    "The replacement of the International Prototype of the Kilogram (IPK) as the primary standard was motivated by evidence accumulated over a long period of time that the mass of the IPK and its replicas had been changing; the IPK had diverged from its replicas by approximately 50 micrograms since their manufacture late in the 19th century. This led to several competing efforts to develop measurement technology precise enough to warrant replacing the kilogram artefact with a definition based directly on physical fundamental constants.",
+    "The International Committee for Weights and Measures (CIPM) approved a revision in November 2018 that defines the kilogram by defining the Planck constant to be exactly 6.62607015×10⁻³⁴ kg⋅m²⋅s⁻¹, effectively defining the kilogram in terms of the second and the metre. The new definition took effect on 20 May 2019.",
+    "Prior to the redefinition, the kilogram and several other SI units based on the kilogram were defined by a man-made metal artifact: the Kilogramme des Archives from 1799 to 1889, and the IPK from 1889 to 2019.",
+    "In 1960, the metre, previously similarly having been defined with reference to a single platinum-iridium bar with two marks on it, was redefined in terms of an invariant physical constant (the wavelength of a particular emission of light emitted by krypton, and later the speed of light) so that the standard can be independently reproduced in different laboratories by following a written specification.",
+    "At the 94th Meeting of the CIPM in 2005, it was recommended that the same be done with the kilogram.",
+    "In October 2010, the CIPM voted to submit a resolution for consideration at the General Conference on Weights and Measures (CGPM), to \"take note of an intention\" that the kilogram be defined in terms of the Planck constant, h (which has dimensions of energy times time, thus mass × length² / time) together with other physical constants. This resolution was accepted by the 24th conference of the CGPM in October 2011 and further discussed at the 25th conference in 2014. Although the Committee recognised that significant progress had been made, they concluded that the data did not yet appear sufficiently robust to adopt the revised definition, and that work should continue to enable the adoption at the 26th meeting, scheduled for 2018. Such a definition would theoretically permit any apparatus that was capable of delineating the kilogram in terms of the Planck constant to be used as long as it possessed sufficient precision, accuracy and stability. The Kibble balance is one way to do this.",
+    "As part of this project, a variety of very different technologies and approaches were considered and explored over many years. Some of these approaches were based on equipment and procedures that would enable the reproducible production of new, kilogram-mass prototypes on demand (albeit with extraordinary effort) using measurement techniques and material properties that are ultimately based on, or traceable to, physical constants. Others were based on devices that measured either the acceleration or weight of hand-tuned kilogram test masses and that expressed their magnitudes in electrical terms via special components that permit traceability to physical constants. All approaches depend on converting a weight measurement to a mass and therefore require precise measurement of the strength of gravity in laboratories (gravimetry). All approaches would have precisely fixed one or more constants of nature at a defined value."
+   ]
+  },
+  {
+   "h": "SI multiples",
+   "text": [
+    "Because an SI unit may not have multiple prefixes (see SI prefix), prefixes are added to gram, rather than the base unit kilogram, which already has a prefix as part of its name. For instance, one-millionth of a kilogram is 1 mg (one milligram), not 1 μkg (one microkilogram)."
+   ]
+  }
+ ]
+}

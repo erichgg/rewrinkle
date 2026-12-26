@@ -1,0 +1,35 @@
+{
+ "id": "brain",
+ "name": "How the brain works",
+ "subject": "Mind",
+ "order": 6,
+ "about": "How nerve cells signal each other, and how that lets you see, remember, and learn.",
+ "photo": {
+  "file": "brain-gfp-neurons.jpg",
+  "alt": "Glowing nerve cells joined by thin branching threads",
+  "shows": "Rat nerve cells grown in a dish, made to glow with a green fluorescent protein. Seen through a light microscope.",
+  "by": "ManuelSchottdorf",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:GFP_Neurons.png"
+ },
+ "units": [
+  {
+   "name": "How it runs",
+   "lessons": [
+    "brain-neuron",
+    "brain-synapse",
+    "brain-map",
+    "brain-whole"
+   ]
+  },
+  {
+   "name": "What it does",
+   "lessons": [
+    "brain-seeing",
+    "brain-memory",
+    "brain-sleep",
+    "brain-learning"
+   ]
+  }
+ ]
+}

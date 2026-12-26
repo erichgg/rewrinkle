@@ -1,0 +1,892 @@
+{
+ "id": "matter-atoms",
+ "name": "How small an atom is",
+ "hook": "Atoms are too small to see with any ordinary microscope. So how did anyone get a picture of one?",
+ "photo": {
+  "file": "matter-corral.jpg",
+  "alt": "A ring of sharp blue peaks on a rippled blue surface, with one peak inside",
+  "shows": "Cobalt atoms on copper. A scanning tunneling microscope built this picture from the height of its tip at each point, and a computer added the color.",
+  "by": "Joseph A. Stroscio, Robert J. Celotta, Steven R. Blankenship, and Frank M. Hess, NIST",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Co_ellipse.png"
+ },
+ "guess": "matter-atoms-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "matter-atoms-1"
+  },
+  {
+   "do": "bet",
+   "ask": "Line atoms up side by side. About how many would it take to cross one human hair?",
+   "unit": "atoms",
+   "low": 100,
+   "high": 10000000000,
+   "log": true,
+   "answer": 500000,
+   "shown": "several hundred thousand",
+   "why": "It varies with the hair and the kind of atom, but it's always a huge number, because an atom is less than a billionth of a meter across.",
+   "sources": [
+    {
+     "name": "National Nanotechnology Initiative, Just How Small Is Nano?",
+     "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+     "quote": "A human hair is approximately 80,000–100,000 nanometers wide."
+    },
+    {
+     "name": "US Department of Energy, The Scale of Things chart, on NIST's site",
+     "url": "https://www.nist.gov/public_affairs/factsheet/upload/doe_scale_of_things_chart.pdf",
+     "quote": "Human hair ~ 60-120 μm wide Ant ~ 5 mm"
+    },
+    {
+     "name": "National Nanotechnology Initiative, Just How Small Is Nano?",
+     "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+     "quote": "one nanometer is one-billionth of a meter"
+    },
+    {
+     "name": "National Nanotechnology Initiative, Just How Small Is Nano?",
+     "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+     "quote": "A single gold atom is about a third of a nanometer in diameter."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Nuclear Notation",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Nuclear/nucnot.html",
+     "quote": "the size of the atom from the periodic table is about 0.9 x 10-10 m"
+    },
+    {
+     "name": "Royal Society of Chemistry, Atoms: size, scale and nanoscience, quoting the CCEA exam specification",
+     "url": "https://edu.rsc.org/lesson-plans/atoms-size-scale-and-nanoscience-14-16-years/105.article",
+     "quote": "atoms have a radius of about 0.1 nm"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Too small for light",
+   "text": [
+    "Light travels in waves, and the length of one wave, its wavelength, sets a limit. An ordinary microscope can't separate details much smaller than that wavelength, and visible light's waves are more than a thousand times longer than an atom is wide.",
+    "A scanning tunneling microscope gets around this by not using light. It holds a very sharp tip just above a surface and records how the tip rises and falls as it moves across. Cover the whole surface that way and you have a map of its bumps, atom by atom."
+   ],
+   "photo": {
+    "file": "matter-stm.jpg",
+    "alt": "A small gold-colored instrument with wires inside a glass dome",
+    "shows": "An early scanning tunneling microscope from IBM Zurich, on museum display.",
+    "by": "J Brew",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:First_STM.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "The distance between crests is the wavelength."
+    },
+    {
+     "name": "NOAA National Ocean Service, Currents: Waves",
+     "url": "https://oceanservice.noaa.gov/education/tutorial_currents/media/supp_cur03a.html",
+     "quote": "The horizontal distance between two adjacent crests or troughs is known as the wavelength."
+    },
+    {
+     "name": "Nobel Prize, Physics 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+     "quote": "This is connected with the wave characteristics of light."
+    },
+    {
+     "name": "Nobel Prize, Physics 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+     "quote": "Using light waves, it is impossible to distinguish details smaller than the wavelength of the light."
+    },
+    {
+     "name": "PLOS One, Super-resolution imaging in microsphere-assisted microscopy",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0165194",
+     "quote": "this limit is half of the illumination wavelength"
+    },
+    {
+     "name": "Nobel Prize, Chemistry 2014",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/",
+     "quote": "roughly half the wavelength of light, about 0.2 micrometre"
+    },
+    {
+     "name": "NASA Science, Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/",
+     "quote": "Violet has the shortest wavelength, at around 380 nanometers"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "Wavelengths: 750 - 400 nm Quantum energies: 1.65 - 3.1 eV"
+    },
+    {
+     "name": "National Nanotechnology Initiative, Just How Small Is Nano?",
+     "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+     "quote": "A single gold atom is about a third of a nanometer in diameter."
+    },
+    {
+     "name": "Royal Society of Chemistry, Atoms: size, scale and nanoscience, quoting the CCEA exam specification",
+     "url": "https://edu.rsc.org/lesson-plans/atoms-size-scale-and-nanoscience-14-16-years/105.article",
+     "quote": "atoms have a radius of about 0.1 nm"
+    },
+    {
+     "name": "Nobel Prize, Physics 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+     "quote": "the vertical movement of which is recorded"
+    },
+    {
+     "name": "Nobel Prize, Physics 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+     "quote": "maintain the stylus at a small, constant distance from the surface"
+    },
+    {
+     "name": "NIST, Scanning Tunneling Microscope Introduction",
+     "url": "https://www.nist.gov/pml/scanning-tunneling-microscope/scanning-tunneling-microscope-introduction",
+     "quote": "a needle which has been treated so that a single atom projects from its end"
+    },
+    {
+     "name": "NIST, Scanning Tunneling Microscope Introduction",
+     "url": "https://www.nist.gov/pml/scanning-tunneling-microscope/scanning-tunneling-microscope-introduction",
+     "quote": "The x, y, and z coordinates of the tip were recorded."
+    },
+    {
+     "name": "NIST, Scanning Tunneling Microscope Introduction",
+     "url": "https://www.nist.gov/pml/scanning-tunneling-microscope/scanning-tunneling-microscope-introduction",
+     "quote": "It provides a three-dimensional profile of the surface"
+    },
+    {
+     "name": "Nobel Prize, Physics 1986, Speed read",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/speedread/",
+     "quote": "a remarkably fine stylus scans a surface and its vertical movement is used to create a topographical map of the surface at the atomic level"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "matter-atoms-1"
+  },
+  {
+   "do": "find",
+   "ask": "This ring was built atom by atom. Tap the lone atom inside it.",
+   "photo": {
+    "file": "matter-corral.jpg",
+    "alt": "A ring of sharp blue peaks on a rippled blue surface, with one peak inside",
+    "shows": "Cobalt atoms on copper. A scanning tunneling microscope built this picture from the height of its tip at each point, and a computer added the color.",
+    "by": "Joseph A. Stroscio, Robert J. Celotta, Steven R. Blankenship, and Frank M. Hess, NIST",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Co_ellipse.png"
+   },
+   "x": 0.366,
+   "y": 0.57,
+   "r": 0.06,
+   "why": "The sharp peaks are cobalt atoms. You're looking at height measurements turned into a picture, so no light from the atoms was involved.",
+   "sources": [
+    {
+     "name": "NIST, Atom Manipulation with the Scanning Tunneling Microscope",
+     "url": "https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope",
+     "quote": "Elliptical quantum corral fabricated with cobalt atoms on the Cu(111) surface"
+    },
+    {
+     "name": "NIST, Atom Manipulation with the Scanning Tunneling Microscope",
+     "url": "https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope",
+     "quote": "A spectacular achievement involving the ability to manipulate a single atom became possible using the scanning tunneling microscope (STM)."
+    },
+    {
+     "name": "NIST, Atom Manipulation with the Scanning Tunneling Microscope",
+     "url": "https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope",
+     "quote": "For a standard image, the tip height is measured as it is scanned over the atom."
+    },
+    {
+     "name": "NIST, Atom Manipulation with the Scanning Tunneling Microscope",
+     "url": "https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope",
+     "quote": "A collection of such scans is then combined to form the image"
+    },
+    {
+     "name": "American Physical Society, Physical Review B, Single-atom manipulation mechanisms during a quantum corral construction",
+     "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.67.201402",
+     "quote": "how single Ag atoms move on the various potential energy landscapes of an Ag(111) surface during a quantum corral construction by using a scanning tunneling microscope (STM) tip"
+    },
+    {
+     "name": "US Department of Energy, The Scale of Things chart, on NIST's site",
+     "url": "https://www.nist.gov/public_affairs/factsheet/upload/doe_scale_of_things_chart.pdf",
+     "quote": "Quantum corral of 48 iron atoms on copper surface positioned one at a time with an STM tip"
+    },
+    {
+     "name": "Nobel Prize, Physics 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+     "quote": "Recording the vertical movement of the stylus makes it possible to study the structure of the surface atom by atom."
+    },
+    {
+     "name": "NIST, Scanning Tunneling Microscope Introduction",
+     "url": "https://www.nist.gov/pml/scanning-tunneling-microscope/scanning-tunneling-microscope-introduction",
+     "quote": "It provides a three-dimensional profile of the surface"
+    },
+    {
+     "name": "Nobel Prize, Physics 1986, Speed read",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/speedread/",
+     "quote": "a remarkably fine stylus scans a surface and its vertical movement is used to create a topographical map of the surface at the atomic level"
+    },
+    {
+     "name": "American Physical Society, Physical Review Letters, Scanning Probe Microscopy: From Sublime to Ubiquitous",
+     "url": "https://journals.aps.org/prl/scanning-probe-microscopy",
+     "quote": "By adjusting the height of the tip so that this current stays constant, a 3D height map of the surface can be generated."
+    },
+    {
+     "name": "Royal Society of Chemistry, What do atoms look like?",
+     "url": "https://edu.rsc.org/lesson-plans/what-do-atoms-look-like-16-18-years/131.article",
+     "quote": "The atoms would not have colours. These have been added by the computer."
+    },
+    {
+     "name": "Royal Society of Chemistry, Did you know how STM pictures are made?",
+     "url": "https://edu.rsc.org/download?ac=508701",
+     "quote": "Then the image is coloured to show different features of the atoms."
+    },
+    {
+     "name": "University of Nevada, Las Vegas, physics department course page, A scanning tunneling microscopy image of a gold surface",
+     "url": "https://www.physics.unlv.edu/~jeffery/astro/atomic/atom_gold.html",
+     "quote": "STM images are assigned arbitrary color."
+    },
+    {
+     "name": "Nobel Prize, The Scanning Tunneling Microscope, photo gallery",
+     "url": "https://educationalgames.nobelprize.org/educational/physics/microscopes/scanning/gallery/7.html",
+     "quote": "Color is assigned to the surface not only by lights but by local curvature of the surface."
+    },
+    {
+     "name": "NIST, Scientists Tame 'Hip Hop' Atoms",
+     "url": "https://www.nist.gov/news-events/news/2004/09/scientists-tame-hip-hop-atoms",
+     "quote": "changes in current between the tip and the surface are used to make three-dimensional images of the surface topography"
+    },
+    {
+     "name": "NIST, Scanning Tunneling Microscope Structure, a different picture of cobalt on copper",
+     "url": "https://www.nist.gov/image/scanningtunnelingmicroscopestructurejpg",
+     "quote": "The larger blue peaks are pairs of cobalt atoms, while the two smaller peaks are single cobalt atoms."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "matter-atoms-4"
+  },
+  {
+   "do": "read",
+   "title": "Inside an atom",
+   "text": [
+    "At the center of an atom is the nucleus, where protons (positive) and neutrons (no charge) are packed together. The space around it is far bigger, and that's where the electrons are, which are negative.",
+    "The nucleus holds more than 99.9% of the mass, even though it's more than ten thousand times narrower than the atom. So when you pick up a rock, nearly all the weight you feel comes from nuclei, and nearly all the room it takes up belongs to electrons."
+   ],
+   "photo": {
+    "file": "matter-nistatoms.jpg",
+    "alt": "Rows of small bumps spelling NIST",
+    "shows": "Cobalt atoms arranged on copper. A scanning tunneling microscope built this picture from the height of its tip at each point, and a computer added the color.",
+    "by": "Joseph Stroscio and Robert Celotta, NIST",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:NIST_HipHopAtomLogo.jpg"
+   },
+   "sources": [
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "Atomic nuclei consist of electrically positive protons and electrically neutral neutrons."
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "An atom consists of a central nucleus containing one or more positively charged protons and uncharged neutrons (except for hydrogen, which may have no neutrons) orbited by one or more negatively charged electrons."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Protons and neutrons are located in the nucleus, whereas electrons occupy shells around it."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "The nucleus makes up much less than .01% of the volume of the atom"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Nuclear Notation",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Nuclear/nucnot.html",
+     "quote": "the atomic radius is some 18,000 times the size of the nucleus"
+    },
+    {
+     "name": "US Department of Energy, Fundamentals Handbook: Nuclear Physics and Reactor Theory, volume 1",
+     "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL1.pdf",
+     "quote": "is more than 25,000 times larger than the radius of the largest nucleus"
+    },
+    {
+     "name": "Royal Society of Chemistry, Atoms: size, scale and nanoscience, quoting the CCEA exam specification",
+     "url": "https://edu.rsc.org/lesson-plans/atoms-size-scale-and-nanoscience-14-16-years/105.article",
+     "quote": "the nucleus is less than 1/10 000 of that of the atom"
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "typically contains more than 99.9% of the mass of the atom."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Nuclear Notation",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Nuclear/nucnot.html",
+     "quote": "the nucleus comprises about 99.97% of the mass of the atom"
+    },
+    {
+     "name": "NIST, Atom Manipulation with the Scanning Tunneling Microscope",
+     "url": "https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope",
+     "quote": "NIST logo nanostructure fabricated with cobalt atoms on a copper surface with the autonomous atom assembler"
+    },
+    {
+     "name": "NIST, Atom Manipulation with the Scanning Tunneling Microscope",
+     "url": "https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope",
+     "quote": "For a standard image, the tip height is measured as it is scanned over the atom."
+    },
+    {
+     "name": "Royal Society of Chemistry, What do atoms look like?",
+     "url": "https://edu.rsc.org/lesson-plans/what-do-atoms-look-like-16-18-years/131.article",
+     "quote": "The atoms would not have colours. These have been added by the computer."
+    },
+    {
+     "name": "University of Nevada, Las Vegas, physics department course page, A scanning tunneling microscopy image of a gold surface",
+     "url": "https://www.physics.unlv.edu/~jeffery/astro/atomic/atom_gold.html",
+     "quote": "STM images are assigned arbitrary color."
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Where does each one belong?",
+   "bins": [
+    "The nucleus",
+    "The space around it"
+   ],
+   "items": [
+    {
+     "name": "Protons",
+     "bin": 0,
+     "why": "Positive, in the center"
+    },
+    {
+     "name": "Neutrons",
+     "bin": 0,
+     "why": "No charge, in the center"
+    },
+    {
+     "name": "Electrons",
+     "bin": 1,
+     "why": "Negative, outside"
+    },
+    {
+     "name": "Nearly all the mass",
+     "bin": 0,
+     "why": "Over 99.9%"
+    },
+    {
+     "name": "Negative charge",
+     "bin": 1,
+     "why": "Carried by electrons"
+    },
+    {
+     "name": "Positive charge",
+     "bin": 0,
+     "why": "Carried by protons"
+    }
+   ],
+   "why": "The mass and the positive charge sit in the middle, and the light, negative electrons have the space around it.",
+   "sources": [
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "An atom consists of a central nucleus containing one or more positively charged protons and uncharged neutrons (except for hydrogen, which may have no neutrons) orbited by one or more negatively charged electrons."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Protons are positively charged, neutrons are neutral and electrons are negatively charged."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Protons and neutrons are located in the nucleus, whereas electrons occupy shells around it."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "typically contains more than 99.9% of the mass of the atom."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Nuclear Notation",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Nuclear/nucnot.html",
+     "quote": "the nucleus comprises about 99.97% of the mass of the atom"
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "in the light, negatively charged electrons orbiting around the nucleus"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "matter-atoms-2"
+  },
+  {
+   "do": "ask",
+   "q": "matter-atoms-3"
+  },
+  {
+   "do": "read",
+   "title": "Atoms don't swell",
+   "text": [
+    "A metal rail like the ones in this photo gets longer on a hot day. A common explanation is that each atom swells, but the atoms don't get bigger.",
+    "Heat makes the atoms jiggle harder, and on average they end up a little farther apart. Each extra bit of space is tiny, but there are billions of them along every meter of rail, so together they make it longer."
+   ],
+   "photo": {
+    "file": "matter-rail.jpg",
+    "alt": "Two railway rails with slanted, sliding joints",
+    "shows": "An expansion joint in a railway track, seen from above at Hayle railway station.",
+    "by": "Rwendland",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Expansion_joint,_Hayle.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "Metals such as iron expand when heated because the atoms get bigger."
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "When the metal is heated the positive ions vibrate more, and move a little further apart."
+    },
+    {
+     "name": "University of Kentucky, Department of Physics and Astronomy, Temperature and Heat: Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The atoms stay the same, but the object gets bigger."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "Solid substances expand with increasing temperature because the average spacing between the nuclei increases slightly as a result of the greater kinetic energy of the molecules"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "they vibrate with greater amplitude and on the average find themselves a bit further apart"
+    },
+    {
+     "name": "Royal Society of Chemistry, Zirconium tungstate",
+     "url": "https://edu.rsc.org/magnificent-molecules/zirconium-tungstate/2000036.article",
+     "quote": "Regular old thermal expansion causes problems in a number of places, from expanding metal train rails to ceramic ovenware shattering when mistreated."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "During thermal expansion, every linear dimension increases by the same percentage with an increase in temperature, including holes."
+    },
+    {
+     "name": "National Nanotechnology Initiative, Just How Small Is Nano?",
+     "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+     "quote": "one nanometer is one-billionth of a meter"
+    },
+    {
+     "name": "National Nanotechnology Initiative, Just How Small Is Nano?",
+     "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+     "quote": "A single gold atom is about a third of a nanometer in diameter."
+    },
+    {
+     "name": "Royal Society of Chemistry, Atoms: size, scale and nanoscience, quoting the CCEA exam specification",
+     "url": "https://edu.rsc.org/lesson-plans/atoms-size-scale-and-nanoscience-14-16-years/105.article",
+     "quote": "atoms have a radius of about 0.1 nm"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "matter-atoms-5"
+  },
+  {
+   "do": "ask",
+   "q": "matter-atoms-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "A restless crowd",
+   "text": [
+    "When people standing close together all start to shuffle and bounce, the crowd takes up more room, even though nobody got any bigger. A heated solid does the same thing. Its atoms move more, the space between them grows, and the whole piece gets larger."
+   ],
+   "photo": {
+    "file": "matter-rail.jpg",
+    "alt": "Two railway rails with slanted, sliding joints",
+    "shows": "An expansion joint in a railway track, seen from above at Hayle railway station.",
+    "by": "Rwendland",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Expansion_joint,_Hayle.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "Metals such as iron expand when heated because the atoms get bigger."
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "When the metal is heated the positive ions vibrate more, and move a little further apart."
+    },
+    {
+     "name": "University of Kentucky, Department of Physics and Astronomy, Temperature and Heat: Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The atoms stay the same, but the object gets bigger."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "Solid substances expand with increasing temperature because the average spacing between the nuclei increases slightly as a result of the greater kinetic energy of the molecules"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "they vibrate with greater amplitude and on the average find themselves a bit further apart"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "The stuff and its atoms",
+   "text": [
+    "A rail can be long, shiny, or hot, but those words describe huge numbers of atoms together. A single iron atom doesn't even have iron's color. So when you're about to say that an atom does something, check whether it's really the whole crowd doing it."
+   ],
+   "photo": {
+    "file": "matter-nistatoms.jpg",
+    "alt": "Rows of small bumps spelling NIST",
+    "shows": "Cobalt atoms arranged on copper. A scanning tunneling microscope built this picture from the height of its tip at each point, and a computer added the color.",
+    "by": "Joseph Stroscio and Robert Celotta, NIST",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:NIST_HipHopAtomLogo.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "A single atom of iron would not have a colour."
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "The colour of iron is a property of the arrangement of positive ions and electrons."
+    },
+    {
+     "name": "Frontiers in Education, Coexistence of Misconceptions and Scientific Conceptions in Chemistry Professors",
+     "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.542458/full",
+     "quote": "A gold atom appears purple (F)/A gold atom appears golden (F). (The atom has the physical properties of its element; Ben-Zvi et al., 1986)"
+    },
+    {
+     "name": "Frontiers in Education, Coexistence of Misconceptions and Scientific Conceptions in Chemistry Professors",
+     "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.542458/full",
+     "quote": "Correct answers (T or F) are in parentheses and corresponding misconceptions and a reference from the literature in chemistry education research that confirms their frequency are provided."
+    },
+    {
+     "name": "Royal Society of Chemistry, Vanessa Kind, Beyond Appearances",
+     "url": "https://edu.rsc.org/resources/students-ideas-about-the-particulate-nature-of-matter-beyond-appearances/4017763.article",
+     "quote": "Students ascribe macroscopic properties to particles."
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "A measure of the heat of an object and the average kinetic energy of the randomly moving particles within it."
+    },
+    {
+     "name": "University of Kentucky, Department of Physics and Astronomy, Temperature and Heat: Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The atoms do not themselves have a temperature."
+    },
+    {
+     "name": "NIST, Atom Manipulation with the Scanning Tunneling Microscope",
+     "url": "https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope",
+     "quote": "NIST logo nanostructure fabricated with cobalt atoms on a copper surface with the autonomous atom assembler"
+    },
+    {
+     "name": "NIST, Atom Manipulation with the Scanning Tunneling Microscope",
+     "url": "https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope",
+     "quote": "For a standard image, the tip height is measured as it is scanned over the atom."
+    },
+    {
+     "name": "Royal Society of Chemistry, What do atoms look like?",
+     "url": "https://edu.rsc.org/lesson-plans/what-do-atoms-look-like-16-18-years/131.article",
+     "quote": "The atoms would not have colours. These have been added by the computer."
+    },
+    {
+     "name": "University of Nevada, Las Vegas, physics department course page, A scanning tunneling microscopy image of a gold surface",
+     "url": "https://www.physics.unlv.edu/~jeffery/astro/atomic/atom_gold.html",
+     "quote": "STM images are assigned arbitrary color."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "matter-atoms-1",
+   "type": "pick",
+   "ask": "Why can't an ordinary light microscope show you a single atom?",
+   "options": [
+    "Atoms are far smaller than the waves of light",
+    "Atoms move too fast for any lens to follow",
+    "Its lenses aren't polished well enough yet",
+    "Atoms are invisible because they're hollow"
+   ],
+   "answer": 0,
+   "why": "Light can't pick out details much smaller than its own wavelength. A better lens doesn't help, because the limit comes from the light itself.",
+   "sources": [
+    {
+     "name": "Nobel Prize, Chemistry 2014",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/",
+     "quote": "they would never be able to observe things smaller than roughly half the wavelength of light"
+    },
+    {
+     "name": "NASA, Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/",
+     "quote": "Violet has the shortest wavelength, at around 380 nanometers, and red has the longest wavelength, at around 700 nanometers."
+    },
+    {
+     "name": "National Nanotechnology Initiative, Just How Small Is Nano?",
+     "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+     "quote": "A single gold atom is about a third of a nanometer in diameter."
+    },
+    {
+     "name": "Nobel Prize, Physics 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+     "quote": "there exists a limit that cannot be exceeded"
+    },
+    {
+     "name": "PLOS One, Super-resolution imaging in microsphere-assisted microscopy",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0165194",
+     "quote": "even the best optical microscopes in the world would be subjected to a limit in resolution due to the diffractive nature of light"
+    },
+    {
+     "name": "Nobel Prize, Physics 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+     "quote": "Using light waves, it is impossible to distinguish details smaller than the wavelength of the light."
+    }
+   ]
+  },
+  {
+   "id": "matter-atoms-2",
+   "type": "recall",
+   "say": false,
+   "ask": "What are the three particles in an atom, and where is each one?",
+   "answer": "Protons and neutrons are packed in the nucleus at the center, and electrons are in the space around it.",
+   "ideas": [
+    {
+     "text": "Protons and neutrons are in the nucleus",
+     "words": [
+      "proton",
+      "neutron",
+      "nucleus|center|middle"
+     ]
+    },
+    {
+     "text": "Electrons are around the nucleus",
+     "words": [
+      "electron",
+      "around|outside"
+     ]
+    }
+   ],
+   "why": "Protons and neutrons share the small center, and the electrons have the much larger space around it.",
+   "sources": [
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "Atomic nuclei consist of electrically positive protons and electrically neutral neutrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "negatively charged electrons enshrouding the nucleus"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "An atom consists of a central nucleus containing one or more positively charged protons and uncharged neutrons (except for hydrogen, which may have no neutrons) orbited by one or more negatively charged electrons."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Protons and neutrons are located in the nucleus, whereas electrons occupy shells around it."
+    }
+   ]
+  },
+  {
+   "id": "matter-atoms-3",
+   "type": "pick",
+   "ask": "Where is nearly all of an atom's mass?",
+   "options": [
+    "Spread evenly all the way through it",
+    "In the electrons circling the outside",
+    "In the nucleus, at the very center",
+    "In the empty space between particles"
+   ],
+   "answer": 2,
+   "why": "Electrons take up most of the room, so you might expect them to have most of the mass. They weigh very little, though, and the tiny nucleus has more than 99.9% of it.",
+   "sources": [
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "typically contains more than 99.9% of the mass of the atom."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Nuclear Notation",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Nuclear/nucnot.html",
+     "quote": "the nucleus comprises about 99.97% of the mass of the atom"
+    }
+   ]
+  },
+  {
+   "id": "matter-atoms-4",
+   "type": "recall",
+   "say": true,
+   "ask": "Explain to a friend how anyone can make a picture of atoms if light is too coarse.",
+   "answer": "A scanning tunneling microscope moves a very sharp tip over the surface and records its height, so it maps the atoms one by one without using light to see them.",
+   "ideas": [
+    {
+     "text": "A very sharp tip moves over the surface",
+     "words": [
+      "\\btip|needle|probe|point",
+      "surface"
+     ]
+    },
+    {
+     "text": "It records height to map the atoms",
+     "words": [
+      "height|shape|\\bmap|\\bbump|\\brise|rising|up and down",
+      "\\batom"
+     ]
+    }
+   ],
+   "why": "It's closer to feeling bumps with a fingertip than to looking at them, and the picture is a map of all those heights.",
+   "sources": [
+    {
+     "name": "Nobel Prize, Physics 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/",
+     "quote": "Recording the vertical movement of the stylus makes it possible to study the structure of the surface atom by atom."
+    },
+    {
+     "name": "NIST, Scanning Tunneling Microscope Introduction",
+     "url": "https://www.nist.gov/pml/scanning-tunneling-microscope/scanning-tunneling-microscope-introduction",
+     "quote": "It provides a three-dimensional profile of the surface"
+    },
+    {
+     "name": "Nobel Prize, Physics 1986, Speed read",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/speedread/",
+     "quote": "a remarkably fine stylus scans a surface and its vertical movement is used to create a topographical map of the surface at the atomic level"
+    }
+   ]
+  },
+  {
+   "id": "matter-atoms-5",
+   "type": "recall",
+   "say": true,
+   "ask": "Why does a metal rail get longer on a hot day?",
+   "answer": "Its atoms vibrate harder when heated, so on average they sit farther apart. The atoms themselves don't get bigger.",
+   "ideas": [
+    {
+     "text": "Atoms vibrate or jiggle more",
+     "words": [
+      "vibrat|jiggl|\\bshak|\\bmov"
+     ]
+    },
+    {
+     "text": "The average distance between them grows",
+     "words": [
+      "apart|distance|\\bgap|\\bspac"
+     ]
+    }
+   ],
+   "why": "It sounds right that each atom would swell, but it's the space between them that grows.",
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "Solid substances expand with increasing temperature because the average spacing between the nuclei increases slightly as a result of the greater kinetic energy of the molecules"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "they vibrate with greater amplitude and on the average find themselves a bit further apart"
+    },
+    {
+     "name": "Royal Society of Chemistry, Vanessa Kind, Beyond Appearances",
+     "url": "https://edu.rsc.org/resources/students-ideas-about-the-particulate-nature-of-matter-beyond-appearances/4017763.article",
+     "quote": "Students ascribe macroscopic properties to particles."
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "When the metal is heated the positive ions vibrate more, and move a little further apart."
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "Metals such as iron expand when heated because the atoms get bigger."
+    },
+    {
+     "name": "University of Kentucky, Department of Physics and Astronomy, Temperature and Heat: Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The atoms stay the same, but the object gets bigger."
+    }
+   ]
+  },
+  {
+   "id": "matter-atoms-6",
+   "type": "pick",
+   "ask": "A tight metal lid loosens after you run hot water on it. What's going on with its atoms?",
+   "options": [
+    "Each atom swells up as it takes in heat",
+    "They sit slightly farther apart on average",
+    "New atoms move in from the hot water",
+    "Their nuclei grow and push outward"
+   ],
+   "answer": 1,
+   "why": "As the lid heats up, its atoms jiggle faster and spread out a little, so the whole lid gets wider. None of them grew, and none were added.",
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "they vibrate with greater amplitude and on the average find themselves a bit further apart"
+    },
+    {
+     "name": "Royal Society of Chemistry, Vanessa Kind, Beyond Appearances",
+     "url": "https://edu.rsc.org/resources/students-ideas-about-the-particulate-nature-of-matter-beyond-appearances/4017763.article",
+     "quote": "Students ascribe macroscopic properties to particles."
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "When the metal is heated the positive ions vibrate more, and move a little further apart."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, How to Loosen a Jar Lid",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/jarlid.html",
+     "quote": "this implies that the inside diameter of the lid will increase, tending to loosen the lid"
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical misconceptions II, Iron",
+     "url": "https://edu.rsc.org/metallic-bonding/iron-a-metal-true-or-false-chemical-misconceptions-ii/1094.article",
+     "quote": "Metals such as iron expand when heated because the atoms get bigger."
+    },
+    {
+     "name": "University of Kentucky, Department of Physics and Astronomy, Temperature and Heat: Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The atoms stay the same, but the object gets bigger."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

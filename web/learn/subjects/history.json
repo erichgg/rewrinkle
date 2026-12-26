@@ -1,0 +1,1026 @@
+{
+  "id": "history",
+  "name": "History",
+  "based": "The order is our own: one outline of the whole story, then the full story with causes, then the arguments, checked against the periods and skills in England's and Australia's history curricula, with the topic order of two openly licensed college texts as a cross-check.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "history-counting-time",
+          "name": "How we count time",
+          "about": "You'll be able to say how long ago something happened and put things in order from oldest to newest.",
+          "needs": [],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 1 history (Years 1 and 2): words for the passing of time, and where people and events fit in order",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            },
+            {
+              "who": "Australia, Foundation to Year 2 HASS, Skills: Questioning and researching (picture timelines and unscaled timelines)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/hass-f-6/humanities-and-social-sciences-hass-f-6-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What a decade, a century, and a thousand years are",
+            "How to read a timeline",
+            "How one human life compares with a century",
+            "Why \"a long time ago\" isn't enough"
+          ]
+        },
+        {
+          "id": "history-then-and-now",
+          "name": "Then and now",
+          "about": "You'll be able to say what has changed in everyday life over the last hundred years, and what hasn't.",
+          "needs": [
+            "history-counting-time"
+          ],
+          "matches": "England, Key Stage 1 history (Years 1 and 2): changes within living memory",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 1 and Year 2 HASS, History (daily life now and in parents' and grandparents' childhoods, and how technology changed life at home, work, and travel)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/hass-f-6/humanities-and-social-sciences-hass-f-6-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How homes changed in a hundred years",
+            "How people got around before cars and planes",
+            "How news travelled before phones",
+            "What a school day was like a hundred years ago",
+            "What hasn't changed at all"
+          ]
+        },
+        {
+          "id": "history-how-we-know",
+          "name": "How we know what happened",
+          "about": "You'll be able to say where our knowledge of the past comes from, and why two people can tell the same event differently.",
+          "needs": [
+            "history-then-and-now"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 1 history (Years 1 and 2): some of the ways we find out about the past, and the different ways it's represented",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 1 and Year 2 HASS, Skills: Interpreting, analysing and evaluating (comparing objects from the past and present, and discussing perspectives)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/hass-f-6/humanities-and-social-sciences-hass-f-6-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What an old object can tell you",
+            "What a letter written that day can tell you that a story told years later can't",
+            "Why two people remember the same day differently",
+            "How to work out a photo's age from what's in it",
+            "What happens when nothing was written down"
+          ]
+        },
+        {
+          "id": "history-long-story",
+          "name": "The long story in order",
+          "about": "You'll be able to put a handful of the biggest changes in human history in the right order.",
+          "needs": [
+            "history-counting-time",
+            "geography-continents-oceans"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 1 history (Years 1 and 2): events beyond living memory that are significant nationally or globally",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Which came first: farms, cities, or writing",
+            "Where the pyramids, Rome, and the Great Wall sit on one line",
+            "When the two halves of the world met",
+            "How recent engines, flight, and screens are",
+            "How much of the human story came before writing, shown on one long line"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "history-first-cities",
+          "name": "The first farms and cities",
+          "about": "You'll be able to say how people went from moving around to find food to living in cities with rulers and writing.",
+          "needs": [
+            "history-long-story",
+            "history-how-we-know",
+            "geography-continents-oceans",
+            "geography-rivers-mountains"
+          ],
+          "matches": "England, Key Stage 2 history (Years 3 to 6): the achievements of the earliest civilizations",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study",
+          "also": [
+            {
+              "who": "World History: Cultures, States, and Societies to 1500, an openly licensed college text, whose description lists Ancient Mesopotamia and Dynastic Egypt",
+              "source": "https://oer.galileo.usg.edu/history-textbooks/2/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How people reached every continent on foot",
+            "Why some people started farming",
+            "Why the first cities grew beside rivers",
+            "Why writing was invented",
+            "What the pyramids were for",
+            "How years before year 1 are counted"
+          ]
+        },
+        {
+          "id": "history-greece-rome",
+          "name": "Greece and Rome",
+          "about": "You'll be able to say how the Greeks and Romans lived and ruled, and what we still use from them.",
+          "needs": [
+            "history-first-cities",
+            "geography-europe"
+          ],
+          "matches": "England, Key Stage 2 history (Years 3 to 6): Ancient Greece, a study of Greek life and achievements",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 2 history (Years 3 to 6): the Roman Empire and its impact on Britain",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How Greek cities ran themselves",
+            "What Athens meant by democracy",
+            "How Rome grew from one city into an empire",
+            "What daily life in a Roman town was like",
+            "What we still use from Greece and Rome",
+            "What China and India were building while Rome ruled"
+          ]
+        },
+        {
+          "id": "history-first-americans",
+          "name": "The first Americans",
+          "about": "You'll be able to say how people first reached the Americas and name some of the societies they built there.",
+          "needs": [
+            "history-first-cities",
+            "geography-the-americas"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 2 history (Years 3 to 6): a non-European society, where Mayan civilization is one of three choices",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            },
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 1, American Origins",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How people first reached the Americas",
+            "How long people have lived in the Americas, as far as anyone can tell",
+            "How the Maya built cities in the rainforest",
+            "How the Inca ran an empire in the mountains",
+            "Who lived where the United States is now"
+          ]
+        },
+        {
+          "id": "history-faiths-trade",
+          "name": "Empires, faiths, and trade routes",
+          "about": "You'll be able to say how goods, beliefs, and sickness travelled between Asia, Africa, and Europe in the thousand years after Rome.",
+          "needs": [
+            "history-greece-rome",
+            "geography-continents-oceans"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 2 history (Years 3 to 6): a non-European society, where early Islamic civilization and Benin are two of three choices",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What travelled along the Silk Roads",
+            "How Buddhism, Christianity, and Islam spread so far",
+            "What Baghdad was like as a city of learning",
+            "How Mali grew rich on gold and salt",
+            "How the Mongols joined Asia to Europe",
+            "How a plague crossed three continents"
+          ]
+        },
+        {
+          "id": "history-oceans-first",
+          "name": "When the oceans were crossed",
+          "about": "You'll be able to say what changed for people on every continent once ships linked them all.",
+          "needs": [
+            "history-first-americans",
+            "history-faiths-trade",
+            "geography-continents-oceans"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 2, Making an Atlantic World",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why sailors from Europe went looking for new routes",
+            "What happened when Columbus reached the Caribbean",
+            "Which plants, animals, and diseases crossed the ocean",
+            "Why so many people in the Americas died",
+            "How the trade in enslaved Africans began"
+          ]
+        },
+        {
+          "id": "history-us-begins",
+          "name": "How the United States began",
+          "about": "You'll be able to say why thirteen British colonies broke away, and what kind of country they set up.",
+          "needs": [
+            "history-oceans-first",
+            "geography-us-states"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 6, The American Revolution, and chapter 7, A New Nation",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Who lived in the thirteen colonies",
+            "Why the colonists fell out with Britain",
+            "What the Declaration of Independence says",
+            "How the war was won",
+            "What the Constitution set up",
+            "Who was left out at the start"
+          ]
+        },
+        {
+          "id": "history-age-of-machines",
+          "name": "The age of machines",
+          "about": "You'll be able to say how factories, steam, and railways changed where people lived and how they worked.",
+          "needs": [
+            "history-oceans-first"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What a factory changed about work",
+            "Why steam mattered so much",
+            "Why people left farms for cities",
+            "How railways and telegraphs shrank the world",
+            "How slavery was ended in one country after another",
+            "How a few countries came to rule much of the globe"
+          ]
+        },
+        {
+          "id": "history-wars-and-after",
+          "name": "The world wars and after",
+          "about": "You'll be able to say in order what the two world wars and the Cold War were, and how the world you live in came out of them.",
+          "needs": [
+            "history-age-of-machines",
+            "history-then-and-now"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 3 history (Years 7 to 9): challenges for Britain, Europe and the wider world, which requires the Holocaust (taught older)",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why the First World War began",
+            "Why there was a second one",
+            "What the Holocaust was",
+            "What the Cold War was",
+            "How dozens of new countries were born"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "history-why-settle",
+          "name": "Why people settled down",
+          "about": "You'll be able to explain why people took up farming, and how farming led to cities, rulers, and writing.",
+          "needs": [
+            "history-first-cities",
+            "geography-rivers-mountains",
+            "geography-climate-zones"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 7 History: The ancient world",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "World History: Cultures, States, and Societies to 1500, an openly licensed college text, whose description lists Ancient Mesopotamia and Dynastic Egypt",
+              "source": "https://oer.galileo.usg.edu/history-textbooks/2/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What life was like before farming",
+            "Why farming began in several places separately",
+            "What people gained and lost by farming",
+            "Why rivers made the first states possible",
+            "What the Indus cities tell us without writing we can read",
+            "How archaeologists work out how old something is"
+          ]
+        },
+        {
+          "id": "history-persia-greece-rome",
+          "name": "Persia, Greece, and Rome",
+          "about": "You'll be able to explain how three powers around the Mediterranean rose, how each held its lands together, and why each came apart.",
+          "needs": [
+            "history-greece-rome",
+            "history-why-settle",
+            "geography-europe"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 7 History: The ancient world",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "World History: Cultures, States, and Societies to 1500, an openly licensed college text, whose description lists Archaic Greece and the Roman Empire",
+              "source": "https://oer.galileo.usg.edu/history-textbooks/2/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How Persia ruled so many peoples at once",
+            "Why Greek cities fought Persia, and then each other",
+            "How Alexander's conquests spread Greek ways",
+            "Why the Roman Republic gave way to emperors",
+            "How Rome held its empire together",
+            "Why the western empire came apart"
+          ]
+        },
+        {
+          "id": "history-india-china",
+          "name": "India and China's first empires",
+          "about": "You'll be able to explain how India and China were first joined into empires, and which ideas from that time still shape both.",
+          "needs": [
+            "history-why-settle",
+            "geography-asia-pacific"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 7 History: The ancient world",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "World History: Cultures, States, and Societies to 1500, an openly licensed college text, whose description lists India's Classical Age and the Dynasties of China",
+              "source": "https://oer.galileo.usg.edu/history-textbooks/2/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How the ideas behind Hinduism and Buddhism took shape",
+            "What Ashoka's stone edicts say about ruling",
+            "What Confucius taught about ruling",
+            "How the first emperor joined China together",
+            "Why the Han set the pattern for later China"
+          ]
+        },
+        {
+          "id": "history-americas-before-columbus",
+          "name": "The Americas before Columbus",
+          "about": "You'll be able to explain how large societies grew up in the Americas with no contact with the rest of the world.",
+          "needs": [
+            "history-first-americans",
+            "history-why-settle",
+            "geography-the-americas"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 1, American Origins",
+              "source": "https://www.americanyawp.com/"
+            },
+            {
+              "who": "World History: Cultures, States, and Societies to 1500, an openly licensed college text, whose description lists the Americas",
+              "source": "https://oer.galileo.usg.edu/history-textbooks/2/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How we know when people arrived",
+            "Why maize changed everything",
+            "How Maya cities rose and emptied",
+            "How the Aztecs built a city on a lake",
+            "How the Inca ran an empire without writing",
+            "How many people lived here, and why the counts differ"
+          ]
+        },
+        {
+          "id": "history-rise-of-islam",
+          "name": "The rise of Islam",
+          "about": "You'll be able to explain how a new faith from Arabia came to join lands from Spain to India within a few generations.",
+          "needs": [
+            "history-persia-greece-rome",
+            "geography-asia-pacific",
+            "geography-africa"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "World History: Cultures, States, and Societies to 1500, an openly licensed college text, whose description lists Islam",
+              "source": "https://oer.galileo.usg.edu/history-textbooks/2/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What Arabia was like before Islam",
+            "What Muhammad taught, and how we know",
+            "How the first Muslim states spread so quickly",
+            "Why Muslims divided into Sunni and Shia",
+            "Why Baghdad became a center of learning"
+          ]
+        },
+        {
+          "id": "history-african-kingdoms",
+          "name": "African kingdoms and trade",
+          "about": "You'll be able to explain how trade across the Sahara and the Indian Ocean built rich states in Africa.",
+          "needs": [
+            "history-rise-of-islam",
+            "geography-africa"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "World History: Cultures, States, and Societies to 1500, an openly licensed college text, whose description lists Medieval Africa",
+              "source": "https://oer.galileo.usg.edu/history-textbooks/2/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How farming and ironworking spread across Africa",
+            "How Kush rivaled Egypt",
+            "Why gold and salt built Ghana and Mali",
+            "How the Swahili coast traded across an ocean",
+            "Who built Great Zimbabwe, and how we know"
+          ]
+        },
+        {
+          "id": "history-china-mongols",
+          "name": "China and the Mongols",
+          "about": "You'll be able to explain why China led the world in inventions, and how the Mongols came to rule most of Asia.",
+          "needs": [
+            "history-india-china",
+            "geography-asia-pacific"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 8 History: Asia-Pacific world",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "World History: Cultures, States, and Societies to 1500, an openly licensed college text, whose description lists the Dynasties of China and the Khanates of Central Asia",
+              "source": "https://oer.galileo.usg.edu/history-textbooks/2/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What made Tang and Song China so inventive",
+            "How Korea and Japan took Chinese ideas and changed them",
+            "How herders on horseback built the largest land empire",
+            "What Mongol rule destroyed, and what it joined",
+            "Why the empire broke into pieces"
+          ]
+        },
+        {
+          "id": "history-medieval-europe",
+          "name": "Medieval Europe and the plague",
+          "about": "You'll be able to explain how Europe was run after Rome, why the Crusades were fought, and what the plague changed.",
+          "needs": [
+            "history-persia-greece-rome",
+            "history-rise-of-islam",
+            "history-china-mongols",
+            "reading-two-passages"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 3 history (Years 7 to 9): the development of Church, state and society in Medieval Britain, whose examples include the Crusades and the Black Death",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 8 History: Medieval Europe and the early modern world",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What replaced Rome in the west",
+            "How lords, peasants, and the Church fit together",
+            "Why the Crusades were fought, and how each side told it",
+            "Why the plague spread so far and killed so many",
+            "What the plague changed for those who lived",
+            "What the printing press and the Reformation changed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "history-oceans-crossed",
+          "name": "Oceans crossed",
+          "about": "You'll be able to explain why Europeans crossed the oceans when they did, and what that did to the Americas, Africa, and Asia.",
+          "needs": [
+            "history-oceans-first",
+            "history-americas-before-columbus",
+            "history-african-kingdoms",
+            "history-china-mongols",
+            "reading-fact-or-opinion"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 8 History: Empires and expansions (taught a little younger)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 2, Making an Atlantic World",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Who ran the Indian Ocean trade before Europeans came",
+            "Why Portugal and Spain sailed, and China stopped",
+            "How a few hundred Spaniards toppled two empires",
+            "What the exchange of crops and diseases did to both sides",
+            "Why the Ottomans, Mughals, and Ming stayed the great powers"
+          ]
+        },
+        {
+          "id": "history-atlantic-slave-trade",
+          "name": "The Atlantic slave trade",
+          "about": "You'll be able to explain how the trade in enslaved Africans worked, how large it was, and how it was ended.",
+          "needs": [
+            "history-oceans-crossed",
+            "history-african-kingdoms",
+            "reading-evidence"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 3 history (Years 7 to 9): an example under ideas, political power, industry and empire, on Britain's transatlantic slave trade, its effects, and its abolition (taught younger)",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How slavery worked before the Atlantic trade",
+            "Why sugar drove the demand",
+            "How many people were taken, and how we know",
+            "What the crossing and the plantations were like",
+            "How enslaved people resisted",
+            "Why the trade was ended"
+          ]
+        },
+        {
+          "id": "history-revolutions",
+          "name": "An age of revolutions",
+          "about": "You'll be able to explain why people on both sides of the Atlantic overthrew their rulers within fifty years of each other.",
+          "needs": [
+            "history-atlantic-slave-trade",
+            "history-us-begins"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 3 history (Years 7 to 9): examples under ideas, political power, industry and empire, on the Enlightenment, the American War of Independence, and the French Revolutionary wars (taught younger)",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            },
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 6, The American Revolution",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What the new science and the Enlightenment did to old ideas about who should rule",
+            "Why the American colonies broke away",
+            "Why France's revolution turned on itself",
+            "How enslaved people in Haiti won their freedom",
+            "Why Spain's American colonies followed",
+            "Who gained rights, and who didn't"
+          ]
+        },
+        {
+          "id": "history-industry-empire",
+          "name": "Industry and empire",
+          "about": "You'll be able to explain why factories began where they did, and how industry let a few countries take colonies across the world.",
+          "needs": [
+            "history-revolutions",
+            "history-age-of-machines",
+            "geography-resources-work"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 9 History: The Industrial Revolution and the movement of peoples",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "Australia, Year 9 History: Asia and the World",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "England, Key Stage 3 history (Years 7 to 9): examples under ideas, political power, industry and empire, on Britain as the first industrial nation and the British Empire (taught younger)",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why industry began in Britain",
+            "What factory work did to families and cities",
+            "Why workers organized, and what they won",
+            "How industry gave a few countries the means to take colonies",
+            "How people in Africa and Asia resisted and adapted",
+            "Why Japan built its own industry"
+          ]
+        },
+        {
+          "id": "history-us-civil-war",
+          "name": "Slavery and the U.S. Civil War",
+          "about": "You'll be able to explain how slavery split the United States, how the war ended it, and what was left unsettled afterward.",
+          "needs": [
+            "history-atlantic-slave-trade",
+            "history-revolutions",
+            "geography-us-states",
+            "history-industry-empire"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 12, The National Crisis, chapter 13, The Civil War, and chapter 14, Reconstruction",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How cotton tied the whole country to slavery",
+            "Why the fight over new states kept getting worse",
+            "What the seceding states said their reasons were",
+            "How the war became a war to end slavery",
+            "What Reconstruction tried to do",
+            "Why Reconstruction was cut short"
+          ]
+        },
+        {
+          "id": "history-first-world-war",
+          "name": "The First World War",
+          "about": "You'll be able to explain how one killing set off a war across the world, why it was fought the way it was, and what the peace left open.",
+          "needs": [
+            "history-industry-empire",
+            "history-wars-and-after"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 9 History: First World War",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 19, World War I & Its Aftermath",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a killing in Sarajevo became a world war",
+            "Why the trenches barely moved",
+            "How the war reached Africa, Asia, and the Middle East",
+            "How Russia's revolution put communists in power",
+            "What happened to the Ottoman Armenians, and why the word for it is fought over",
+            "What the peace settled, and what it left open"
+          ]
+        },
+        {
+          "id": "history-world-wars",
+          "name": "The Second World War",
+          "about": "You'll be able to explain how one war led to the next, how the second was fought in Europe and in Asia, and how the Holocaust and the atomic bomb came about.",
+          "needs": [
+            "history-first-world-war"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 10 History: Second World War",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "England, Key Stage 3 history (Years 7 to 9): challenges for Britain, Europe and the wider world, which requires the Holocaust (taught younger)",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            },
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 22, World War II",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How the Depression helped dictators rise",
+            "Why Japan went to war in China, and then against the United States",
+            "How Germany overran most of Europe, and where it was stopped",
+            "How the Holocaust was carried out",
+            "Why the war ended with atomic bombs"
+          ]
+        },
+        {
+          "id": "history-civil-rights",
+          "name": "Civil rights in the United States",
+          "about": "You'll be able to explain how Black Americans won back rights the law had promised them a century earlier.",
+          "needs": [
+            "history-us-civil-war",
+            "history-world-wars"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 25, The Sixties",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What Jim Crow laws did after Reconstruction",
+            "How lawyers took segregation to the Supreme Court",
+            "Why boycotts, sit-ins, and marches worked",
+            "What the laws of the sixties changed",
+            "What the movement left unfinished, and who says so"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "history-how-historians-know",
+          "name": "How historians know",
+          "about": "You'll be able to judge a claim about the past by the evidence behind it, and say why careful historians still disagree.",
+          "needs": [
+            "history-how-we-know",
+            "history-world-wars",
+            "reading-evidence"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 3 history (Years 7 to 9): how sources are used to make historical claims, and how and why contrasting interpretations have been constructed (taught younger)",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            },
+            {
+              "who": "Australia, Years 9 and 10 History, Skills: Using historical sources, and Historical perspectives and interpretations (taught younger)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What counts as evidence, and what doesn't",
+            "How to question a source: who made it, when, and why",
+            "Why honest historians reach different answers",
+            "How a new find overturns an old account",
+            "How to tell a revised account from a denial"
+          ]
+        },
+        {
+          "id": "history-fall-of-rome",
+          "name": "The fall of Rome, argued",
+          "about": "You'll be able to set out the main explanations for the end of Roman rule in the west, and the evidence each one leans on.",
+          "needs": [
+            "history-how-historians-know",
+            "history-persia-greece-rome",
+            "history-medieval-europe"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What actually ended, and where",
+            "The case that Rome was destroyed",
+            "The case that Rome changed shape",
+            "What coins, pots, and bones add to the written record",
+            "Why each age writes its own fall of Rome"
+          ]
+        },
+        {
+          "id": "history-rich-first",
+          "name": "Why some places got rich first",
+          "about": "You'll be able to set out the main explanations for why industry took off in Europe first, and what each one can't account for.",
+          "needs": [
+            "history-how-historians-know",
+            "history-industry-empire",
+            "history-atlantic-slave-trade",
+            "geography-rich-and-poor"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How rich China, India, and Europe were before industry",
+            "The case for coal, wages, and geography",
+            "The case for laws, institutions, and ideas",
+            "The case for colonies and slavery",
+            "What the numbers can settle, and what they can't"
+          ]
+        },
+        {
+          "id": "history-cold-war",
+          "name": "The Cold War",
+          "about": "You'll be able to explain why two wartime allies spent forty years as rivals without fighting each other directly.",
+          "needs": [
+            "history-world-wars"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "The American Yawp, an openly licensed college text, contents: chapter 23, The Cold War",
+              "source": "https://www.americanyawp.com/"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why wartime allies became rivals",
+            "How the bomb changed what war could mean",
+            "How communists won China's civil war",
+            "Why Korea and Vietnam became battlefields",
+            "How close the Cuban missile crisis came",
+            "Why the Soviet Union fell apart"
+          ]
+        },
+        {
+          "id": "history-empires-independence",
+          "name": "Empires and independence",
+          "about": "You'll be able to explain how the European empires came apart, and weigh what they left behind.",
+          "needs": [
+            "history-how-historians-know",
+            "history-industry-empire",
+            "history-cold-war",
+            "geography-borders"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, Key Stage 3 history (Years 7 to 9): an example under challenges for Britain, Europe and the wider world, on Indian independence and the end of Empire (taught younger)",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How empires justified themselves at the time",
+            "Why two world wars broke their hold",
+            "How India won independence, and what partition cost",
+            "Why some colonies left peacefully and others fought",
+            "What borders drawn by empires left behind",
+            "How to weigh an empire's record fairly"
+          ]
+        },
+        {
+          "id": "history-since-cold-war",
+          "name": "The world since the Cold War",
+          "about": "You'll be able to put the main events since the Soviet Union ended in order, and say why it's too soon to be sure what they mean.",
+          "needs": [
+            "history-cold-war",
+            "history-empires-independence"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 10 History: The globalising world (taught younger)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What ended with the Soviet Union, and what didn't",
+            "How trade and the internet tied economies together",
+            "Why China's rise changed the balance",
+            "How the wars in Afghanistan and Iraq began and ended",
+            "Why recent history is the hardest to write"
+          ]
+        },
+        {
+          "id": "history-nations-remember",
+          "name": "How nations tell their own past",
+          "about": "You'll be able to spot how a country's own account of its history differs from its neighbors' accounts, and check both against the evidence.",
+          "needs": [
+            "history-how-historians-know",
+            "history-us-civil-war",
+            "history-world-wars",
+            "reading-sources-disagree"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "Australia, Year 9 and Year 10 History: how the two world wars are commemorated, with the interpretations and debates about them (taught younger)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/history/humanities-and-social-sciences-history-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why school textbooks differ from country to country",
+            "How the U.S. Civil War was retold for a century",
+            "How Japan, China, and Korea argue over the same war",
+            "Who decides which statues and holidays stay",
+            "How to read your own country's story with care"
+          ]
+        }
+      ]
+    }
+  ]
+}

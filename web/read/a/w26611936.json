@@ -1,0 +1,68 @@
+{
+ "id": "w26611936",
+ "title": "Penrose tiling",
+ "subject": "math",
+ "kind": "tiling",
+ "hook": "A Penrose tiling is an example of an aperiodic tiling.",
+ "hook_from": "first sentence",
+ "words": 1110,
+ "intro_words": 322,
+ "photo": {
+  "file": "26611936.jpg",
+  "small": "26611936-s.jpg",
+  "alt": "Penrose tiling on the floor in Computer Center 3 (CC-3), IIIT Allahabad",
+  "caption": "Penrose tiling on the floor in Computer Center 3 (CC-3), IIIT Allahabad",
+  "w": 960,
+  "h": 899,
+  "by": "Deepak Purti",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Penrose_tiling_in_CC-3,_IIIT_Allahabad.jpg",
+  "sha256": "0a793a885fa152555af8be9aeed4172bee7306448ff7e63716d34524772b2603",
+  "small_sha256": "28b8a02ae3723e9b57b5aef782f57092615c814ec05de87973690727c3ea03cb"
+ },
+ "ideas": [
+  "A Penrose tiling is an example of an aperiodic tiling.",
+  "There are several variants of Penrose tilings with different tile shapes.",
+  "Penrose tilings are self-similar: they may be converted to equivalent Penrose tilings with different sizes of tiles, using processes called inflation and deflation.",
+  "The 2011 Nobel Prize in Chemistry was awarded to Dan Shechtman for \"The discovery of quasicrystals.\""
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Penrose tiling",
+  "url": "https://en.wikipedia.org/wiki/Penrose_tiling",
+  "revision": 1382556272,
+  "version": "https://en.wikipedia.org/w/index.php?title=Penrose_tiling&oldid=1382556272",
+  "date": "2026-10-29",
+  "bytes": 54873,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "mathematics"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "900ac9e4f1c7db63e35f1edac2ea4854aa604c9100581e216dc226bda6a63a98",
+ "described": "Non-periodic tiling of the plane",
+ "intro": [
+  "A Penrose tiling is an example of an aperiodic tiling. Here, a tiling is a covering of the plane by non-overlapping polygons or other shapes, and a tiling is aperiodic if it does not contain arbitrarily large periodic regions or patches. However, despite their lack of translational symmetry, Penrose tilings may have both reflection symmetry and fivefold rotational symmetry. Penrose tilings are named after mathematician and physicist Roger Penrose, who investigated them in the 1970s.",
+  "There are several variants of Penrose tilings with different tile shapes. The original form of Penrose tiling used tiles of four different shapes, but this was later reduced to only two shapes: either two different rhombi, or two different quadrilaterals called kites and darts. The Penrose tilings are obtained by constraining the ways in which these shapes are allowed to fit together in a way that avoids periodic tiling. This may be done in several different ways, including matching rules, substitution tiling or finite subdivision rules, cut and project schemes, and coverings. Even constrained in this manner, each variation yields infinitely many different Penrose tilings.",
+  "Penrose tilings are self-similar: they may be converted to equivalent Penrose tilings with different sizes of tiles, using processes called inflation and deflation. The pattern represented by every finite patch of tiles in a Penrose tiling occurs infinitely many times throughout the tiling. They are quasicrystals: implemented as a physical structure a Penrose tiling will produce diffraction patterns with Bragg peaks and five-fold symmetry, revealing the repeated patterns and fixed orientations of its tiles. The study of these tilings has been important in the understanding of physical materials that also form quasicrystals. Penrose tilings have also been applied in architecture and decoration, as in the floor tiling shown.",
+  "The 2011 Nobel Prize in Chemistry was awarded to Dan Shechtman for \"The discovery of quasicrystals.\" Penrose tiling was mentioned for having \"'helped pave the way for the understanding of the discovery of quasicrystals.'\""
+ ],
+ "rest": [
+  {
+   "h": "Background and history",
+   "text": [
+    "Covering a flat surface (\"the plane\") with some pattern of geometric shapes (\"tiles\"), with no overlaps or gaps, is called a tiling. The most familiar tilings, such as covering a floor with squares meeting edge-to-edge, are examples of periodic tilings. If a square tiling is shifted by the width of a tile, parallel to the sides of the tile, the result is the same pattern of tiles as before the shift. A shift (formally, a translation) that preserves the tiling in this way is called a period of the tiling. A tiling is called periodic when it has periods that shift the tiling in two different directions.",
+    "The tiles in the square tiling have only one shape, and it is common for other tilings to have only a finite number of shapes. These shapes are called prototiles, and a set of prototiles is said to admit a tiling or tile the plane if there is a tiling of the plane using only these shapes. That is, each tile in the tiling must be congruent to one of these prototiles.",
+    "A tiling that has no periods is non-periodic. A set of prototiles is said to be aperiodic if all of its tilings are non-periodic, and in this case its tilings are also called aperiodic tilings. Penrose tilings are among the simplest known examples of aperiodic tilings of the plane by finite sets of prototiles.",
+    "The subject of aperiodic tilings received new interest in the 1960s when logician Hao Wang noted connections between decision problems and tilings. In particular, he introduced tilings by square plates with colored edges, now known as Wang dominoes or tiles, and posed the \"Domino Problem\": to determine whether a given set of Wang dominoes could tile the plane with matching colors on adjacent domino edges. He observed that if this problem were undecidable, then there would have to exist an aperiodic set of Wang dominoes. At the time, this seemed implausible, so Wang conjectured no such set could exist.",
+    "Wang's student Robert Berger proved that the Domino Problem was undecidable (so Wang's conjecture was incorrect) in his 1964 thesis, and obtained an aperiodic set of 20,426 Wang dominoes. He also described a reduction to 104 such prototiles; the latter did not appear in his published monograph, but in 1968, Donald Knuth detailed a modification of Berger's set requiring only 92 dominoes.",
+    "The color matching required in a tiling by Wang dominoes can easily be achieved by modifying the edges of the tiles like jigsaw puzzle pieces so that they can fit together only as prescribed by the edge colorings. Raphael Robinson, in a 1971 paper which simplified Berger's techniques and undecidability proof, used this technique to obtain an aperiodic set of just six prototiles.",
+    "The first Penrose tiling (tiling P1 below) is an aperiodic set of six prototiles, introduced by Roger Penrose in a 1974 paper, based on pentagons rather than squares. Any attempt to tile the plane with regular pentagons necessarily leaves gaps, but Johannes Kepler showed, in his 1619 work Harmonices Mundi, that these gaps can be filled using pentagrams (star polygons), decagons and related shapes. Kepler extended this tiling by five polygons and found no periodic patterns, and already conjectured that every extension would introduce a new feature hence creating an aperiodic tiling. Traces of these ideas can also be found in the work of Albrecht Dürer. Acknowledging inspiration from Kepler, Penrose found matching rules for these shapes, obtaining an aperiodic set. These matching rules can be imposed by decorations of the edges, as with the Wang tiles. Penrose's tiling can be viewed as a completion of Kepler's finite Aa pattern.",
+    "Penrose subsequently reduced the number of prototiles to two, discovering the kite and dart tiling (tiling P2 below) and the rhombus tiling (tiling P3 below). The rhombus tiling was independently discovered by Robert Ammann in 1976. Penrose and John H. Conway investigated the properties of Penrose tilings, and discovered that a substitution property explained their hierarchical nature; their findings were publicized by Martin Gardner in his January 1977 \"Mathematical Games\" column in Scientific American.",
+    "In 1981, N. G. de Bruijn provided two different methods to construct Penrose tilings. De Bruijn's \"multigrid method\" obtains the Penrose tilings as the dual graphs of arrangements of five families of parallel lines. In his \"cut and project method\", Penrose tilings are obtained as two-dimensional projections from a five-dimensional cubic structure. In these approaches, the Penrose tiling is viewed as a set of points, its vertices, while the tiles are geometrical shapes obtained by connecting vertices with edges. A 1990 construction by Baake, Kramer, Schlottmann, and Zeidler derived the Penrose tiling and the related Tübingen triangle tiling in a similar manner from the four-dimensional 5-cell honeycomb."
+   ]
+  }
+ ]
+}

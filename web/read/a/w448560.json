@@ -1,0 +1,90 @@
+{
+ "id": "w448560",
+ "title": "Georgian scripts",
+ "subject": "writing",
+ "kind": "alphabet",
+ "hook": "The Georgian scripts are the three writing systems used to write the Georgian language: Asomtavruli, Nuskhuri and Mkhedruli.",
+ "hook_from": "first sentence",
+ "words": 1285,
+ "intro_words": 290,
+ "photo": {
+  "file": "448560.jpg",
+  "small": "448560-s.jpg",
+  "alt": "Anbandidi Gospel in Asomtavruli, 9th century.",
+  "caption": "Anbandidi Gospel in Asomtavruli, 9th century.",
+  "w": 960,
+  "h": 1231,
+  "by": "Unknown",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Georgian_manuscript_(311).jpg",
+  "sha256": "84da316c0b80c479f20728274f4033b70dedc1d466485de4cbf5ab1247b8f864",
+  "small_sha256": "9d1871306508f76c9ee4f14c2b9de07e3c8ad4a3d84349301a097fbe4cb7746b"
+ },
+ "ideas": [
+  "The Georgian scripts are the three writing systems used to write the Georgian language: Asomtavruli, Nuskhuri and Mkhedruli.",
+  "Georgian scripts are unique in their appearance and their exact origin has never been established; however, in strictly structural terms, their alphabetical order largely corresponds to the Greek alphabet, with the exception of letters denoting uniquely Georgian sounds, which are grouped at the end.",
+  "The \"living culture of three writing systems of the Georgian alphabet\" was granted the national status of intangible cultural heritage in Georgia in 2015 and inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2016."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Georgian scripts",
+  "url": "https://en.wikipedia.org/wiki/Georgian_scripts",
+  "revision": 1389435325,
+  "version": "https://en.wikipedia.org/w/index.php?title=Georgian_scripts&oldid=1389435325",
+  "date": "2026-12-03",
+  "bytes": 104672,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "linguistics"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "ee710b68397848b215bbac0711523a5bd3c284dcf0c8aa4cda363918538f434d",
+ "described": "Three related alphabets used to write Georgian",
+ "intro": [
+  "The Georgian scripts are the three writing systems used to write the Georgian language: Asomtavruli, Nuskhuri and Mkhedruli. Although the systems differ in appearance, their letters share the same names and alphabetical order and are written horizontally from left to right. Of the three scripts, Mkhedruli, once the official script of the Kingdom of Georgia and mostly used for the royal charters, is now the standard script for modern Georgian and its related Kartvelian languages, whereas Asomtavruli and Nuskhuri are used only by the Georgian Orthodox Church, in ceremonial religious texts and iconography.",
+  "Georgian scripts are unique in their appearance and their exact origin has never been established; however, in strictly structural terms, their alphabetical order largely corresponds to the Greek alphabet, with the exception of letters denoting uniquely Georgian sounds, which are grouped at the end. Originally consisting of 38 letters, Georgian is presently written in a 33-letter alphabet, as five letters are obsolete. The number of Georgian letters used in other Kartvelian languages varies. Mingrelian uses 36: thirty-three that are current Georgian letters, one obsolete Georgian letter, and two additional letters specific to Mingrelian and Svan. Laz uses the same 33 current Georgian letters as Mingrelian plus that same obsolete letter and a letter borrowed from Greek for a total of 35. The fourth Kartvelian language, Svan, is not commonly written, but when it is, it uses Georgian letters as utilized in Mingrelian, with an additional obsolete Georgian letter and sometimes supplemented by diacritics for its many vowels.",
+  "The \"living culture of three writing systems of the Georgian alphabet\" was granted the national status of intangible cultural heritage in Georgia in 2015 and inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2016."
+ ],
+ "rest": [
+  {
+   "h": "Origins",
+   "text": [
+    "The origin of the Georgian script is poorly known, and no full agreement exists among Georgian and non-Georgian scholars as to when the script was created, who designed it, and the main influences on that process.",
+    "The first attested version of the script is Asomtavruli, which dates back to the 5th century; the other scripts were formed in the following centuries. Most scholars link the creation of the Georgian script to the process of Christianization of Iberia (not to be confused with the Iberian Peninsula), a core Georgian kingdom of Kartli. The alphabet was therefore most probably created between the conversion of Iberia under King Mirian III (326 or 337) and the Bir el Qutt inscriptions of 430. It was first used for translation of the Bible and other Christian literature into Georgian, by monks in Georgia and Palestine. Professor Levan Chilashvili's dating of fragmented Asomtavruli inscriptions, discovered by him at the ruined town of Nekresi, in Georgia's easternmost province of Kakheti, in the 1980s, to the 2nd or 1st century BC has not been accepted.",
+    "A Georgian tradition first attested in the medieval chronicle Lives of the Kings of Kartli (c. 800), assigns a much earlier, pre-Christian origin to the Georgian alphabet, and names King Pharnavaz I (3rd century BC) as its inventor. This account is now considered legendary, and is rejected by scholarly consensus, as no archaeological confirmation has been found. Scholars such as Tamaz Gamkrelidze, A. Potskhishvili and Z. Sarjveladze suggested that the account of Pharnavaz's invention of Georgian writing system should be understood as the introduction of alloglottography in foreign scripts: Gamkrelidze argues that Pharnavaz introduced writing on the basis of Aramaic script: the text was synchronically translated from Georgian and written down in Aramaic by a specialist. Potskhishvili argues that Greek graphics were used instead.",
+    "Another point of contention among scholars is the role played by Armenian clerics in that process. According to medieval Armenian sources and a number of scholars, Mesrop Mashtots, generally acknowledged as the creator of the Armenian alphabet, also allegedly created the Georgian and Caucasian Albanian alphabets. This tradition originates in the works of Koryun, a fifth-century historian and biographer of Mashtots, and has been quoted by Donald Rayfield and James R. Russell, but has been rejected by Georgian scholarship and some Western scholars who judge the passage in Koryun unreliable or even a later interpolation. In his study on the history of the invention of the Armenian alphabet and the life of Mashtots, the Armenian linguist Hrachia Acharian strongly defended Koryun as a reliable source and rejected criticisms of his accounts on the invention of the Georgian script by Mashtots. Acharian dated the invention to 408, four years after Mashtots created the Armenian alphabet (he dated the latter event to 404). Some Western scholars quote Koryun's claims without taking a stance on its validity or concede that Armenian clerics, if not Mashtots himself, must have played a role in the creation of the Georgian script. Ivane Javakhishvili, a Georgian historian and scientist, studied this work of Koryun and concluded that the version of Mesrop Mashtots' creation of the Georgian alphabet is a VI-VII century addition. The 5th-century Armenian historian Ghazar Parpetsi considers Mashtots to be the creator of only the Armenian alphabet. Tamaz Gamkrelidze argues that a thorough linguistic analysis would have been necessary to create a new writing system for the language, while Mesrop Mashtots did not know the Georgian language.",
+    "Another controversy regards the main influences at play in the Georgian alphabet, as scholars have debated whether it was inspired more by the Greek alphabet, or by Semitic alphabets such as Aramaic. Recent historiography focuses on greater similarities with the Greek alphabet than in the other Caucasian writing systems, most notably the order and numeric value of letters. Some scholars have also suggested certain pre-Christian Georgian cultural symbols or clan markers as a possible inspiration for particular letters."
+   ]
+  },
+  {
+   "h": "Nuskhuri",
+   "text": [
+    "Nuskhuri (Georgian: ნუსხური) is the second Georgian script. The name nuskhuri comes from nuskha (ნუსხა), meaning \"inventory\" or \"schedule\". Nuskhuri was soon augmented with Asomtavruli illuminated capitals in religious manuscripts. The combination is called Khutsuri (Georgian: ხუცური, Ⴞⴓⴚⴓⴐⴈ; \"clerical\", from khutsesi (ხუცესი \"cleric\"), and it was principally used in hagiography.",
+    "Nuskhuri first appeared in the 9th century as a graphic variant of Asomtavruli. The oldest inscription is found in the Ateni Sioni Church and dates to 835 AD. The oldest surviving Nuskhuri manuscripts date to 864 AD. Nuskhuri becomes dominant over Asomtavruli from the 10th century.",
+    "Nuskhuri letters vary in height, with ascenders and descenders, and are slanted to the right. Letters have an angular shape, with a noticeable tendency to simplify the shapes they had in Asomtavruli. This enabled faster writing of manuscripts."
+   ]
+  },
+  {
+   "h": "Use of Asomtavruli and Nuskhuri today",
+   "text": [
+    "Asomtavruli is used intensively in iconography, murals, and exterior design, especially in stone engravings. Georgian linguist Akaki Shanidze made an attempt in the 1950s to introduce Asomtavruli into the Mkhedruli script as capital letters to begin sentences, as in the Latin script, but it did not catch on. Asomtavruli and Nuskhuri are officially used by the Georgian Orthodox Church alongside Mkhedruli. Patriarch Ilia II of Georgia called on people to use all three Georgian scripts."
+   ]
+  },
+  {
+   "h": "Ligatures, abbreviations and calligraphy",
+   "text": [
+    "Asomtavruli is often highly stylized and writers readily formed ligatures, intertwined letters, and placed letters within letters or other such monograms.",
+    "Nuskhuri, like Asomtavruli, is also often highly stylized. Writers readily formed ligatures and abbreviations for nomina sacra, including diacritics called karagma, which resemble titla. Because writing materials such as vellum were scarce and therefore precious, abbreviating was a practical measure widespread in manuscripts and hagiography by the 11th century.",
+    "Mkhedruli, in the 11th to 17th centuries, also came to employ digraphs to the point that they were obligatory, requiring adherence to a complex system."
+   ]
+  },
+  {
+   "h": "Typefaces",
+   "text": [
+    "Georgian scripts come in only a single type face, though word processors can apply automatic (\"fake\") oblique and bold formatting to Georgian text. Traditionally, Asomtavruli was used for chapter or section titles, where Latin script might use bold or italic type."
+   ]
+  }
+ ]
+}

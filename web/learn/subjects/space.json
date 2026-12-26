@@ -1,0 +1,807 @@
+{
+  "id": "space",
+  "name": "Earth and space",
+  "based": "The order starts from England's national curriculum for science and geography up to grade 10, is checked against Australia's curriculum, version 9, follows England's GCSE astronomy content for the stars, and at college level is our own.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "space-day-and-sky",
+          "name": "Day, night, and the sky",
+          "about": "You'll be able to say where the Sun, the Moon, and the stars will be in the sky, and when.",
+          "needs": [
+            "physics-light-dark",
+            "geography-reading-a-map"
+          ],
+          "matches": "Australia, Year 2 science: Earth and space sciences",
+          "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the Sun comes up, and where it goes down",
+            "How your shadow tells the time",
+            "What shape the Moon will be next week",
+            "When you can see the Moon in the daytime",
+            "Which stars you can see, and when"
+          ]
+        },
+        {
+          "id": "space-weather",
+          "name": "Weather, day to day",
+          "about": "You'll be able to describe today's weather in the words a forecast uses, and read the numbers that go with it.",
+          "needs": [],
+          "matches": "England, Year 1 science: Seasonal changes",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 1 geography (Years 1 and 2): Human and physical geography",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 1 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What weather is made of",
+            "What a temperature number tells you",
+            "How wind and rain get measured",
+            "What the kinds of cloud tell you",
+            "How to read the pictures and numbers in a forecast"
+          ]
+        },
+        {
+          "id": "space-seasons",
+          "name": "The four seasons",
+          "about": "You'll be able to say what changes from one season to the next: the length of the day, the height of the Sun, and the weather.",
+          "needs": [
+            "space-day-and-sky",
+            "space-weather",
+            "geography-equator-poles"
+          ],
+          "matches": "England, Year 1 science: Seasonal changes",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 1 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What changes between summer and winter",
+            "How much longer a summer day is",
+            "How high the Sun climbs in each season",
+            "Where the year has two seasons, not four"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "space-rocks-and-soil",
+          "name": "Rocks and soil",
+          "about": "You'll be able to tell common rocks apart by looking and scratching, and say what soil is made of.",
+          "needs": [
+            "chemistry-objects-and-materials"
+          ],
+          "matches": "England, Year 3 science: Rocks",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 3 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell one rock from another",
+            "Why some rocks have grains and some have crystals",
+            "What the difference is between a rock and a mineral",
+            "How a living thing turns into a fossil",
+            "What soil is made of"
+          ]
+        },
+        {
+          "id": "space-water-cycle",
+          "name": "Where water goes",
+          "about": "You'll be able to follow a drop of water from the sea to a cloud, down to the ground, and back again.",
+          "needs": [
+            "space-weather",
+            "chemistry-solids-liquids-gases",
+            "chemistry-melting-and-boiling"
+          ],
+          "matches": "England, Year 4 science: States of matter",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 2 geography (Years 3 to 6): Human and physical geography",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 4 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How water gets from the sea up into the air",
+            "What a cloud is made of",
+            "Why rain falls",
+            "Where rain goes once it lands",
+            "Where Earth keeps its fresh water"
+          ]
+        },
+        {
+          "id": "space-wearing-down",
+          "name": "How land wears down",
+          "about": "You'll be able to look at a valley, a beach, or a canyon and say what carved it and where the pieces went.",
+          "needs": [
+            "space-rocks-and-soil",
+            "space-water-cycle",
+            "geography-land-and-water"
+          ],
+          "matches": "Australia, Year 5 science: Earth and space sciences",
+          "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx",
+          "also": [
+            {
+              "who": "England, Key Stage 2 geography (Years 3 to 6): Human and physical geography",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What breaks rock apart",
+            "How a river carves a valley",
+            "Where all the sand comes from",
+            "How ice moves rock",
+            "Why some changes take a day and some take a million years"
+          ]
+        },
+        {
+          "id": "space-sun-earth-moon",
+          "name": "The Sun, Earth, and Moon",
+          "about": "You'll be able to explain day and night, and the Moon's changing shape, with three balls and a lamp.",
+          "needs": [
+            "space-day-and-sky",
+            "physics-seeing"
+          ],
+          "matches": "England, Year 5 science: Earth and space",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How we know Earth is a ball",
+            "Why the Sun seems to cross the sky",
+            "Why it's noon here and midnight somewhere else",
+            "How long the Moon takes to go around us",
+            "Why the Moon seems to change shape"
+          ]
+        },
+        {
+          "id": "space-planets",
+          "name": "The planets",
+          "about": "You'll be able to name the eight planets in order, say what each one is like, and say what keeps them going around the Sun.",
+          "needs": [
+            "space-sun-earth-moon",
+            "physics-gravity-friction"
+          ],
+          "matches": "England, Year 5 science: Earth and space",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What counts as a planet",
+            "Why the inner planets are small and rocky, and the outer ones are giants",
+            "How far apart the planets really are",
+            "What keeps a planet going around the Sun",
+            "How people worked out that Earth isn't the center"
+          ]
+        },
+        {
+          "id": "space-hot-and-cold",
+          "name": "Hot places and cold places",
+          "about": "You'll be able to say why the Equator is hot and the poles are cold, and what the difference is between weather and climate.",
+          "needs": [
+            "space-weather",
+            "space-seasons",
+            "space-sun-earth-moon",
+            "physics-hot-cold",
+            "geography-equator-poles"
+          ],
+          "matches": "England, Key Stage 2 geography (Years 3 to 6): Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What the difference is between weather and climate",
+            "Why the Equator gets more of the Sun's heat",
+            "Why it's colder up a mountain",
+            "Why the coast is milder than inland",
+            "How to read a climate graph",
+            "Where it's summer when it's winter here"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "space-under-the-ground",
+          "name": "What's under the ground",
+          "about": "You'll be able to explain what Earth is like on the inside, and why its outer shell is broken into moving pieces.",
+          "needs": [
+            "space-rocks-and-soil",
+            "physics-heat",
+            "physics-waves",
+            "geography-continents-oceans",
+            "physics-pressure"
+          ],
+          "matches": "England, Key Stage 3 science, chemistry (Years 7 to 9): Earth and atmosphere",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 3 geography (Years 7 to 9): Human and physical geography",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 8 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [
+            "ground-layers",
+            "ground-plates"
+          ],
+          "skills": [],
+          "plan": [
+            "What moves the plates",
+            "How fast the ground moves",
+            "How we worked out that the continents moved"
+          ]
+        },
+        {
+          "id": "space-quakes-and-volcanoes",
+          "name": "Quakes, volcanoes, and mountains",
+          "about": "You'll be able to say why earthquakes and volcanoes happen where they do, and how mountains get built.",
+          "needs": [
+            "space-under-the-ground"
+          ],
+          "matches": "England, Key Stage 3 geography (Years 7 to 9): Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 8 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why the ground shakes",
+            "Where volcanoes grow",
+            "How mountains rise and wear down",
+            "How a quake makes a wave",
+            "How a quake's size gets measured"
+          ]
+        },
+        {
+          "id": "space-rocks-over-time",
+          "name": "Rocks over time",
+          "about": "You'll be able to say how each of the three kinds of rock forms, and read a cliff's layers from oldest to youngest.",
+          "needs": [
+            "space-rocks-and-soil",
+            "space-wearing-down",
+            "space-quakes-and-volcanoes",
+            "biology-change-over-time"
+          ],
+          "matches": "England, Key Stage 3 science, chemistry (Years 7 to 9): Earth and atmosphere",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 3 geography (Years 7 to 9): Human and physical geography",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 8 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How melted rock becomes solid rock",
+            "How mud and sand turn to stone",
+            "What heat and squeezing do to a rock",
+            "How one kind of rock becomes another",
+            "How rock layers show which came first",
+            "How Earth's history gets divided up"
+          ]
+        },
+        {
+          "id": "space-tilt-and-tides",
+          "name": "Seasons, eclipses, and tides",
+          "about": "You'll be able to explain why we have seasons, why eclipses are rare, and why the sea rises and falls.",
+          "needs": [
+            "space-seasons",
+            "space-sun-earth-moon",
+            "space-hot-and-cold",
+            "physics-forces"
+          ],
+          "matches": "England, Key Stage 3 science, physics (Years 7 to 9): Space physics",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why distance from the Sun doesn't make the seasons",
+            "How Earth's tilt makes summer and winter",
+            "Why the seasons are opposite south of the Equator",
+            "Why there isn't an eclipse every month",
+            "What pulls the tides",
+            "Why we only ever see one side of the Moon"
+          ]
+        },
+        {
+          "id": "space-air",
+          "name": "The air and the weather",
+          "about": "You'll be able to say what air is made of, why wind blows, and how clouds and storms form.",
+          "needs": [
+            "space-water-cycle",
+            "space-hot-and-cold",
+            "physics-pressure",
+            "physics-heat",
+            "chemistry-particles",
+            "chemistry-pure-and-mixed"
+          ],
+          "matches": "England, Key Stage 3 science, chemistry (Years 7 to 9): Earth and atmosphere",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 3 geography (Years 7 to 9): Human and physical geography",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What air is made of",
+            "How high the air goes, and what its layers are",
+            "Why wind blows",
+            "Why rising air makes clouds",
+            "Why the weather changes when warm air meets cold",
+            "Where a hurricane gets its energy"
+          ]
+        },
+        {
+          "id": "space-climate",
+          "name": "Climate and the greenhouse effect",
+          "about": "You'll be able to explain what sets a place's climate, how the air keeps Earth warm, and what adding carbon dioxide does.",
+          "needs": [
+            "space-hot-and-cold",
+            "space-tilt-and-tides",
+            "space-air",
+            "physics-energy",
+            "physics-light",
+            "chemistry-atoms-elements-compounds",
+            "geography-climate-zones"
+          ],
+          "matches": "England, Key Stage 3 science, chemistry (Years 7 to 9): Earth and atmosphere",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 3 geography (Years 7 to 9): Human and physical geography",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What sets a place's climate",
+            "How winds and currents carry heat around the planet",
+            "How the air keeps Earth warm",
+            "Why carbon dioxide matters when there's so little of it",
+            "What the ice ages were",
+            "Why the ozone hole is a different problem"
+          ]
+        },
+        {
+          "id": "space-scale-of-space",
+          "name": "How big space is",
+          "about": "You'll be able to place the Sun among the stars and our galaxy among the galaxies, and say what a light-year measures.",
+          "needs": [
+            "space-planets",
+            "physics-speed",
+            "physics-light"
+          ],
+          "matches": "England, Key Stage 3 science, physics (Years 7 to 9): Space physics",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why the Sun is a star, and the stars are suns",
+            "How far it is to the nearest star",
+            "What a light-year measures",
+            "What the Milky Way is",
+            "What lies beyond our galaxy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "space-carbon-and-air",
+          "name": "Carbon and the air",
+          "about": "You'll be able to trace carbon between the air, the sea, rock, and living things, and say how the air came to have oxygen in it.",
+          "needs": [
+            "space-rocks-over-time",
+            "space-climate",
+            "biology-energy-for-life",
+            "chemistry-burning-rusting-metals"
+          ],
+          "matches": "England, Key Stage 4 science, chemistry (Years 10 and 11): Earth and atmospheric science",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 9 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What Earth's first air was made of",
+            "Where the oxygen came from",
+            "Where Earth keeps its carbon",
+            "How carbon moves between air, sea, rock, and life",
+            "How long carbon stays in each place"
+          ]
+        },
+        {
+          "id": "space-ocean",
+          "name": "The ocean and the climate",
+          "about": "You'll be able to explain how the ocean stores heat, moves it around the planet, and takes up carbon dioxide.",
+          "needs": [
+            "space-climate",
+            "space-carbon-and-air",
+            "physics-heat",
+            "chemistry-acids-and-bases",
+            "physics-pressure"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why the sea warms and cools so slowly",
+            "What drives the ocean's currents",
+            "What El Niño is",
+            "What the sea does with carbon dioxide",
+            "Why sea level changes"
+          ]
+        },
+        {
+          "id": "space-climate-change",
+          "name": "How climate changes",
+          "about": "You'll be able to weigh the evidence that people are warming the planet, say what's settled and what isn't, and judge a claim about what comes next.",
+          "needs": [
+            "space-carbon-and-air",
+            "space-ocean"
+          ],
+          "matches": "England, Key Stage 4 science, chemistry (Years 10 and 11): Earth and atmospheric science",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 10 science: Earth and space sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How we know what the climate was before thermometers",
+            "What has changed the climate in the past",
+            "How we know this warming is ours",
+            "What's still uncertain, and why",
+            "What a warmer world changes",
+            "What would slow it down"
+          ]
+        },
+        {
+          "id": "space-solar-system",
+          "name": "The solar system up close",
+          "about": "You'll be able to say what moons, rings, asteroids, and comets are, where each is found, and why the planets turned out so different.",
+          "needs": [
+            "space-planets",
+            "space-climate",
+            "space-tilt-and-tides",
+            "physics-newtons-laws"
+          ],
+          "matches": "England, Key Stage 4 science, physics (Years 10 and 11): Space physics",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What moons, rings, asteroids, and comets are, and where each is found",
+            "Why a planet moves faster when it's nearer the Sun",
+            "Why Venus is hotter than Mercury",
+            "What spacecraft found that telescopes couldn't"
+          ]
+        },
+        {
+          "id": "space-measuring-stars",
+          "name": "Measuring the stars",
+          "about": "You'll be able to explain how anyone can know a star's distance, temperature, and size without leaving Earth.",
+          "needs": [
+            "space-scale-of-space",
+            "physics-waves-photons"
+          ],
+          "matches": "England, GCSE astronomy (ages 14 to 16): Physical properties of stars",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7fa2dce5274a2e8ab4d5fe/Astronomy-GCSE-subject-content.pdf",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a shift in the sky gives a star's distance",
+            "Why a dim star isn't always a far one",
+            "What a star's color tells you",
+            "How we weigh a star",
+            "What you see when you sort stars by brightness and color",
+            "How one kind of star became a yardstick"
+          ]
+        },
+        {
+          "id": "space-stars-live",
+          "name": "How stars live",
+          "about": "You'll be able to explain what keeps a star shining, why the heaviest stars run out first, and what happens when the fuel runs low.",
+          "needs": [
+            "space-scale-of-space",
+            "physics-radioactivity",
+            "chemistry-inside-the-atom"
+          ],
+          "matches": "England, GCSE astronomy (ages 14 to 16): Evolution of stars",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7fa2dce5274a2e8ab4d5fe/Astronomy-GCSE-subject-content.pdf",
+          "also": [
+            {
+              "who": "England, Key Stage 4 science, physics (Years 10 and 11): Atomic structure",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+            },
+            {
+              "who": "England, GCSE physics (ages 14 to 16): Space physics",
+              "source": "https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [
+            "stars-fusion",
+            "stars-mass"
+          ],
+          "skills": [],
+          "plan": [
+            "Where stars come from",
+            "What happens when the core runs out",
+            "How a star turns into a red giant"
+          ]
+        },
+        {
+          "id": "space-stars-end",
+          "name": "How stars end",
+          "about": "You'll be able to say what a star leaves behind when it dies, and why its mass decides which.",
+          "needs": [
+            "space-stars-live",
+            "chemistry-periodic-table"
+          ],
+          "matches": "England, GCSE astronomy (ages 14 to 16): Evolution of stars",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7fa2dce5274a2e8ab4d5fe/Astronomy-GCSE-subject-content.pdf",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What a white dwarf is",
+            "Why some stars explode",
+            "What a neutron star is",
+            "What a black hole is, and how we find one",
+            "Where the elements in your body were made"
+          ]
+        },
+        {
+          "id": "space-galaxies-and-big-bang",
+          "name": "Galaxies and the big bang",
+          "about": "You'll be able to explain how we know the universe is expanding, and what that says about how it began.",
+          "needs": [
+            "space-measuring-stars",
+            "space-stars-end",
+            "physics-waves-photons"
+          ],
+          "matches": "Australia, Year 10 science: Earth and space sciences",
+          "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx",
+          "also": [
+            {
+              "who": "England, GCSE astronomy (ages 14 to 16): Galaxies and cosmology",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7fa2dce5274a2e8ab4d5fe/Astronomy-GCSE-subject-content.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where we sit in the Milky Way",
+            "How we found out there are other galaxies",
+            "Why the light from far galaxies is stretched",
+            "What the expansion says about the start",
+            "What the oldest light in the sky shows",
+            "What dark matter is meant to explain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "space-solar-system-forms",
+          "name": "How the solar system formed",
+          "about": "You'll be able to explain how a cloud of gas and dust became a star with planets, moons, and leftovers, and what the evidence is.",
+          "needs": [
+            "space-planets",
+            "space-stars-live",
+            "space-solar-system"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, GCSE astronomy (ages 14 to 16): Planetary systems",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7fa2dce5274a2e8ab4d5fe/Astronomy-GCSE-subject-content.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a cloud turns into a disk",
+            "Why rock formed close in and ice far out",
+            "What meteorites tell us about the first days",
+            "Where comets and asteroids come from",
+            "How the Moon was made"
+          ]
+        },
+        {
+          "id": "space-other-planets",
+          "name": "Planets around other stars",
+          "about": "You'll be able to explain how a planet gets found when it can't be seen, and what we can tell about it.",
+          "needs": [
+            "space-measuring-stars",
+            "space-solar-system-forms",
+            "physics-rotation-gravity",
+            "space-solar-system"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, GCSE astronomy (ages 14 to 16): Planetary systems around other stars",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7fa2dce5274a2e8ab4d5fe/Astronomy-GCSE-subject-content.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a star's wobble gives a planet away",
+            "What a dip in starlight tells you",
+            "Why the first planets found were so strange",
+            "How we read a far planet's air",
+            "What it would take to say a planet has life"
+          ]
+        },
+        {
+          "id": "space-early-universe",
+          "name": "The early universe",
+          "about": "You'll be able to follow the universe from its first minutes to its first stars, and say which parts are measured and which are still open.",
+          "needs": [
+            "space-galaxies-and-big-bang",
+            "physics-radioactivity"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, GCSE astronomy (ages 14 to 16): Cosmology",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7fa2dce5274a2e8ab4d5fe/Astronomy-GCSE-subject-content.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How the first elements were made in a few minutes",
+            "Why the oldest light is nearly the same in every direction",
+            "How the first stars and galaxies formed",
+            "Why the expansion is speeding up",
+            "What we don't know yet"
+          ]
+        },
+        {
+          "id": "space-deep-past",
+          "name": "Earth's deep past",
+          "about": "You'll be able to explain how a rock's age gets measured in years, and tell Earth's story from its first days to the last ice age.",
+          "needs": [
+            "space-rocks-over-time",
+            "space-carbon-and-air",
+            "space-solar-system-forms",
+            "physics-radioactivity",
+            "biology-evolution"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a rock's atoms keep time",
+            "What Earth's first billion years were like",
+            "What happened when the air filled with oxygen",
+            "What caused the great die-offs",
+            "Why the ice ages came and went"
+          ]
+        },
+        {
+          "id": "space-climate-in-numbers",
+          "name": "The climate in numbers",
+          "about": "You'll be able to work out a planet's temperature from the energy coming in and going out, and say how a climate model is built and tested.",
+          "needs": [
+            "space-climate-change",
+            "space-deep-past",
+            "physics-energy",
+            "space-measuring-stars",
+            "physics-work-power"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to work out a planet's temperature",
+            "What a feedback is, and which ones matter",
+            "How much warming a doubling of carbon dioxide brings",
+            "How a climate model is built",
+            "How a model gets tested against the past"
+          ]
+        }
+      ]
+    }
+  ]
+}

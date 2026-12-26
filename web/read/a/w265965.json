@@ -1,0 +1,62 @@
+{
+ "id": "w265965",
+ "title": "Chariot racing",
+ "subject": "history",
+ "kind": "greek",
+ "hook": "Chariot racing (Ancient Greek: ἁρματοδρομία, harmatodromía; Latin: ludi circenses) was one of the most popular ancient Greek, Roman, and Byzantine sports.",
+ "hook_from": "first sentence",
+ "odd": true,
+ "words": 683,
+ "intro_words": 525,
+ "photo": {
+  "file": "265965.jpg",
+  "small": "265965-s.jpg",
+  "alt": "Modern depiction (1876) by Jean Léon Gérôme of a chariot race in Rome's Circus Maximus, as if seen from the starting gate. The Palatine Hill and imperial palace are to the left.",
+  "caption": "Modern depiction (1876) by Jean Léon Gérôme of a chariot race in Rome's Circus Maximus, as if seen from the starting gate. The Palatine Hill and imperial palace are to the left.",
+  "shows": "Chariot racing",
+  "w": 960,
+  "h": 531,
+  "by": "Jean-Léon Gérôme",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Jean_L%C3%A9on_G%C3%A9r%C3%B4me_-_Chariot_Race_-_1983.380_-_Art_Institute_of_Chicago.jpg",
+  "sha256": "c4d0014c13beb39cce8c007a76d885668b1ff230d526b50e401fec93d3a62ef2",
+  "small_sha256": "bd77c46fd48637d4560bd65e492b9001ea137066bee56e79f69fe885f3fc2e86"
+ },
+ "ideas": [
+  "Chariot racing (Ancient Greek: ἁρματοδρομία, harmatodromía; Latin: ludi circenses) was one of the most popular ancient Greek, Roman, and Byzantine sports.",
+  "In standard Greek racing practise, each chariot held a single driver and was pulled by four horses, or sometimes two.",
+  "In ancient Rome, chariot racing was the most popular of many subsidised public entertainments, and was an essential component in several religious festivals.",
+  "Chariot racing faded in importance in the Western Roman Empire after the fall of Rome; the last known race there was staged in the Circus Maximus in 549, by the Ostrogothic king, Totila."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Chariot racing",
+  "url": "https://en.wikipedia.org/wiki/Chariot_racing",
+  "revision": 1389432136,
+  "version": "https://en.wikipedia.org/w/index.php?title=Chariot_racing&oldid=1389432136",
+  "date": "2026-12-03",
+  "bytes": 69809,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Featured",
+  "topic": "history"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "9e893e3a2b40c0aa517b71f75d3e6855e001fde6e3d5cd8ef6da3355a4ca979b",
+ "described": "Ancient Greek, Roman, and Byzantine sport",
+ "intro": [
+  "Chariot racing (Ancient Greek: ἁρματοδρομία, harmatodromía; Latin: ludi circenses) was one of the most popular ancient Greek, Roman, and Byzantine sports. In Greece, chariot racing played an essential role in aristocratic funeral games from a very early time. With the institution of formal races and permanent racetracks, chariot racing was adopted by many Greek states and their religious festivals. Horses and chariots were very costly. Their ownership was a preserve of the wealthiest aristocrats, whose reputations and status benefitted from offering such extravagant, exciting displays. Their successes could be further broadcast and celebrated through commissioned odes and other poetry.",
+  "In standard Greek racing practise, each chariot held a single driver and was pulled by four horses, or sometimes two. Drivers and horses risked serious injury or death through collisions and crashes; this added to the excitement and interest for spectators. Most charioteers were slaves or contracted professionals. While records almost invariably credit victorious owners and their horses for winning, their drivers are often not mentioned at all. In the ancient Olympic Games, and other Panhellenic Games, chariot racing was one of the most important equestrian events, and could be watched by unmarried women. Married women were banned from watching any Olympic events but a Spartan noblewoman is known to have trained horse-teams for the Olympics and won two races, one of them as driver.",
+  "In ancient Rome, chariot racing was the most popular of many subsidised public entertainments, and was an essential component in several religious festivals. Roman chariot drivers had very low social status, but were paid a fee simply for taking part. Winners were celebrated and well paid for their victories, regardless of status, and the best could earn more than the wealthiest lawyers and senators. Racing team managers may have competed for the services of particularly skilled drivers and their horses. The drivers could race as individuals, or under team colours: Blue, Green, Red or White. Spectators generally chose to support a single team, and identify themselves with its fortunes. Private betting on the races raised large sums for the teams, drivers and wealthy backers. Generous imperial subsidies of \"bread and circuses\" kept the Roman masses fed, entertained and distracted. Organised violence between rival racing factions was not uncommon, but it was generally contained. Roman and later Byzantine emperors, mistrustful of private organisations as potentially subversive, took control of the teams, especially the Blues and Greens, and appointed officials to manage them.",
+  "Chariot racing faded in importance in the Western Roman Empire after the fall of Rome; the last known race there was staged in the Circus Maximus in 549, by the Ostrogothic king, Totila. In the Eastern Roman (Byzantine) Empire, the traditional Roman chariot-racing factions continued to play a prominent role in mass entertainment, religion and politics for several centuries. Supporters of the Blue teams vied with supporters of the Greens for control of foreign, domestic and religious policies, and imperial subsidies for themselves. Their displays of civil discontent and disobedience culminated in an indiscriminate slaughter of Byzantine citizenry by the military in the Nika riots. Thereafter, rising costs and a failing economy saw the gradual decline of Byzantine chariot racing."
+ ],
+ "rest": [
+  {
+   "h": "Early Greece",
+   "text": [
+    "Images on pottery show that chariot racing existed in thirteenth century BC Mycenaean Greece. The first literary reference to a chariot race is in Homer's poetic account of the funeral games for Patroclus, in the Iliad, combining practices from the author's own time (c. 8th century) with accounts based on a legendary past. The participants in this race were drawn from leading figures among the Greeks; Diomedes of Argos, the poet Eumelus, the Achaean prince Antilochus, King Menelaus of Sparta, and the hero Meriones. The race, which was one lap around the stump of a tree, was won by Diomedes, who received a slave woman and a cauldron as his prize. A chariot race also was said to be the event that founded the Olympic Games; according to one legend, mentioned by Pindar, King Oenomaus challenged suitors for his daughter Hippodamia to a race, but was defeated by Pelops, who founded the Games in honour of his victory."
+   ]
+  }
+ ]
+}

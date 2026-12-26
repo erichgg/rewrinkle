@@ -1,0 +1,848 @@
+{
+ "id": "light-waves",
+ "name": "What a wave carries",
+ "hook": "A wave can cross a whole ocean and leave the water behind. So what is it that crossed?",
+ "photo": {
+  "file": "light-ripples.jpg",
+  "alt": "Rings spreading out across dark water",
+  "shows": "Rings spreading from a spot where a stick was dipped into water",
+  "by": "Roger McLassus",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2006-01-14_Surface_waves.jpg"
+ },
+ "guess": "light-waves-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "light-waves-1"
+  },
+  {
+   "do": "read",
+   "title": "Something moves, but not the water",
+   "text": [
+    "Watch a float as ripples pass under it. It mostly goes up and down, and when they've gone, it's still about where it started.",
+    "That surprises people, because it looks like waves push the water along. A wave is a disturbance that spreads out from where it began, and what it carries is energy. As the energy goes by, each bit of water jiggles around its own spot and stays behind."
+   ],
+   "photo": {
+    "file": "light-buoy.jpg",
+    "alt": "An orange float on rippled water",
+    "shows": "A mooring buoy floating on rippled water",
+    "by": "W.carter",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Orange_buoy_in_water.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Waves in a pond do not carry the water molecules from place to place"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "leaving the water molecules in place, much like a bug bobbing on top of ripples in water."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Wave Graphs",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/wavplt.html",
+     "quote": "If a fishing float is in the water, the float will bob up and down as the wave moves by."
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "However, water does not actually travel in waves."
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "Waves transmit energy, not water, across the ocean"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Mechanical waves are caused by a disturbance or vibration in matter, whether solid, gas, liquid, or plasma."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Wave Graphs",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/wavplt.html",
+     "quote": "A pebble thrown into a pond will produce concentric circular ripples which move outward from the point of impact."
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "A vibration in some media that transfers energy from one place to another."
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "they have the potential to travel across an entire ocean basin"
+    },
+    {
+     "name": "ESA, Satellites reveal the power of ocean swell",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Space_for_our_climate/Satellites_reveal_the_power_of_ocean_swell",
+     "quote": "These long waves radiate across oceans"
+    },
+    {
+     "name": "National Weather Service, About Tsunamis",
+     "url": "https://www.weather.gov/safety/tsunami-about",
+     "quote": "Tsunamis radiate outward in all directions from the disturbance and can move across entire ocean basins."
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "Both P and S waves travel outward from an earthquake focus inside the earth."
+    },
+    {
+     "name": "Penn State, Acoustics and Vibration Animations, What is a Wave?",
+     "url": "https://www.acs.psu.edu/drussell/Demos/waves-intro/waves-intro.html",
+     "quote": "the particles in the medium do not travel with the wave"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "light-waves-1"
+  },
+  {
+   "do": "ask",
+   "q": "light-waves-2"
+  },
+  {
+   "do": "find",
+   "ask": "Tap where these ripples are coming from.",
+   "photo": {
+    "file": "light-striders.jpg",
+    "alt": "Ripples on a shallow pond spreading from a pair of insects",
+    "shows": "Water striders, out of focus in the middle, making ripples on a pond. The dark spots are their shadows.",
+    "by": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Surface_waves_and_water_striders.JPG"
+   },
+   "x": 0.48,
+   "y": 0.5,
+   "r": 0.11,
+   "why": "Waves spread out from whatever disturbed the water, so you can follow the rings back to the insects in the middle.",
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, Wave Graphs",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/wavplt.html",
+     "quote": "A pebble thrown into a pond will produce concentric circular ripples which move outward from the point of impact."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Wave Graphs",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/wavplt.html",
+     "quote": "these ripples show the tendency of surface disturbances to produce traveling waves in all directions from the source"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Mechanical waves are caused by a disturbance or vibration in matter, whether solid, gas, liquid, or plasma."
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "As wind blows across the surface of the ocean or a lake, the continual disturbance creates a wave crest."
+    },
+    {
+     "name": "National Weather Service, About Tsunamis",
+     "url": "https://www.weather.gov/safety/tsunami-about",
+     "quote": "Tsunamis radiate outward in all directions from the disturbance and can move across entire ocean basins."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "What's doing the waving",
+   "text": [
+    "Sound has to travel through something, whether that's air, water, or a solid, because sound is that material jiggling. The material is called the medium, and without one there's no sound.",
+    "Light is made of changing electric and magnetic fields, and it doesn't need a medium, so it can cross empty space. That's how the light in this photo got from Earth to a camera near the Moon."
+   ],
+   "photo": {
+    "file": "light-earthrise.jpg",
+    "alt": "The Earth above the Moon's gray horizon against black space",
+    "shows": "Earth seen from the Moon's orbit on Apollo 8. The light carrying this view crossed empty space.",
+    "by": "Bill Anders, NASA",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Matter that waves are traveling through is called a medium."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Sound waves cannot travel in the vacuum of space because there is no medium to transmit these mechanical waves."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Water waves are formed by vibrations in a liquid and sound waves are formed by vibrations in a gas (air)."
+    },
+    {
+     "name": "US National Park Service, Understanding Sound",
+     "url": "https://www.nps.gov/subjects/sound/understandingsound.htm",
+     "quote": "Sound moves through a medium such as air or water as waves."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Speed of Sound in Various Media",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/souspe2.html",
+     "quote": "The speed of sound in air and other gases, liquids, and solids is predictable from their density and elastic properties of the media"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "These changing fields form electromagnetic waves."
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "which are composed of oscillating electric and magnetic fields"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Electromagnetic waves differ from mechanical waves in that they do not require a medium to propagate."
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "EM waves do not require a substance (like air or water) to travel through"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Waves",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Waves/emwv.html",
+     "quote": "Electromagnetic waves carry energy as they travel through empty space."
+    },
+    {
+     "name": "NASA, Apollo 8: Earthrise",
+     "url": "https://www.nasa.gov/image-article/apollo-8-earthrise/",
+     "quote": "Taken aboard Apollo 8 by Bill Anders, this iconic picture shows Earth peeking out from beyond the lunar surface as the first crewed spacecraft circumnavigated the Moon"
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "unlike sound — they can travel through empty space"
+    },
+    {
+     "name": "Penn State, Acoustics and Vibration Animations, What is a Wave?",
+     "url": "https://www.acs.psu.edu/drussell/Demos/waves-intro/waves-intro.html",
+     "quote": "the particles in the air oscillate back and forth about their equilibrium positions but it is the disturbance which travels, not the individual particles in the medium"
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, Earthrise from Apollo 8",
+     "url": "https://airandspace.si.edu/multimedia-gallery/image/el-2001-00365hjpg",
+     "quote": "Earthrise as seen from Apollo 8 spacecraft while orbiting the Moon in December, 1968."
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Which of these can cross empty space?",
+   "bins": [
+    "Can cross empty space",
+    "Needs matter"
+   ],
+   "items": [
+    {
+     "name": "Sunlight",
+     "bin": 0,
+     "why": "Light needs no medium"
+    },
+    {
+     "name": "A radio station's signal",
+     "bin": 0,
+     "why": "Radio is a kind of light"
+    },
+    {
+     "name": "A dog's bark",
+     "bin": 1,
+     "why": "Sound needs matter"
+    },
+    {
+     "name": "An ocean wave",
+     "bin": 1,
+     "why": "It's water jiggling in place"
+    },
+    {
+     "name": "X-rays",
+     "bin": 0,
+     "why": "Another kind of light"
+    }
+   ],
+   "why": "Every kind of light can cross empty space. A bark or an ocean wave can't, because each of those is matter moving, and in empty space there isn't any.",
+   "sources": [
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "EM waves do not require a substance (like air or water) to travel through"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "electromagnetic waves can travel not only through air and solid materials, but also through the vacuum of space."
+    },
+    {
+     "name": "ESA, The electromagnetic spectrum",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Integral/The_electromagnetic_spectrum",
+     "quote": "Light, or electromagnetic radiation, comes in many forms. There are radio waves, microwaves, infrared light, visible light, ultraviolet light, X-rays and gamma rays"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "The terms light, electromagnetic waves, and radiation all refer to the same physical phenomenon: electromagnetic energy."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Sound waves cannot travel in the vacuum of space because there is no medium to transmit these mechanical waves."
+    },
+    {
+     "name": "US National Park Service, Understanding Sound",
+     "url": "https://www.nps.gov/subjects/sound/understandingsound.htm",
+     "quote": "Sound moves through a medium such as air or water as waves."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Waves in water and sound waves in air are two examples of mechanical waves."
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "Waves are created by energy passing through water, causing it to move in a circular motion."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "leaving the water molecules in place"
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "However, water does not actually travel in waves."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "light-waves-3"
+  },
+  {
+   "do": "read",
+   "title": "Measuring a wave",
+   "text": [
+    "The distance from one crest to the next is the wavelength. The number of waves that pass you each second is the frequency, and the farthest the water moves from its resting level is the amplitude.",
+    "Wavelength and frequency are tied together, because a wave's speed equals one times the other. So if the speed stays the same and more waves pass each second, each one has to be shorter."
+   ],
+   "photo": {
+    "file": "light-ripples.jpg",
+    "alt": "Rings spreading out across dark water",
+    "shows": "Rings spreading from a spot where a stick was dipped into water",
+    "by": "Roger McLassus",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2006-01-14_Surface_waves.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "The distance between crests is the wavelength."
+    },
+    {
+     "name": "NOAA National Ocean Service, Currents: Waves",
+     "url": "https://oceanservice.noaa.gov/education/tutorial_currents/media/supp_cur03a.html",
+     "quote": "The horizontal distance between two adjacent crests or troughs is known as the wavelength."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/sound.html",
+     "quote": "Wavelength: repeat distance of wave"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "The number of crests that pass a given point within one second is described as the frequency of the wave."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/sound.html",
+     "quote": "Frequency: the number of cycles per second"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/sound.html",
+     "quote": "Amplitude: the maximum displacement from equilibrium"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "The size of a wave from the top of a wave crest to its midpoint."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/wavrel.html",
+     "quote": "Wave velocity = frequency x wavelength"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/wavrel.html",
+     "quote": "This is a general wave relationship which applies to sound and light waves"
+    },
+    {
+     "name": "NASA, Imagine the Universe, Electromagnetic Spectrum",
+     "url": "https://imagine.gsfc.nasa.gov/science/toolbox/emspectrum2.html",
+     "quote": "wavelength equals the speed of light divided by the frequency"
+    },
+    {
+     "name": "NASA, Doppler Effect",
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/",
+     "quote": "The wavelength and the frequency are related by the speed of sound; high frequency implies short wavelength and low frequency implies a long wavelength."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "light-waves-4"
+  },
+  {
+   "do": "bet",
+   "ask": "You see lightning strike a mile away. About how many seconds until the thunder reaches you?",
+   "unit": "seconds",
+   "low": 0.1,
+   "high": 60,
+   "log": true,
+   "answer": 5,
+   "shown": "about 5 seconds",
+   "why": "The flash reaches you almost at once, while the sound takes about 5 seconds to cover each mile.",
+   "sources": [
+    {
+     "name": "National Weather Service, Understanding Lightning: Thunder",
+     "url": "https://www.weather.gov/safety/lightning-science-thunder",
+     "quote": "it takes the sound of thunder about 5 seconds to travel a mile"
+    },
+    {
+     "name": "US National Park Service, Lightning Danger at Grand Canyon",
+     "url": "https://www.nps.gov/grca/planyourvisit/lightning-danger.htm",
+     "quote": "Divide number of seconds by 5 to estimate distance from you to where lightning struck in miles"
+    },
+    {
+     "name": "NASA, Lightning Strike",
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lightning-strike/",
+     "quote": "Because the speed of sound is so much slower than the speed of light, we always see the flash before we hear the thunder."
+    },
+    {
+     "name": "NASA, Lightning Strike",
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lightning-strike/",
+     "quote": "How far does it travel in 5 seconds? 5500 feet which is just a little over a mile"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "light-waves-5"
+  },
+  {
+   "do": "ask",
+   "q": "light-waves-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "A spring",
+   "text": [
+    "Stretch a spring toy along the floor and flick one end. A bump runs all the way to the other end, but the spring stays where it is, because each coil only moves, passes its motion to the next one, and comes back. Water does the same thing when a wave goes through it."
+   ],
+   "photo": {
+    "file": "light-spring.jpg",
+    "alt": "A metal spring toy bent into an arch",
+    "shows": "A metal spring toy. Waves can run along its coils.",
+    "by": "Roger McLassus",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg"
+   },
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/tralon.html",
+     "quote": "A wave in a \"slinky\" is a good visualization."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/tralon.html",
+     "quote": "The air motion which accompanies the passage of the sound wave will be back and forth in the direction of the propagation of the sound"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Classical waves transfer energy without transporting matter through the medium."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "causing the molecules to bump into each other, like falling dominoes transferring energy from one to the next."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Waves in a pond do not carry the water molecules from place to place"
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "Waves transmit energy, not water, across the ocean"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Traveling Wave Demonstrations",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Waves/slinkydem.html",
+     "quote": "A slinky is a good tool for the demonstration of wave phenomena."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Traveling Wave Demonstrations",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Waves/slinkydem.html",
+     "quote": "If placed on a table with one end fixed, the slinky can also be used to demonstrate transverse waves"
+    },
+    {
+     "name": "Exploratorium, Slinky Wave Models",
+     "url": "https://annex.exploratorium.edu/covis/earthquake/e-demos/slinky-waves.html",
+     "quote": "Move your hand up and down, notice that a wave travels down the slinky."
+    },
+    {
+     "name": "Exploratorium, Slinky Wave Models",
+     "url": "https://annex.exploratorium.edu/covis/earthquake/e-demos/slinky-waves.html",
+     "quote": "The up down motion moves along the slinky."
+    },
+    {
+     "name": "Exploratorium, Slinky Wave Models",
+     "url": "https://annex.exploratorium.edu/covis/earthquake/e-demos/slinky-waves.html",
+     "quote": "Push a few atoms in a solid in any direction and forces will push them back towards their original position."
+    },
+    {
+     "name": "Penn State, Acoustics and Vibration Animations, What is a Wave?",
+     "url": "https://www.acs.psu.edu/drussell/Demos/waves-intro/waves-intro.html",
+     "quote": "the particles in the medium do not travel with the wave"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Two ways to wiggle",
+   "text": [
+    "In a transverse wave, the material moves across the direction the wave is going, so side to side or up and down. In a longitudinal wave, it moves back and forth along that direction, which is what sound does in air.",
+    "Either way, each bit ends up back where it was."
+   ],
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/tralon.html",
+     "quote": "For transverse waves the displacement of the medium is perpendicular to the direction of propagation of the wave."
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "In S or shear waves, rock oscillates perpendicular to the direction of wave propagation."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/tralon.html",
+     "quote": "In longitudinal waves the displacement of the medium is parallel to the propagation of the wave."
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "In P or compressional waves, the vibration of the rock is in the direction of propagation."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/tralon.html",
+     "quote": "Sound waves in air are longitudinal waves."
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "For example, sound waves are P waves at a high enough frequency to hear with your ear."
+    },
+    {
+     "name": "NASA, Sound Waves Interactive",
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/sound-waves/",
+     "quote": "The conditions in the gas are the same before and after the disturbance passes through."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "leaving the water molecules in place"
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "However, water does not actually travel in waves."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Classical waves transfer energy without transporting matter through the medium."
+    },
+    {
+     "name": "Penn State, Acoustics and Vibration Animations, What is a Wave?",
+     "url": "https://www.acs.psu.edu/drussell/Demos/waves-intro/waves-intro.html",
+     "quote": "the string itself does not experience any net motion"
+    },
+    {
+     "name": "Penn State, Acoustics and Vibration Animations, What is a Wave?",
+     "url": "https://www.acs.psu.edu/drussell/Demos/waves-intro/waves-intro.html",
+     "quote": "the particles in the air oscillate back and forth about their equilibrium positions but it is the disturbance which travels, not the individual particles in the medium"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "light-waves-1",
+   "type": "pick",
+   "ask": "A wave crosses a pond toward a floating leaf. What happens to the leaf as the wave passes?",
+   "options": [
+    "It mostly bobs and stays about where it was",
+    "It rides the wave all the way to the far shore",
+    "It gets pushed backward, against the wave",
+    "It stays perfectly still as the wave goes under"
+   ],
+   "answer": 0,
+   "why": "You can see something traveling, so it's natural to expect the leaf to ride along. But what's traveling is energy, and the water under the leaf mostly stays in its own spot.",
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Waves in a pond do not carry the water molecules from place to place; rather the wave's energy travels through the water, leaving the water molecules in place"
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "Waves transmit energy, not water, across the ocean"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Wave Graphs",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/wavplt.html",
+     "quote": "If a fishing float is in the water, the float will bob up and down as the wave moves by."
+    }
+   ]
+  },
+  {
+   "id": "light-waves-2",
+   "type": "recall",
+   "say": true,
+   "ask": "In your own words, what does a wave carry from one place to another, and what stays behind?",
+   "answer": "A wave carries energy from place to place. The material it moves through, like water, just jiggles around its own spot and stays behind.",
+   "ideas": [
+    {
+     "text": "It carries energy",
+     "words": [
+      "energy"
+     ]
+    },
+    {
+     "text": "The material stays put",
+     "words": [
+      "\\bstay|not (carr|\\bmov|travel)|jiggl|behind|own spot"
+     ]
+    }
+   ],
+   "why": "If a wave took the water with it, a float would go along for the ride. It bobs in place, because only the energy moves on.",
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Classical waves transfer energy without transporting matter through the medium."
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "Waves transmit energy, not water, across the ocean"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "A vibration in some media that transfers energy from one place to another."
+    }
+   ]
+  },
+  {
+   "id": "light-waves-3",
+   "type": "pick",
+   "ask": "There's empty space between you and a friend floating outside a spacecraft. What can cross it?",
+   "options": [
+    "Light, but not sound",
+    "Sound, but not light",
+    "Both light and sound",
+    "Neither one"
+   ],
+   "answer": 0,
+   "why": "Sound is a jiggle passed along through matter, and there isn't any between you. Light doesn't need any, so you could see your friend shout but never hear it.",
+   "sources": [
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "EM waves do not require a substance (like air or water) to travel through"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "electromagnetic waves can travel not only through air and solid materials, but also through the vacuum of space."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Sound waves cannot travel in the vacuum of space because there is no medium to transmit these mechanical waves."
+    },
+    {
+     "name": "US National Park Service, Understanding Sound",
+     "url": "https://www.nps.gov/subjects/sound/understandingsound.htm",
+     "quote": "Sound moves through a medium such as air or water as waves."
+    }
+   ]
+  },
+  {
+   "id": "light-waves-4",
+   "type": "pick",
+   "ask": "Two sounds travel through the same air. One has a higher frequency. How do their waves compare?",
+   "options": [
+    "The higher one has a shorter wavelength",
+    "The higher one has a longer wavelength",
+    "The higher one travels much faster",
+    "They have the same wavelength"
+   ],
+   "answer": 0,
+   "why": "It's tempting to think a higher sound travels faster, but in the same air they go at about the same speed. More waves have to pass in each second, so each one is shorter.",
+   "sources": [
+    {
+     "name": "NASA, Doppler Effect",
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/",
+     "quote": "The speed of transmission of the sound remains a constant regardless of the frequency or the wavelength."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Speed of Sound",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/souspe.html",
+     "quote": "It is not dependent upon the sound amplitude, frequency or wavelength."
+    },
+    {
+     "name": "NASA, Doppler Effect",
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/",
+     "quote": "The wavelength and the frequency are related by the speed of sound; high frequency implies short wavelength and low frequency implies a long wavelength."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/wavrel.html",
+     "quote": "Wave velocity = frequency x wavelength"
+    }
+   ]
+  },
+  {
+   "id": "light-waves-5",
+   "type": "recall",
+   "say": true,
+   "ask": "Why do you see a distant firework burst before you hear the bang?",
+   "answer": "Light travels much faster than sound, so the flash reaches you almost at once while the sound takes a while to cross the air.",
+   "ideas": [
+    {
+     "text": "Light is much faster",
+     "words": [
+      "light",
+      "\\bfast|quick|at once|sooner|first"
+     ]
+    },
+    {
+     "text": "Sound takes longer to arrive",
+     "words": [
+      "sound|\\bbang",
+      "\\bslow|longer|takes|while"
+     ]
+    }
+   ],
+   "why": "Light gets to you almost instantly, but sound needs about 5 seconds for every mile, so the bang trails behind the flash.",
+   "sources": [
+    {
+     "name": "NASA, Lightning Strike",
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lightning-strike/",
+     "quote": "Because the speed of sound is so much slower than the speed of light, we always see the flash before we hear the thunder."
+    },
+    {
+     "name": "National Weather Service, Understanding Lightning: Thunder",
+     "url": "https://www.weather.gov/safety/lightning-science-thunder",
+     "quote": "Since you see lightning immediately and it takes the sound of thunder about 5 seconds to travel a mile"
+    },
+    {
+     "name": "US National Park Service, Lightning Danger at Grand Canyon",
+     "url": "https://www.nps.gov/grca/planyourvisit/lightning-danger.htm",
+     "quote": "Divide number of seconds by 5 to estimate distance from you to where lightning struck in miles"
+    }
+   ]
+  },
+  {
+   "id": "light-waves-6",
+   "type": "pick",
+   "ask": "In a stadium wave, people stand up and sit down in turn. What actually goes around the stadium?",
+   "options": [
+    "The pattern of standing and sitting",
+    "The people, moving from seat to seat",
+    "The seats, shifting along the rows",
+    "Nothing at all goes around"
+   ],
+   "answer": 0,
+   "why": "Nobody changes seats. Each person moves and ends up back where they started, the way water does, and the pattern is what travels.",
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Classical waves transfer energy without transporting matter through the medium."
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "Waves transmit energy, not water, across the ocean"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Wave Graphs",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/wavplt.html",
+     "quote": "If a fishing float is in the water, the float will bob up and down as the wave moves by."
+    },
+    {
+     "name": "NOAA, Why does the ocean have waves?",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+     "quote": "Waves are created by energy passing through water, causing it to move in a circular motion."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "leaving the water molecules in place"
+    },
+    {
+     "name": "Penn State, Acoustics and Vibration Animations, What is a Wave?",
+     "url": "https://www.acs.psu.edu/drussell/Demos/waves-intro/waves-intro.html",
+     "quote": "The wave is the disturbance (people jumping up and sitting back down), and it travels around the stadium."
+    },
+    {
+     "name": "Penn State, Acoustics and Vibration Animations, What is a Wave?",
+     "url": "https://www.acs.psu.edu/drussell/Demos/waves-intro/waves-intro.html",
+     "quote": "none of the individual people in the stadium are carried around with the wave as it travels"
+    },
+    {
+     "name": "NASA Scientific Visualization Studio, Wave",
+     "url": "https://science.nasa.gov/svs/wave/",
+     "quote": "Like fans doing the wave at a stadium, large cell-like features called supergranules are moving in a vertical motion"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

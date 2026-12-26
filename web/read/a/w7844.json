@@ -1,0 +1,74 @@
+{
+ "id": "w7844",
+ "title": "Chimpanzee",
+ "subject": "biology",
+ "kind": "ape",
+ "hook": "The chimpanzee (Pan troglodytes), commonly abbreviated to chimp, is a medium-sized great ape species found in the forests and savannas of equatorial Africa.",
+ "hook_from": "first sentence",
+ "odd": true,
+ "words": 1221,
+ "intro_words": 353,
+ "photo": {
+  "file": "7844-s.jpg",
+  "small": "7844-s.jpg",
+  "alt": "Eastern chimpanzee in Kibale National Park, Uganda",
+  "caption": "Eastern chimpanzee in Kibale National Park, Uganda",
+  "shows": "Chimpanzee",
+  "w": 330,
+  "h": 495,
+  "by": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+  "sha256": "d2cbe17533b54356c67864740be1c8f0cc9f5bf1f989ba4f4d29921cd18e9b54",
+  "small_sha256": "d2cbe17533b54356c67864740be1c8f0cc9f5bf1f989ba4f4d29921cd18e9b54"
+ },
+ "ideas": [
+  "The chimpanzee (Pan troglodytes), commonly abbreviated to chimp, is a medium-sized great ape species found in the forests and savannas of equatorial Africa.",
+  "Chimpanzees primarily eat fruit, but will also consume other plant material, as well as insects and will even hunt smaller monkeys.",
+  "The chimpanzee is listed on the IUCN Red List as an endangered species."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Chimpanzee",
+  "url": "https://en.wikipedia.org/wiki/Chimpanzee",
+  "revision": 1382880706,
+  "version": "https://en.wikipedia.org/w/index.php?title=Chimpanzee&oldid=1382880706",
+  "date": "2026-10-30",
+  "bytes": 133092,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Featured",
+  "topic": "biology"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "fa730854142043488d1b9d137c745498801a4b9f2a6f915e5354ccae2a9b1319",
+ "described": "Species of great ape",
+ "intro": [
+  "The chimpanzee (Pan troglodytes), commonly abbreviated to chimp, is a medium-sized great ape species found in the forests and savannas of equatorial Africa. It has four confirmed subspecies and a fifth proposed one. The chimpanzee shares the genus Pan with the bonobo. Evidence from fossils and DNA sequencing shows that the two species are humans' closest living relatives. The chimpanzee is bigger and more robust than the bonobo. It is covered in coarse black hair but has a bare face, fingers, toes, palms of the hands, and soles of the feet.",
+  "Chimpanzees primarily eat fruit, but will also consume other plant material, as well as insects and will even hunt smaller monkeys. The species lives in groups which can number over 200 members, although individuals travel and forage in much smaller groups during the day. They live in a strict male-dominated hierarchy, where disputes are generally settled without the need for violence. They will sometimes attack other groups for control of resources and mates. Nearly all chimpanzee populations have been recorded using tools, modifying sticks, rocks, grass and leaves and using them for hunting and acquiring honey, termites, ants, nuts and water. Gestation in the species lasts eight months. The infant is weaned at about three years old but usually maintains a close relationship with its mother for several years more. Chimpanzees communicate with a variety of vocalisations, facial expressions, gestures and body postures.",
+  "The chimpanzee is listed on the IUCN Red List as an endangered species. Between 170,000 and 300,000 individuals are estimated across its range. The main threats to chimpanzees are habitat loss, poaching, and disease. Chimpanzees appear in Western popular culture as comical figures and have featured in entertainments such as circus acts and stage shows. Although chimpanzees have been kept as pets, their strength, aggressiveness, and unpredictability makes them dangerous in this role. Some hundreds have been kept in laboratories for research, especially in the United States. Many experimental attempts have been made to teach languages such as American Sign Language to chimpanzees, though the possibility of their acquiring language has been questioned by academics such as Noam Chomsky."
+ ],
+ "rest": [
+  {
+   "h": "Etymology",
+   "text": [
+    "The word chimpanzee was borrowed from the Kongo or Vili language. It first appeared in English in 1738, as chimpanze, glossed as meaning \"mockman\" in a language of \"the Angolans\". The spelling chimpanzee appears in a 1758 supplement to Chamber's Cyclopædia. The colloquialism \"chimp\" was most likely coined sometime in the late 1870s.",
+    "The genus name Pan derives from the Greek god, while the specific name troglodytes was taken from the Troglodytae, a mythical race of cave-dwellers. Troglodyte had first been proposed as the name of the genus, but a genus of wrens had already taken the name."
+   ]
+  },
+  {
+   "h": "Taxonomy",
+   "text": [
+    "Chimpanzees are part of the Hominidae, or hominids, whose members are known as the great apes, a taxonomic family of primates that includes eight extant species in four genera: Pongo (the Bornean, Sumatran and Tapanuli orangutan); Gorilla (the eastern and western gorilla); Pan (the chimpanzee and the bonobo); and Homo, of which only modern humans (Homo sapiens) remain.",
+    "In 1641, the Dutch anatomist Nicolaes Tulp used the name \"orang-outang\" in reference to a chimpanzee or bonobo brought to the Netherlands from Angola. Another Dutch anatomist, Peter Camper, dissected specimens from Central Africa and Southeast Asia in the 1770s, noting the differences between the African and Asian apes. The German naturalist Johann Friedrich Blumenbach classified the chimpanzee as Simia troglodytes by 1775. Another German naturalist, Lorenz Oken, coined the genus Pan in 1816. The bonobo was recognised as distinct from the chimpanzee in 1933.",
+    "Pan fossils, consisting of three teeth, were discovered in Kenya in 2005 and dated to around 500,000 years ago. They were found in the same area as Homo fossils indicating that both humans and members of the Pan clade coexisted in the East African Rift Valley during the Middle Pleistocene. The teeth show greater similarity to those of the modern chimpanzee than the bonobo.",
+    "Evolutionary biologists and paleontologists have attempted to reconstruct the chimpanzee-human last common ancestor (CHLCA). By the end of the 20th century, it was assumed that humans evolved from a chimpanzee-like ancestor. A 2015 study of Ardipithecus, an early human relative dated 4.4 million years ago (mya) and predating Australopithecus, disputed this interpretation. The study concluded that humans, chimpanzees and bonobos evolved from a generalised species that lacked the acquired traits of both genera. Subsequent studies disputed this, finding that the hand of Ardipithecus was adapted for suspension climbing and the heel for vertical climbing, much like modern African apes. Academic opinion indicates that at least 24 species of hominin have appeared after the divergence of humans from chimpanzees estimated at 7 to 10 million years ago.",
+    "When describing the extinct species Sahelanthropus in 2002 as part of the Ardipithecus group, Brunet and colleagues noted the combination of ancient features not expressed in chimpanzees that would be considered archaic or derived for a species on the human line (the subtribe Hominina). These latter ancient features being bipedal locomotion and reduced canine teeth, which they interpreted as evidence of its position near the CHLCA. For example, in addition to the study of Ardipithecus in studying traits expressed and not expressed in chimpanzees, researchers such as M. Brunet have examined Sahelanthropus, the oldest Hominina, shifting the centre of origin for the clade away from East Africa and CHLCA origins. They also suggested that Sahelanthropus could be a sister taxon to the 5.5-to-4.5-million-year-old Ardipithecus and later Hominina after the separation from the chimpanzee line.",
+    "Chimpanzees and bonobos are estimated to have split from the human lineage 7–10 mya, and from each other close to 2 mya. A 2016 genetic study suggests ancient gene flow (introgression) between 200,000 and 550,000 years ago from the bonobo into the ancestors of central and eastern chimpanzees. Paleoanthropologist Gerhard Roth has noted that after the separation of the chimpanzee-bonobo line from the human-neanderthal line that the rates of growth of brain volume compared to body weight has been markedly different for these two lines, showing much sharper rate of growth for the human line rather than the chimpanzee-bonobo line.",
+    "A 2013 genetic study which used samples from the four recognised subspecies found that they can be divided into two branches or clades, the Nigeria-Cameroon and Western chimpanzee forming one clade and the Central and Eastern subspecies belonging to the other. Genetic evidence suggests that chimpanzee populations were interconnected until around 500,000 years ago following climatic changes during the transition from the Pliocene to the Pleistocene.",
+    "Comparisons of the chimpanzee and human genomes find that while their autosomal (non-sex) DNA differ by only 1.5% to 1.6% in one-to-one genetic code sequences, when accounting for insertions, deletions and non-coding material, a 12.5% to 13.3% difference was found. The X chromosomes were more similar while the Y chromosomes were more divergent. The two species differ in the number of chromosome pairs, with chimpanzees having 24 and humans 23; this is due to a fusion in two chromosomes during human evolution, producing human chromosome 2. A 2006 study concluded that around 6% of the gene inventory in chimpanzees and humans differ due to gene duplications and deletions, contributing to major genetic differences between the two species. In addition, a 2012 study comparing brain tissue found that chimpanzees and humans diverged significantly in the deactivating of genes."
+   ]
+  }
+ ]
+}

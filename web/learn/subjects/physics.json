@@ -1,0 +1,767 @@
+{
+  "id": "physics",
+  "name": "Physics",
+  "based": "The order starts from England's national curriculum for science up to grade 10, with Australia's curriculum, version 9, and England's GCSE physics content as second sources, and at college level is our own, compared with England's A level content for ages 16 to 18.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "physics-pushes-pulls",
+          "name": "Pushes and pulls",
+          "about": "You'll be able to say what's pushing or pulling on a thing, and predict which way it'll go.",
+          "needs": [],
+          "matches": "Australia, Year 1 science: Physical sciences",
+          "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx",
+          "also": [
+            {
+              "who": "Australia, Foundation science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What makes a still thing start moving",
+            "Why a harder push sends it farther",
+            "How a push or a pull can change a shape",
+            "Why a ball rolls and a box doesn't"
+          ]
+        },
+        {
+          "id": "physics-magnets",
+          "name": "Magnets",
+          "about": "You'll be able to predict what a magnet will pick up, and when two magnets will push each other away.",
+          "needs": [
+            "physics-pushes-pulls"
+          ],
+          "matches": "England, Year 3 science: Forces and magnets",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a magnet pulls without touching",
+            "Which things a magnet picks up, and which it won't",
+            "Why every magnet has two ends",
+            "When two magnets pull together, and when they push apart"
+          ]
+        },
+        {
+          "id": "physics-light-dark",
+          "name": "Light and dark",
+          "about": "You'll be able to explain what darkness is, how a shadow forms, and why a mirror shows your face.",
+          "needs": [],
+          "matches": "England, Year 3 science: Light",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why you can't see in a room with no light",
+            "What a shadow is",
+            "Why your shadow is long in the evening",
+            "Why a mirror shows your face and a wall doesn't",
+            "Why you should never look at the Sun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "physics-hot-cold",
+          "name": "Hot and cold",
+          "about": "You'll be able to say where heat comes from, and which way it moves when a hot thing touches a cold one.",
+          "needs": [],
+          "matches": "Australia, Year 3 science: Physical sciences",
+          "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where heat comes from",
+            "Why a hot drink cools down and a cold one warms up",
+            "What a thermometer measures",
+            "Why a metal spoon feels colder than a wooden one",
+            "How a coat keeps you warm"
+          ]
+        },
+        {
+          "id": "physics-sound",
+          "name": "How sound works",
+          "about": "You'll be able to explain how a sound is made, how it reaches your ear, and what makes it loud, quiet, high, or low.",
+          "needs": [],
+          "matches": "England, Year 4 science: Sound",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 2 science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What's happening when something makes a sound",
+            "How a sound gets from a drum to your ear",
+            "Why a short string sounds higher than a long one",
+            "What makes a sound louder",
+            "Why a sound fades as you walk away"
+          ]
+        },
+        {
+          "id": "physics-simple-circuits",
+          "name": "Simple circuits",
+          "about": "You'll be able to tell whether a bulb will light from how it's wired, and read a basic circuit drawing.",
+          "needs": [],
+          "matches": "England, Year 4 and Year 6 science: Electricity",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 6 science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why a bulb needs a complete loop to light",
+            "What a switch does",
+            "Why wires are metal inside and plastic outside",
+            "Why a second battery makes a bulb brighter",
+            "How to read a circuit drawing"
+          ]
+        },
+        {
+          "id": "physics-gravity-friction",
+          "name": "Gravity and friction",
+          "about": "You'll be able to explain why things fall, what slows them down, and how a lever lets a small push do a big job.",
+          "needs": [
+            "physics-pushes-pulls"
+          ],
+          "matches": "England, Year 5 science: Forces",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 4 science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why things fall down",
+            "What friction does to a sliding box",
+            "Why a feather falls slower than a coin",
+            "Why a parachute slows a fall",
+            "How a lever lets you lift something heavy"
+          ]
+        },
+        {
+          "id": "physics-seeing",
+          "name": "How we see",
+          "about": "You'll be able to trace the path light takes to your eye, and use it to explain shadows and mirrors.",
+          "needs": [
+            "physics-light-dark"
+          ],
+          "matches": "England, Year 6 science: Light",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 5 science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What path light takes across a room",
+            "How you see a thing that gives off no light",
+            "Why a shadow has the shape of the thing that casts it",
+            "How a periscope sees around a corner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "physics-speed",
+          "name": "Speed, distance, and time",
+          "about": "You'll be able to work out a speed from a distance and a time, and read a trip off a graph.",
+          "needs": [],
+          "matches": "England, Key Stage 3 science: Motion and forces, Describing motion",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What speed measures",
+            "How to find a speed from a distance and a time",
+            "What a distance-time graph tells you about a trip",
+            "Why a train passing the other way seems so fast"
+          ]
+        },
+        {
+          "id": "physics-forces",
+          "name": "Forces in balance",
+          "about": "You'll be able to draw the forces on an object and say whether it'll stay put, speed up, slow down, or turn.",
+          "needs": [
+            "physics-gravity-friction"
+          ],
+          "matches": "England, Key Stage 3 science: Motion and forces, Forces",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to draw a force as an arrow",
+            "What happens when the forces on a thing cancel out",
+            "Does a moving thing need a push to keep going?",
+            "Why your weight changes on the Moon and your mass doesn't",
+            "Why a loaded truck is harder to stop than an empty one",
+            "Why a long wrench turns a tight bolt"
+          ]
+        },
+        {
+          "id": "physics-pressure",
+          "name": "Pressure, floating, and sinking",
+          "about": "You'll be able to explain why a sharp knife cuts, why your ears pop, and why a steel ship floats.",
+          "needs": [
+            "chemistry-solids-liquids-gases",
+            "physics-forces"
+          ],
+          "matches": "England, Key Stage 3 science: Motion and forces, Pressure in fluids",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why a sharp knife cuts and a blunt one doesn't",
+            "Why the air presses on you, and less on a mountain",
+            "Why water presses harder the deeper you go",
+            "What density is, and how to work it out",
+            "Why a steel ship floats and a steel nail sinks"
+          ]
+        },
+        {
+          "id": "physics-energy",
+          "name": "Energy and where it goes",
+          "about": "You'll be able to follow energy through a change, show that none goes missing, and compare what things use in joules and watts.",
+          "needs": [
+            "physics-hot-cold",
+            "physics-speed",
+            "physics-forces"
+          ],
+          "matches": "England, Key Stage 3 science: Energy",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 8 science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What energy is, and what it isn't",
+            "What moving energy and stored energy are",
+            "Where a ball's energy goes when it stops bouncing",
+            "Can energy be used up?",
+            "Why a ramp makes lifting easier but no cheaper",
+            "What the watts on a label and the kilowatt-hours on a bill mean"
+          ]
+        },
+        {
+          "id": "physics-heat",
+          "name": "Heat and temperature",
+          "about": "You'll be able to tell heat from temperature, and explain how heat moves using the idea of jiggling particles.",
+          "needs": [
+            "physics-hot-cold",
+            "physics-energy",
+            "chemistry-particles"
+          ],
+          "matches": "England, Key Stage 3 science: Matter, Energy in matter",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What's the difference between heat and temperature?",
+            "What the particles in a hot thing are doing",
+            "Why heat moves from hot to cold and stops when they match",
+            "Why warm air and warm water rise",
+            "How the Sun warms you across empty space",
+            "Why a thermos keeps coffee hot"
+          ]
+        },
+        {
+          "id": "physics-waves",
+          "name": "Waves and sound",
+          "about": "You'll be able to say what a wave carries, measure one, and explain echoes and pitch.",
+          "needs": [
+            "physics-sound",
+            "physics-speed",
+            "physics-energy"
+          ],
+          "matches": "England, Key Stage 3 science: Waves",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [
+            "light-waves"
+          ],
+          "skills": [],
+          "plan": [
+            "What happens when two waves meet",
+            "Why you hear an echo",
+            "Why sound travels faster through steel than through air",
+            "Which sounds a dog hears that you can't"
+          ]
+        },
+        {
+          "id": "physics-light",
+          "name": "Light and color",
+          "about": "You'll be able to explain colors, lenses, and the kinds of light your eyes can't see.",
+          "needs": [
+            "physics-seeing",
+            "physics-waves"
+          ],
+          "matches": "England, Key Stage 3 science: Waves, Light waves",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [
+            "light-spectrum"
+          ],
+          "skills": [],
+          "plan": [
+            "Why the sky's blue",
+            "How we clocked light",
+            "Why a straw looks broken in a glass of water",
+            "How your eye makes a picture"
+          ]
+        },
+        {
+          "id": "physics-electricity-magnets",
+          "name": "Electricity and magnets",
+          "about": "You'll be able to explain current, voltage, and resistance, and how a current makes a magnet.",
+          "needs": [
+            "physics-magnets",
+            "physics-simple-circuits",
+            "physics-energy",
+            "chemistry-atoms-elements-compounds"
+          ],
+          "matches": "England, Key Stage 3 science: Electricity and electromagnetism",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What's moving in a wire when a current flows",
+            "What a volt measures",
+            "What resistance does to a current",
+            "What changes when two bulbs are wired side by side instead of in a row",
+            "Why a rubbed balloon sticks to a wall",
+            "How a current turns a nail into a magnet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "physics-acceleration",
+          "name": "Acceleration and motion graphs",
+          "about": "You'll be able to say how quickly a speed is changing, and read it off a graph.",
+          "needs": [
+            "physics-speed"
+          ],
+          "matches": "England, Key Stage 4 science: Physics, Forces and motion",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What acceleration measures",
+            "Why physics cares which way you're going, not only how fast",
+            "What the slope of a speed-time graph tells you",
+            "How to find the distance covered while speeding up",
+            "How quickly a falling thing picks up speed"
+          ]
+        },
+        {
+          "id": "physics-newtons-laws",
+          "name": "Newton's three laws",
+          "about": "You'll be able to predict how a thing moves from the forces on it, in numbers.",
+          "needs": [
+            "physics-forces",
+            "physics-acceleration"
+          ],
+          "matches": "Australia, Year 10 science: Physical sciences",
+          "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx",
+          "also": [
+            {
+              "who": "England, Key Stage 4 science: Physics, Forces and motion",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why a moving thing keeps moving with nothing pushing it",
+            "How force, mass, and acceleration fit in one equation",
+            "How a spring pulls back harder the more you stretch it",
+            "Why a heavy ball and a light ball land together",
+            "What pushes back when you push on a wall",
+            "Why doubling your speed more than doubles your stopping distance"
+          ]
+        },
+        {
+          "id": "physics-work-power",
+          "name": "Work, energy, and power in numbers",
+          "about": "You'll be able to calculate the energy in a moving or lifted object, and how much of it a machine wastes.",
+          "needs": [
+            "physics-energy",
+            "physics-newtons-laws"
+          ],
+          "matches": "England, Key Stage 4 science: Physics, Energy",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 9 science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How much energy a moving car carries",
+            "How much energy it takes to lift something",
+            "How fast a roller coaster is going at the bottom",
+            "What power measures",
+            "Why no machine gives back all the energy you put in",
+            "Where our electricity comes from, and what's changing"
+          ]
+        },
+        {
+          "id": "physics-momentum",
+          "name": "Momentum and collisions",
+          "about": "You'll be able to predict what happens when two things collide or push apart.",
+          "needs": [
+            "physics-newtons-laws",
+            "physics-work-power"
+          ],
+          "matches": "England, GCSE physics (ages 14 to 16): Forces and motion",
+          "source": "https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+          "also": [
+            {
+              "who": "England, AS and A level physics (ages 16 to 18): Mechanics",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What momentum is",
+            "Why a skater who throws a ball rolls backward",
+            "Why an airbag makes a crash gentler",
+            "What's kept and what's lost when two cars collide",
+            "How a rocket speeds up with nothing to push against"
+          ]
+        },
+        {
+          "id": "physics-circuits-numbers",
+          "name": "Circuits in numbers",
+          "about": "You'll be able to calculate the current, voltage, resistance, and power anywhere in a simple circuit.",
+          "needs": [
+            "physics-electricity-magnets",
+            "physics-work-power"
+          ],
+          "matches": "England, Key Stage 4 science: Physics, Electricity",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How current, voltage, and resistance fit in one equation",
+            "How much charge flows through a bulb in a minute",
+            "What happens to the resistance when you add bulbs in a row",
+            "How many watts a device draws, and what that costs",
+            "What it means that the current in a wall socket keeps switching direction",
+            "What each wire in a wall socket does"
+          ]
+        },
+        {
+          "id": "physics-motors-generators",
+          "name": "Magnets, motors, and generators",
+          "about": "You'll be able to explain how a motor turns, how a generator makes a current, and why power lines run at high voltage.",
+          "needs": [
+            "physics-electricity-magnets",
+            "physics-circuits-numbers"
+          ],
+          "matches": "England, Key Stage 4 science: Physics, Magnetism and electromagnetism",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What a magnetic field is, and how to map one",
+            "Why a compass points north",
+            "How a coil of wire becomes a strong magnet",
+            "How an electric motor turns",
+            "How spinning a magnet makes a current",
+            "Why power lines carry such a high voltage, and why that takes a current that switches direction"
+          ]
+        },
+        {
+          "id": "physics-waves-photons",
+          "name": "Light as waves and packets",
+          "about": "You'll be able to calculate with waves, and explain how light can act like a wave and like a stream of packets.",
+          "needs": [
+            "physics-energy",
+            "physics-waves",
+            "physics-light",
+            "chemistry-atoms-elements-compounds",
+            "chemistry-inside-the-atom"
+          ],
+          "matches": "England, Key Stage 4 science: Physics, Wave motion, and Atomic structure",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 9 science: Physical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to get a wave's speed from its frequency and wavelength",
+            "Why light bends when it slows down",
+            "Light comes in packets",
+            "How we know what the Sun's made of",
+            "Which kinds of light can harm you, and why",
+            "What each kind of light is used for, from radio to gamma rays"
+          ]
+        },
+        {
+          "id": "physics-radioactivity",
+          "name": "Radioactivity and the nucleus",
+          "about": "You'll be able to explain what radioactivity is, how a half-life works, and how splitting or joining atoms releases energy.",
+          "needs": [
+            "physics-energy",
+            "physics-electricity-magnets",
+            "physics-waves-photons",
+            "chemistry-inside-the-atom"
+          ],
+          "matches": "England, Key Stage 4 science: Physics, Atomic structure",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 9 science: Chemical sciences",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How we found out an atom has a tiny, heavy center",
+            "What makes some atoms fall apart",
+            "What alpha, beta, and gamma rays are",
+            "What a half-life tells you",
+            "Is all radioactivity man-made?",
+            "How splitting or joining atoms releases energy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "physics-motion-calculus",
+          "name": "Motion with calculus",
+          "about": "You'll be able to get velocity and acceleration from a position by taking derivatives, and go back the other way by integrating.",
+          "needs": [
+            "physics-acceleration",
+            "physics-newtons-laws"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a derivative turns position into velocity",
+            "How an integral turns acceleration back into distance",
+            "How to split a thrown ball's flight into two simpler motions",
+            "What changes in Newton's second law when the force isn't steady",
+            "Why a mass on a spring keeps swinging back"
+          ]
+        },
+        {
+          "id": "physics-rotation-gravity",
+          "name": "Spinning, orbits, and gravity",
+          "about": "You'll be able to analyze things that spin and things in orbit with the same laws you used for straight lines.",
+          "needs": [
+            "physics-momentum",
+            "physics-motion-calculus"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level physics (ages 16 to 18): Mechanics, and Fields",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What keeps a thing moving in a circle",
+            "Why a skater spins faster with arms pulled in",
+            "How gravity weakens with distance",
+            "Why the Moon keeps falling and never lands",
+            "How fast you'd have to go to leave Earth for good"
+          ]
+        },
+        {
+          "id": "physics-thermodynamics",
+          "name": "Heat, work, and engines",
+          "about": "You'll be able to explain temperature and pressure from the motion of molecules, and why no engine turns all of its heat into work.",
+          "needs": [
+            "physics-heat",
+            "physics-work-power",
+            "physics-motion-calculus",
+            "chemistry-gases",
+            "chemistry-heat-in-reactions"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How much heat it takes to melt ice and boil water",
+            "How the speed of its molecules sets a gas's temperature and pressure",
+            "What the first law says about heat and work",
+            "Why heat won't flow from cold to hot by itself",
+            "Why no engine can use all of its heat",
+            "What entropy measures"
+          ]
+        },
+        {
+          "id": "physics-fields",
+          "name": "Electric and magnetic fields",
+          "about": "You'll be able to calculate the push on a charge from the charges and currents around it.",
+          "needs": [
+            "physics-circuits-numbers",
+            "physics-motors-generators",
+            "physics-motion-calculus"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level physics (ages 16 to 18): Fields",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What an electric field is",
+            "How to add up the field from many charges",
+            "What voltage means as energy for each bit of charge",
+            "What a magnetic field does to a moving charge",
+            "How a changing magnetic field drives a current"
+          ]
+        },
+        {
+          "id": "physics-em-waves",
+          "name": "Light as an electromagnetic wave",
+          "about": "You'll be able to explain how electric and magnetic fields make light, and what happens when two beams overlap.",
+          "needs": [
+            "physics-waves-photons",
+            "physics-fields"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level physics (ages 16 to 18): Waves",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How changing electric and magnetic fields make a wave",
+            "Why that wave travels at the speed of light",
+            "What two narrow slits do to a beam of light",
+            "Why a soap bubble shows colors",
+            "Why no telescope can see endlessly fine detail"
+          ]
+        },
+        {
+          "id": "physics-relativity",
+          "name": "Relativity",
+          "about": "You'll be able to explain why a moving clock runs slow, and what mass has to do with energy.",
+          "needs": [
+            "physics-motion-calculus",
+            "physics-em-waves"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why the speed of light is the same for everyone",
+            "Why two people can disagree about what happened at the same time",
+            "Why a moving clock runs slow",
+            "Why nothing with mass can reach the speed of light",
+            "What mass has to do with energy"
+          ]
+        },
+        {
+          "id": "physics-quantum",
+          "name": "Quantum ideas",
+          "about": "You'll be able to explain what the experiments showed about light and matter at the smallest scale, and what the theory does and doesn't say.",
+          "needs": [
+            "physics-waves-photons",
+            "physics-em-waves",
+            "chemistry-electron-orbitals"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Which experiment showed that light comes in packets",
+            "How an electron can act like a wave",
+            "What the uncertainty principle does and doesn't say",
+            "What a wave function tells you",
+            "How a trapped wave explains the energy steps you met in chemistry"
+          ]
+        }
+      ]
+    }
+  ]
+}

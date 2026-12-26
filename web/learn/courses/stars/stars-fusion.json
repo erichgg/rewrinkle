@@ -1,0 +1,880 @@
+{
+ "id": "stars-fusion",
+ "name": "What keeps a star shining",
+ "hook": "The Sun has been shining for more than 4 billion years. A fire that size would have died out in a few thousand, so what's keeping it lit?",
+ "photo": {
+  "file": "stars-sun.jpg",
+  "alt": "The whole Sun, glowing gold, with bright loops at its edge",
+  "shows": "The Sun in extreme ultraviolet light, which your eyes can't see, shown here in gold. 10 September 2025.",
+  "by": "NASA/GSFC/Solar Dynamics Observatory",
+  "license": "Not copyrighted in the US",
+  "url": "https://images.nasa.gov/details/PIA26681"
+ },
+ "guess": "stars-fusion-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "stars-fusion-1"
+  },
+  {
+   "do": "read",
+   "title": "Atoms and light",
+   "text": [
+    "Everything around you is made of atoms. In the middle of each one is a tiny nucleus, with electrons around it. Hydrogen has the simplest nucleus, usually just one particle called a proton. Helium has two protons, and normally two neutrons with them, which are particles with no charge.",
+    "Light is energy on the move, and it travels in small packets called photons. When sunlight gets spread out into its colors, you see a rainbow."
+   ],
+   "photo": {
+    "file": "stars-rainbow.jpg",
+    "alt": "A full rainbow over a road and scrubland",
+    "shows": "A rainbow over NASA's Kennedy Space Center: sunlight spread into its colors.",
+    "by": "NASA/Ben Smegelsky",
+    "license": "Not copyrighted in the US",
+    "url": "https://images.nasa.gov/details/KSC-20220612-PH-JBS01_0008"
+   },
+   "sources": [
+    {
+     "name": "CERN, Subatomic particles",
+     "url": "https://home.cern/science/physics/subatomic-particles/",
+     "quote": "Normal matter is made of molecules, which are themselves made of atoms. Inside the atoms, there are electrons spinning around the nucleus."
+    },
+    {
+     "name": "US Department of Energy, Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "The nucleus makes up much less than .01% of the volume of the atom"
+    },
+    {
+     "name": "US Department of Energy, Protons",
+     "url": "https://www.energy.gov/science/doe-explainsprotons",
+     "quote": "Hydrogen contains only a single proton and no neutrons."
+    },
+    {
+     "name": "NASA, The Helium Atom",
+     "url": "https://science.nasa.gov/svs/the-helium-atom/",
+     "quote": "contain two protons and two neutrons each"
+    },
+    {
+     "name": "US Department of Energy, Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "electrically positive protons and electrically neutral neutrons"
+    },
+    {
+     "name": "NASA, Imagine the Universe: The Electromagnetic Spectrum",
+     "url": "https://imagine.gsfc.nasa.gov/science/toolbox/emspectrum1.html",
+     "quote": "Radiation is energy that travels and spreads out as it goes"
+    },
+    {
+     "name": "NASA, Imagine the Universe: The Electromagnetic Spectrum",
+     "url": "https://imagine.gsfc.nasa.gov/science/toolbox/emspectrum1.html",
+     "quote": "a stream of mass-less particles, called photons"
+    },
+    {
+     "name": "NOAA National Weather Service, How Do Rainbows Form?",
+     "url": "https://www.weather.gov/fgz/Rainbow",
+     "quote": "The traditional rainbow is sunlight spread out into its spectrum of colors"
+    },
+    {
+     "name": "NASA, Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/",
+     "quote": "As the full spectrum of visible light travels through a prism, the wavelengths separate into the colors of the rainbow"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/electric/elecur.html",
+     "quote": "Ordinary matter is made up of atoms which have positively charged nuclei and negatively charged electrons surrounding them."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "The nucleus of a hydrogen atom is a single proton."
+    },
+    {
+     "name": "UC Berkeley, Understanding Science, Cold fusion: A case study for scientific behavior",
+     "url": "https://undsci.berkeley.edu/lessons/pdfs/cold_fusion.pdf",
+     "quote": "A hydrogen atom has only a single proton in its nucleus, whereas deuterium, a rarer isotope of hydrogen, has a proton and a neutron."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "The nucleus of a helium atom is two protons and two neutrons."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "A neutron is similar to a proton (same mass), but it has no electric charge."
+    },
+    {
+     "name": "CDC, The Electromagnetic Spectrum: An Overview",
+     "url": "https://www.cdc.gov/radiation-health/about/electromagnetic-spectrum.html",
+     "quote": "Light is energy that originates from a source and travels through space"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "photons (particles of light, massless)"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "stars-fusion-2"
+  },
+  {
+   "do": "read",
+   "title": "Too old to be a fire",
+   "text": [
+    "The Sun looks like it's burning, but the timing doesn't work. Fire is a chemical reaction. Atoms trade partners while their nuclei stay the same, and even a fire as big as the Sun would run out of heat in a few thousand years.",
+    "What happens in the core is called fusion. Hydrogen nuclei move so fast there that some of them join when they collide, and they end up as helium. That takes enormous heat, because nuclei all have a positive charge and push each other away."
+   ],
+   "photo": {
+    "file": "stars-flare.jpg",
+    "alt": "Bright loops rising from the edge of the Sun",
+    "shows": "Loops of hot gas at the Sun's edge in extreme ultraviolet light, shown in gold. It looks like flames, but it isn't fire.",
+    "by": "NASA/GSFC/Solar Dynamics Observatory",
+    "license": "Not copyrighted in the US",
+    "url": "https://images.nasa.gov/details/PIA21873"
+   },
+   "sources": [
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "Radioactive dating of meteorites shows that the sun is 4.6 billion years old."
+    },
+    {
+     "name": "NASA, Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/",
+     "quote": "Our Sun is a 4.5 billion-year-old yellow dwarf star"
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "the most energetic chemical action we know, taking place between substances amounting to the whole sun’s mass, would only generate about 3,000 years’ heat"
+    },
+    {
+     "name": "Royal Society of Chemistry, Firefighting chemistry",
+     "url": "https://edu.rsc.org/feature/firefighting-chemistry/4017896.article",
+     "quote": "Fire is the effect of a rapid chemical reaction that involves fuel and oxygen"
+    },
+    {
+     "name": "Royal Society of Chemistry, Introducing chemical reactions",
+     "url": "https://edu.rsc.org/introducing-chemical-change/introducing-chemical-reactions-beyond-appearances/4017789.article",
+     "quote": "a chemical change occurs when atoms (or ions) in reactants are rearranged to form new substances"
+    },
+    {
+     "name": "Royal Society of Chemistry, What happens to particles in chemical reactions?",
+     "url": "https://edu.rsc.org/lesson-plans/what-happens-to-particles-in-chemical-reactions-11-14-years/72.article",
+     "quote": "in a chemical reaction no atoms are lost or made but they are rearranged"
+    },
+    {
+     "name": "NASA, Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/",
+     "quote": "where hydrogen is fused to form helium"
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "nuclear reactions whereby some nuclei merge to make others"
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "two particles with the same sign of electrical charge will repel each other"
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "pressures and temperatures are high enough to force fusion"
+    },
+    {
+     "name": "NASA, Introduction to the Electromagnetic Spectrum",
+     "url": "https://science.nasa.gov/ems/01_intro/",
+     "quote": "The human eye can only detect only a small portion of this spectrum called visible light."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Pogge), lecture 12: As Long as the Sun Shines",
+     "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit2/sunshine.html",
+     "quote": "The most powerful chemical reactions known could only keep the Sun shining for a few thousand years."
+    },
+    {
+     "name": "NIST, Fire Dynamics",
+     "url": "https://www.nist.gov/el/fire-research-division-73300/firegov-fire-service/fire-dynamics",
+     "quote": "A rapid oxidation process, which is a chemical reaction resulting in the evolution of light and heat in varying intensities."
+    },
+    {
+     "name": "UC Berkeley, Understanding Science, Cold fusion: A case study for scientific behavior",
+     "url": "https://undsci.berkeley.edu/lessons/pdfs/cold_fusion.pdf",
+     "quote": "chemical processes (reactions among atoms and molecules) to trigger a nuclear process (changes within the nuclei of atoms)"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 2: Why Does the Sun Shine?",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_1/notes2.html",
+     "quote": "Atomic nuclei are positively charged; thus each nucleus repels each other nucleus."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "Protons must be moving very fast to overcome their electromagnetic repulsion."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "Fusion can only occur in gas that is very hot (~10 million degrees)."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "And when nuclei collide, they can stick together in a process called fusion."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Proton-Proton Fusion",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/procyc.html",
+     "quote": "there was the possibility of tunneling through the coulomb barrier"
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "a non-zero probability of two charged particles overcoming their mutual electrostatic repulsion and coming very close together"
+    },
+    {
+     "name": "American Museum of Natural History, Light: Its Secrets Revealed",
+     "url": "https://www.amnh.org/content/download/45823/702832/file/light:-its-secrets-revealed.pdf",
+     "quote": "This invisible light includes radio waves, microwaves, infrared light, ultraviolet light, X rays, and gamma rays."
+    }
+   ]
+  },
+  {
+   "do": "order",
+   "ask": "Make your guess before you're told. Put these in order by mass.",
+   "first": "Lightest",
+   "last": "Heaviest",
+   "items": [
+    {
+     "name": "One electron",
+     "value": "Tiny"
+    },
+    {
+     "name": "One proton",
+     "value": "Nearly 2,000 electrons"
+    },
+    {
+     "name": "One helium nucleus",
+     "value": "A bit under 4 protons"
+    },
+    {
+     "name": "Four separate protons",
+     "value": "The most"
+    }
+   ],
+   "why": "The last two are the surprise. It takes four hydrogen nuclei to make one helium nucleus, but the helium comes out slightly lighter than the four that went into it. (Some of the protons turn into neutrons on the way.)",
+   "sources": [
+    {
+     "name": "US Department of Energy, Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "but typically contains more than 99.9% of the mass of the atom."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/electric/elecur.html",
+     "quote": "1836 times the mass of the electron"
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "four hydrogen nuclei were heavier than a helium nucleus"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "fuse four protons, convert two of them to neutrons."
+    },
+    {
+     "name": "NASA, The Helium Atom",
+     "url": "https://science.nasa.gov/svs/the-helium-atom/",
+     "quote": "contain two protons and two neutrons each"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "A proton has a positive electric charge, and its mass is about 2000 times the mass of an electron."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "A helium nucleus has 0.7% less mass than four hydrogen nuclei, so fusion of hydrogen into helium can release E=mc2 energy."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Proton-Proton Fusion",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/procyc.html",
+     "quote": "it involves the transmutation of one of the protons to a neutron in order to form deuterium"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Pogge), lecture 12: As Long as the Sun Shines",
+     "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit2/sunshine.html",
+     "quote": "Must turn 2 of the protons into neutrons."
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "Where is the Sun doing most of its fusing? Tap the spot.",
+   "photo": {
+    "file": "stars-sun.jpg",
+    "alt": "The whole Sun, glowing gold, with bright loops at its edge",
+    "shows": "The Sun in extreme ultraviolet light, which your eyes can't see, shown here in gold. 10 September 2025.",
+    "by": "NASA/GSFC/Solar Dynamics Observatory",
+    "license": "Not copyrighted in the US",
+    "url": "https://images.nasa.gov/details/PIA26681"
+   },
+   "x": 0.5,
+   "y": 0.5,
+   "r": 0.11,
+   "why": "Only the core is hot enough for fusion, so it all happens deep inside, where you can't see it. The bright loops at the edge are a long way from where the energy is made.",
+   "sources": [
+    {
+     "name": "NASA, Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/",
+     "quote": "The temperature in the Sun's core is about 27 million degrees Fahrenheit (15 million degrees Celsius) – hot enough to sustain nuclear fusion."
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "In the core, pressures and temperatures are high enough to force fusion"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Pogge), lecture 12: As Long as the Sun Shines",
+     "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit2/sunshine.html",
+     "quote": "Only the inner 10% of the Sun is hot enough for fusion to occur."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "stars-fusion-3"
+  },
+  {
+   "do": "read",
+   "title": "A standoff",
+   "text": [
+    "Gravity never stops pulling a star in on itself, so you'd expect the whole thing to collapse. What holds it up is heat. The gas in the core is so hot that it pushes outward hard enough to match the pull.",
+    "Heat keeps leaking away, though, and a star that couldn't replace it would cool down and lose the standoff. Fusion replaces it, which is why the Sun has held out for billions of years."
+   ],
+   "photo": {
+    "file": "stars-pleiades.jpg",
+    "alt": "Blue points of light among wispy colored clouds",
+    "shows": "The Pleiades star cluster in infrared light, which your eyes can't see, shown in color. From the Spitzer Space Telescope.",
+    "by": "NASA/JPL-Caltech",
+    "license": "Not copyrighted in the US",
+    "url": "https://images.nasa.gov/details/PIA09263"
+   },
+   "sources": [
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "Gravity constantly works to try and cause the star to collapse."
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "A star's gravity pulls in on itself."
+    },
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "core, however is very hot which creates pressure within the gas. This pressure counteracts the force of gravity"
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "This balance between outward pressure and inward pull is called hydrostatic equilibrium."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "It must be in Thermal Equilibrium (Energy Generation balances Luminosity)"
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "Our Sun is about 5,000 million years into its 10,000 million-year main-sequence."
+    },
+    {
+     "name": "NASA, Introduction to the Electromagnetic Spectrum",
+     "url": "https://science.nasa.gov/ems/01_intro/",
+     "quote": "The human eye can only detect only a small portion of this spectrum called visible light."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Pogge), lecture 12: As Long as the Sun Shines",
+     "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit2/sunshine.html",
+     "quote": "heat \"leaks\" out of their photospheres"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Pogge), lecture 12: As Long as the Sun Shines",
+     "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit2/sunshine.html",
+     "quote": "To stay hot, stars must make up for this lost energy, otherwise they would cool and eventually fade out."
+    },
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "During most a star's lifetime, the interior heat and radiation is provided by nuclear reactions in the star's core."
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "Stars, like our Sun, where inward pressure and outward pressure is nicely balanced, fluctuate but little in brightness and give off a steady stream of energy."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 2: Why Does the Sun Shine?",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_1/notes2.html",
+     "quote": "The fact that life was not scorched or frozen out of existence during that time span indicates that the luminosity of the Sun has been fairly steady."
+    },
+    {
+     "name": "American Museum of Natural History, Light: Its Secrets Revealed",
+     "url": "https://www.amnh.org/content/download/45823/702832/file/light:-its-secrets-revealed.pdf",
+     "quote": "This invisible light includes radio waves, microwaves, infrared light, ultraviolet light, X rays, and gamma rays."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "stars-fusion-5"
+  },
+  {
+   "do": "ask",
+   "q": "stars-fusion-7"
+  },
+  {
+   "do": "bet",
+   "ask": "How hot is it at the center of the Sun?",
+   "unit": "degrees Celsius",
+   "low": 1000,
+   "high": 1000000000,
+   "log": true,
+   "answer": 15000000,
+   "shown": "about 15 million °C",
+   "why": "At that heat, protons move fast enough that some of them get past the push between them and join.",
+   "sources": [
+    {
+     "name": "NASA, Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/",
+     "quote": "The temperature in the Sun's core is about 27 million degrees Fahrenheit (15 million degrees Celsius)"
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "two particles with the same sign of electrical charge will repel each other"
+    },
+    {
+     "name": "ESA, Anatomy of the Sun",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2020/01/Anatomy_of_the_Sun",
+     "quote": "The temperature in the core is around 15 million degrees Celsius."
+    },
+    {
+     "name": "The Schools' Observatory, The Sun",
+     "url": "https://www.schoolsobservatory.org/learn/space/solar-system/sun",
+     "quote": "Deep in the Sun's core, temperatures reach 15 million degrees Celsius!"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "Protons must be moving very fast to overcome their electromagnetic repulsion."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "This means they get very hot, hot enough to smash together atomic nuclei."
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "a non-zero probability of two charged particles overcoming their mutual electrostatic repulsion and coming very close together"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Proton-Proton Fusion",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/procyc.html",
+     "quote": "there was the possibility of tunneling through the coulomb barrier"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "stars-fusion-6"
+  },
+  {
+   "do": "ask",
+   "q": "stars-fusion-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Weigh before and after",
+   "text": [
+    "Say you could put four hydrogen nuclei on one side of a scale, and the helium nucleus they turn into on the other. You'd expect the two sides to balance, since one was made from the other. But the helium side comes up a little light, so some mass must have left when they joined."
+   ],
+   "sources": [
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "four hydrogen nuclei were heavier than a helium nucleus"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "A helium nucleus has 0.7% less mass than four hydrogen nuclei, so fusion of hydrogen into helium can release E=mc2 energy."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Where it went",
+   "text": [
+    "The missing mass left as energy. It doesn't take much, because even a tiny amount of mass turns into a huge amount of energy. The Sun converts about 4 million tons of it every second, and when that energy finally reaches the surface, it leaves as sunlight."
+   ],
+   "sources": [
+    {
+     "name": "US Department of Energy, Fusion Reactions",
+     "url": "https://www.energy.gov/science/doe-explainsnuclear-fusion-reactions",
+     "quote": "The leftover mass becomes energy."
+    },
+    {
+     "name": "NASA, Basics of Space Flight, chapter 1",
+     "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-1/",
+     "quote": "This reaction converts about 4 billion kilograms of mass to energy every second."
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "transported to the solar surface and emitted as light"
+    },
+    {
+     "name": "NASA, Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/",
+     "quote": "power the Sun’s heat and light"
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "a tiny amount of mass could, in principle, be converted into a tremendous amount of energy"
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "this equation says that lots of energy can be gained from using up a modest amount of mass"
+    },
+    {
+     "name": "ESA, Anatomy of the Sun",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2020/01/Anatomy_of_the_Sun",
+     "quote": "Every second, the Sun converts four million tonnes of matter into energy"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Pogge), lecture 12: As Long as the Sun Shines",
+     "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit2/sunshine.html",
+     "quote": "~4 Million tons converted to energy per second."
+    },
+    {
+     "name": "ESA, Anatomy of the Sun",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2020/01/Anatomy_of_the_Sun",
+     "quote": "which begins a slow journey towards the surface"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "stars-fusion-1",
+   "type": "pick",
+   "ask": "What keeps the Sun shining?",
+   "options": [
+    "Hydrogen nuclei joining into helium",
+    "Gas burning, like an enormous fire",
+    "Chemical reactions among its hot gases",
+    "Heat left over from when it formed"
+   ],
+   "answer": 0,
+   "why": "Fire is a fair guess, since the Sun is hot and bright. But burning only moves atoms around, and it couldn't have kept the Sun going for more than a few thousand years. Fusion joins the nuclei themselves.",
+   "sources": [
+    {
+     "name": "NASA, Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/",
+     "quote": "Nuclear reactions here – where hydrogen is fused to form helium – power the Sun’s heat and light."
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "The chemical theory is quite insufficient"
+    },
+    {
+     "name": "Royal Society of Chemistry, Firefighting chemistry",
+     "url": "https://edu.rsc.org/feature/firefighting-chemistry/4017896.article",
+     "quote": "Fire is the effect of a rapid chemical reaction that involves fuel and oxygen"
+    },
+    {
+     "name": "US Department of Energy, Fusion Reactions",
+     "url": "https://www.energy.gov/science/doe-explainsnuclear-fusion-reactions",
+     "quote": "two light nuclei merge to form a single heavier nucleus"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Pogge), lecture 12: As Long as the Sun Shines",
+     "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit2/sunshine.html",
+     "quote": "The most powerful chemical reactions known could only keep the Sun shining for a few thousand years."
+    },
+    {
+     "name": "NIST, Fire Dynamics",
+     "url": "https://www.nist.gov/el/fire-research-division-73300/firegov-fire-service/fire-dynamics",
+     "quote": "A rapid oxidation process, which is a chemical reaction resulting in the evolution of light and heat in varying intensities."
+    },
+    {
+     "name": "UC Berkeley, Understanding Science, Cold fusion: A case study for scientific behavior",
+     "url": "https://undsci.berkeley.edu/lessons/pdfs/cold_fusion.pdf",
+     "quote": "chemical processes (reactions among atoms and molecules) to trigger a nuclear process (changes within the nuclei of atoms)"
+    }
+   ]
+  },
+  {
+   "id": "stars-fusion-2",
+   "type": "recall",
+   "say": false,
+   "ask": "What are the two main parts of an atom, and where is each one?",
+   "answer": "A tiny nucleus sits at the center, and electrons surround it.",
+   "ideas": [
+    {
+     "text": "A nucleus at the center",
+     "words": [
+      "nucle"
+     ]
+    },
+    {
+     "text": "Electrons around it",
+     "words": [
+      "electron"
+     ]
+    }
+   ],
+   "why": "Nearly all of an atom's mass is packed into that tiny nucleus. Fusion joins nuclei, so the nucleus is the part that matters here.",
+   "sources": [
+    {
+     "name": "US Department of Energy, Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "Rutherford discovered that at the core of every atom is a nucleus."
+    },
+    {
+     "name": "CERN, Subatomic particles",
+     "url": "https://home.cern/science/physics/subatomic-particles/",
+     "quote": "Inside the atoms, there are electrons spinning around the nucleus."
+    },
+    {
+     "name": "US Department of Energy, Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "typically contains more than 99.9% of the mass of the atom"
+    },
+    {
+     "name": "Nobel Prize, Ernest Rutherford: Biographical",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/biographical/",
+     "quote": "practically the whole mass of the atom and at the same time all positive charge of the atom is concentrated in a minute space at the centre"
+    },
+    {
+     "name": "US Department of Energy, Fusion Reactions",
+     "url": "https://www.energy.gov/science/doe-explainsnuclear-fusion-reactions",
+     "quote": "two light nuclei merge to form a single heavier nucleus"
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "nuclear reactions whereby some nuclei merge to make others"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/electric/elecur.html",
+     "quote": "Ordinary matter is made up of atoms which have positively charged nuclei and negatively charged electrons surrounding them."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "Protons and neutrons make up the nucleus, which is much more compact than the atom itself."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "A proton has a positive electric charge, and its mass is about 2000 times the mass of an electron."
+    }
+   ]
+  },
+  {
+   "id": "stars-fusion-3",
+   "type": "recall",
+   "say": true,
+   "ask": "Four hydrogen nuclei become one helium nucleus. Where does the energy come from?",
+   "answer": "The helium nucleus has slightly less mass than the four hydrogen nuclei, and that missing mass turns into energy.",
+   "ideas": [
+    {
+     "text": "Helium ends up with less mass",
+     "words": [
+      "\\bless\\b|missing|\\blost|lighter|smaller|leftover"
+     ]
+    },
+    {
+     "text": "The missing mass becomes energy",
+     "words": [
+      "energy"
+     ]
+    }
+   ],
+   "why": "Each new helium nucleus only gives up a little mass. The Sun makes so many of them every second that it adds up to all that light.",
+   "sources": [
+    {
+     "name": "US Department of Energy, Fusion Reactions",
+     "url": "https://www.energy.gov/science/doe-explainsnuclear-fusion-reactions",
+     "quote": "The process releases energy because the total mass of the resulting single nucleus is less than the mass of the two original nuclei."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "A helium nucleus has 0.7% less mass than four hydrogen nuclei, so fusion of hydrogen into helium can release E=mc2 energy."
+    },
+    {
+     "name": "Nobel Prize, How the Sun Shines",
+     "url": "https://www.nobelprize.org/prizes/themes/how-the-sun-shines",
+     "quote": "four hydrogen nuclei were heavier than a helium nucleus"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162, lecture 8",
+     "url": "https://www.astronomy.ohio-state.edu/weinberg.21/Intro/lec8.html",
+     "quote": "but there are lots of atoms in the sun"
+    },
+    {
+     "name": "NASA, Basics of Space Flight, chapter 1",
+     "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-1/",
+     "quote": "This reaction converts about 4 billion kilograms of mass to energy every second."
+    }
+   ]
+  },
+  {
+   "id": "stars-fusion-5",
+   "type": "recall",
+   "say": true,
+   "ask": "Gravity pulls all of the Sun inward. Why doesn't it collapse?",
+   "answer": "The hot core creates pressure that pushes outward and balances the pull of gravity.",
+   "ideas": [
+    {
+     "text": "Hot gas makes pressure pushing out",
+     "words": [
+      "pressure|\\bpush"
+     ]
+    },
+    {
+     "text": "It balances gravity pulling in",
+     "words": [
+      "gravity|balanc|inward|collaps"
+     ]
+    }
+   ],
+   "why": "The push and the pull match. If the core cooled down, its push would weaken and gravity would start to win, so the star depends on fusion to keep the core hot.",
+   "sources": [
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "This pressure counteracts the force of gravity, putting the star into what is called hydrostatic equilibrium."
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "The outward pressure from the fusion reactions keeps the stars from collapsing."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Pogge), lecture 12: As Long as the Sun Shines",
+     "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit2/sunshine.html",
+     "quote": "The cooler Sun has a lower internal pressure"
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "If something happens to reduce the amount of pressure generated by the star's core, the star begins to contract."
+    },
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "The radiation and heat from this reaction keep the force of gravity from collapsing the star"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 2: Why Does the Sun Shine?",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_1/notes2.html",
+     "quote": "The Sun remains hot because it is powered by nuclear fusion in its core."
+    }
+   ]
+  },
+  {
+   "id": "stars-fusion-7",
+   "type": "pick",
+   "ask": "Suppose fusion in a star's core slowed down a little. What happens next?",
+   "options": [
+    "The core shrinks and gets hotter",
+    "The core swells and gets hotter",
+    "The core stays put and just cools",
+    "The star goes dark within a day"
+   ],
+   "answer": 0,
+   "why": "Less heat means less pressure, so gravity gets the upper hand and squeezes the core. But squeezing it makes it hotter, which speeds fusion back up. That's how a star keeps itself steady.",
+   "sources": [
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "a slight decrease in fusion energy would result in contraction that would heat up the core and increase fusion rate"
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "If something happens to reduce the amount of pressure generated by the star's core, the star begins to contract. This contraction increases the temperature and pressure"
+    }
+   ]
+  },
+  {
+   "id": "stars-fusion-6",
+   "type": "pick",
+   "ask": "A ball of gas is still shrinking, and its center is at 500,000 degrees. Is it fusing hydrogen into helium?",
+   "options": [
+    "Not yet, because it isn't hot enough",
+    "Yes, because any hot gas can fuse",
+    "Yes, because gravity is squeezing it",
+    "No, because only old stars can fuse"
+   ],
+   "answer": 0,
+   "why": "Half a million degrees sounds like plenty, but hydrogen needs a much hotter center than that before it fuses. It could still get there, since the center heats up as the ball shrinks.",
+   "sources": [
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "Before a star reaches the main sequence, the star is contracting and its core is not yet hot or dense enough to begin nuclear reactions."
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "This contraction increases the temperature and pressure"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "Fusion of hydrogen requires temperatures of more than 10 million Kelvin."
+    },
+    {
+     "name": "NASA, Life and Death, chapter 1: A Star is Born",
+     "url": "https://science.nasa.gov/exoplanets/resources/life-and-death/chapter-1/",
+     "quote": "The core of the star must get to about 10 million degrees before it becomes a hydrogen-burning machine."
+    },
+    {
+     "name": "NASA, Life and Death, chapter 1: A Star is Born",
+     "url": "https://science.nasa.gov/exoplanets/resources/life-and-death/chapter-1/",
+     "quote": "Even hundreds of thousands of degrees is not enough."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

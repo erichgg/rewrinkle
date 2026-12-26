@@ -1,0 +1,73 @@
+{
+ "id": "w71305",
+ "title": "Zyklon B",
+ "subject": "chemistry",
+ "kind": "notorious",
+ "hook": "Zyklon B (translated Cyclone B) was the trade name of a cyanide-based pesticide invented in Germany in the early 1920s.",
+ "hook_from": "first sentence",
+ "words": 1030,
+ "intro_words": 286,
+ "photo": {
+  "file": "71305.jpg",
+  "small": "71305-s.jpg",
+  "alt": "Zyklon B",
+  "shows": "Zyklon B",
+  "w": 960,
+  "h": 631,
+  "by": "USHMM, courtesy of National Archives",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Zyklon_B_labels.jpg",
+  "sha256": "4c19176ce2b58e9fb8b4d52d4b60559921050654e61c8df445c16159788e67e4",
+  "small_sha256": "4cf47a5a5f4d69d162639c2ebc688c1690a42aca987b0b5a50d45ea6e5e27f49"
+ },
+ "ideas": [
+  "Zyklon B (translated Cyclone B) was the trade name of a cyanide-based pesticide invented in Germany in the early 1920s.",
+  "Hydrogen cyanide, a poisonous gas that interferes with cellular respiration, was first used as a pesticide in California in the 1880s.",
+  "The Nazis began using Zyklon B in extermination camps in early 1942 to murder prisoners during the Holocaust."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Zyklon B",
+  "url": "https://en.wikipedia.org/wiki/Zyklon_B",
+  "revision": 1357668653,
+  "version": "https://en.wikipedia.org/w/index.php?title=Zyklon_B&oldid=1357668653",
+  "date": "2026-06-03",
+  "bytes": 35202,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "chemistry"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "b66f9a25933126d14071da4950c0b80addb8c34154ffba1a438b27aaf441d1df",
+ "described": "Pesticide notorious for its use during the Holocaust",
+ "intro": [
+  "Zyklon B (translated Cyclone B) was the trade name of a cyanide-based pesticide invented in Germany in the early 1920s. It consists of hydrogen cyanide (prussic acid), as well as a cautionary eye irritant and one of several adsorbents such as diatomaceous earth. The product is notorious for its use by Nazi Germany during the Holocaust to murder approximately 1.1 million people in gas chambers installed at Auschwitz-Birkenau, Majdanek, and other extermination camps.",
+  "Hydrogen cyanide, a poisonous gas that interferes with cellular respiration, was first used as a pesticide in California in the 1880s. Research at Degesch of Germany led to the development of Zyklon (later known as Zyklon A), a pesticide that released hydrogen cyanide upon exposure to water and heat. It was banned after World War I, because some of its components were used in German chemical weapons. Degussa purchased Degesch in 1922. Their team of chemists, which included Walter Heerdt and Bruno Tesch, devised a method of packaging hydrogen cyanide in sealed canisters along with a cautionary eye irritant and one of several adsorbents such as diatomaceous earth. The new product was also named Zyklon, but it became known as Zyklon B to distinguish it from the earlier version. Uses included delousing clothing and fumigating ships, warehouses, and trains.",
+  "The Nazis began using Zyklon B in extermination camps in early 1942 to murder prisoners during the Holocaust. Tesch and his deputy executive, Karl Weinbacher, were executed in 1946 for knowingly selling the product to the SS for use on humans. Hydrogen cyanide is now rarely used as a pesticide but still has industrial applications. Firms in several countries continue to produce Zyklon B under alternative brand names, including Detia-Degesch, the successor to Degesch."
+ ],
+ "rest": [
+  {
+   "h": "Mode of action",
+   "text": [
+    "Hydrogen cyanide is a poisonous gas that interferes with cellular respiration. Cyanide poisoning prevents the cell from producing adenosine triphosphate (ATP) by binding to one of the proteins involved in the electron transport chain. This protein, cytochrome c oxidase, contains several subunits and has ligands containing iron groups. The cyanide component of Zyklon B can bind at one of these iron groups, heme a3, forming a more stabilized compound through metal-to-ligand pi bonding. As a result of the formation of this new iron–cyanide complex, the electrons that would situate themselves on the heme a3 group can no longer do so. Instead, these electrons destabilize the compound; thus, the heme group no longer accepts them. Consequently, electron transport is halted, and cells can no longer produce the energy needed to synthesize ATP. Death occurs in a human being weighing 68 kilograms (150 lb) within two minutes of inhaling 70 mg of hydrogen cyanide."
+   ]
+  },
+  {
+   "h": "History",
+   "text": [
+    "Hydrogen cyanide, discovered in the late 18th century, was used in the 1880s for the fumigation of citrus trees in California. Its use spread to other countries for the fumigation of silos, goods wagons, ships, and mills. Its light weight and rapid dispersal meant its application had to take place under tents or in enclosed areas. Research by Fritz Haber of the Kaiser Wilhelm Institute for Physical Chemistry and Electrochemistry led to the founding in 1919 of Deutsche Gesellschaft für Schädlingsbekämpfung mbH (Degesch), a state-controlled consortium formed to investigate military use of the chemical. Chemists at Degesch added a cautionary eye irritant to a less volatile cyanide compound, which reacted with water in the presence of heat to become hydrogen cyanide. The new product was marketed as the pesticide Zyklon (cyclone). As a similar formula had been used as a weapon during World War I, Zyklon was soon banned.",
+    "Deutsche Gold- und Silber-Scheideanstalt (German Gold and Silver Refinery; Degussa) became the sole owner of Degesch in 1922. There, beginning in 1922, Walter Heerdt, Bruno Tesch, and others worked on packaging hydrogen cyanide in sealed canisters along with a cautionary eye irritant and adsorbent stabilizers such as diatomaceous earth. The new product was also labeled as Zyklon, but it became known as Zyklon B to distinguish it from the earlier version. Heerdt was named the inventor of Zyklon B in the Degesch patent application (number DE 438818) dated 20 June 1922. The Deutsches Patent- und Markenamt awarded the patent on 27 December 1926. Beginning in the 1920s, Zyklon B was used at U.S. Customs facilities along the Mexican border to fumigate the clothing of border crossers."
+   ]
+  },
+  {
+   "h": "Corporate structure and marketing",
+   "text": [
+    "In 1930, Degussa ceded 42.5 percent ownership of Degesch to IG Farben and 15 percent to Th. Goldschmidt AG, in exchange for the right to market pesticide products of those two companies through Degesch. Degussa retained managerial control.",
+    "While Degesch owned the rights to the brand name Zyklon and the patent on the packaging system, the chemical formula was owned by Degussa. Schlempe GmbH, which was 52 percent owned by Degussa, owned the rights to a process to extract hydrogen cyanide from waste products of sugar beet processing. This process was performed under license by two companies, Dessauer Werke and Kaliwerke Kolin, who also combined the resulting hydrogen cyanide with a stabilizer from IG Farben and a cautionary agent from Schering AG to form the final product, which was packaged using equipment, labels, and canisters provided by Degesch. The finished goods were sent to Degesch, who forwarded the product to two companies that acted as distributors: Heerdt-Linger GmbH (Heli) of Frankfurt and Tesch & Stabenow (Testa) of Hamburg. Their territory was split along the Elbe river, with Heli handling clients to the west and south, and Testa those to the east. Degesch owned 51 percent of the shares of Heli, and until 1942 owned 55 percent of Testa.",
+    "Before World War II, Degesch derived most of its Zyklon B profits from overseas sales, particularly in the United States, where it was produced under license by Roessler & Hasslacher before 1931 and by American Cyanamid from 1931 to 1943. From 1929, the United States Public Health Service used Zyklon B to fumigate freight trains and clothes of Mexican immigrants entering the United States. Uses in Germany included delousing clothing (often using a portable sealed chamber invented by Degesch in the 1930s) and fumigating ships, warehouses, and trains. By 1943, sales of Zyklon B accounted for 65 percent of Degesch's sales revenue and 70 percent of its gross profits."
+   ]
+  }
+ ]
+}

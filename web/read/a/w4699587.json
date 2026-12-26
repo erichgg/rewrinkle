@@ -1,0 +1,79 @@
+{
+ "id": "w4699587",
+ "title": "Fish",
+ "subject": "biology",
+ "kind": "vertebrate",
+ "hook": "A fish is an aquatic, anamniotic, gill-bearing vertebrate with a tough cranium to protect the brain.",
+ "hook_from": "first sentence",
+ "words": 1101,
+ "intro_words": 490,
+ "photo": {
+  "file": "4699587.jpg",
+  "small": "4699587-s.jpg",
+  "alt": "Fish",
+  "shows": "Fish",
+  "w": 960,
+  "h": 539,
+  "by": "H. Zell",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Balantiocheilos_melanopterus_-_Karlsruhe_Zoo_02_(cropped).jpg",
+  "sha256": "369731e42ba6240f71458101196c8be44fd56f4d6b4aadba8cc900300fa4fe01",
+  "small_sha256": "4c10ca6b558035882c41ecf19864be4417105868ab2c66e96f6f9475d2fbdd77"
+ },
+ "ideas": [
+  "A fish is an aquatic, anamniotic, gill-bearing vertebrate with a tough cranium to protect the brain.",
+  "Most fish are cold-blooded, their body temperature varying with the surrounding water, though some large, active swimmers like the white shark and tuna can maintain a higher core temperature.",
+  "There are over 33,000 extant species of fish, easily the largest group of vertebrates and more than all species of the other traditional classes, namely amphibians, reptiles, birds, and mammals, combined.",
+  "The earliest fish appeared during the Cambrian as small filter feeders; they continued to evolve through the Paleozoic, diversifying into many forms.",
+  "Bony fish, distinguished by the presence of swim bladders and later ossified endoskeletons, emerged as the dominant group of fish after the end-Devonian extinction wiped out the apex predators, the placoderms."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Fish",
+  "url": "https://en.wikipedia.org/wiki/Fish",
+  "revision": 1388672867,
+  "version": "https://en.wikipedia.org/w/index.php?title=Fish&oldid=1388672867",
+  "date": "2026-11-29",
+  "bytes": 108002,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "biology"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "ae5b0f76ae42b013a728bf00245af39c6aac389841e76852c21d27796a41f1b7",
+ "described": "Gill-bearing non-tetrapod aquatic vertebrates",
+ "intro": [
+  "A fish is an aquatic, anamniotic, gill-bearing vertebrate with a tough cranium to protect the brain. Many fish have fins that they use for directional stability and propulsion. Fish can be grouped into the more basal jawless fish and the more common jawed fish, the latter including all living cartilaginous and bony fish, as well as the extinct placoderms and acanthodians. Tetrapods are descended from fish, so in a break from the long tradition of grouping all fish into a single class (Pisces), modern phylogenetics views fish as a paraphyletic group that includes all vertebrates except tetrapods. To treat fish as a monophyletic group, one would have to classify tetrapods as a clade/subgroup of specialized fish, which would make \"fish\" and \"vertebrates\" synonyms. In English, the plural of \"fish\" is fish when referring to individuals and fishes when referring to species.",
+  "Most fish are cold-blooded, their body temperature varying with the surrounding water, though some large, active swimmers like the white shark and tuna can maintain a higher core temperature. Many fish can communicate acoustically with each other, such as during courtship displays. The study of fish is known as ichthyology.",
+  "There are over 33,000 extant species of fish, easily the largest group of vertebrates and more than all species of the other traditional classes, namely amphibians, reptiles, birds, and mammals, combined. Most fish belong to the class Actinopterygii, the ray-finned fishes, which accounts for approximately half of all living vertebrates.",
+  "The earliest fish appeared during the Cambrian as small filter feeders; they continued to evolve through the Paleozoic, diversifying into many forms. The earliest fish with dedicated respiratory gills and paired fins, the ostracoderms, had heavy bony plates that served as protective exoskeletons against invertebrate predators. The first fish with jaws, the placoderms, appeared in the Silurian and greatly diversified during the Devonian, the \"Age of Fishes\".",
+  "Bony fish, distinguished by the presence of swim bladders and later ossified endoskeletons, emerged as the dominant group of fish after the end-Devonian extinction wiped out the apex predators, the placoderms. Bony fish are further divided into lobe-finned and ray-finned fishes. About 96% of all living fish species today are teleosts- a crown group of ray-finned fish that can protrude their jaws. The tetrapods, a mostly terrestrial clade of vertebrates that have dominated the top trophic levels in both aquatic and terrestrial ecosystems since the Late Paleozoic, evolved from lobe-finned fish during the Carboniferous, developing air-breathing lungs homologous to swim bladders.",
+  "Fish have been an important natural resource for humans since prehistoric times, especially as food. Commercial and subsistence fishers harvest fish in wild fisheries or farm them in ponds or breeding cages in the ocean. Fish are caught for recreation or raised by fishkeepers as ornaments for private and public exhibition in aquaria and garden ponds. Fish have had a role in human culture through the ages, serving as deities, religious symbols, and as the subjects of art, books and movies."
+ ],
+ "rest": [
+  {
+   "h": "Etymology",
+   "text": [
+    "The word fish is inherited from Proto-Germanic, and is related to German Fisch, the Latin piscis, and Old Irish íasc, though the exact root is unknown; some authorities reconstruct a Proto-Indo-European root *peysk-, attested only in Italic, Celtic, and Germanic.",
+    "Though often used interchangeably, in biology fish and fishes have different meanings. Fish is used as a singular noun, or as a plural to describe multiple individuals from a single species. Fishes is used to describe different species or species groups."
+   ]
+  },
+  {
+   "h": "Evolution",
+   "text": [
+    "About 530 million years ago during the Cambrian explosion, fishlike animals with a notochord and eyes at the front of the body, such as Haikouichthys, appear in the fossil record. During the late Cambrian, other jawless forms such as conodonts appear.",
+    "Jawed vertebrates appear in the Silurian, with giant armoured placoderms such as Dunkleosteus. Jawed fish, too, appeared during the Silurian: the cartilaginous Chondrichthyes and the bony Osteichthyes.",
+    "During the Devonian, fish diversity greatly increased, including among the placoderms, lobe-finned fishes, and early sharks, earning the Devonian the epithet \"the age of fishes\".",
+    "Fishes are a paraphyletic group, since any clade containing all jawed fish (Gnathostomata) or all bony fish (Osteichthyes) also contains the clade of tetrapods (four-limbed vertebrates, mostly terrestrial), which are usually not considered fish. Some tetrapods, such as cetaceans and ichthyosaurs, have secondarily acquired a fish-like body shape through convergent evolution. On the other hand, Fishes of the World comments that \"it is increasingly widely accepted that tetrapods, including ourselves, are simply modified bony fishes, and so we are comfortable with using the taxon Osteichthyes as a clade, which now includes all tetrapods\".",
+    "The biodiversity of extant fish is unevenly distributed among the various groups; teleosts, bony fishes able to protrude their jaws, make up 96% of fish species. The cladogram shows the evolutionary relationships of all groups of living fishes (with their respective diversity) and the tetrapods. Extinct groups are marked with a dagger (†); groups of uncertain placement are labelled with a question mark (?) and dashed lines (- - - - -). Groups with over 25,000 species are in boldface.",
+    "Fishes (without tetrapods) are a paraphyletic group and for this reason, the class Pisces seen in older reference works is no longer used in formal classifications. Traditional classification divides fish into three extant classes (\"Agnatha\", Chondrichthyes, and \"Osteichthyes\"), and with extinct forms sometimes classified within those groups, sometimes as their own classes.",
+    "Fish account for more than half of vertebrate species. As of 2016, there are over 32,000 described species of bony fish, over 1,100 species of cartilaginous fish, and over 100 hagfish and lampreys. A third of these fall within the nine largest families; from largest to smallest, these are Cyprinidae, Gobiidae, Cichlidae, Characidae, Loricariidae, Balitoridae, Serranidae, Labridae, and Scorpaenidae. About 64 families are monotypic, containing only one species.",
+    "Fish range in size from the huge 16-metre (52 ft) whale shark to some tiny teleosts only 8-millimetre (0.3 in) long, such as the cyprinid Paedocypris progenetica and the stout infantfish.",
+    "Swimming performance varies from fish such as tuna, salmon, and jacks that can cover 10–20 body-lengths per second to species such as eels and rays that swim no more than 0.5 body-lengths per second.",
+    "A typical fish is cold-blooded, has a streamlined body for rapid swimming, extracts oxygen from water using gills, has two sets of paired fins, one or two dorsal fins, an anal fin and a tail fin, jaws, skin covered with scales, and lays eggs. Each criterion has exceptions, creating a wide diversity in body shape and way of life. For example, some fast-swimming fish are warm-blooded, while some slow-swimming fish have abandoned streamlining in favour of other body shapes."
+   ]
+  }
+ ]
+}

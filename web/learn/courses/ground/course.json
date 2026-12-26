@@ -1,0 +1,35 @@
+{
+ "id": "ground",
+ "name": "How the ground moves",
+ "subject": "Earth",
+ "order": 4,
+ "about": "You'll understand what's inside Earth, why its surface moves, and how that makes quakes, volcanoes, mountains, and giant waves.",
+ "photo": {
+  "file": "ground-earth.jpg",
+  "alt": "The whole Earth seen from space",
+  "shows": "Earth photographed by the Apollo 17 crew, 1972",
+  "by": "Harrison Schmitt / Apollo 17",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+ },
+ "units": [
+  {
+   "name": "The moving pieces",
+   "lessons": [
+    "ground-layers",
+    "ground-plates",
+    "ground-engine",
+    "ground-clock"
+   ]
+  },
+  {
+   "name": "When it moves",
+   "lessons": [
+    "ground-quakes",
+    "ground-volcanoes",
+    "ground-mountains",
+    "ground-tsunami"
+   ]
+  }
+ ]
+}

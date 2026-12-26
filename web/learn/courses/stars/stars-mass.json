@@ -1,0 +1,751 @@
+{
+ "id": "stars-mass",
+ "name": "Why the biggest die first",
+ "hook": "A heavier star has far more fuel. So why does it run out first?",
+ "photo": {
+  "file": "stars-ngc3603.jpg",
+  "alt": "A dense knot of blue-white stars inside red-brown clouds",
+  "shows": "The star cluster NGC 3603, from the Hubble Space Telescope.",
+  "by": "NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+  "license": "CC BY 4.0",
+  "url": "https://esahubble.org/images/heic0715a/"
+ },
+ "guess": "stars-mass-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "stars-mass-1"
+  },
+  {
+   "do": "read",
+   "title": "The fuel tank",
+   "text": [
+    "For most of its life, a star fuses hydrogen into helium in its core. Astronomers call that long stretch the main sequence. It happens in the core because that's the part that's hot enough.",
+    "So the core's hydrogen is like fuel in a tank, and a heavier star starts out with more of it."
+   ],
+   "photo": {
+    "file": "stars-ngc3603.jpg",
+    "alt": "A dense knot of blue-white stars inside red-brown clouds",
+    "shows": "The star cluster NGC 3603, from the Hubble Space Telescope.",
+    "by": "NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+    "license": "CC BY 4.0",
+    "url": "https://esahubble.org/images/heic0715a/"
+   },
+   "sources": [
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "Stars spend about 90% of their lives in this stage."
+    },
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "Stars on the main sequence are those that are fusing hydrogen into helium in their cores."
+    },
+    {
+     "name": "NASA, Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/",
+     "quote": "hot enough to sustain nuclear fusion"
+    },
+    {
+     "name": "NASA, Stars",
+     "url": "https://science.nasa.gov/universe/stars/",
+     "quote": "A star’s gas provides its fuel, and its mass determines how rapidly it runs through its supply"
+    },
+    {
+     "name": "NASA, Stars",
+     "url": "https://science.nasa.gov/universe/stars/",
+     "quote": "This is the longest phase of a star’s life."
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "Main-sequence stars are fusing hydrogen into helium. This nuclear fusion take place deep in the cores of stars."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "only the hydrogen in the Sun's core is able to be fused; the hydrogen in the Sun's outer layers is at too cool a temperature to fuse"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "The mass (M) of a star is a measure of how much fuel it has."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Stellar Lifetimes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/startime.html",
+     "quote": "Since the mass of the star is the fuel for the nuclear fusion processes"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "stars-mass-5"
+  },
+  {
+   "do": "bet",
+   "ask": "The Sun is your yardstick. How long does its main sequence last, start to finish?",
+   "unit": "years",
+   "low": 10000,
+   "high": 1000000000000,
+   "log": true,
+   "answer": 10000000000,
+   "shown": "about 10 billion years",
+   "why": "Hold on to that number, because you're about to compare it with stars much heavier than the Sun.",
+   "sources": [
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "Our sun will spend about 10 billion years on the main sequence."
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "Our Sun is about 5,000 million years into its 10,000 million-year main-sequence."
+    },
+    {
+     "name": "University of Texas at Dallas, Lifetimes of Stars",
+     "url": "https://sme.utdallas.edu/files/2021/09/Lifetime_Table.pdf",
+     "quote": "Yellow MSun 10 billion years"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "stars-mass-3"
+  },
+  {
+   "do": "sort",
+   "ask": "A star of 10 Suns burns through its fuel thousands of times faster than the Sun does. So compare a heavy star with a light one. Which has more of each?",
+   "bins": [
+    "The heavy star",
+    "The light star"
+   ],
+   "items": [
+    {
+     "name": "Hydrogen fuel",
+     "bin": 0,
+     "why": "More mass, more hydrogen"
+    },
+    {
+     "name": "Weight pressing on the core",
+     "bin": 0,
+     "why": "More material on top"
+    },
+    {
+     "name": "Heat in the core",
+     "bin": 0,
+     "why": "Harder squeeze, hotter"
+    },
+    {
+     "name": "Fusion each second",
+     "bin": 0,
+     "why": "Heat speeds it up"
+    },
+    {
+     "name": "Years before the core runs out",
+     "bin": 1,
+     "why": "It spends slowly"
+    }
+   ],
+   "why": "The heavy star has more of almost everything, and that's what does it in. All that extra fusion empties the tank sooner.",
+   "sources": [
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "Smaller stars use fuel more slowly and will shine for several billion years."
+    },
+    {
+     "name": "NASA, Stars",
+     "url": "https://science.nasa.gov/universe/stars/",
+     "quote": "More massive stars must burn fuel at a higher rate to generate the energy that keeps them from collapsing under their own weight."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Nuclear reaction rates are very sensitive to core temperature"
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Mass-Luminosity Relation for Main Sequence Stars that L = M 4"
+    },
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "However, a more massive star uses its fuel faster, and may only be on the main sequence for millions of years."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "The mass (M) of a star is a measure of how much fuel it has."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Stellar Lifetimes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/startime.html",
+     "quote": "Since the mass of the star is the fuel for the nuclear fusion processes"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "Higher mass leads to Higher compression, which leads to Higher central density and temperature, which leads to MUCH faster fusion, which leads to MUCH higher luminosity."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "The higher the mass of the star, the more the core is compressed, and the hotter it can get."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "Fusion reactions depend strongly on temperature; the higher the temperature, the faster the reaction proceeds."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Mass-Luminosity Relationship",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/herrus.html",
+     "quote": "For main sequence stars, the luminosity increases with the mass with the approximate power law"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Mass-Luminosity Relationship",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/herrus.html",
+     "quote": "The value of 3.5 is most commonly used, and will be used in an estimate of stellar lifetimes."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Stellar Lifetimes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/startime.html",
+     "quote": "The luminosity of a star is a measure of its energy output, and therefore a measure of how rapidly it is using up its fuel supply."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Weight makes heat",
+   "text": [
+    "The core has to hold up everything piled on top of it. In a heavier star that's a bigger load, so the core gets squeezed harder, and the harder it's squeezed, the hotter it gets.",
+    "Fusion speeds up sharply with heat, so a hotter core gets through its hydrogen much faster. The extra weight costs the star more time than the extra fuel buys it."
+   ],
+   "photo": {
+    "file": "stars-r136.jpg",
+    "alt": "Three views zooming from a glowing cloud into a tight star cluster",
+    "shows": "Zooming into R136, a young cluster with some very heavy stars. Telescope images; the right one is in infrared light.",
+    "by": "ESO/P. Crowther/C.J. Evans",
+    "license": "CC BY 4.0",
+    "url": "https://www.eso.org/public/images/eso1030a/"
+   },
+   "sources": [
+    {
+     "name": "NASA, Stars",
+     "url": "https://science.nasa.gov/universe/stars/",
+     "quote": "More massive stars must burn fuel at a higher rate to generate the energy that keeps them from collapsing under their own weight."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "This requires a high central Pressure."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Nuclear reaction rates are very sensitive to core temperature"
+    },
+    {
+     "name": "ESO, The young cluster RMC 136a",
+     "url": "https://www.eso.org/public/images/eso1030a/",
+     "quote": "R136 is a cluster of young, massive and hot stars"
+    },
+    {
+     "name": "ESA/Hubble, R136 observed with WFC3",
+     "url": "https://esahubble.org/images/heic1605a/",
+     "quote": "The young and dense star cluster R136"
+    },
+    {
+     "name": "ESO, The young cluster RMC 136a",
+     "url": "https://www.eso.org/public/images/eso1030a/",
+     "quote": "obtained with the near-infrared MAD adaptive optics instrument"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "Higher mass leads to Higher compression, which leads to Higher central density and temperature, which leads to MUCH faster fusion, which leads to MUCH higher luminosity."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "The higher the mass of the star, the more the core is compressed, and the hotter it can get."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "Fusion reactions depend strongly on temperature; the higher the temperature, the faster the reaction proceeds."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "stars-mass-2"
+  },
+  {
+   "do": "ask",
+   "q": "stars-mass-4"
+  },
+  {
+   "do": "order",
+   "ask": "Now put these stars in order. Which core runs out first?",
+   "first": "Shortest life",
+   "last": "Longest life",
+   "items": [
+    {
+     "name": "A star of 40 Suns",
+     "value": "A few million years at most"
+    },
+    {
+     "name": "A star of 6.5 Suns",
+     "value": "Tens of millions of years"
+    },
+    {
+     "name": "The Sun",
+     "value": "About 10 billion years"
+    },
+    {
+     "name": "A star of 0.7 Suns",
+     "value": "Over 10 billion years"
+    }
+   ],
+   "why": "Heavier goes first every time, and the gaps are enormous. By the time a star of 40 Suns is finished, the Sun has barely started.",
+   "sources": [
+    {
+     "name": "University of Texas at Dallas, Lifetimes of Stars",
+     "url": "https://sme.utdallas.edu/files/2021/09/Lifetime_Table.pdf",
+     "quote": "40 x MSun 3 million years"
+    },
+    {
+     "name": "University of Texas at Dallas, Lifetimes of Stars",
+     "url": "https://sme.utdallas.edu/files/2021/09/Lifetime_Table.pdf",
+     "quote": "6.5 x MSun 80 million years"
+    },
+    {
+     "name": "University of Texas at Dallas, Lifetimes of Stars",
+     "url": "https://sme.utdallas.edu/files/2021/09/Lifetime_Table.pdf",
+     "quote": "1.3 x MSun 5 billion years"
+    },
+    {
+     "name": "University of Texas at Dallas, Lifetimes of Stars",
+     "url": "https://sme.utdallas.edu/files/2021/09/Lifetime_Table.pdf",
+     "quote": "Yellow MSun 10 billion years"
+    },
+    {
+     "name": "University of Texas at Dallas, Lifetimes of Stars",
+     "url": "https://sme.utdallas.edu/files/2021/09/Lifetime_Table.pdf",
+     "quote": "0.7 x MSun 35 billion years"
+    },
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "Our sun will spend about 10 billion years on the main sequence."
+    },
+    {
+     "name": "NASA, Stars",
+     "url": "https://science.nasa.gov/universe/stars/",
+     "quote": "some massive stars will live for only a few million years"
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "live for only a few Million years"
+    },
+    {
+     "name": "University of Texas at Dallas, Lifetimes of Stars",
+     "url": "https://sme.utdallas.edu/files/2021/09/Lifetime_Table.pdf",
+     "quote": "2.1 x MSun 1.5 billion years"
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Two stars that differ in mass by a factor of 3, will have main-sequence lifetimes"
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "The more massive star's main-sequence lifetime is nearly 30 times shorter than the less massive star's."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Low-Mass M-S Stars have long M-S lifetimes"
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "tMS = 10 Gyr / (10 Msun)3 = 10 Million Years"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "More fuel, shorter life",
+   "text": [
+    "Most people expect a bigger star to last longer, since it has more to burn. It would, if every star burned at the same rate.",
+    "Money works the same way. Someone who wins a fortune and spends it wildly can be broke long before a careful saver who started with far less, and a heavy star is the wild spender."
+   ],
+   "photo": {
+    "file": "stars-westerlund.jpg",
+    "alt": "A cluster of bright stars above clouds of gas and dust",
+    "shows": "Westerlund 2, a cluster of stars, from the Hubble Space Telescope, in visible and near-infrared light.",
+    "by": "NASA, ESA, the Hubble Heritage Team (STScI/AURA), A. Nota, and the Westerlund 2 Science Team",
+    "license": "Not copyrighted in the US",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000743"
+   },
+   "sources": [
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "More massive stars use up their fuel more rapidly than less massive ones."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "The time it takes to use up the fuel is proportional to its amount of fuel (M) divided by the rate of fuel consumption (L)."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Stellar Lifetimes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/startime.html",
+     "quote": "The lifetime of a star would be simply proportional to the mass of fuel available divided by the luminosity if the luminosity were constant."
+    },
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "However, a more massive star uses its fuel faster, and may only be on the main sequence for millions of years."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "stars-mass-6"
+  },
+  {
+   "do": "ask",
+   "q": "stars-mass-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Two tanks",
+   "text": [
+    "How long a tank lasts depends on how much is in it and how fast it drains. A small star is a small tank with a slow drip. A big star might hold ten times as much, but it's draining through a fire hose, so it runs dry first."
+   ],
+   "sources": [
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "depends upon how much fuel it has (total mass of the star), and how fast it is burning it (luminosity)"
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "Very massive stars use up their fuel quickly."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Stellar Lifetimes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/startime.html",
+     "quote": "The lifetime of a star would be simply proportional to the mass of fuel available divided by the luminosity if the luminosity were constant."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "What opens the hose",
+   "text": [
+    "The star's own weight does. More mass presses down harder on the core, which heats it up, and the hotter it gets, the faster it fuses."
+   ],
+   "sources": [
+    {
+     "name": "NASA, Stars",
+     "url": "https://science.nasa.gov/universe/stars/",
+     "quote": "More massive stars must burn fuel at a higher rate to generate the energy that keeps them from collapsing under their own weight."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "This requires a high central Pressure."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Nuclear reaction rates are very sensitive to core temperature"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "Higher mass leads to Higher compression, which leads to Higher central density and temperature, which leads to MUCH faster fusion, which leads to MUCH higher luminosity."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "The higher the mass of the star, the more the core is compressed, and the hotter it can get."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "Fusion reactions depend strongly on temperature; the higher the temperature, the faster the reaction proceeds."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "stars-mass-1",
+   "type": "pick",
+   "ask": "One star starts with 10 times as much mass as another. Which runs out of core hydrogen first?",
+   "options": [
+    "The heavy one, far sooner",
+    "The light one, as it has less",
+    "The heavy one, just barely sooner",
+    "Neither, they run out together"
+   ],
+   "answer": 0,
+   "why": "The heavy star does start with more fuel, so it's natural to expect it to last. But it burns that fuel so much faster that the extra never makes up for it.",
+   "sources": [
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "More massive stars use up their fuel more rapidly than less massive ones."
+    },
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "However, a more massive star uses its fuel faster, and may only be on the main sequence for millions of years."
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "The mass (M) of a star is a measure of how much fuel it has."
+    }
+   ]
+  },
+  {
+   "id": "stars-mass-5",
+   "type": "recall",
+   "say": false,
+   "ask": "A star's long steady stage ends when it runs out of something. What, and where in the star?",
+   "answer": "It runs out of hydrogen in its core.",
+   "ideas": [
+    {
+     "text": "Hydrogen",
+     "words": [
+      "hydrogen"
+     ]
+    },
+    {
+     "text": "In the core",
+     "words": [
+      "\\bcore|center|centre|middle"
+     ]
+    }
+   ],
+   "why": "Only the core is hot enough for fusion during this stage. There can still be plenty of hydrogen farther out when the core's supply is gone.",
+   "sources": [
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "Eventually the core of the star runs out of hydrogen."
+    },
+    {
+     "name": "The Schools' Observatory, Red Giant",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/redgiant",
+     "quote": "When the hydrogen in the centre of a star runs out, the star begins to use hydrogen further out from its core."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 15",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture15.html",
+     "quote": "H burning zone moves into a thin shell surrounding the core"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "only the hydrogen in the Sun's core is able to be fused; the hydrogen in the Sun's outer layers is at too cool a temperature to fuse"
+    },
+    {
+     "name": "UC San Diego, Earthguide",
+     "url": "https://earthguide.ucsd.edu/virtualmuseum/content/sunstructnucfusion.html",
+     "quote": "In the core, pressures and temperatures are high enough to force fusion"
+    }
+   ]
+  },
+  {
+   "id": "stars-mass-4",
+   "type": "recall",
+   "say": false,
+   "ask": "About how long does a star like the Sun spend fusing hydrogen in its core?",
+   "answer": "About 10 billion years.",
+   "ideas": [
+    {
+     "text": "About 10",
+     "words": [
+      "\\b10\\b|\\bten\\b"
+     ]
+    },
+    {
+     "text": "Billion years",
+     "words": [
+      "billion"
+     ]
+    }
+   ],
+   "why": "That's the whole stretch from start to finish, so the Sun isn't about to run out.",
+   "sources": [
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "Our sun will spend about 10 billion years on the main sequence."
+    },
+    {
+     "name": "The Schools' Observatory, Main Sequence",
+     "url": "https://www.schoolsobservatory.org/learn/astro/stars/cycle/mainsequence",
+     "quote": "Our Sun is about 5,000 million years into its 10,000 million-year main-sequence."
+    },
+    {
+     "name": "NASA, Stars",
+     "url": "https://science.nasa.gov/universe/stars/",
+     "quote": "Our Sun is roughly midway through its main sequence stage."
+    }
+   ]
+  },
+  {
+   "id": "stars-mass-2",
+   "type": "recall",
+   "say": true,
+   "ask": "Why does a heavier star burn through its hydrogen so much faster?",
+   "answer": "More mass means more weight pressing on the core, so the core is squeezed harder and gets hotter, and fusion runs much faster.",
+   "ideas": [
+    {
+     "text": "More weight squeezes the core",
+     "words": [
+      "weight|gravity|squeez|press|crush|compress"
+     ]
+    },
+    {
+     "text": "A hotter core",
+     "words": [
+      "\\bhot|temperature|\\bheat"
+     ]
+    },
+    {
+     "text": "Fusion goes much faster",
+     "words": [
+      "\\bfast|quick|\\brate|more fusion"
+     ]
+    }
+   ],
+   "why": "There's nothing wrong with a heavy star's fuel. Its own weight heats the core, and because fusion speeds up so sharply with heat, the hydrogen goes fast.",
+   "sources": [
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Upper Main-Sequence stars have M > 1.2 M sun T Core > 18 Million K"
+    },
+    {
+     "name": "NASA, Stars",
+     "url": "https://science.nasa.gov/universe/stars/",
+     "quote": "More massive stars must burn fuel at a higher rate to generate the energy that keeps them from collapsing under their own weight."
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Nuclear reaction rates are very sensitive to core temperature"
+    },
+    {
+     "name": "Ohio State University, Astronomy 162 (Ryden), lecture 14: The Main Sequence",
+     "url": "https://www.astronomy.ohio-state.edu/ryden.1/ast162_4/notes14.html",
+     "quote": "Higher mass leads to Higher compression, which leads to Higher central density and temperature, which leads to MUCH faster fusion, which leads to MUCH higher luminosity."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "The higher the mass of the star, the more the core is compressed, and the hotter it can get."
+    },
+    {
+     "name": "NASA, Imagine the Universe: supernova classroom poster",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/xmm/classroom/docs/supernova_poster_back.pdf",
+     "quote": "Fusion reactions depend strongly on temperature; the higher the temperature, the faster the reaction proceeds."
+    }
+   ]
+  },
+  {
+   "id": "stars-mass-3",
+   "type": "pick",
+   "ask": "A star has 10 times the Sun's mass. About how much more light does it give off?",
+   "options": [
+    "Thousands of times as much",
+    "About 10 times as much",
+    "About 20 times as much",
+    "About the same amount"
+   ],
+   "answer": 0,
+   "why": "Ten times is the natural guess, but it assumes that fuel and spending go up together. This star has about 10 times the fuel and gets through it thousands of times as fast.",
+   "sources": [
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "Mass-Luminosity Relation for Main Sequence Stars that L = M 4"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Mass-Luminosity Relationship",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/herrus.html",
+     "quote": "For main sequence stars, the luminosity increases with the mass with the approximate power law"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Mass-Luminosity Relationship",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/herrus.html",
+     "quote": "The value of 3.5 is most commonly used, and will be used in an estimate of stellar lifetimes."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics: Stellar Lifetimes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Astro/startime.html",
+     "quote": "The luminosity of a star is a measure of its energy output, and therefore a measure of how rapidly it is using up its fuel supply."
+    }
+   ]
+  },
+  {
+   "id": "stars-mass-6",
+   "type": "pick",
+   "ask": "A cluster of stars all formed together. It still has very heavy stars fusing hydrogen in their cores. What can you tell?",
+   "options": [
+    "The cluster is young",
+    "The cluster is very old",
+    "All its stars are heavy",
+    "Its stars will never die"
+   ],
+   "answer": 0,
+   "why": "Very heavy stars only last a few million years. If some of them are still going, the cluster can't be much older than that.",
+   "sources": [
+    {
+     "name": "NASA, Imagine the Universe: Stars",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html",
+     "quote": "a more massive star uses its fuel faster, and may only be on the main sequence for millions of years"
+    },
+    {
+     "name": "Ohio State University, Astronomy 1144, lecture 14",
+     "url": "https://www.astronomy.ohio-state.edu/thompson.1847/1144/Lecture14.html",
+     "quote": "If you see an O or B dwarf star, it must be relatively young as O and B stars evolve very rapidly and live for only a few Million years."
+    },
+    {
+     "name": "University of Texas at Dallas, Lifetimes of Stars",
+     "url": "https://sme.utdallas.edu/files/2021/09/Lifetime_Table.pdf",
+     "quote": "40 x MSun 3 million years"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

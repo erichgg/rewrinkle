@@ -1,0 +1,943 @@
+{
+ "id": "brain-neuron",
+ "name": "How a nerve cell fires",
+ "hook": "Your nerves run on electricity, so why are they millions of times slower than a wire?",
+ "photo": {
+  "file": "brain-gfp-neurons.jpg",
+  "alt": "Glowing nerve cells joined by thin branching threads",
+  "shows": "Rat nerve cells grown in the lab, made to glow with a green fluorescent protein. A fluorescence picture taken through a microscope.",
+  "by": "ManuelSchottdorf",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:GFP_Neurons.png"
+ },
+ "guess": "brain-neuron-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "brain-neuron-1"
+  },
+  {
+   "do": "read",
+   "title": "A cell built to pass messages",
+   "text": [
+    "Your nerve cells are called neurons. Each has branches called dendrites that take messages in, and one long cable, the axon, that sends a message out.",
+    "When the cell is resting, its inside is electrically negative compared with the outside. Remember that, because the signal is a quick change in that charge."
+   ],
+   "photo": {
+    "file": "brain-neuron-fig.jpg",
+    "alt": "A labeled nerve cell with dendrites, cell body, and a long axon",
+    "shows": "Diagram: the parts of a nerve cell.",
+    "by": "BruceBlaus",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png"
+   },
+   "sources": [
+    {
+     "name": "Queensland Brain Institute, What is a neuron?",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/what-neuron",
+     "quote": "A dendrite (tree branch) is where a neuron receives input from other cells."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "Dendrites are the region where one neuron receives connections from other neurons."
+    },
+    {
+     "name": "Queensland Brain Institute, What is a neuron?",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/what-neuron",
+     "quote": "Dendrites branch as they move towards their tips, just like tree branches do"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 8",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter08.html",
+     "quote": "The dendritic processes may branch extensively and are often covered with projections known as dendritic spines."
+    },
+    {
+     "name": "Queensland Brain Institute, Axons: the cable transmission of neurons",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/axons-cable-transmission-neurons",
+     "quote": "Each neuron in your brain has one long cable that snakes away from the main part of the cell."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "The axon is a key component of nerve cells over which information is transmitted from one part of the neuron (e.g., the cell body) to the terminal regions of the neuron."
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "the transmitting part of the neuron."
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "Normally, the inside of the cell is more negative than the outside"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "A potential of about -60 millivolts inside negative with respect to the outside is recorded."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Cell Membrane Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/mempot.html",
+     "quote": "In the rest state, the inside of the nerve cell membrane is negative with respect to the outside (typically about -70 millivolts)."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "The action potential is associated with a very rapid depolarization"
+    },
+    {
+     "name": "Queensland Brain Institute, What is a neuron?",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/what-neuron",
+     "quote": "Neurons (also called neurones or nerve cells) are the fundamental units of the brain and nervous system"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 8",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter08.html",
+     "quote": "Each neuron has only one axon"
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "Brief (~1 ms) electrical event typically generated in the axon that signals the neuron as 'active'."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "brain-neuron-2"
+  },
+  {
+   "do": "find",
+   "ask": "This is a real nerve cell and its neighbors. Tap the round body of the middle large cell.",
+   "photo": {
+    "file": "brain-purkinje.jpg",
+    "alt": "Large pear-shaped nerve cells with branching arms",
+    "shows": "Purkinje cells, a kind of nerve cell, in a dog's cerebellum. Light microscope.",
+    "by": "Lennart Rikk",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Neurons_(Purkinje_cells).jpg"
+   },
+   "x": 0.668,
+   "y": 0.436,
+   "r": 0.078,
+   "why": "The pear-shaped blob is the cell body, which holds the nucleus. The branches spreading out of it are dendrites.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "Dendrites are the region where one neuron receives connections from other neurons."
+    },
+    {
+     "name": "Queensland Brain Institute, What is a neuron?",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/what-neuron",
+     "quote": "Dendrites branch as they move towards their tips, just like tree branches do"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "The cell body or soma contains the nucleus and the other organelles necessary for cellular function."
+    },
+    {
+     "name": "Queensland Brain Institute, What is a neuron?",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/what-neuron",
+     "quote": "The soma (tree trunk) is where the nucleus lies"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "The spike",
+   "text": [
+    "The cell's skin has tiny gates in it. If incoming messages push the charge past a trigger point, called the threshold, gates open and sodium rushes in. Sodium is positive, so the inside flips from negative to positive.",
+    "Then potassium, which is positive too, flows out, and the inside turns negative again. That quick flip and back is called a spike, or action potential, and a stronger push doesn't make it any bigger. It sets off the next patch of the axon, which sets off the one after that."
+   ],
+   "photo": {
+    "file": "brain-spike.jpg",
+    "alt": "A voltage trace that shoots up and falls back, with charges crossing an axon's membrane",
+    "shows": "Diagram: the voltage at one spot on an axon as the signal passes.",
+    "by": "Gb Kim, the Explorer's Guide to Biology",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Action_Potential.png"
+   },
+   "sources": [
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "There are many channels sitting in the cell membrane (the boundary between a cell’s inside and outside) that allow positive or negative ions to flow into and out of the cell."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "these channels were normally closed but could be opened by a depolarization"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "The voltage at which the depolarization becomes sufficient to trigger an action potential is called the threshold."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "Once the threshold is reached, more sodium gates open and Na+ ions flood into the cell, raising the voltage rapidly."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "at the peak of the action potential, the membrane becomes highly permeable to sodium"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 1",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter01.html",
+     "quote": "the inside of the cell is negative and this negativity attracts the positive sodium ions."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "The depolarization continues until the interior cell potential goes positive to about 30mV."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 1",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter01.html",
+     "quote": "The region of the action potential between the 0 mV level and the peak amplitude is the overshoot."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "the free diffusion of potassium out of the cell drives the potential back toward negative values in the process called repolarization"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "diffusion of K+ ions tends to make the cell negative."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "the K+ conductance begins to increase significantly and a second force contributes to repolarization."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "The action potential is associated with a very rapid depolarization"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "known as a spike or an impulse."
+    },
+    {
+     "name": "Queensland Brain Institute, How do neurons work?",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/how-do-neurons-work",
+     "quote": "electrical events called action potentials, which are also known as nerve impulses, or spikes."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "voltage-dependent sodium channels in the adjacent region of the membrane will be opened and a \"new\" action potential will be initiated."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "This self-propagating wave of depolarization travels down the axon and ends in the nerve terminal."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "the amount of Na+ that comes into the cell and the amount of K+ that leaves are insignificant"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "the amplitude of that action potential is the same as the action potential trigged by a just-threshold stimulus."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Properties of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_2/C4_2.html",
+     "quote": "The action potential response is 'all-or-none', meaning that the height and duration of the action potential do not change significantly as the suprathreshold currents increase in size."
+    },
+    {
+     "name": "Nobel Prize, medicine 1932, speed read",
+     "url": "https://www.nobelprize.org/prizes/medicine/1932/speedread/",
+     "quote": "the explosive waves of impulses discharged along the nerve are always the same size, regardless of how strong the stimulus is"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "brain-neuron-3"
+  },
+  {
+   "do": "order",
+   "ask": "Put one spike in order.",
+   "first": "Happens first",
+   "last": "Happens last",
+   "items": [
+    {
+     "name": "Messages arrive at the dendrites",
+     "value": "Input"
+    },
+    {
+     "name": "The charge reaches the threshold",
+     "value": "Trigger"
+    },
+    {
+     "name": "Sodium rushes in",
+     "value": "Flip"
+    },
+    {
+     "name": "Potassium flows out",
+     "value": "Reset"
+    }
+   ],
+   "why": "Nothing fires until the messages push the charge to the threshold. Then the gates open, sodium flips the charge, and potassium puts it back.",
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "A stimulus is received by the dendrites of a nerve cell."
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "Dendrites receive synaptic inputs from axons, with the sum total of dendritic inputs determining whether the neuron will fire an action potential."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "The voltage at which the depolarization becomes sufficient to trigger an action potential is called the threshold."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "if such stimuli do not cause the potential to rise to the threshold level, the cell will tend to settle back down to equilibrium"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "Once the threshold is reached, more sodium gates open and Na+ ions flood into the cell, raising the voltage rapidly."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "at the peak of the action potential, the membrane becomes highly permeable to sodium"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "the free diffusion of potassium out of the cell drives the potential back toward negative values in the process called repolarization"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "the K+ channels are slower to activate or open"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 1",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter01.html",
+     "quote": "The return of the membrane potential to the resting potential is called the repolarization phase."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "brain-neuron-4"
+  },
+  {
+   "do": "read",
+   "title": "Slower than a wire",
+   "text": [
+    "Electricity in a wire moves at close to the speed of light, so you might expect a nerve to be just as quick. But a nerve has to rebuild its signal as it goes, gate after gate, and even the fastest axons only manage around 100 meters a second.",
+    "Those fast ones are wrapped in myelin, a fatty insulation with small gaps in it. The signal only has to be rebuilt at the gaps, so it covers ground much faster than it would on a bare axon."
+   ],
+   "photo": {
+    "file": "brain-myelin.jpg",
+    "alt": "A nerve cell whose axon is wrapped in segments with gaps between them",
+    "shows": "Diagram: myelin wraps the axon, with small gaps left bare.",
+    "by": "NickGorton",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Neuron1.jpg"
+   },
+   "sources": [
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "The speed that electrical excitation travels down an axon is much slower than the speed of current flowing through a wire."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "because it travels at the speed of light"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Microscopic View of Electric Current",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/electric/miccur.html",
+     "quote": "It is the change or \"signal\" which propagates along wires at essentially the speed of light."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "voltage-dependent sodium channels in the adjacent region of the membrane will be opened and a \"new\" action potential will be initiated."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "This cycle of local circuit flows initiating an action potential in front of the traveling action potential wave front repeats itself continuously as the action potential travels down the axon."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "Conduction is fast between nodes and then slows down in the node as a new action potential is triggered"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "the propagation velocity of the action potentials in nerves can vary from 100 meters per second"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "The rate of electrical conduction in an axon is vastly slower, varying over the range 0.1 to 100 m/s."
+    },
+    {
+     "name": "Queensland Brain Institute, Axons: the cable transmission of neurons",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/axons-cable-transmission-neurons",
+     "quote": "Some axons are encased in a fatty substance called myelin"
+    },
+    {
+     "name": "Frontiers in Neuroscience, Oligodendrocytes and myelination",
+     "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1618468/full",
+     "quote": "The myelin sheath is rich in lipids (70%) and proteins (30%)"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "This can be achieved by coating axons with a thick insulating sheath known as myelin."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "Instead of coating the entire axon with the myelin, only sections are coated and some regions called nodes are left bare."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "There are periodic breaks in the myelin sheath known as nodes of Ranvier."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "Each node acts as a \"relay station\" that renews the decremented signal."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "In effect, the action potential jumps from node to node down the axon."
+    },
+    {
+     "name": "Frontiers in Neuroscience, Oligodendrocytes and myelination",
+     "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1618468/full",
+     "quote": "Myelin significantly enhances the velocity of nerve impulse conduction through saltatory conduction"
+    },
+    {
+     "name": "Frontiers in Neuroscience, Oligodendrocytes and myelination",
+     "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1618468/full",
+     "quote": "This mechanism eliminates the need for sequential ion channel activation along the axon, allowing myelinated fibers to achieve transmission speeds up to 50 times faster than their unmyelinated counterparts"
+    }
+   ]
+  },
+  {
+   "do": "bet",
+   "ask": "About how fast do the fastest nerve signals travel?",
+   "unit": "meters per second",
+   "low": 1,
+   "high": 300000000,
+   "log": true,
+   "answer": 100,
+   "shown": "about 100 meters per second",
+   "why": "At that speed, a signal covers a meter, about the length of your longest axons, in about a hundredth of a second. It's still millions of times slower than electricity in a wire.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "the propagation velocity of the action potentials in nerves can vary from 100 meters per second"
+    },
+    {
+     "name": "Harvard BioNumbers, 108982",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108982",
+     "quote": "enables action potentials to propagate at 50 to 100 m/sec"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "Axons can be rather long extending up to a meter or so in some human sensory and motor nerve cells."
+    },
+    {
+     "name": "Queensland Brain Institute, Axons: the cable transmission of neurons",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/axons-cable-transmission-neurons",
+     "quote": "the longest ones, such as those that go from the brain down the spinal cord, can extend for more than a metre"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "Current flow in a wire is close to instantaneous at the dimensions of typical electrical circuits, because it travels at the speed of light"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Microscopic View of Electric Current",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/electric/miccur.html",
+     "quote": "It is the change or \"signal\" which propagates along wires at essentially the speed of light."
+    },
+    {
+     "name": "NIST, Meter",
+     "url": "https://www.nist.gov/si-redefinition/meter",
+     "quote": "This definition also locked the speed of light at 299,792,458 meters per second in a vacuum."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "brain-neuron-5"
+  },
+  {
+   "do": "ask",
+   "q": "brain-neuron-1"
+  },
+  {
+   "do": "ask",
+   "q": "brain-neuron-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Like a lit fuse",
+   "text": [
+    "If a match is too weak, a fuse won't catch. But once it does, it burns the same no matter how big the match was. A spike works that way too. Below the threshold you get nothing, and above it you get a full-size spike."
+   ],
+   "photo": {
+    "file": "brain-spike.jpg",
+    "alt": "A voltage trace that shoots up and falls back, with charges crossing an axon's membrane",
+    "shows": "Diagram: the voltage at one spot on an axon as the signal passes.",
+    "by": "Gb Kim, the Explorer's Guide to Biology",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Action_Potential.png"
+   },
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "You can think of an axon as a piece of wire coated with gunpowder"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "If a sufficient stimulus (heat) is delivered to the wire, the gunpowder will ignite"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "the amplitude of that action potential is the same as the action potential trigged by a just-threshold stimulus."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "if such stimuli do not cause the potential to rise to the threshold level, the cell will tend to settle back down to equilibrium"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Properties of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_2/C4_2.html",
+     "quote": "The action potential response is 'all-or-none', meaning that the height and duration of the action potential do not change significantly as the suprathreshold currents increase in size."
+    },
+    {
+     "name": "Nobel Prize, medicine 1932, speed read",
+     "url": "https://www.nobelprize.org/prizes/medicine/1932/speedread/",
+     "quote": "the explosive waves of impulses discharged along the nerve are always the same size, regardless of how strong the stimulus is"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Passing it along",
+   "text": [
+    "Each burning bit of fuse lights the bit next to it, and each patch of an axon that flips sets off the next patch.",
+    "Since a spike can't get any bigger, the cell needs another way to say \"harder.\" It fires again and again, faster."
+   ],
+   "photo": {
+    "file": "brain-neuron-fig.jpg",
+    "alt": "A labeled nerve cell with dendrites, cell body, and a long axon",
+    "shows": "Diagram: the parts of a nerve cell.",
+    "by": "BruceBlaus",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png"
+   },
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "the heat will spread along the wire to adjacent regions and cause the gunpowder in the adjacent regions to ignite."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "This charge distribution will then spread to the next region and initiate other \"new\" action potentials."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "This cycle of local circuit flows initiating an action potential in front of the traveling action potential wave front repeats itself continuously as the action potential travels down the axon."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "the nervous system encodes information not in terms of the changes in the amplitude of action potentials, but rather in their frequency."
+    },
+    {
+     "name": "Nobel Prize, medicine 1932, speed read",
+     "url": "https://www.nobelprize.org/prizes/medicine/1932/speedread/",
+     "quote": "As stronger stimulations only increase the number of impulses that are produced every second, Adrian deduced that nerve fibres must have an all-or-nothing response."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "brain-neuron-1",
+   "type": "pick",
+   "ask": "What actually carries a signal along a nerve cell?",
+   "options": [
+    "Electrons streaming down its length, the way current runs in a wire",
+    "A flip in electric charge across the cell's skin, remade spot after spot",
+    "A chemical that slowly drifts from one end of the cell to the other",
+    "A tiny physical shake that travels along it, like a tug on a string"
+   ],
+   "answer": 1,
+   "why": "Charged atoms cross the cell's skin at one spot, and that sets off the same thing at the next. So the signal is a flip that gets passed along, and no stream of electrons carries it.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "This charge distribution will then spread to the next region and initiate other \"new\" action potentials."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "This cycle of local circuit flows initiating an action potential in front of the traveling action potential wave front repeats itself continuously as the action potential travels down the axon."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "This self-propagating wave of depolarization travels down the axon and ends in the nerve terminal."
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "There are many channels sitting in the cell membrane (the boundary between a cell’s inside and outside) that allow positive or negative ions to flow into and out of the cell."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "Once the threshold is reached, more sodium gates open and Na+ ions flood into the cell, raising the voltage rapidly."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Equivalent components",
+     "url": "https://neurotext.library.stonybrook.edu/C3/C3_2/C3_2.html",
+     "quote": "In a conventional electronic circuit, the electric current is carried by the flow of electrons in a copper wire."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Equivalent components",
+     "url": "https://neurotext.library.stonybrook.edu/C3/C3_2/C3_2.html",
+     "quote": "In biological systems electric charge is carried by the movement of ions in the electrolyte solutions inside and surrounding the cell."
+    },
+    {
+     "name": "Current Opinion in Neurobiology, Subcellular control of membrane excitability in the axon",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919308/",
+     "quote": "Unlike an electrical wire where current is uniformly carried by electrons, axons carry current along their membrane using the flow of ions through precisely gated Na+ and K+ channels."
+    }
+   ]
+  },
+  {
+   "id": "brain-neuron-2",
+   "type": "pick",
+   "ask": "Which part of a nerve cell mainly takes in messages from other cells?",
+   "options": [
+    "The axon",
+    "The myelin",
+    "The dendrites",
+    "The nucleus"
+   ],
+   "answer": 2,
+   "why": "Dendrites are the branches that receive. The axon is easy to mix up with them, but it's the long cable that sends.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "Dendrites are the region where one neuron receives connections from other neurons."
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "Dendrites receive synaptic inputs from axons, with the sum total of dendritic inputs determining whether the neuron will fire an action potential."
+    },
+    {
+     "name": "Queensland Brain Institute, What is a neuron?",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/what-neuron",
+     "quote": "A dendrite (tree branch) is where a neuron receives input from other cells."
+    },
+    {
+     "name": "Queensland Brain Institute, Axons: the cable transmission of neurons",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/axons-cable-transmission-neurons",
+     "quote": "Each neuron in your brain has one long cable that snakes away from the main part of the cell."
+    },
+    {
+     "name": "Queensland Brain Institute, What is a neuron?",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/what-neuron",
+     "quote": "The axon (tree roots) is the output structure of the neuron"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "The axon is a key component of nerve cells over which information is transmitted from one part of the neuron (e.g., the cell body) to the terminal regions of the neuron."
+    }
+   ]
+  },
+  {
+   "id": "brain-neuron-3",
+   "type": "recall",
+   "say": false,
+   "ask": "When a nerve cell fires, which charged particle rushes in, and what does that do to the charge inside?",
+   "answer": "Sodium rushes in, and because it's positive, the inside of the cell turns positive for a moment.",
+   "ideas": [
+    {
+     "text": "Sodium goes in",
+     "words": [
+      "sodium|\\bna\\b"
+     ]
+    },
+    {
+     "text": "The inside turns positive",
+     "words": [
+      "it positive|inside positive|charge positive|cell positive|to positive|more positive|turns positive|goes positive|becomes positive|gets positive|positive inside|less negative"
+     ]
+    }
+   ],
+   "why": "The inside starts out negative, so a rush of positive sodium flips it. When potassium leaves, it turns negative again.",
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "Once the threshold is reached, more sodium gates open and Na+ ions flood into the cell, raising the voltage rapidly."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "at the peak of the action potential, the membrane becomes highly permeable to sodium"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 1",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter01.html",
+     "quote": "the inside of the cell is negative and this negativity attracts the positive sodium ions."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "The depolarization continues until the interior cell potential goes positive to about 30mV."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 1",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter01.html",
+     "quote": "The region of the action potential between the 0 mV level and the peak amplitude is the overshoot."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "diffusion of K+ ions tends to make the cell negative."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "the free diffusion of potassium out of the cell drives the potential back toward negative values in the process called repolarization"
+    }
+   ]
+  },
+  {
+   "id": "brain-neuron-4",
+   "type": "recall",
+   "say": true,
+   "ask": "Every spike a nerve cell fires is the same size. So how can it tell your brain that a pinch was hard and not light?",
+   "answer": "A stronger pinch makes the cell fire more spikes each second. The spikes don't get bigger.",
+   "ideas": [
+    {
+     "text": "More spikes each second",
+     "words": [
+      "more spikes|more signals|more impulses|more often|more times|more frequent|more of them|fires more|fire more|firing more|fires faster|fire faster|firing faster|firing rate|\\brate of|higher rate|faster rate|frequen|per second|closer together"
+     ]
+    },
+    {
+     "text": "Spike size stays the same",
+     "words": [
+      "\\bsame\\b|n't get bigger|n't get any bigger|not get bigger|n't bigger|not bigger|no bigger|n't grow|n't change|not change|n't get larger|no larger|all or nothing|all-or-nothing|all or none|size stays|identical"
+     ]
+    }
+   ],
+   "why": "You'd expect a harder pinch to make a bigger spike, but a spike is all or nothing. What changes is how often the cell fires.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "the nervous system encodes information not in terms of the changes in the amplitude of action potentials, but rather in their frequency."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "The greater the intensity of a mechanical stimulus to a touch receptor, the greater the number of action potentials"
+    },
+    {
+     "name": "Nobel Prize, medicine 1932, speed read",
+     "url": "https://www.nobelprize.org/prizes/medicine/1932/speedread/",
+     "quote": "the explosive waves of impulses discharged along the nerve are always the same size, regardless of how strong the stimulus is"
+    },
+    {
+     "name": "Nobel Prize, medicine 1932, speed read",
+     "url": "https://www.nobelprize.org/prizes/medicine/1932/speedread/",
+     "quote": "As stronger stimulations only increase the number of impulses that are produced every second, Adrian deduced that nerve fibres must have an all-or-nothing response."
+    }
+   ]
+  },
+  {
+   "id": "brain-neuron-5",
+   "type": "pick",
+   "ask": "Why does wrapping an axon in myelin make the signal faster?",
+   "options": [
+    "It insulates, so the charge only has to be remade at the gaps",
+    "It adds extra sodium, so each spike comes out much bigger",
+    "It turns the axon into metal-like wire that carries electrons",
+    "It shortens the axon, so there's less distance to cover"
+   ],
+   "answer": 0,
+   "why": "Myelin keeps current from leaking out, so the signal can jump from one gap to the next. The spikes don't get any bigger.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "This can be achieved by coating axons with a thick insulating sheath known as myelin."
+    },
+    {
+     "name": "Queensland Brain Institute, Axons: the cable transmission of neurons",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/axons-cable-transmission-neurons",
+     "quote": "Myelin acts as a form of insulation for axons, helping to send their signals over long distances."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "If the resistance of the membrane (Rm) is high, less will leak out and relatively more will move along the axon."
+    },
+    {
+     "name": "Frontiers in Neuroscience, Oligodendrocytes and myelination",
+     "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1618468/full",
+     "quote": "The lipid bilayer structure of myelin serves to electrically insulate axons from adjacent tissues, thereby preventing signal leakage or cross-talk during impulse conduction"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "Each node acts as a \"relay station\" that renews the decremented signal."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "In effect, the action potential jumps from node to node down the axon."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Properties of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_2/C4_2.html",
+     "quote": "The action potential response is 'all-or-none', meaning that the height and duration of the action potential do not change significantly as the suprathreshold currents increase in size."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "vertebrates have developed specialized cells whose function is to increase the membrane resistance of the axon by producing a myelin sheath around the axon"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "Either increasing membrane resistance or decreasing axial resistance will result in more current flowing inside the axon, as opposed to flowing across the cell membrane."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "First, they are elicited in an all-or-nothing fashion."
+    }
+   ]
+  },
+  {
+   "id": "brain-neuron-6",
+   "type": "pick",
+   "ask": "A disease strips the myelin off some of a person's axons. What would you expect?",
+   "options": [
+    "Signals in those axons speed up",
+    "Each spike in them grows larger",
+    "Signals start running backward",
+    "Signals in those axons slow down"
+   ],
+   "answer": 3,
+   "why": "Losing a covering might sound like less in the way, but the covering was helping. Without it, current leaks out and the signal slows down, which is what happens in multiple sclerosis.",
+   "sources": [
+    {
+     "name": "PLOS One, Parallel Changes in Structural and Functional Measures of Optic Nerve Myelination after Optic Neuritis",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0121084",
+     "quote": "Since speed of conduction slows down dramatically in demyelinated fibers due to change from saltatory to continuous mode"
+    },
+    {
+     "name": "Frontiers in Cellular Neuroscience, Loss of Saltation and Presynaptic Action Potential Failure in Demyelinated Axons",
+     "url": "https://www.frontiersin.org/articles/10.3389/fncel.2017.00045/full",
+     "quote": "In the main axon, we find that myelin loss switches the modality of AP propagation from rapid saltation towards a slow continuous wave."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "This can be achieved by coating axons with a thick insulating sheath known as myelin."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 3",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter03.html",
+     "quote": "If the resistance of the membrane (Rm) is high, less will leak out and relatively more will move along the axon."
+    },
+    {
+     "name": "Frontiers in Neuroscience, Oligodendrocytes and myelination",
+     "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1618468/full",
+     "quote": "The lipid bilayer structure of myelin serves to electrically insulate axons from adjacent tissues, thereby preventing signal leakage or cross-talk during impulse conduction"
+    },
+    {
+     "name": "PLOS One, Subtle Paranodal Injury Slows Impulse Conduction in a Mathematical Model of Myelinated Axons",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0067767",
+     "quote": "demyelinating diseases such as multiple sclerosis"
+    },
+    {
+     "name": "Frontiers in Cellular Neuroscience, New views on the complex interplay between degeneration and autoimmunity in multiple sclerosis",
+     "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2024.1426231/full",
+     "quote": "demyelination is a constant finding in both white and gray matter regions pointing to the myelinating unit (the myelin sheath and oligodendrocyte) as a key target in this disease"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "vertebrates have developed specialized cells whose function is to increase the membrane resistance of the axon by producing a myelin sheath around the axon"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "Either increasing membrane resistance or decreasing axial resistance will result in more current flowing inside the axon, as opposed to flowing across the cell membrane."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

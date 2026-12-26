@@ -1,0 +1,534 @@
+{
+ "id": "bogong-moth",
+ "title": "Bogong moth",
+ "subject": "Life",
+ "hook": "A small brown moth flies hundreds of kilometers to a mountain cave it has never seen.",
+ "photo": {
+  "file": "art-moth.jpg",
+  "alt": "A brown moth with two pale spots on each wing, resting on wood",
+  "shows": "An adult bogong moth",
+  "by": "Donald Hobern",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Agrotis_infusa.jpg"
+ },
+ "body": [
+  {
+   "h": "",
+   "text": [
+    "Every summer, cool caves high in the Australian Alps fill with small brown moths. They pack onto the rock in the dark, as many as 17,000 to a square meter, and barely move for months.",
+    "These are bogong moths, and some have flown up to 1,000 kilometers (about 600 miles) to get here. They come up in the spring, and those that survive the summer fly back in the autumn, breed, and die."
+   ],
+   "sources": [
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "embark on a remarkable long-distance migration of up to 1000 km towards the high alpine areas of southeastern Australia"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Here they stay in a dormant torpid state (known as “estivation”) for up to 4 months"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "an astonishing 17,000 of them per square metre"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Then, awakened from their long dormancy, these moths leave their caves and return to where they came from"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Once there they mate, lay their eggs and die"
+    },
+    {
+     "name": "Austral Entomology, Green and others, 2021, Lund University record",
+     "url": "https://lup.lub.lu.se/record/f14b555f-ef4d-4c8d-91de-96f4e58349c0",
+     "quote": "Each Spring, as many as four billion moths are estimated to arrive in the Australian Alps to aestivate in cool mountain caves"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "until the beginning of the following autumn"
+    }
+   ]
+  },
+  {
+   "h": "Why leave home",
+   "text": [
+    "Bogong moths grow up on the plains and lowlands of southeastern Australia, where the larvae feed through the winter on broad-leaved pasture plants and weeds. Summer is a hard time to raise young there, because it's hot, those plants grow scarce, and grasses the larvae won't eat take over.",
+    "So the adults put breeding off. They head for the mountains before they're sexually mature, feeding on flowers along the way, and they arrive with a big store of fat that they live off all summer."
+   ],
+   "sources": [
+    {
+     "name": "Austral Entomology, Green and others, 2021, Lund University record",
+     "url": "https://lup.lub.lu.se/record/f14b555f-ef4d-4c8d-91de-96f4e58349c0",
+     "quote": "a return journey from the plains of southeast Australia to the Australian Alps"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Flying from the dry plains of southern Queensland, western and northwestern New South Wales (NSW) and western Victoria"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "all of which had broadleaved weeds, particularly clover"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "with larval food plants, abundant during the winter, becoming scarce later in the spring and over the summer unpalatable perennial grasses predominate"
+    },
+    {
+     "name": "Journal of Comparative Physiology A, Brauburger and others, 2025, open at NIH",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13086690/",
+     "quote": "to escape the summer heat of its breeding grounds"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "migrating Bogong moths are sexually immature"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "During the spring migration Bogong moths feed en route"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "On arrival in the mountains their abdomen contains 66% fat (by dry weight) in males"
+    },
+    {
+     "name": "Australian Museum, Bogong Moth",
+     "url": "https://australian.museum/learn/animals/insects/bogong-moth/",
+     "quote": "remain dormant, living off their fat reserves"
+    },
+    {
+     "name": "Australian Museum, Bogong Moth",
+     "url": "https://australian.museum/learn/animals/insects/bogong-moth/",
+     "quote": "During winter, Bogongs feed inland as black cutworms on seedlings of wide-leafed plants"
+    },
+    {
+     "name": "Threatened Species Recovery Hub, Wintle and others, 2021",
+     "url": "https://www.nespthreatenedspecies.edu.au/media/ochi0y3o/3-2-8-the-bogong-moth-interim-report_v3.pdf",
+     "quote": "As the weather cools and the dicotyledonous annuals that the larvae feed on start to grow, the moths return to the lowland to breed and lay eggs"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "feed on early spring flowers"
+    }
+   ]
+  },
+  {
+   "h": "Finding the way",
+   "text": [
+    "They fly at night, to a place they've never been, and for a long time nobody knew how they managed it.",
+    "In 2018, a study concluded that the moths can sense Earth's magnetic field and use it together with landmarks they can see to steer. Then, in 2025, a team showed that the moths can also steer by the stars, and found neurons that respond to a starry sky. Their results point to two compasses, the stars and Earth's magnetic field."
+   ],
+   "sources": [
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "How naïve moths manage this remarkable migratory feat still remains a mystery"
+    },
+    {
+     "name": "Nature, Dreyer and others, 2025, Lund University record",
+     "url": "https://lup.lub.lu.se/record/003f3cbf-b321-42d9-a7df-3b9d8db42378",
+     "quote": "migrating up to 1,000 km to a place that they have never previously visited"
+    },
+    {
+     "name": "Current Biology, Dreyer and others, 2018, Lund University record",
+     "url": "https://lup.lub.lu.se/record/dce73200-b157-4cd8-86fc-afab5b52fd80",
+     "quote": "Here we show that Bogong moths can sense the Earth's magnetic field and use it in conjunction with visual landmarks to steer migratory flight behavior"
+    },
+    {
+     "name": "Threatened Species Recovery Hub, Wintle and others, 2021",
+     "url": "https://www.nespthreatenedspecies.edu.au/media/ochi0y3o/3-2-8-the-bogong-moth-interim-report_v3.pdf",
+     "quote": "it uses the Earth’s magnetic field (Dreyer et al. 2018)"
+    },
+    {
+     "name": "Lund University, on the moth's magnetic compass",
+     "url": "https://www.lunduniversity.lu.se/article/migrating-moth-uses-earths-magnetic-field-compass",
+     "quote": "In 2025, a research team led from Lund University showed that the moth navigates using the stars of the Milky Way"
+    },
+    {
+     "name": "Nature, Dreyer and others, 2025, Lund University record",
+     "url": "https://lup.lub.lu.se/record/003f3cbf-b321-42d9-a7df-3b9d8db42378",
+     "quote": "Here we show that Bogong moths use the starry night sky as a compass"
+    },
+    {
+     "name": "Nature, Dreyer and others, 2025, Lund University record",
+     "url": "https://lup.lub.lu.se/record/003f3cbf-b321-42d9-a7df-3b9d8db42378",
+     "quote": "Visual interneurons in different regions of the moth’s brain responded specifically to rotations of the night sky"
+    },
+    {
+     "name": "Nature, Dreyer and others, 2025, Lund University record",
+     "url": "https://lup.lub.lu.se/record/003f3cbf-b321-42d9-a7df-3b9d8db42378",
+     "quote": "Our results suggest that Bogong moths use stellar cues and the Earth’s magnetic field to create a robust compass system for long-distance nocturnal navigation"
+    },
+    {
+     "name": "University of Southern Denmark, on the star compass",
+     "url": "https://www.sdu.dk/en/om-sdu/fakulteterne/naturvidenskab/nyheder-2025/bogong-moths",
+     "quote": "Bogong moths use star constellations and the Milky Way to navigate many hundreds of kilometers during their annual migration"
+    },
+    {
+     "name": "University of Southern Denmark, on the star compass",
+     "url": "https://www.sdu.dk/en/om-sdu/fakulteterne/naturvidenskab/nyheder-2025/bogong-moths",
+     "quote": "They discovered specialized brain cells in the moths that detect the positions of stars in the sky"
+    },
+    {
+     "name": "Lund University, on the star compass",
+     "url": "https://www.lunduniversity.lu.se/article/moths-use-stars-and-earths-magnetic-field-compass",
+     "quote": "the Bogong moth does not lose its migratory direction when the stars are covered by clouds"
+    },
+    {
+     "name": "Lund University, on the star compass",
+     "url": "https://www.lunduniversity.lu.se/article/moths-use-stars-and-earths-magnetic-field-compass",
+     "quote": "This means that the Earth’s magnetic field can also be used as a supplementary compass"
+    },
+    {
+     "name": "Lund University, on the moth's magnetic compass",
+     "url": "https://www.lunduniversity.lu.se/article/migrating-moth-uses-earths-magnetic-field-compass",
+     "quote": "Combining a star compass with a magnetic compass gives the moth two independent tools for finding its way during its long nocturnal migrations."
+    },
+    {
+     "name": "Threatened Species Recovery Hub, Wintle and others, 2021",
+     "url": "https://www.nespthreatenedspecies.edu.au/media/ochi0y3o/3-2-8-the-bogong-moth-interim-report_v3.pdf",
+     "quote": "it appears that they use the Earth’s magnetic field and stars, combined with visual cues on the horizon"
+    }
+   ]
+  },
+  {
+   "h": "A summer on a cave wall",
+   "text": [
+    "The first moths to arrive claim the deepest, darkest spots, where the temperature and the damp in the air probably change least, and grip the rock with their front feet.",
+    "Later ones push in under the wings and bodies of the moths already there, which keeps the light out of their sensitive eyes, and rest their hind legs on the backs of the moths beneath. Because they're packed like this, they hold on to moisture. Some latecomers end up in worse spots, with more sunlight.",
+    "Here they aestivate, which means they stay dormant until the season turns. A small share of them do take off a little after sunset and fly around outside. They may stop for a drink of water, but they haven't been seen feeding on these flights, and they don't breed up here."
+   ],
+   "photo": {
+    "file": "art-huddle.jpg",
+    "alt": "Dozens of moths overlapping like roof tiles on a rock",
+    "shows": "Bogong moths packed together on rock, spending the summer dormant",
+    "by": "CSIRO",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2192_A_Huddle_of_Bogong_Moths.jpg"
+   },
+   "sources": [
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "with the first arrivals claiming the deepest, darkest sites"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "very dark and probably the most stable in temperature and humidity"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "The moths hold onto the rock face with their fore tarsi, placing their hind legs on the backs of other moths lying beneath"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Moths joining the aggregation push themselves beneath the abdomen and wings of the moth in front so that their light-sensitive eyes are kept in the dark"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "This also enables them to retain body moisture"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Indeed, some end up exposed to direct sunlight"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "A small proportion of the moths do, however, participate in random flights above the cave a little after sunset"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "did not include feeding"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "It may, however include drinking"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "No breeding occurs either at arrival at the estivation sites, nor on departure"
+    }
+   ]
+  },
+  {
+   "h": "Going back",
+   "text": [
+    "The trip home starts around February, as the Australian summer ends, and goes on into April. Back on the breeding grounds they mate, a female can lay up to 2,000 eggs in the soil or on plants, and then the adults die. By winter, when the larvae need to eat, their food is plentiful again."
+   ],
+   "sources": [
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "The return migration begins from early February"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Towards the end of the summer (February and March)"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "in the Snowy Mountains most have left by April"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "A female Bogong moth can lay up to 2000 eggs"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "They are laid in clusters in the soil or, if soil conditions are not suitable, on the foliage and stems of plants"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Once there they mate, lay their eggs and die"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "with larval food plants, abundant during the winter"
+    },
+    {
+     "name": "Threatened Species Recovery Hub, Wintle and others, 2021",
+     "url": "https://www.nespthreatenedspecies.edu.au/media/ochi0y3o/3-2-8-the-bogong-moth-interim-report_v3.pdf",
+     "quote": "As the weather cools and the dicotyledonous annuals that the larvae feed on start to grow, the moths return to the lowland to breed and lay eggs"
+    }
+   ]
+  },
+  {
+   "h": "A feast, and a warning",
+   "text": [
+    "Aboriginal people of southeastern Australia used the moths as food. They scraped the moths off the cave walls with sticks, into dishes and nets. Once the moths were roasted, they could be mashed into \"moth meat,\" which is said to taste nutty.",
+    "Moth numbers were probably steady until about 1980, and then they slowly fell. In 2017 they crashed, most likely because of a severe drought where the moths breed. The moth was added to the IUCN Red List as an endangered species in December 2021.",
+    "In 2026, sightings of bogong moths rose sharply, which gave biologists some hope. But the moth is still listed as endangered, and climate change is heating up its mountain refuges."
+   ],
+   "sources": [
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "carried out only by Aboriginal men, who according to Flood (1980, 1996), used sticks to scrape them off the vertical walls"
+    },
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "collected them in a bark dish (called a “coolamon”), or in finely woven nets"
+    },
+    {
+     "name": "Australian Museum, Bogong Moth",
+     "url": "https://australian.museum/learn/animals/insects/bogong-moth/",
+     "quote": "They roasted the highly nutritious moths in hot ashes and mashed the bodies to make 'moth meat', which is said to have a nutty taste"
+    },
+    {
+     "name": "Austral Entomology, Green and others, 2021, Lund University record",
+     "url": "https://lup.lub.lu.se/record/f14b555f-ef4d-4c8d-91de-96f4e58349c0",
+     "quote": "moth numbers were probably steady from 1951 until about 1980, fluctuated and slowly fell from then until 2016 and dramatically crashed in 2017"
+    },
+    {
+     "name": "Austral Entomology, Green and others, 2021, Lund University record",
+     "url": "https://lup.lub.lu.se/record/f14b555f-ef4d-4c8d-91de-96f4e58349c0",
+     "quote": "The crash in moth numbers from 2017 is most likely due to the recent severe drought in the moth's breeding grounds"
+    },
+    {
+     "name": "Zoos Victoria, Mountain Pygmy-possum",
+     "url": "https://www.zoo.org.au/fighting-extinction/threatened-species/mountain-pygmy-possum/",
+     "quote": "In December 2021, Bogong Moths were added to the IUCN Endangered Species list"
+    },
+    {
+     "name": "IUCN Red List, Agrotis infusa",
+     "url": "https://www.iucnredlist.org/species/190513532/196183274",
+     "quote": "Agrotis infusa is listed as Endangered under criteria B2ab(iii,v)"
+    },
+    {
+     "name": "Western Sydney University, Kate Umbers, 2026",
+     "url": "https://www.westernsydney.edu.au/news-centre/stories/2026/opinion-millions-of-bogong-moths-are-blanketing-our-cities-and-they-are-still-endangered",
+     "quote": "Scientists are keen to understand why bogong moth numbers have surged in cities this year"
+    },
+    {
+     "name": "Western Sydney University, Kate Umbers, 2026",
+     "url": "https://www.westernsydney.edu.au/news-centre/stories/2026/opinion-millions-of-bogong-moths-are-blanketing-our-cities-and-they-are-still-endangered",
+     "quote": "it’s been a hopeful sight"
+    },
+    {
+     "name": "Western Sydney University, Kate Umbers, 2026",
+     "url": "https://www.westernsydney.edu.au/news-centre/stories/2026/opinion-millions-of-bogong-moths-are-blanketing-our-cities-and-they-are-still-endangered",
+     "quote": "bogong moths remain endangered on the International Union for Conservation of Nature’s Red List"
+    },
+    {
+     "name": "Western Sydney University, Kate Umbers, 2026",
+     "url": "https://www.westernsydney.edu.au/news-centre/stories/2026/opinion-millions-of-bogong-moths-are-blanketing-our-cities-and-they-are-still-endangered",
+     "quote": "Bogong moths are at risk of extinction due to climate change heating up their mountain boulderfields"
+    }
+   ]
+  }
+ ],
+ "words": [
+  [
+   "aestivate",
+   "stay dormant through the summer"
+  ],
+  [
+   "larvae",
+   "the young, caterpillar stage"
+  ],
+  [
+   "neurons",
+   "nerve cells"
+  ]
+ ],
+ "source": {
+  "title": "Bogong moth",
+  "url": "https://en.wikipedia.org/wiki/Bogong_moth",
+  "revision": 1388778335
+ },
+ "guess": "bogong-moth-1",
+ "questions": [
+  {
+   "id": "bogong-moth-1",
+   "type": "pick",
+   "ask": "Every spring, bogong moths fly hundreds of kilometers to caves in the mountains. What do they mostly do there all summer?",
+   "options": [
+    "Lay their eggs and raise a new batch",
+    "Sit dormant on the walls until autumn",
+    "Feed on mountain flowers to fatten up",
+    "Hunt for mates, then die in the cave"
+   ],
+   "answer": 1,
+   "why": "You'd expect a trip that long to end in breeding or a feast. These moths are waiting out a bad season instead, and they breed after they fly back in autumn.",
+   "sources": [
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "Here they stay in a dormant torpid state (known as “estivation”) for up to 4 months"
+    },
+    {
+     "name": "Australian Museum, Bogong Moth",
+     "url": "https://australian.museum/learn/animals/insects/bogong-moth/",
+     "quote": "Over summer, adults congregate in rock crevices in massive numbers and remain dormant, living off their fat reserves."
+    }
+   ]
+  },
+  {
+   "id": "bogong-moth-2",
+   "type": "recall",
+   "say": true,
+   "ask": "Why don't the moths just stay where they hatched and breed again right away?",
+   "answer": "Summer there is hot, and the food their caterpillars need runs out. So the moths wait somewhere cool and breed later.",
+   "ideas": [
+    {
+     "text": "Summer there is bad for raising young: heat, and little food for caterpillars",
+     "words": [
+      "\\bfood|\\bheat|\\bhot|starv|\\beat|grass|plant"
+     ]
+    },
+    {
+     "text": "The moths wait somewhere cool and breed later",
+     "words": [
+      "\\bwait|later|dormant|\\bback|delay|\\bcool"
+     ]
+    }
+   ],
+   "why": "The trouble is summer back home. If they laid eggs then, the young would hatch into heat with little to eat.",
+   "sources": [
+    {
+     "name": "Frontiers in Behavioral Neuroscience, Warrant and others, 2016",
+     "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2016.00077/full",
+     "quote": "This summer estivation helps delay the breeding season so that eggs do not hatch into an environment with poor food and high temperatures"
+    },
+    {
+     "name": "Threatened Species Recovery Hub, Wintle and others, 2021",
+     "url": "https://www.nespthreatenedspecies.edu.au/media/ochi0y3o/3-2-8-the-bogong-moth-interim-report_v3.pdf",
+     "quote": "As the weather cools and the dicotyledonous annuals that the larvae feed on start to grow, the moths return to the lowland to breed and lay eggs"
+    },
+    {
+     "name": "Western Sydney University, Kate Umbers, 2026",
+     "url": "https://www.westernsydney.edu.au/news-centre/stories/2026/opinion-millions-of-bogong-moths-are-blanketing-our-cities-and-they-are-still-endangered",
+     "quote": "Current research suggests bogong moths migrate because they don’t cope well with heat, seeking refuge in cool alpine caves."
+    },
+    {
+     "name": "Journal of Comparative Physiology A, Brauburger and others, 2025, open at NIH",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13086690/",
+     "quote": "to escape the summer heat of its breeding grounds"
+    }
+   ]
+  },
+  {
+   "id": "bogong-moth-3",
+   "type": "recall",
+   "say": true,
+   "ask": "A moth has never been to these caves. What can it use to steer there at night?",
+   "answer": "It can steer by the stars, and it also has a magnetic sense that reads the Earth's magnetic field.",
+   "ideas": [
+    {
+     "text": "It uses the stars",
+     "words": [
+      "\\bstars?\\b|starlight|milky|\\bsky"
+     ]
+    },
+    {
+     "text": "It also senses the Earth's magnetic field",
+     "words": [
+      "magnet"
+     ]
+    }
+   ],
+   "why": "The experiments point to two separate compasses, the stars and Earth's magnetic field, which keep the moth on course through its long flights at night.",
+   "sources": [
+    {
+     "name": "Lund University, on the moth's magnetic compass",
+     "url": "https://www.lunduniversity.lu.se/article/migrating-moth-uses-earths-magnetic-field-compass",
+     "quote": "Combining a star compass with a magnetic compass gives the moth two independent tools for finding its way during its long nocturnal migrations."
+    },
+    {
+     "name": "University of Southern Denmark, on the star compass",
+     "url": "https://www.sdu.dk/en/om-sdu/fakulteterne/naturvidenskab/nyheder-2025/bogong-moths",
+     "quote": "Bogong moths use star constellations and the Milky Way to navigate many hundreds of kilometers during their annual migration."
+    },
+    {
+     "name": "Nature, Dreyer and others, 2025, Lund University record",
+     "url": "https://lup.lub.lu.se/record/003f3cbf-b321-42d9-a7df-3b9d8db42378",
+     "quote": "Our results suggest that Bogong moths use stellar cues and the Earth’s magnetic field to create a robust compass system for long-distance nocturnal navigation"
+    },
+    {
+     "name": "Threatened Species Recovery Hub, Wintle and others, 2021",
+     "url": "https://www.nespthreatenedspecies.edu.au/media/ochi0y3o/3-2-8-the-bogong-moth-interim-report_v3.pdf",
+     "quote": "it appears that they use the Earth’s magnetic field and stars, combined with visual cues on the horizon"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

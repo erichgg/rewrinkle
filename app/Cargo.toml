@@ -1,0 +1,30 @@
+[package]
+name = "rewrinkle"
+version = "0.1.0"
+edition = "2024"
+description = "Brain training and lessons on this PC. No account, no server, nothing sent anywhere."
+publish = false
+
+[dependencies]
+serde_json = { version = "1", features = ["float_roundtrip"] }
+# The window, and the web view that comes with Windows inside it.
+tao = { version = "0.38", default-features = false, features = ["rwh_06"] }
+wry = { version = "0.58", default-features = false, features = ["os-webview"] }
+# The database, built in, so there's nothing else to install.
+rusqlite = { version = "0.44", features = ["bundled"] }
+# Only for tests, which open the same screens in a normal browser.
+tiny_http = { version = "0.12", default-features = false }
+
+[dependencies.windows-sys]
+version = "0.61"
+features = ["Win32_Foundation", "Win32_Security", "Win32_System_Threading", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"]
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

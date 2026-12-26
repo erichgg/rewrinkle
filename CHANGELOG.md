@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to Rewrinkle, newest first.
+
+## 0.1.0 - 2026-12-26
+
+The first version. It runs in your browser and as a Windows app.
+
+- Nine subjects: math, biology, chemistry, physics, Earth and space, geography, history, reading, and writing. Eight are laid out in five levels, from kindergarten to college.
+- The first lessons, on stars, atoms, waves, nerve cells, and the inside of the Earth. Every fact has two trusted sources you can open, and the questions come back just before you'd likely forget them.
+- Articles from Wikipedia's Featured and Good lists, shortened, that you can highlight and add notes to.
+- A backpack that keeps your highlights, notes, saved articles, and sketch pads.
+- 30 short games for memory, focus, math, words, and reasoning, each with 20 levels, and a daily five.
+- A 10-question test in math, reading and writing, data and science, or a mix, with a sketch pad and a graphing calculator for the math.
+- A weekly recap of what went up, what slipped, and what to work on next, plus 20 awards.
+- Light and dark colors, and a tip on every symbol.
+- No account and no ads. Your progress stays on your device.
+- Backup files that keep your progress safe or move it to another device.
+- It works with no internet. In the browser, open it once while you're online first. An article is kept once you've opened it.

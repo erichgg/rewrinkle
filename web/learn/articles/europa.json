@@ -1,0 +1,762 @@
+{
+ "id": "europa",
+ "title": "Europa (moon)",
+ "subject": "Space",
+ "hook": "It has one of the smoothest surfaces of any solid body in the Solar System, and there seems to be an ocean under its ice.",
+ "photo": {
+  "file": "art-europa.jpg",
+  "alt": "A pale tan moon crossed by many thin dark lines",
+  "shows": "Europa in true color, from the Juno spacecraft, 2022",
+  "by": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(cropped).png"
+ },
+ "body": [
+  {
+   "h": "",
+   "text": [
+    "Europa is a moon of Jupiter, a little smaller than our own, and its icy surface is one of the smoothest of any solid body in the Solar System. It has no large mountains and few craters, but its pale crust is crossed by long, dark cracks.",
+    "When a surface has so few craters, it's probably fairly young, which means something has been erasing the old ones. There's also strong evidence for a layer of liquid water below the ice, though no mission has confirmed it yet. If the ocean is there, it could conceivably hold life."
+   ],
+   "sources": [
+    {
+     "name": "NASA, Europa Up Close",
+     "url": "https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close/",
+     "quote": "Europa’s water-ice surface is the smoothest of any solid body in the solar system"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "Europa is about 90% the size of Earth’s Moon"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "with a surprising lack of large impact craters, tall cliffs, or mountains"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "crisscrossed by dark, reddish-brown cracks"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "a lack of large impact craters suggested that the moon's surface was relatively young and implied that something had erased them"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "While evidence for an internal ocean is strong, its presence awaits confirmation by a future mission."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "Europa’s ocean is considered one of the most promising places in the solar system to look for life beyond Earth."
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "The moon has cracks and streaks etched onto it but very few craters, which points to the surface being relatively young and the moon tectonically active."
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "the Galileo mission provided strong evidence for the existence of subsurface ocean lying beneath Europa's crust"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "Europa's surface, one of the smoothest of any solid body in the Solar System"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "Europa is slightly smaller than our moon"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "The lack of impact craters suggests that Europa has a surface that’s geologically young and constantly being reshaped."
+    },
+    {
+     "name": "ESA, EJSM-Laplace assessment study report, 2011",
+     "url": "https://sci.esa.int/documents/34530/36042/1567258467143-EJSM-Laplace_YellowBook_ESA-SRE-2011-1_Feb2011.pdf",
+     "quote": "Observational evidence for the presence of global water oceans on Ganymede and Europa has been indirectly obtained by the Galileo mission"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "Of all Jupiter's moons, Europa is the one scientists believe is more likely to be habitable."
+    }
+   ]
+  },
+  {
+   "h": "What keeps it from freezing",
+   "text": [
+    "Europa's surface is bitterly cold, averaging about −160 °C (−260 °F) or colder even at the equator.",
+    "Yet deep down there seems to be enough heat to keep water liquid, and most of it comes from Jupiter's gravity. Europa's orbit isn't quite a circle, because the neighboring moons keep tugging on it. So its distance from Jupiter keeps changing, and so does the pull on it, which stretches the moon and lets it relax, over and over.",
+    "This is called tidal flexing. It kneads the inside of the moon and heats it, and that's thought to be what keeps the ocean liquid."
+   ],
+   "sources": [
+    {
+     "name": "NASA, Meet the Team Simulating Europa's Surface on Earth",
+     "url": "https://science.nasa.gov/missions/europa-clipper/meet-the-team-simulating-europas-surface-on-earth/",
+     "quote": "Europa’s surface temperature averages about 110 Kelvin (-260℉) at the equator and only 50 Kelvin (−370°F) at the poles."
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "Average surface temperatures range from −227 degrees Celsius at the poles to about −177 degrees Celsius at the equator."
+    },
+    {
+     "name": "ESA/Hubble, Hubble finds evidence of persistent water vapour atmosphere on Europa",
+     "url": "https://esahubble.org/news/heic2111/",
+     "quote": "The surface of the moon is a bleak environment with an average temperature of −170 °C and only a tenuous atmosphere."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "giving each other a small gravitational tug that keeps their orbits from becoming circular"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "creating tides that stretch and relax the moon’s surface"
+    },
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "This resonance keeps the moons’ orbits slightly eccentric because the regular gravitational perturbations they exert on each other"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "Because of the moon's elliptical orbit, the gravitational pull from Jupiter varies as the moon orbits, creating tides that flex and relax Europa's surface."
+    },
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "Tidal energy is contributed primarily by the varying gravitational force from Jupiter as the moons move nearer and farther from their parent planet throughout their eccentric orbits"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "The resulting tidal heating provides energy to the moon's shell and, possibly, its interior layers."
+    },
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "The orbital eccentricity causes internal friction and dissipation in its icy shell, and critically, within the moon’s rocky interior"
+    },
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "The existence of an ocean seemed plausible because substantial heat is generated inside Europa through tidal dissipation occurring during the moon’s eccentric orbit about Jupiter"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "Europa is constantly being stretched and squeezed by Jupiter’s enormous gravity and by the gravitational pull of its sibling moons Io and Ganymede."
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "This process generates heat inside Europa, preventing its ocean from freezing solid."
+    },
+    {
+     "name": "ESA, Juice and Europa Clipper: Dream team to Jupiter",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_and_Europa_Clipper_Dream_team_to_Jupiter",
+     "quote": "The result of this ‘resonance’ is that they are repeatedly tugged and squashed by immense tidal forces from Jupiter and from each other, which provides energy to heat their interiors, and even keep layers of it liquid."
+    },
+    {
+     "name": "ESA, EJSM-Laplace assessment study report, 2011",
+     "url": "https://sci.esa.int/documents/34530/36042/1567258467143-EJSM-Laplace_YellowBook_ESA-SRE-2011-1_Feb2011.pdf",
+     "quote": "The Laplace resonance between Io, Europa and Ganymede plays an essential role in the redistribution of rotational and orbital energy between the Galilean moons and Jupiter and also in the tidal dissipation in the satellites since it maintains finite orbital eccentricities"
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "Tidal heating has been calculated to account for an estimated 86% of Europa’s internal heating and can likely support a liquid subsurface ocean"
+    }
+   ]
+  },
+  {
+   "h": "Seeing an ocean you can't see",
+   "text": [
+    "When the Galileo spacecraft explored the Jupiter system, from 1995 to 2003, it found something odd in the magnetic field around Europa. Jupiter's field, as Europa feels it, keeps changing, and that sets up a second, induced field inside Europa.",
+    "For that to happen, there has to be a layer inside Europa that conducts electricity. The most likely candidate is a global ocean of salty water, which may be about 100 kilometers (60 miles) deep."
+   ],
+   "sources": [
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "NASA's Galileo spacecraft explored the Jupiter system from 1995 to 2003"
+    },
+    {
+     "name": "NASA, the magnetic field from Europa's ocean",
+     "url": "https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/induced-magnetic-field-from-europas-subsurface-ocean/",
+     "quote": "which varies in strength and direction at Europa as it orbits Jupiter"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "a special type of magnetic field is being created (induced) within Europa by a deep layer of some electrically conductive fluid beneath the surface"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "scientists think the most likely material to create this magnetic signature is a global ocean of salty water"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "has an estimated depth of 40 to 100 miles (60 to 150 kilometers)"
+    },
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "Compelling evidence for a present-day subsurface water ocean beneath Europa’s icy surface was first obtained by the Galileo mission through measurements of an induced magnetic field that was best fit by the existence of an electrically conductive layer, which was interpreted to be a salty, liquid water ocean in the near-surface interior"
+    },
+    {
+     "name": "ESA, A history of Jupiter exploration: the journey to Juice",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/juice/a-history-of-jupiter-exploration-the-journey-to-juice",
+     "quote": "NASA’s Galileo spacecraft was the first to orbit the gas giant (from 1995–2003)"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "showed how Jupiter's magnetic field was disrupted in the space around Europa"
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "the Galileo spacecraft was able to pick up fluctuations in the moon’s magnetic field that were unrelated to fluctuations in Jupiter’s magnetosphere"
+    },
+    {
+     "name": "ESA, EJSM-Laplace assessment study report, 2011",
+     "url": "https://sci.esa.int/documents/34530/36042/1567258467143-EJSM-Laplace_YellowBook_ESA-SRE-2011-1_Feb2011.pdf",
+     "quote": "Electrical currents in the oceans that contain salts –and hence provide excellent electrical conductors– can generate secondary magnetic fields in response to the external rotating Jovian magnetic field."
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "This showed that the moon had an induced magnetic dipole, produced by what is presumed to be a spherical layer with sufficiently high conductivity"
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "this phenomenon could be easily and simply explained by the presence of a subsurface salty ocean"
+    },
+    {
+     "name": "ESA, EJSM-Laplace assessment study report, 2011",
+     "url": "https://sci.esa.int/documents/34530/36042/1567258467143-EJSM-Laplace_YellowBook_ESA-SRE-2011-1_Feb2011.pdf",
+     "quote": "Those induced fields were detected by the Galileo spacecraft at Europa, Ganymede and Callisto and provide strong evidence for present-day subsurface oceans"
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "Its ocean is estimated to be about 100,000 m deep"
+    }
+   ]
+  },
+  {
+   "h": "How thick is the ice?",
+   "text": [
+    "In places, Europa's surface is chaos terrain, where the crust has broken into many small pieces, a bit like icebergs in a frozen sea. Just how it forms is still debated, and one idea is that it sits above lakes of water trapped inside the ice.",
+    "How thick the ice is overall has long been argued about. Most estimates point to a thick shell, roughly 10 to 30 kilometers (6 to 20 miles) of solid ice."
+   ],
+   "photo": {
+    "file": "art-europa-chaos.jpg",
+    "alt": "Broken slabs of ice jumbled in rough ground, with one long ridge",
+    "shows": "Conamara Chaos, where the ice has broken into plates that moved and turned, from the Galileo spacecraft",
+    "by": "NASA/JPL",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Europa_chaotic_terrain.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "made up of blocks which are thought to have broken apart and \"rafted\" into new positions"
+    },
+    {
+     "name": "NASA, Europa Ice Rafts",
+     "url": "https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/europa-ice-rafts/",
+     "quote": "superficially resembling the disruption of pack-ice on polar seas during spring thaws on Earth"
+    },
+    {
+     "name": "ESA, Chaos on a watery world",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2015/05/Chaos_on_a_watery_world",
+     "quote": "The long criss-crossing grooves etched into the shattered chunks of ice are a perfect example of “chaos terrain”"
+    },
+    {
+     "name": "University of Texas, On Jupiter's Moon Europa, 'Chaos Terrains' Could be Shuttling Oxygen to Ocean",
+     "url": "https://www.jsg.utexas.edu/news/2022/03/on-jupiters-moon-europa-chaos-terrains-could-be-shuttling-oxygen-to-ocean/",
+     "quote": "landscapes made up of cracks, ridges and ice blocks that cover a quarter of the icy world"
+    },
+    {
+     "name": "ESA, Chaos on a watery world",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2015/05/Chaos_on_a_watery_world",
+     "quote": "Although the exact ways chaos regions form are not completely understood, in the case of Europa scientists have a few ideas."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "chaos terrains could be places where the surface collapsed above lens-shaped lakes embedded within the ice"
+    },
+    {
+     "name": "ESA, Chaos on a watery world",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2015/05/Chaos_on_a_watery_world",
+     "quote": "Another suggestion is that Europa harbours an intricate system of shallow subsurface lakes."
+    },
+    {
+     "name": "University of Texas, Scientists Find Evidence for \"Great Lake\" on Europa",
+     "url": "https://www.jsg.utexas.edu/news/2011/11/scientists-find-evidence-for-great-lake-on-europa/",
+     "quote": "a body of liquid water the volume of the North American Great Lakes locked inside the icy shell of Jupiter’s moon Europa"
+    },
+    {
+     "name": "University of Texas, Scientists Find Evidence for \"Great Lake\" on Europa",
+     "url": "https://www.jsg.utexas.edu/news/2011/11/scientists-find-evidence-for-great-lake-on-europa/",
+     "quote": "It resolves several conflicting observations, some of which seemed to suggest that the ice shell is thick and others that it is thin."
+    },
+    {
+     "name": "NASA, Juno measures Europa's ice shell",
+     "url": "https://www.nasa.gov/missions/juno/nasas-juno-measures-thickness-of-europas-ice-shell/",
+     "quote": "The Juno measurement is the first to discriminate between thin and thick shell models"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "Scientists think Europa’s ice shell is 10 to 15 miles (15 to 25 kilometers) thick"
+    },
+    {
+     "name": "NASA, Juno measures Europa's ice shell",
+     "url": "https://www.nasa.gov/missions/juno/nasas-juno-measures-thickness-of-europas-ice-shell/",
+     "quote": "the shell averages about 18 miles (29 kilometers) thick in the region observed during Juno’s 2022 flyby of Europa"
+    },
+    {
+     "name": "University of Texas, On Jupiter's Moon Europa, 'Chaos Terrains' Could be Shuttling Oxygen to Ocean",
+     "url": "https://www.jsg.utexas.edu/news/2022/03/on-jupiters-moon-europa-chaos-terrains-could-be-shuttling-oxygen-to-ocean/",
+     "quote": "which is estimated to be about 15 miles thick"
+    },
+    {
+     "name": "ESA, EJSM-Laplace assessment study report, 2011",
+     "url": "https://sci.esa.int/documents/34530/36042/1567258467143-EJSM-Laplace_YellowBook_ESA-SRE-2011-1_Feb2011.pdf",
+     "quote": "Chaos regions are characterized by broken plates of pre-existing terrain"
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "These chaos terrains appear to be where ice may have broken while floating on a liquid subsurface, similar to icebergs"
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "underneath the radiation and the 12–17 km of ice, there is likely to be a deep, salty ocean of liquid water"
+    }
+   ]
+  },
+  {
+   "h": "A surface that keeps renewing",
+   "text": [
+    "Europa has few craters because its surface is active. Going by the craters, the surface is less than 200 million years old, and it may be less than 100 million, which is young in geologic terms.",
+    "Along some dark bands, the crust seems to have slowly pulled apart while icy material rose to fill the gaps. The flexing from Jupiter's tides likely creates the cracks."
+   ],
+   "sources": [
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "The moon has cracks and streaks etched onto it but very few craters, which points to the surface being relatively young and the moon tectonically active."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "Based on the small number of observable craters, the surface of this moon appears to be no more than 40 to 90 million years old, which is youthful in geologic terms"
+    },
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "the apparent resurfacing of the majority of Europa’s ice shell over the last 100 million years"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "had opposite sides that matched each other extremely well, like pieces of a jigsaw puzzle"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "dark, icy material appeared to have flowed into the opened gaps"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "some of the features on the moon's surface could be like the mid-ocean ridges on Earth, that is, regions where new surface material is formed."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "Flexing from the tides likely creates the moon’s surface fractures."
+    },
+    {
+     "name": "ESA, New evidence of watery plumes on Jupiter's moon Europa",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2020/05/New_evidence_of_watery_plumes_on_Jupiter_s_moon_Europa",
+     "quote": "a series of long cracks in its icy surface, thought to arise as Jupiter tugs at Europa and breaks the ice apart"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "The lack of impact craters suggests that Europa has a surface that’s geologically young and constantly being reshaped."
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "Europa’s surface is relatively young, with the chaos terrains containing ice that is only 30–90 million years old"
+    },
+    {
+     "name": "ESA, EJSM-Laplace assessment study report, 2011",
+     "url": "https://sci.esa.int/documents/34530/36042/1567258467143-EJSM-Laplace_YellowBook_ESA-SRE-2011-1_Feb2011.pdf",
+     "quote": "Bright plains are separated by dark bands, which are possible indications of crustal spreading, with brittle plates moving on a warmer, mobile substrate"
+    }
+   ]
+  },
+  {
+   "h": "Going to look",
+   "text": [
+    "In 2012, the Hubble Space Telescope picked up what looked like water vapor erupting near Europa's south pole, but the plumes still haven't been confirmed. If they're real, and they come from the ocean, a spacecraft could fly through one and sample it, so nobody would have to drill through the ice.",
+    "NASA's Europa Clipper launched on October 14, 2024, and is due to arrive in 2030. It will orbit Jupiter and make 49 close flybys of Europa, looking for places below the surface that could support life."
+   ],
+   "sources": [
+    {
+     "name": "ESA/Hubble, water vapor at Europa",
+     "url": "https://esahubble.org/news/heic1322/",
+     "quote": "The Europa plumes were discovered by Hubble observations in December 2012."
+    },
+    {
+     "name": "ESA/Hubble, water vapor at Europa",
+     "url": "https://esahubble.org/news/heic1322/",
+     "quote": "in one or more localised plumes near its south pole"
+    },
+    {
+     "name": "NASA, Hubble Space Telescope Sees Evidence of Water Vapor Venting off Jovian Moon, 2013",
+     "url": "https://www.nasa.gov/news-release/hubble-space-telescope-sees-evidence-of-water-vapor-venting-off-jovian-moon/",
+     "quote": "Hubble spectroscopic observations provided the evidence for Europa plumes in December 2012."
+    },
+    {
+     "name": "NASA, Hubble Space Telescope Sees Evidence of Water Vapor Venting off Jovian Moon, 2013",
+     "url": "https://www.nasa.gov/news-release/hubble-space-telescope-sees-evidence-of-water-vapor-venting-off-jovian-moon/",
+     "quote": "NASA’s Hubble Space Telescope has observed water vapor above the frigid south polar region of Jupiter’s moon Europa"
+    },
+    {
+     "name": "NASA, Hubble Space Telescope Sees Evidence of Water Vapor Venting off Jovian Moon, 2013",
+     "url": "https://www.nasa.gov/news-release/hubble-space-telescope-sees-evidence-of-water-vapor-venting-off-jovian-moon/",
+     "quote": "Researchers are not yet certain whether the detected water vapor is generated by water plumes erupting on the surface"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "the Hubble Space Telescope observed what might be water-vapour plumes emerging from the moon's icy crust"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "If the plumes do exist, and if their source is linked to Europa’s ocean, then a spacecraft could travel through the plume to sample and analyze it from orbit"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "These geysers could provide a way for JUICE to sample the water in Europa's subsurface ocean and look for signatures of life without the need to drill into the icy crust."
+    },
+    {
+     "name": "ESA, New evidence of watery plumes on Jupiter's moon Europa",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2020/05/New_evidence_of_watery_plumes_on_Jupiter_s_moon_Europa",
+     "quote": "if such plumes are indeed present, breaking through the moon’s icy shell, they would offer a possible way to access and characterise the contents of its subsurface ocean"
+    },
+    {
+     "name": "NASA, Europa Clipper",
+     "url": "https://science.nasa.gov/mission/europa-clipper/",
+     "quote": "Europa Clipper launched Oct. 14, 2024"
+    },
+    {
+     "name": "NASA, Europa Clipper",
+     "url": "https://science.nasa.gov/mission/europa-clipper/",
+     "quote": "to reach Jupiter in April 2030. The spacecraft will orbit Jupiter, and conduct 49 close flybys of Europa."
+    },
+    {
+     "name": "NASA, Europa Clipper",
+     "url": "https://science.nasa.gov/mission/europa-clipper/",
+     "quote": "determine whether there are places below the surface of Jupiter’s icy moon, Europa, that could support life"
+    },
+    {
+     "name": "ESA, Juice and Europa Clipper: Dream team to Jupiter",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_and_Europa_Clipper_Dream_team_to_Jupiter",
+     "quote": "NASA’s Europa Clipper – launched on 14 October"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "In 2024, NASA launched the Europa Clipper Mission"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "It will travel 2.9 billion kilometres and reach Jupiter by 2030."
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "It will then conduct 49 flybys of Europa."
+    },
+    {
+     "name": "ESA, A history of Jupiter exploration: the journey to Juice",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/juice/a-history-of-jupiter-exploration-the-journey-to-juice",
+     "quote": "a mission that will perform numerous flybys of the moon Europa from orbit around Jupiter"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "The main goal of the mission is to find out if there are places below Europa’s icy crust that can support life."
+    }
+   ]
+  }
+ ],
+ "words": [
+  [
+   "tidal flexing",
+   "being stretched and relaxed by a planet's gravity"
+  ],
+  [
+   "chaos terrain",
+   "jumbled blocks of broken ice"
+  ],
+  [
+   "plume",
+   "a tall jet"
+  ]
+ ],
+ "source": {
+  "title": "Europa (moon)",
+  "url": "https://en.wikipedia.org/wiki/Europa_(moon)",
+  "revision": 1392435471
+ },
+ "guess": "europa-1",
+ "questions": [
+  {
+   "id": "europa-1",
+   "type": "pick",
+   "ask": "Callisto, another moon of Jupiter, is covered in craters, yet Europa has very few. What's the best explanation?",
+   "options": [
+    "Jupiter's gravity blocks nearly all incoming rocks",
+    "Its surface keeps getting renewed, erasing old scars",
+    "Its ice is too hard for a space rock to dent it",
+    "A thick atmosphere burns up rocks before they land"
+   ],
+   "answer": 1,
+   "why": "A surface with few craters is a young one, so something is wiping the old ones away. Europa's atmosphere is far too thin to burn anything up, and icy moons can hold craters for ages.",
+   "sources": [
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "a lack of large impact craters suggested that the moon's surface was relatively young and implied that something had erased them"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "The moon has cracks and streaks etched onto it but very few craters, which points to the surface being relatively young and the moon tectonically active."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "a planetary surface is constantly bombarded by meteorites over billions of years until the surface is covered in craters"
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "Europa has only a tenuous atmosphere of oxygen"
+    },
+    {
+     "name": "ESA/Hubble, Hubble finds evidence of persistent water vapour atmosphere on Europa",
+     "url": "https://esahubble.org/news/heic2111/",
+     "quote": "The surface of the moon is a bleak environment with an average temperature of −170 °C and only a tenuous atmosphere."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "the surface of Callisto, another of Jupiter’s moons, is estimated to be a few billion years old"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Callisto",
+     "url": "https://sci.esa.int/web/juice/-/59907-juice-s-secondary-target-callisto",
+     "quote": "Callisto's surface is the oldest and most densely cratered of any body in the Solar System."
+    },
+    {
+     "name": "ESA, The moons of Jupiter: What will Juice discover?",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice/The_moons_of_Jupiter_What_will_Juice_discover",
+     "quote": "its surface is very old and appears not to have been geologically active for a billion years or so"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "The lack of impact craters suggests that Europa has a surface that’s geologically young and constantly being reshaped."
+    }
+   ]
+  },
+  {
+   "id": "europa-2",
+   "type": "recall",
+   "say": true,
+   "ask": "Nobody has seen Europa's ocean. What's the magnetic clue that it's there?",
+   "answer": "Jupiter's magnetic field makes a second field inside Europa, which needs a layer that conducts electricity. Salty water under the ice fits best.",
+   "ideas": [
+    {
+     "text": "Jupiter creates a magnetic field inside Europa",
+     "words": [
+      "magnet",
+      "induc|second|respon|in europa|inside europa|within europa"
+     ]
+    },
+    {
+     "text": "That needs something that conducts electricity, most likely salty water",
+     "words": [
+      "conduct|electric|current"
+     ]
+    }
+   ],
+   "why": "The second field needs a layer that can carry electric currents. Salty water can, so a salty ocean under the ice fits best.",
+   "sources": [
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "a special type of magnetic field is being created (induced) within Europa by a deep layer of some electrically conductive fluid beneath the surface"
+    },
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "Compelling evidence for a present-day subsurface water ocean beneath Europa’s icy surface was first obtained by the Galileo mission through measurements of an induced magnetic field that was best fit by the existence of an electrically conductive layer, which was interpreted to be a salty, liquid water ocean in the near-surface interior"
+    },
+    {
+     "name": "NASA, the magnetic field from Europa's ocean",
+     "url": "https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/induced-magnetic-field-from-europas-subsurface-ocean/",
+     "quote": "These regularly varying magnetic field signatures drive electrical currents within Europa’s salty ocean"
+    },
+    {
+     "name": "ESA, Swarm detects tidal signatures of our oceans",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Swarm/Swarm_detects_tidal_signatures_of_our_oceans",
+     "quote": "the salty sea water is a moderate electrical conductor"
+    },
+    {
+     "name": "Imperial College London, Mission to the ocean moons",
+     "url": "https://www.imperial.ac.uk/Stories/juice-mission/",
+     "quote": "The oceans of the moons JUICE will visit are expected to be salty, such that the movement of currents within them leads to small magnetic fields."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "Based on Europa's icy composition, scientists think the most likely material to create this magnetic signature is a global ocean of salty water"
+    },
+    {
+     "name": "ESA, EJSM-Laplace assessment study report, 2011",
+     "url": "https://sci.esa.int/documents/34530/36042/1567258467143-EJSM-Laplace_YellowBook_ESA-SRE-2011-1_Feb2011.pdf",
+     "quote": "Electrical currents in the oceans that contain salts –and hence provide excellent electrical conductors– can generate secondary magnetic fields in response to the external rotating Jovian magnetic field."
+    },
+    {
+     "name": "ESA, EJSM-Laplace assessment study report, 2011",
+     "url": "https://sci.esa.int/documents/34530/36042/1567258467143-EJSM-Laplace_YellowBook_ESA-SRE-2011-1_Feb2011.pdf",
+     "quote": "Those induced fields were detected by the Galileo spacecraft at Europa, Ganymede and Callisto and provide strong evidence for present-day subsurface oceans"
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "This showed that the moon had an induced magnetic dipole, produced by what is presumed to be a spherical layer with sufficiently high conductivity"
+    },
+    {
+     "name": "E. G. Barrett and R. A. Lutz, Europa's ocean: potential for extraterrestrial chemoautotrophy, Frontiers in Astronomy and Space Sciences, 2025",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2025.1694079/full",
+     "quote": "this phenomenon could be easily and simply explained by the presence of a subsurface salty ocean"
+    }
+   ]
+  },
+  {
+   "id": "europa-3",
+   "type": "recall",
+   "say": true,
+   "ask": "Europa is far from the Sun and bitterly cold. Why wouldn't its ocean freeze solid?",
+   "answer": "Its orbit isn't quite a circle, so Jupiter's pull changes and keeps stretching and relaxing the moon. That flexing makes heat inside.",
+   "ideas": [
+    {
+     "text": "Jupiter's gravity stretches and relaxes Europa",
+     "words": [
+      "jupiter|gravity|\\btid|\\bpull",
+      "stretch|\\bflex|squeez|squash|knead|relax|deform|\\btid|\\btug"
+     ]
+    },
+    {
+     "text": "The flexing makes heat",
+     "words": [
+      "\\bheat|\\bwarm",
+      "stretch|\\bflex|squeez|squash|knead|friction|\\btid|\\btug|\\bpull"
+     ]
+    }
+   ],
+   "why": "Sunlight isn't what keeps it warm. The heat comes from the moon being stretched and relaxed, over and over.",
+   "sources": [
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "Relative to Earth, Europa’s greater distance from the Sun, harsh radiation conditions, and low temperatures"
+    },
+    {
+     "name": "ESA/Hubble, Hubble finds evidence of persistent water vapour atmosphere on Europa",
+     "url": "https://esahubble.org/news/heic2111/",
+     "quote": "The surface of the moon is a bleak environment with an average temperature of −170 °C and only a tenuous atmosphere."
+    },
+    {
+     "name": "NASA, Europa facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+     "quote": "creating tides that stretch and relax the moon’s surface"
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "Because of the moon's elliptical orbit, the gravitational pull from Jupiter varies as the moon orbits, creating tides that flex and relax Europa's surface."
+    },
+    {
+     "name": "ESA, Juice's secondary target: Europa",
+     "url": "https://sci.esa.int/web/juice/-/59906-juice-s-secondary-target-europa",
+     "quote": "The resulting tidal heating provides energy to the moon's shell and, possibly, its interior layers."
+    },
+    {
+     "name": "S. D. Vance and others, Investigating Europa's Habitability with the Europa Clipper, Space Science Reviews, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687213/",
+     "quote": "The existence of an ocean seemed plausible because substantial heat is generated inside Europa through tidal dissipation occurring during the moon’s eccentric orbit about Jupiter"
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "Being so far away from the Sun, and only having a thin oxygen atmosphere, means temperatures and light on Europa are extremely low."
+    },
+    {
+     "name": "Natural History Museum, London, Europa: Jupiter's icy moon",
+     "url": "https://www.nhm.ac.uk/discover/europa-icy-moon.html",
+     "quote": "This process generates heat inside Europa, preventing its ocean from freezing solid."
+    },
+    {
+     "name": "ESA, Juice and Europa Clipper: Dream team to Jupiter",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_and_Europa_Clipper_Dream_team_to_Jupiter",
+     "quote": "The result of this ‘resonance’ is that they are repeatedly tugged and squashed by immense tidal forces from Jupiter and from each other, which provides energy to heat their interiors, and even keep layers of it liquid."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

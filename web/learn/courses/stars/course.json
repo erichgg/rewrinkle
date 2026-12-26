@@ -1,0 +1,35 @@
+{
+ "id": "stars",
+ "name": "The lives of stars",
+ "subject": "Space",
+ "order": 1,
+ "about": "You'll understand what keeps a star shining, why some live far longer than others, and what each one leaves behind.",
+ "photo": {
+  "file": "stars-westerlund.jpg",
+  "alt": "A cluster of bright stars above clouds of gas and dust",
+  "shows": "Westerlund 2, a cluster of about 3,000 stars, from the Hubble Space Telescope.",
+  "by": "NASA, ESA, the Hubble Heritage Team (STScI/AURA), A. Nota, and the Westerlund 2 Science Team",
+  "license": "Not copyrighted in the US",
+  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000743"
+ },
+ "units": [
+  {
+   "name": "How stars live",
+   "lessons": [
+    "stars-fusion",
+    "stars-mass",
+    "stars-core",
+    "stars-giant"
+   ]
+  },
+  {
+   "name": "How stars end",
+   "lessons": [
+    "stars-dwarf",
+    "stars-supernova",
+    "stars-neutron",
+    "stars-hole"
+   ]
+  }
+ ]
+}

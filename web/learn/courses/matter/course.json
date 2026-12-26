@@ -1,0 +1,35 @@
+{
+ "id": "matter",
+ "name": "What stuff is made of",
+ "subject": "Matter",
+ "order": 2,
+ "about": "You'll be able to explain what everything around you is made of, and why different stuff behaves so differently.",
+ "photo": {
+  "file": "matter-nistatoms.jpg",
+  "alt": "Rows of small bumps spelling NIST",
+  "shows": "Cobalt atoms arranged on copper, imaged with a scanning tunneling microscope. The color is added.",
+  "by": "Joseph Stroscio and Robert Celotta, NIST",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:NIST_HipHopAtomLogo.jpg"
+ },
+ "units": [
+  {
+   "name": "Atoms",
+   "lessons": [
+    "matter-atoms",
+    "matter-elements",
+    "matter-table",
+    "matter-bonds"
+   ]
+  },
+  {
+   "name": "Stuff you can touch",
+   "lessons": [
+    "matter-states",
+    "matter-water",
+    "matter-solids",
+    "matter-burning"
+   ]
+  }
+ ]
+}

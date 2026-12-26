@@ -1,0 +1,737 @@
+{
+ "id": "ground-layers",
+ "name": "How we know what's down there",
+ "hook": "The deepest hole anyone has drilled barely gets started. So how do we know there's liquid metal thousands of kilometers under you?",
+ "photo": {
+  "file": "ground-earth.jpg",
+  "alt": "The whole Earth seen from space",
+  "shows": "Earth photographed by the Apollo 17 crew, 1972. This copy has had a few defects removed and its noise reduced",
+  "by": "Harrison Schmitt / Apollo 17",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+ },
+ "guess": "ground-layers-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "ground-layers-1"
+  },
+  {
+   "do": "bet",
+   "ask": "How deep is the deepest hole people have ever drilled?",
+   "unit": "kilometers",
+   "low": 1,
+   "high": 6000,
+   "log": true,
+   "answer": 12,
+   "shown": "about 12 kilometers",
+   "why": "It's a Soviet hole on Russia's Kola Peninsula, and it goes down about 12 kilometers. Earth's core doesn't start until about 2,900, so drilling can't show us the deep inside.",
+   "sources": [
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "a Soviet hole on the Kola Peninsula has been drilled to a depth of 12 kilometers"
+    },
+    {
+     "name": "University of Alaska Fairbanks, Geophysical Institute, The World's Deepest Hole, 1985",
+     "url": "https://gi.alaska.edu/alaska-science-forum/worlds-deepest-hole",
+     "quote": "It is now over 40,000 feet deep, making it the deepest hole on earth"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "Below the crust is the mantle, a dense, hot layer of semi-solid rock approximately 2,900 km thick."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "extending for about 2900 kilometres from the base of the crust to the top of the core"
+    },
+    {
+     "name": "ESA Bulletin 151, ESA's magnetic field mission Swarm",
+     "url": "https://earth.esa.int/eogateway/documents/20142/37627/ESAs-magnetic-field-mission-swarm-facts-and-figures.pdf",
+     "quote": "the deepest hole ever drilled by humans is located on the Kola Peninsula in Russia"
+    },
+    {
+     "name": "ESA Bulletin 151, ESA's magnetic field mission Swarm",
+     "url": "https://earth.esa.int/eogateway/documents/20142/37627/ESAs-magnetic-field-mission-swarm-facts-and-figures.pdf",
+     "quote": "the hole is currently 12 km deep"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Listening instead of digging",
+   "text": [
+    "A big earthquake sends waves of shaking right through the planet. Instruments called seismometers, all over the world, record when each wave gets there and what kind it is.",
+    "Those records are full of clues, because the waves speed up, slow down, and bend when the material around them changes. If a wave shows up late, or never shows up, you can work out what it ran into."
+   ],
+   "photo": {
+    "file": "ground-seismogram.jpg",
+    "alt": "A paper drum covered in wiggly lines",
+    "shows": "A seismograph drum recording ground shaking, Weston Observatory, Massachusetts",
+    "by": "Z22",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG"
+   },
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "analyzing seismic signals from large earthquakes at seismic stations around the world"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "Small differences in arrival time of signals at different locations have been interpreted to show that"
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "The waves are often seen as separate arrivals recorded on seismographs"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The paths curve because the different rock types found at different depths change the speed at which the waves travel."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "Waves are also refracted at boundaries within Earth"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "Our current information comes from studies of the paths and characteristics of earthquake waves travelling through the Earth"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "The types of waves that are useful for understanding Earth’s interior are called body waves, meaning that, unlike the surface waves on the ocean, they are transmitted through Earth materials."
+    },
+    {
+     "name": "BCcampus, Physical Geology, H5P Edition, section 12.2",
+     "url": "https://opentextbc.ca/physicalgeologyh5p/chapter/seismic-waves-and-measuring-earthquakes/",
+     "quote": "A seismometer is an instrument that detects seismic waves."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "ground-layers-1"
+  },
+  {
+   "do": "read",
+   "title": "Two kinds of wave",
+   "text": [
+    "P waves squeeze the rock along the direction they're going, and S waves shake it from side to side. That difference turns out to be useful, because a liquid slows P waves down but stops S waves completely.",
+    "After a big quake, no S waves come straight through the middle of Earth. So something down there has to be liquid, and it's called the outer core."
+   ],
+   "photo": {
+    "file": "ground-earth.jpg",
+    "alt": "The whole Earth seen from space",
+    "shows": "Earth photographed by the Apollo 17 crew, 1972. This copy has had a few defects removed and its noise reduced",
+    "by": "Harrison Schmitt / Apollo 17",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+   },
+   "sources": [
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "In P or compressional waves, the vibration of the rock is in the direction of propagation."
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "In S or shear waves, rock oscillates perpendicular to the direction of wave propagation."
+    },
+    {
+     "name": "BCcampus, Physical Geology, H5P Edition, section 12.2",
+     "url": "https://opentextbc.ca/physicalgeologyh5p/chapter/seismic-waves-and-measuring-earthquakes/",
+     "quote": "S-waves are body waves that move with a shearing motion, shaking particles from side to side."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "This is known as a compression wave"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "If the material is completely liquid, P waves are slowed dramatically and S waves are stopped altogether."
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "S waves do not travel through the core"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The outer core is presumed to be liquid because it does not transmit shear (S) waves and because the velocity of compressional (P) waves that pass through it is sharply reduced."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "ground-layers-2"
+  },
+  {
+   "do": "find",
+   "ask": "In the big wedge, tap the middle of the layer that stops S waves.",
+   "photo": {
+    "file": "ground-cutaway.jpg",
+    "alt": "A wedge cut out of the Earth showing its layers",
+    "shows": "Diagram: Earth's layers, with depths in kilometers",
+    "by": "USGS",
+    "license": "Public domain",
+    "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+   },
+   "x": 0.4229,
+   "y": 0.5085,
+   "w": 0.0813,
+   "h": 0.1424,
+   "also": [
+    {
+     "x": 0.525,
+     "y": 0.5085,
+     "w": 0.0896,
+     "h": 0.0746
+    },
+    {
+     "x": 0.6312,
+     "y": 0.5119,
+     "r": 0.0229
+    }
+   ],
+   "why": "That's the outer core. It's liquid, so S waves stop there.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "S waves do not travel through liquids"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The outer core is presumed to be liquid because it does not transmit shear (S) waves"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "ground-layers-3"
+  },
+  {
+   "do": "read",
+   "title": "Mostly solid",
+   "text": [
+    "Volcanoes pour out lava, so it's easy to believe there's a sea of melted rock right under us. There isn't one. The mantle, the thick layer below the crust, is mostly solid, and lava starts where a small part of its upper rock melts. None of it comes from the core.",
+    "The crust is the thin skin of rock you live on. At the center is the inner core, which is solid metal even though the outer core around it is liquid."
+   ],
+   "photo": {
+    "file": "ground-core.jpg",
+    "alt": "A cut slab of speckled granite",
+    "shows": "Granite from a drill core taken on Cape Cod, Massachusetts",
+    "by": "B.W. Hallett, V. F. Paskevich, L.J. Poppe, S.G. Brand, and D.S. Blackwood",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Granite_69mw1543.jpg"
+   },
+   "sources": [
+    {
+     "name": "USGS, Living with a Volcano in Your Backyard",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
+     "quote": "there is no large region or layer of melt in the Earth other than the outer core"
+    },
+    {
+     "name": "US National Park Service, Volcanic Eruptions",
+     "url": "https://www.nps.gov/subjects/volcanoes/volcanic-eruptions.htm",
+     "quote": "There are also no permanent pools of melted rock found within the crust or mantle."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The bulk of the mantle surrounding the outer core is solid rock"
+    },
+    {
+     "name": "US National Park Service, Volcanic Eruptions",
+     "url": "https://www.nps.gov/subjects/volcanoes/volcanic-eruptions.htm",
+     "quote": "does not come from the Earth’s core or even from deep within the mantle"
+    },
+    {
+     "name": "US National Park Service, Volcanic Eruptions",
+     "url": "https://www.nps.gov/subjects/volcanoes/volcanic-eruptions.htm",
+     "quote": "magma produced from partial melting of the upper mantle"
+    },
+    {
+     "name": "USGS, Living with a Volcano in Your Backyard",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
+     "quote": "Instead, small amounts of melt form"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "The crust, the outermost layer, is rigid and very thin compared with the other two."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "a 2,200 km-thick liquid outer core and a 1,250 km-thick solid inner core"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "its composition is metallic (iron-nickel alloy)"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The inner core—although even hotter—is under so much pressure that it is solid."
+    },
+    {
+     "name": "BCcampus, Physical Geology, H5P Edition, section 3.2",
+     "url": "https://opentextbc.ca/physicalgeologyh5p/chapter/imaging-earths-interior/",
+     "quote": "30 – 50 km beneath most of the continental crust, and 5 – 10 km beneath ocean crust"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Solid or liquid?",
+   "bins": [
+    "Mostly solid",
+    "Liquid"
+   ],
+   "items": [
+    {
+     "name": "Crust",
+     "bin": 0,
+     "why": "The rock you stand on"
+    },
+    {
+     "name": "Mantle",
+     "bin": 0,
+     "why": "Solid rock that creeps very slowly"
+    },
+    {
+     "name": "Outer core",
+     "bin": 1,
+     "why": "S waves can't cross it"
+    },
+    {
+     "name": "Inner core",
+     "bin": 0,
+     "why": "Solid metal at the center"
+    }
+   ],
+   "why": "The outer core is the only liquid layer. The mantle does creep, but it creeps as solid rock.",
+   "sources": [
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "a 2,200 km-thick liquid outer core and a 1,250 km-thick solid inner core"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "its composition is metallic (iron-nickel alloy)"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "The crust, the outermost layer, is rigid"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "beneath the oceans—is also rigid."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The bulk of the mantle surrounding the outer core is solid rock, but is plastic enough to be able to flow slowly."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "S waves do not travel through liquids"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The outer core is hot enough for the iron to be liquid."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The inner core—although even hotter—is under so much pressure that it is solid."
+    },
+    {
+     "name": "USGS, Living with a Volcano in Your Backyard",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
+     "quote": "Although the mantle is nearly everywhere completely solid, the rock is hot enough that it is soft and pliable."
+    },
+    {
+     "name": "USGS, Living with a Volcano in Your Backyard",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
+     "quote": "It flows very slowly, at speeds of inches-to-feet each year, in much the same way as solid ice flows in a glacier."
+    },
+    {
+     "name": "USGS, Living with a Volcano in Your Backyard",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
+     "quote": "there is no large region or layer of melt in the Earth other than the outer core"
+    },
+    {
+     "name": "US National Park Service, Volcanic Eruptions",
+     "url": "https://www.nps.gov/subjects/volcanoes/volcanic-eruptions.htm",
+     "quote": "There are also no permanent pools of melted rock found within the crust or mantle."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "ground-layers-4"
+  },
+  {
+   "do": "ask",
+   "q": "ground-layers-5"
+  },
+  {
+   "do": "ask",
+   "q": "ground-layers-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Knock and listen",
+   "text": [
+    "You can tell a lot about something you can't open by knocking on it and listening. With Earth, earthquakes do the knocking and seismometers around the world do the listening. How the shaking changes on the way tells you what it went through."
+   ],
+   "photo": {
+    "file": "ground-seismogram.jpg",
+    "alt": "A paper drum covered in wiggly lines",
+    "shows": "A seismograph drum recording ground shaking, Weston Observatory, Massachusetts",
+    "by": "Z22",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG"
+   },
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "analyzing seismic signals from large earthquakes at seismic stations around the world"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "Our current information comes from studies of the paths and characteristics of earthquake waves travelling through the Earth"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "The missing wave",
+   "text": [
+    "One kind of shaking, the S wave, can't pass through liquid. After a big quake, none of it makes it straight through Earth's middle, so part of the middle must be liquid. That part is the outer core."
+   ],
+   "photo": {
+    "file": "ground-cutaway.jpg",
+    "alt": "A wedge cut out of the Earth showing its layers",
+    "shows": "Diagram: Earth's layers, with depths in kilometers",
+    "by": "USGS",
+    "license": "Public domain",
+    "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+   },
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "S waves do not travel through liquids"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The outer core is presumed to be liquid because it does not transmit shear (S) waves"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ground-layers-1",
+   "type": "pick",
+   "ask": "Where does most of what we know about Earth's deep inside come from?",
+   "options": [
+    "Waves from earthquakes that travel through the planet",
+    "Rock samples pulled up by very deep drilling",
+    "Photos and radar scans taken by satellites in orbit",
+    "Lava from volcanoes that reaches up from the core"
+   ],
+   "answer": 0,
+   "why": "Earthquake waves cross the whole planet and change on the way. Drills only scratch the top, and lava starts in the upper mantle, so neither one gets you anywhere near the core.",
+   "sources": [
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "Our current information comes from studies of the paths and characteristics of earthquake waves travelling through the Earth"
+    },
+    {
+     "name": "US National Park Service, Volcanic Eruptions",
+     "url": "https://www.nps.gov/subjects/volcanoes/volcanic-eruptions.htm",
+     "quote": "does not come from the Earth’s core or even from deep within the mantle"
+    },
+    {
+     "name": "USGS, Living with a Volcano in Your Backyard",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
+     "quote": "is far too distant and dense to rise to the surface and feed volcanoes"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "arguably seismic waves provide the most important information that we have concerning Earth’s interior"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "a Soviet hole on the Kola Peninsula has been drilled to a depth of 12 kilometers"
+    },
+    {
+     "name": "ESA Bulletin 151, ESA's magnetic field mission Swarm",
+     "url": "https://earth.esa.int/eogateway/documents/20142/37627/ESAs-magnetic-field-mission-swarm-facts-and-figures.pdf",
+     "quote": "the hole is currently 12 km deep, a mere scratch in thin surface of our planet"
+    }
+   ]
+  },
+  {
+   "id": "ground-layers-2",
+   "type": "recall",
+   "say": false,
+   "ask": "What happens to an S wave when it reaches a liquid?",
+   "answer": "It stops. S waves can't travel through a liquid.",
+   "ideas": [
+    {
+     "text": "The S wave is stopped",
+     "words": [
+      "\\bstop|can['’]?t|cannot|can not|\\bnot get\\b|\\bnot go\\b|\\bnot pass|\\bnot travel|n['’]?t get\\b|n['’]?t go\\b|n['’]?t pass|n['’]?t travel|n['’]?t make it|block|\\bdies?\\b|disappear"
+     ]
+    },
+    {
+     "text": "Because it's hit a liquid",
+     "words": [
+      "liquid",
+      "\\bstop|can['’]?t|cannot|can not|\\bnot get\\b|\\bnot go\\b|\\bnot pass|\\bnot travel|n['’]?t get\\b|n['’]?t go\\b|n['’]?t pass|n['’]?t travel|n['’]?t make it|block|\\bdies?\\b|disappear"
+     ]
+    }
+   ],
+   "why": "An S wave shakes the rock from side to side, and that kind of shaking can't travel through a liquid. A P wave squeezes the rock instead, and it can.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "S waves do not travel through liquids"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The outer core is presumed to be liquid because it does not transmit shear (S) waves and because the velocity of compressional (P) waves that pass through it is sharply reduced."
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "In S or shear waves, rock oscillates perpendicular to the direction of wave propagation."
+    },
+    {
+     "name": "BCcampus, Physical Geology, H5P Edition, section 12.2",
+     "url": "https://opentextbc.ca/physicalgeologyh5p/chapter/seismic-waves-and-measuring-earthquakes/",
+     "quote": "S-waves are body waves that move with a shearing motion, shaking particles from side to side."
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "In P or compressional waves, the vibration of the rock is in the direction of propagation."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "P waves do travel through liquids"
+    }
+   ]
+  },
+  {
+   "id": "ground-layers-3",
+   "type": "pick",
+   "ask": "What is the mantle mostly made of?",
+   "options": [
+    "Solid rock that can creep very slowly",
+    "A deep ocean of bright melted rock",
+    "Liquid metal that swirls around the center",
+    "Loose sand and gravel packed tightly together"
+   ],
+   "answer": 0,
+   "why": "It's solid, but over very long times it can bend and flow. The liquid metal is farther down, in the outer core.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The bulk of the mantle surrounding the outer core is solid rock, but is plastic enough to be able to flow slowly."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "a 2,200 km-thick liquid outer core"
+    },
+    {
+     "name": "USGS, Living with a Volcano in Your Backyard",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
+     "quote": "Although the mantle is nearly everywhere completely solid, the rock is hot enough that it is soft and pliable."
+    },
+    {
+     "name": "USGS, Living with a Volcano in Your Backyard",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
+     "quote": "It flows very slowly, at speeds of inches-to-feet each year, in much the same way as solid ice flows in a glacier."
+    }
+   ]
+  },
+  {
+   "id": "ground-layers-4",
+   "type": "pick",
+   "ask": "Which layer of Earth is liquid?",
+   "options": [
+    "The outer core",
+    "The inner core",
+    "The whole mantle",
+    "The lower crust"
+   ],
+   "answer": 0,
+   "why": "The inner core is metal too, right at the center, but it's solid.",
+   "sources": [
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "a 2,200 km-thick liquid outer core and a 1,250 km-thick solid inner core"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The outer core is hot enough for the iron to be liquid."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The inner core—although even hotter—is under so much pressure that it is solid."
+    }
+   ]
+  },
+  {
+   "id": "ground-layers-5",
+   "type": "recall",
+   "say": true,
+   "ask": "Explain to a friend how we know part of Earth's core is liquid, when nobody's been there.",
+   "answer": "Earthquakes send waves through the planet. S waves can't pass through liquid, and they don't get through the core, so the outer core must be liquid.",
+   "ideas": [
+    {
+     "text": "Earthquake waves travel through Earth",
+     "words": [
+      "quake",
+      "\\bwave"
+     ]
+    },
+    {
+     "text": "S waves don't get through the core",
+     "words": [
+      "\\bs[ -]?waves?|shear",
+      "\\bcore"
+     ]
+    },
+    {
+     "text": "S waves can't cross liquid",
+     "words": [
+      "liquid",
+      "\\bs[ -]?waves?|shear"
+     ]
+    }
+   ],
+   "why": "The clue is a wave that never arrives. S waves can cross solid rock or metal, so if they don't come through, something in the way must be liquid.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "S waves do not travel through liquids"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The outer core is presumed to be liquid because it does not transmit shear (S) waves"
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "Both P and S waves travel outward from an earthquake focus inside the earth."
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "Two kinds of waves are generated by earthquakes and travel through solid rock"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The inner core is considered to be solid because of the behavior of P and S waves passing through it."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "S waves can be created by P waves at the surface of the inner core and their inner core velocity is 3.6 km/s"
+    }
+   ]
+  },
+  {
+   "id": "ground-layers-6",
+   "type": "pick",
+   "ask": "On another planet, S waves from a quake never get through one deep layer, but P waves do. What's your best explanation?",
+   "options": [
+    "That layer is liquid",
+    "That layer is very hard solid rock",
+    "That layer is completely empty space",
+    "That layer is the same as the rock above"
+   ],
+   "answer": 0,
+   "why": "A liquid stops S waves and lets P waves through. If the layer were solid rock, both would make it.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "P waves do travel through liquids"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The outer core is presumed to be liquid because it does not transmit shear (S) waves and because the velocity of compressional (P) waves that pass through it is sharply reduced."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "and between 1.5 km/s and 3.8 km/s in solid rocks"
+    },
+    {
+     "name": "USGS, Body waves inside the earth",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/earthwaves.php",
+     "quote": "Two kinds of waves are generated by earthquakes and travel through solid rock"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

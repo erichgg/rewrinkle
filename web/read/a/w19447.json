@@ -1,0 +1,53 @@
+{
+ "id": "w19447",
+ "title": "Group (mathematics)",
+ "subject": "math",
+ "kind": "set",
+ "hook": "In mathematics, a group is a set with an operation that combines any two elements of the set to produce a third element within the same set.",
+ "hook_from": "first sentence",
+ "words": 370,
+ "intro_words": 370,
+ "photo": {
+  "file": "19447.jpg",
+  "small": "19447-s.jpg",
+  "alt": "A periodic wallpaper pattern gives rise to a wallpaper group.",
+  "caption": "A periodic wallpaper pattern gives rise to a wallpaper group.",
+  "w": 960,
+  "h": 1087,
+  "by": "Owen Jones",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Wallpaper_group-cm-6.jpg",
+  "sha256": "c4e1c5b5f4ce27b3209e37d05800108f1fbfcf5e5b90b0931a314b63a8d50df5",
+  "small_sha256": "dff04e905c79b8c869218921e7c7b2eb4b6509111e74936b341b35da5f2a54c3"
+ },
+ "ideas": [
+  "In mathematics, a group is a set with an operation that combines any two elements of the set to produce a third element within the same set.",
+  "The concept of a group was elaborated for handling, in a unified way, many mathematical structures such as numbers, geometric shapes and polynomial roots.",
+  "In geometry, groups arise naturally in the study of symmetries and geometric transformations: the symmetries of an object form a group, called the symmetry group of the object, and the transformations of a given type form a general group.",
+  "The concept of a group arose in the study of polynomial equations."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Group (mathematics)",
+  "url": "https://en.wikipedia.org/wiki/Group_%28mathematics%29",
+  "revision": 1390045354,
+  "version": "https://en.wikipedia.org/w/index.php?title=Group_%28mathematics%29&oldid=1390045354",
+  "date": "2026-12-07",
+  "bytes": 107120,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Featured",
+  "topic": "mathematics"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "b1c2340e1543cb3c45ac346476d7d24f56e89679fa16ab63f2a9554d8842c9ac",
+ "described": "Set with associative invertible operation",
+ "intro": [
+  "In mathematics, a group is a set with an operation that combines any two elements of the set to produce a third element within the same set. The following conditions must hold: the operation is associative, it has an identity element, and every element of the set has an inverse element. For example, the integers with the addition operation form a group.",
+  "The concept of a group was elaborated for handling, in a unified way, many mathematical structures such as numbers, geometric shapes and polynomial roots. Because the concept of groups is ubiquitous in numerous areas both within and outside mathematics, some authors consider it as a central organizing principle of contemporary mathematics.",
+  "In geometry, groups arise naturally in the study of symmetries and geometric transformations: the symmetries of an object form a group, called the symmetry group of the object, and the transformations of a given type form a general group. Lie groups appear in symmetry groups in geometry, and also in the Standard Model of particle physics. The Poincaré group is a Lie group consisting of the symmetries of spacetime in special relativity. Point groups describe symmetry in molecular chemistry.",
+  "The concept of a group arose in the study of polynomial equations. Évariste Galois, in the 1830s, introduced the term group (French: groupe) for the symmetry group of the roots of an equation, now called a Galois group. After contributions from other fields such as number theory and geometry, the group notion was generalized and firmly established around 1870. Modern group theory—an active mathematical discipline—studies groups in their own right. To explore groups, mathematicians have devised various notions to break groups into smaller, better-understandable pieces, such as subgroups, quotient groups and simple groups. In addition to their abstract properties, group theorists also study the different ways in which a group can be expressed concretely, both from a point of view of representation theory (that is, through the representations of the group) and of computational group theory. A theory has been developed for finite groups, which culminated with the classification of finite simple groups, completed in 2004. Since the mid-1980s, geometric group theory, which studies finitely generated groups as geometric objects, has become an active area in group theory."
+ ],
+ "rest": []
+}

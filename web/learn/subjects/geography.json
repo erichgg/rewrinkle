@@ -1,0 +1,699 @@
+{
+  "id": "geography",
+  "name": "Geography",
+  "based": "The order starts from England's national curriculum for geography up to grade 8, with Australia's curriculum, version 9, as a second source, and above that the order is our own, leaning on England's GCSE and A level subject content and Australia's Years 9 and 10.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "geography-reading-a-map",
+          "name": "Reading a simple map",
+          "about": "You'll be able to look at a simple map, say what each symbol stands for, and tell north, south, east, and west.",
+          "needs": [],
+          "matches": "England, Key Stage 1 geography: Geographical skills and fieldwork",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why a map looks straight down from above",
+            "What the little pictures on a map stand for, and where the key is",
+            "Which way is north, and how to find east, south, and west from it",
+            "How to describe a route so someone else can follow it"
+          ]
+        },
+        {
+          "id": "geography-land-and-water",
+          "name": "Names for land and water",
+          "about": "You'll be able to name the main shapes of land and water, such as a coast, a valley, an island, and a bay, and tell a village from a town from a city.",
+          "needs": [],
+          "matches": "England, Key Stage 1 geography: Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 1 HASS: Geography",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/hass-f-6/humanities-and-social-sciences-hass-f-6-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What's the difference between a hill and a mountain",
+            "Where a river starts, and where it ends",
+            "What makes a coast, a bay, an island, and a peninsula",
+            "Is it a sea or an ocean, and is it a lake or a pond",
+            "When a village becomes a town, and a town becomes a city"
+          ]
+        },
+        {
+          "id": "geography-continents-oceans",
+          "name": "Continents and oceans",
+          "about": "You'll be able to point to all seven continents and all five oceans on a flat map and on a globe.",
+          "needs": ["geography-reading-a-map", "geography-land-and-water"],
+          "matches": "England, Key Stage 1 geography: Locational knowledge",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What a globe shows that a flat map can't",
+            "Tap the map: the seven continents",
+            "Tap the map: the five oceans",
+            "Which continents sit north, south, east, and west of which"
+          ]
+        },
+        {
+          "id": "geography-equator-poles",
+          "name": "The Equator and the poles",
+          "about": "You'll be able to find the Equator and both poles on a map or a globe, and say which parts of the world are hot all year and which stay cold.",
+          "needs": ["geography-continents-oceans"],
+          "matches": "England, Key Stage 1 geography: Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the Equator runs, and which continents it crosses",
+            "Where the North Pole and the South Pole are, and what's at each",
+            "How to tell from a globe whether a place is likely hot, mild, or cold",
+            "Tap the map: hot places, cold places, and the ones in between",
+            "Why Greenland looks as big as Africa on a flat map, and isn't"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "geography-grid-and-scale",
+          "name": "Grids, compass points, and scale",
+          "about": "You'll be able to find a spot on a map from its grid reference, give a direction with eight compass points, and work out a real distance from the scale bar.",
+          "needs": ["geography-reading-a-map"],
+          "matches": "England, Key Stage 2 geography: Geographical skills and fieldwork",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 5 HASS, Skills: Questioning and researching (an example names scale, legend, and north point)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/hass-f-6/humanities-and-social-sciences-hass-f-6-curriculum-content-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How eight compass points say more than four",
+            "How a letter and a number find one square on a map",
+            "How four numbers find a square, and six find a spot inside it",
+            "How a scale bar turns a finger's width into real miles or kilometers",
+            "Why a map of a town and a map of the world can't use the same scale"
+          ]
+        },
+        {
+          "id": "geography-latitude-longitude",
+          "name": "Latitude and longitude",
+          "about": "You'll be able to find any place on Earth from two numbers, and name the lines that split the globe into halves and bands.",
+          "needs": ["geography-grid-and-scale", "geography-continents-oceans", "geography-equator-poles", "space-sun-earth-moon"],
+          "matches": "England, Key Stage 2 geography: Locational knowledge",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How lines of latitude measure north and south of the Equator",
+            "How lines of longitude measure east and west of one line through Greenwich",
+            "Where the two Tropics and the two polar circles run, and what's different on each side",
+            "Which halves of the world you're in: north or south, and east or west",
+            "Which cities around the world share a latitude",
+            "How the world is cut into time zones, and where the date changes"
+          ]
+        },
+        {
+          "id": "geography-the-americas",
+          "name": "The Americas on the map",
+          "about": "You'll be able to find the countries, capitals, and main rivers and mountain ranges of North, Central, and South America on a map.",
+          "needs": ["geography-continents-oceans"],
+          "matches": "England, Key Stage 2 geography: Locational knowledge",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Tap the map: countries of North America, Central America, and the Caribbean",
+            "Tap the map: countries of South America",
+            "Tap the map: capitals of the Americas",
+            "Tap the map: the great rivers, lakes, and mountain ranges of the Americas",
+            "How far east South America sits compared with North America",
+            "What sets apart the far north, the tropics, and the far south of the Americas"
+          ]
+        },
+        {
+          "id": "geography-us-states",
+          "name": "The 50 states",
+          "about": "You'll be able to find all 50 states of the United States on a map, name their capitals, and say which part of the country each is in.",
+          "needs": ["geography-the-americas"],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Tap the map: states of the Northeast",
+            "Tap the map: states of the South",
+            "Tap the map: states of the Midwest",
+            "Tap the map: states of the West, with Alaska and Hawaii",
+            "Tap the map: state capitals",
+            "Why some state borders follow rivers and others are straight lines"
+          ]
+        },
+        {
+          "id": "geography-europe",
+          "name": "Europe on the map",
+          "about": "You'll be able to find the countries, capitals, and main seas, rivers, and mountains of Europe on a map.",
+          "needs": ["geography-continents-oceans"],
+          "matches": "England, Key Stage 2 geography: Locational knowledge",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Tap the map: countries of western and northern Europe",
+            "Tap the map: countries of southern Europe",
+            "Tap the map: countries of central and eastern Europe",
+            "Tap the map: capitals of Europe",
+            "Tap the map: the seas, rivers, and mountain ranges of Europe",
+            "Where Europe ends and Asia begins, and why that line is a choice"
+          ]
+        },
+        {
+          "id": "geography-climate-zones",
+          "name": "Climate zones and what grows there",
+          "about": "You'll be able to name the world's main climate zones, find them on a map, and say what plants and animals live in each.",
+          "needs": ["geography-latitude-longitude", "geography-equator-poles", "space-hot-and-cold", "biology-habitats"],
+          "matches": "England, Key Stage 2 geography: Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 3 HASS: Geography (an example names the main climate types)",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/hass-f-6/humanities-and-social-sciences-hass-f-6-curriculum-content-v9.docx"
+            },
+            {
+              "who": "Australia, Year 4 HASS: Geography",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/hass-f-6/humanities-and-social-sciences-hass-f-6-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the hot, mild, cold, and dry zones sit",
+            "Tap the map: the world's climate zones",
+            "What grows in a rainforest, a grassland, a desert, a forest, and the tundra",
+            "Tap the map: places colder or milder than their zone, and what's nearby that explains it",
+            "Match the climate graph to the place",
+            "Tap the map: the world's great deserts, rainforests, and grasslands"
+          ]
+        },
+        {
+          "id": "geography-rivers-mountains",
+          "name": "Rivers and mountains",
+          "about": "You'll be able to name the parts of a river from its start to the sea, find the world's great rivers and mountain ranges on a map, and say what they do to the places around them.",
+          "needs": ["geography-land-and-water", "geography-continents-oceans", "space-water-cycle", "space-hot-and-cold"],
+          "matches": "England, Key Stage 2 geography: Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why a river always runs downhill to the sea, whichever way that is on the map",
+            "What a source, a tributary, a basin, a floodplain, a delta, and a mouth are",
+            "Tap the map: the world's great rivers and lakes",
+            "Tap the map: the world's great mountain ranges and highest peaks",
+            "Why one side of a mountain range is wet and the other is dry",
+            "Why so few people live high up, and so many live in river valleys"
+          ]
+        },
+        {
+          "id": "geography-towns",
+          "name": "Why towns are where they are",
+          "about": "You'll be able to look at a map and say why a town grew up where it did, and what the land around it is used for.",
+          "needs": ["geography-land-and-water", "geography-rivers-mountains"],
+          "matches": "England, Key Stage 2 geography: Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why most big cities sit on rivers, coasts, or crossroads",
+            "What a town has that a village doesn't, and a city that a town doesn't",
+            "How land gets shared out between farms, homes, factories, shops, and wild places",
+            "Why ports grow where they do",
+            "How to read a town's story from its map"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "geography-africa",
+          "name": "Africa on the map",
+          "about": "You'll be able to find the countries, capitals, deserts, rivers, and lakes of Africa on a map, and say how its north, middle, and south differ.",
+          "needs": ["geography-continents-oceans", "geography-climate-zones"],
+          "matches": "England, Key Stage 3 geography: Locational knowledge",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Tap the map: countries of North and West Africa",
+            "Tap the map: countries of East and Central Africa",
+            "Tap the map: countries of Southern Africa and the islands",
+            "Tap the map: capitals of Africa",
+            "Tap the map: Africa's deserts, rivers, lakes, and highlands",
+            "How much of Africa lies north of the Equator, and how much south"
+          ]
+        },
+        {
+          "id": "geography-asia-pacific",
+          "name": "Asia and the Pacific on the map",
+          "about": "You'll be able to find the countries, capitals, and main mountains, rivers, and deserts of Asia, the Middle East, Australia, and the Pacific islands on a map.",
+          "needs": ["geography-continents-oceans", "geography-europe", "geography-climate-zones"],
+          "matches": "England, Key Stage 3 geography: Locational knowledge",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 6 HASS: Geography",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/hass-f-6/humanities-and-social-sciences-hass-f-6-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Tap the map: countries of the Middle East and Central Asia",
+            "Tap the map: countries of South Asia",
+            "Tap the map: countries of East and Southeast Asia",
+            "Tap the map: Australia, New Zealand, and the Pacific island countries",
+            "Tap the map: capitals of Asia and the Pacific",
+            "Tap the map: the great mountain ranges, rivers, deserts, and island chains"
+          ]
+        },
+        {
+          "id": "geography-height-maps",
+          "name": "Maps that show height",
+          "about": "You'll be able to read contour lines to tell a steep slope from a gentle one, a ridge from a valley, and how high any spot is.",
+          "needs": ["geography-grid-and-scale"],
+          "matches": "England, Key Stage 3 geography: Geographical skills and fieldwork",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How lines on a flat map show the shape of a hill",
+            "Why contour lines packed close together mean a steep climb",
+            "How to tell a ridge from a valley on a contour map",
+            "How to draw the side view of a walk from the map",
+            "What a scale written as 1 to 50,000 means, and how to turn it into real distance",
+            "What a satellite photo shows that a map doesn't, and the other way round"
+          ]
+        },
+        {
+          "id": "geography-rivers-ice-coasts",
+          "name": "Rivers, ice, and coasts at work",
+          "about": "You'll be able to pick out a river valley, an ice-carved valley, and a wearing coast on a map, and say what each means for the people living there.",
+          "needs": ["geography-rivers-mountains", "geography-height-maps", "space-wearing-down"],
+          "matches": "England, Key Stage 3 geography: Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 8 geography: Landscapes and landforms",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a river changes from its steep start to its slow, winding end",
+            "Why floodplains flood, and why people farm and build on them anyway",
+            "How to spot a valley that ice carved, and what the ice left behind",
+            "Why some coasts are losing land and others are gaining it",
+            "What a dam, a levee, or a sea wall changes downstream and along the shore",
+            "Tap the map: famous valleys, deltas, fjords, and coasts"
+          ]
+        },
+        {
+          "id": "geography-number-maps",
+          "name": "Maps that show numbers",
+          "about": "You'll be able to read a map that uses shading, dots, or sized symbols to show how much of something is where.",
+          "needs": ["geography-grid-and-scale"],
+          "matches": "England, Key Stage 3 geography: Geographical skills and fieldwork",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Years 7 and 8 geography, Skills: Interpreting and analysing geographical data and information",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a shaded map shows more and less, and what its bands can hide",
+            "Why a map of totals and a map of rates tell different stories",
+            "How dots and sized circles show where things are",
+            "How a digital map stacks layers, and what you can ask it",
+            "How to check a map of numbers before you trust it: its source, its date, and its key"
+          ]
+        },
+        {
+          "id": "geography-where-people-live",
+          "name": "Where people live, and why",
+          "about": "You'll be able to say why some parts of the world are crowded and others nearly empty, and why cities keep growing.",
+          "needs": ["geography-towns", "geography-climate-zones", "geography-number-maps"],
+          "matches": "England, Key Stage 3 geography: Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 geography: Place and liveability",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "Australia, Year 8 geography: Changing nations",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the world's people are, and what the crowded places share",
+            "Tap the map: the countries with the most people",
+            "How a country's population grows, holds steady, or shrinks",
+            "How to read a chart of a country's ages, and what its shape foretells",
+            "Why people leave the countryside for the city",
+            "What makes a place good to live in, and who gets to say"
+          ]
+        },
+        {
+          "id": "geography-resources-work",
+          "name": "Resources and the work people do",
+          "about": "You'll be able to say where the world's water, food, energy, and metals come from, and sort any job into one of four kinds of work.",
+          "needs": ["geography-towns", "geography-climate-zones", "space-water-cycle", "physics-energy"],
+          "matches": "England, Key Stage 3 geography: Human and physical geography",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 geography: Water in the world",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Which resources grow back, and which run out",
+            "Where the fresh water is, and why some places have too little",
+            "Where the world's oil, gas, coal, and metals are found",
+            "Where energy comes from, and what each source asks of the land",
+            "The four kinds of work: growing and digging, making, serving, and knowing",
+            "Why a country's mix of work shifts as it gets richer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "geography-cities",
+          "name": "How cities grow and work",
+          "about": "You'll be able to explain why some cities grow fast and others shrink, and read the pattern of old, new, rich, and poor districts inside one.",
+          "needs": ["geography-where-people-live", "geography-number-maps"],
+          "matches": "England, GCSE geography (ages 14 to 16): Cities and urban society",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7d5754e5274a33be64898e/GCSE_geography.pdf",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where cities are growing fastest, and what's driving it",
+            "What a megacity is, and where they are",
+            "Why the center, the inner ring, and the suburbs of a city look so different",
+            "Why some cities shrink",
+            "Why housing runs short in a growing city, and what cities try",
+            "Two cities side by side: one in a rich country and one in a fast-growing one"
+          ]
+        },
+        {
+          "id": "geography-trade",
+          "name": "How the world trades",
+          "about": "You'll be able to follow a product from raw material to shop shelf, and say why countries buy from each other what they could make at home.",
+          "needs": ["geography-resources-work"],
+          "matches": "Australia, Year 9 geography: Geographies of interconnections",
+          "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx",
+          "also": [
+            {
+              "who": "England, AS and A level geography (ages 16 to 18): Global systems and global governance, the trade option",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7cf7f6e5274a2af0ae2927/GCE_AS_and_A_level_subject_content_for_geography.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the parts of a phone or a T-shirt come from",
+            "Why countries trade instead of making everything themselves",
+            "How goods cross the world: ships, ports, canals, and straits",
+            "Who trades most with whom, and what decides it",
+            "What tariffs and trade deals change on the map",
+            "Who gains and who loses when a factory moves"
+          ]
+        },
+        {
+          "id": "geography-rich-and-poor",
+          "name": "Why some countries are richer",
+          "about": "You'll be able to read the main measures of how well people live in a country, and weigh the reasons given for the gaps between countries.",
+          "needs": ["geography-trade", "geography-number-maps", "geography-resources-work"],
+          "matches": "England, GCSE geography (ages 14 to 16): Global economic development issues",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7d5754e5274a33be64898e/GCSE_geography.pdf",
+          "also": [
+            {
+              "who": "Australia, Year 10 geography: Geographies of human wellbeing",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to measure how well people live: income, health, and schooling",
+            "Why an average can hide most of a country",
+            "What a country's place on the map explains about the gap, and what it doesn't",
+            "How a poor country becomes a rich one, and how long that has taken",
+            "What aid, trade, and investment each do, and what the evidence says",
+            "One country studied closely: its people, its work, and its ties to the rest of the world"
+          ]
+        },
+        {
+          "id": "geography-borders",
+          "name": "Borders and who draws them",
+          "about": "You'll be able to say what makes a country a country, how borders on land and at sea get drawn, and why some stay argued over.",
+          "needs": ["geography-europe", "geography-africa", "geography-asia-pacific"],
+          "matches": "England, AS and A level geography (ages 16 to 18): Global systems and global governance, the sovereignty option",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7cf7f6e5274a2af0ae2927/GCE_AS_and_A_level_subject_content_for_geography.pdf",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What makes a country a country, and who decides",
+            "Why some borders follow rivers and mountains, and others are ruled lines",
+            "How far out to sea a country reaches",
+            "Why the count of countries depends on who's counting",
+            "How to read an argued-over border on a map without taking a side",
+            "What changes for people when a border moves or closes"
+          ]
+        },
+        {
+          "id": "geography-migration",
+          "name": "Why people move",
+          "about": "You'll be able to explain why people leave one place for another, where the main flows go, and what moving changes at both ends.",
+          "needs": ["geography-where-people-live", "geography-rich-and-poor", "geography-borders"],
+          "matches": "England, AS and A level geography (ages 16 to 18): Global systems and global governance, the migration option",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7cf7f6e5274a2af0ae2927/GCE_AS_and_A_level_subject_content_for_geography.pdf",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What pushes people out of a place, and what pulls them to another",
+            "Where most people who move end up: next door, or across the world",
+            "What the words mean: migrant, refugee, asylum seeker, and displaced person",
+            "How many people in a country were born somewhere else, and how that gets counted",
+            "What money sent home does for the places people left",
+            "What an aging country and a young country each gain and lose when people move"
+          ]
+        },
+        {
+          "id": "geography-hazards",
+          "name": "Who's at risk when nature strikes",
+          "about": "You'll be able to explain why the same storm, flood, or earthquake kills few people in one place and many in another.",
+          "needs": ["geography-rivers-ice-coasts", "geography-where-people-live", "geography-rich-and-poor", "space-quakes-and-volcanoes", "space-air"],
+          "matches": "England, GCSE geography (ages 14 to 16): Changing weather and climate, for the weather half. The quake and eruption half is ours",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7d5754e5274a33be64898e/GCSE_geography.pdf",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where storms, floods, droughts, quakes, and eruptions strike most",
+            "Why risk depends on who's in the way, not just on how strong the event is",
+            "Why people keep living on floodplains, coasts, and the slopes of volcanoes",
+            "What warnings, building rules, and insurance change",
+            "Two disasters side by side: the same size, and a very different cost"
+          ]
+        },
+        {
+          "id": "geography-reshaping-land",
+          "name": "How people reshape the land",
+          "about": "You'll be able to trace how farming, cities, dams, and a warming climate are changing the world's forests, rivers, coasts, and soils, and judge what's being done about it.",
+          "needs": ["geography-climate-zones", "geography-resources-work", "geography-rivers-ice-coasts", "biology-ecosystems", "space-climate-change"],
+          "matches": "Australia, Year 10 geography: Environmental change and management",
+          "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx",
+          "also": [
+            {
+              "who": "Australia, Year 9 geography: Biomes and food security",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/humanities-and-social-sciences/geography/humanities-and-social-sciences-geography-scope-and-sequence-v9.docx"
+            },
+            {
+              "who": "England, GCSE geography (ages 14 to 16): Global ecosystems and biodiversity",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7d5754e5274a33be64898e/GCSE_geography.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How much of the land people have already changed, and into what",
+            "What happens when a rainforest is cleared, nearby and far away",
+            "What a dam gives and what it takes along a river",
+            "Why deserts spread and soils wear out",
+            "Which coasts and cities a rising sea reaches first",
+            "What protected land, restored land, and better farming can and can't do"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "geography-maps-mislead",
+          "name": "How maps mislead",
+          "about": "You'll be able to spot the choices behind any map, from the way it flattens the globe to its colors, and say what each choice hides.",
+          "needs": ["geography-latitude-longitude", "geography-number-maps"],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why no flat map can keep shape, size, distance, and direction all true",
+            "What the Mercator map was made for, and what it does to the far north and south",
+            "Why the shortest route between two cities looks curved on a flat map",
+            "How the same numbers make opposite maps when you move the color bands",
+            "Why big empty areas shout on a map, and what resizing countries by their numbers does about it",
+            "Who made this map, and what did they leave off"
+          ]
+        },
+        {
+          "id": "geography-population-food",
+          "name": "Population and food",
+          "about": "You'll be able to read a chart of a country's ages, explain why birth and death rates fall as countries change, and weigh whether the world can keep feeding itself.",
+          "needs": ["geography-where-people-live", "geography-rich-and-poor", "geography-reshaping-land"],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why death rates fall first, and birth rates follow",
+            "What changes in a country as its people age",
+            "Where farming began, and why different places farm so differently",
+            "How the world's harvests kept up with its people, and at what cost",
+            "Why hunger persists, and where"
+          ]
+        },
+        {
+          "id": "geography-landscape-systems",
+          "name": "A landscape as a system",
+          "about": "You'll be able to treat a coast, a desert, or an ice-carved valley as a system with stores and flows, and predict how it answers a change.",
+          "needs": ["geography-rivers-ice-coasts", "geography-height-maps", "space-climate-change"],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level geography (ages 16 to 18): Landscape systems",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7cf7f6e5274a2af0ae2927/GCE_AS_and_A_level_subject_content_for_geography.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What it means to call a landscape a system",
+            "Where a beach's sand comes from, and where it goes",
+            "How a coast answers a sea wall, a dam upriver, or a rising sea",
+            "How ice sheets and valley glaciers leave different marks",
+            "How rare floods and steady wind share the work in dry lands",
+            "How to read past climates from the shape of the land"
+          ]
+        },
+        {
+          "id": "geography-global-commons",
+          "name": "Places no country owns",
+          "about": "You'll be able to explain who makes the rules for the open ocean, Antarctica, and the air, and how well those rules have held.",
+          "needs": ["geography-borders", "geography-trade", "space-climate-change"],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level geography (ages 16 to 18): Global systems and global governance, the global commons option",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7cf7f6e5274a2af0ae2927/GCE_AS_and_A_level_subject_content_for_geography.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why some places belong to no country",
+            "Who can fish, drill, and sail on the open ocean",
+            "How Antarctica came to be set aside, and what the claims on it mean",
+            "What the world's agreement on the ozone layer did, and why carbon has been harder",
+            "Who has a claim on the Arctic seabed as the ice pulls back"
+          ]
+        },
+        {
+          "id": "geography-one-place",
+          "name": "One place in depth",
+          "about": "You'll be able to study a single place the way a geographer does, pulling together its land, climate, people, work, and ties to the rest of the world.",
+          "needs": ["geography-maps-mislead", "geography-population-food"],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level geography (ages 16 to 18): Changing place; changing places",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7cf7f6e5274a2af0ae2927/GCE_AS_and_A_level_subject_content_for_geography.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What questions to ask of any place",
+            "How to find and check the numbers and maps for one place",
+            "How an outsider's picture of a place differs from living there",
+            "A river basin shared by several countries",
+            "A fast-growing city and the land that feeds it",
+            "A place being remade by a changing climate"
+          ]
+        }
+      ]
+    }
+  ]
+}

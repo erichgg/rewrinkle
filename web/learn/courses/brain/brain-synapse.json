@@ -1,0 +1,858 @@
+{
+ "id": "brain-synapse",
+ "name": "How the message crosses the gap",
+ "hook": "Where two of your nerve cells meet, they usually don't quite touch. So how does a message get from one to the next?",
+ "photo": {
+  "file": "brain-synapse-fig.jpg",
+  "alt": "A cutaway of two nerve cell endings separated by a narrow gap",
+  "shows": "Diagram: a synapse cut open, with each part labeled.",
+  "by": "Curtis Neveu",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Synapse_figure.png"
+ },
+ "guess": "brain-synapse-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "brain-synapse-1"
+  },
+  {
+   "do": "read",
+   "title": "A gap in the line",
+   "text": [
+    "If nerve cells were joined end to end, a signal could just run on through. At most connections it can't, because there's a tiny gap in the way. The place where two cells meet is called a synapse, and the gap is the synaptic cleft.",
+    "The sending end holds little bubbles called vesicles, and they're full of a chemical messenger, a neurotransmitter, that can get across."
+   ],
+   "photo": {
+    "file": "brain-gfp-neurons.jpg",
+    "alt": "Glowing nerve cells joined by thin branching threads",
+    "shows": "Rat nerve cells grown in the lab, made to glow with a green fluorescent protein. A fluorescence picture taken through a microscope.",
+    "by": "ManuelSchottdorf",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GFP_Neurons.png"
+   },
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "The most predominant type of synapse is the chemical synapse"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Basic features of synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_1/C6_1.html",
+     "quote": "Most synapses are chemical synapses, which means that the presynaptic cell releases a signaling molecule known as a neurotransmitter."
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "At the junction between two neurons (synapse)"
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "into the synaptic cleft, a 20–40nm gap between the presynaptic axon terminal and the postsynaptic dendrite"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "The space between the two is known as the synaptic cleft."
+    },
+    {
+     "name": "eLife, digest, Expanding the knowledge of electrical synapses",
+     "url": "https://elifesciences.org/digests/91931/expanding-the-knowledge-of-electrical-synapses",
+     "quote": "At chemical synapses, the cells do not physically interact as they rely instead on molecules called neurotransmitters to pass along signals."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "These synaptic vesicles contain neurotransmitter substances."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Basic features of synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_1/C6_1.html",
+     "quote": "The nerve terminal is filled with small spherical structures known as synaptic vesicles. These are membrane-bound spheres that are filled with neurotransmitter."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "brain-synapse-2"
+  },
+  {
+   "do": "find",
+   "ask": "Tap the bubbles that hold the chemical messenger.",
+   "photo": {
+    "file": "brain-synapse-fig.jpg",
+    "alt": "A cutaway of two nerve cell endings separated by a narrow gap",
+    "shows": "Diagram: a synapse cut open, with each part labeled.",
+    "by": "Curtis Neveu",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Synapse_figure.png"
+   },
+   "x": 0.447,
+   "y": 0.318,
+   "w": 0.158,
+   "h": 0.14,
+   "why": "Those are the vesicles, crowded into the sending end where they can empty into the gap.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "These synaptic vesicles contain neurotransmitter substances."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "there is a characteristic high density of small spherical vesicles."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Basic features of synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_1/C6_1.html",
+     "quote": "The nerve terminal is filled with small spherical structures known as synaptic vesicles. These are membrane-bound spheres that are filled with neurotransmitter."
+    },
+    {
+     "name": "Nobel Prize, press release, medicine 2013",
+     "url": "https://www.nobelprize.org/prizes/medicine/2013/press-release/",
+     "quote": "The signalling molecules, neurotransmitters, are released from vesicles that fuse with the outer membrane of nerve cells"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Crossing over",
+   "text": [
+    "When a spike arrives, calcium flows into the sending end. That makes the vesicles merge with the cell's outer skin and spill their chemical into the gap.",
+    "The molecules drift across and latch onto receptors, which are proteins on the next cell. Some messages push that cell toward firing, while others hold it back."
+   ],
+   "photo": {
+    "file": "brain-active-zone.jpg",
+    "alt": "The sending side of a synapse, with small round packets lined up at its edge",
+    "shows": "Diagram: the sending end above, the receiving cell below.",
+    "by": "Curtis Neveu",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Active_zone3.JPG"
+   },
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "leads to the opening of voltage dependent Ca2+ channels, and the Ca2+ influx causes transmitter substance to be released."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "The rise in internal Ca2+ levels triggers neurotransmitter release by promoting the fusion of synaptic vesicles with the plasma membrane."
+    },
+    {
+     "name": "Nobel Prize, press release, medicine 2013",
+     "url": "https://www.nobelprize.org/prizes/medicine/2013/press-release/",
+     "quote": "The signalling molecules, neurotransmitters, are released from vesicles that fuse with the outer membrane of nerve cells"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "chemical transmitters are released from the presynaptic terminal, which diffuse across the synaptic cleft and bind to receptor sites on the postsynaptic membrane."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "the neurotransmitter molecules then diffuse across the synaptic cleft and bind to specific receptors on the post-synaptic membrane"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "As a result of transmitter binding to the receptor (generally two molecules are necessary), there is a conformational change in the protein allowing a pore region to open and ions to flow down their electrochemical gradients."
+    },
+    {
+     "name": "Frontiers in Synaptic Neuroscience, Approaches and Limitations in the Investigation of Synaptic Transmission and Plasticity",
+     "url": "https://www.frontiersin.org/journals/synaptic-neuroscience/articles/10.3389/fnsyn.2019.00020/full",
+     "quote": "Neurotransmitter ligand-binding to postsynaptic receptor proteins evokes direct (ionotropic) ion flux or indirect (metabotropic) intracellular signaling cascades"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "The neurotransmitter receptor combines two functions, it has a binding site for neurotransmitter, and it functions as an ion channel."
+    },
+    {
+     "name": "Queensland Brain Institute, What are neurotransmitters?",
+     "url": "https://qbi.uq.edu.au/brain/brain-functions/what-are-neurotransmitters",
+     "quote": "An excitatory transmitter promotes the generation of an electrical signal called an action potential in the receiving neuron, while an inhibitory transmitter prevents it."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Basic features of synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_1/C6_1.html",
+     "quote": "Opening of these channels depolarizes the cell membrane potential bringing the membrane potential closer to the threshold for action potential firing"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Basic features of synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_1/C6_1.html",
+     "quote": "Activation of these inhibitory receptors moves the membrane potential away from the threshold potential."
+    }
+   ]
+  },
+  {
+   "do": "order",
+   "ask": "Put the crossing in order.",
+   "first": "Happens first",
+   "last": "Happens last",
+   "items": [
+    {
+     "name": "A spike reaches the axon's end",
+     "value": "Arrive"
+    },
+    {
+     "name": "Calcium flows in",
+     "value": "Trigger"
+    },
+    {
+     "name": "Vesicles release the chemical",
+     "value": "Release"
+    },
+    {
+     "name": "The chemical binds to receptors",
+     "value": "Catch"
+    }
+   ],
+   "why": "Each step sets off the next. The spike lets calcium in, calcium makes the vesicles let go, and only then is there anything for the receptors to catch.",
+   "sources": [
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "When an action potential reaches the presynaptic terminal, it causes neurotransmitter to be released from the neuron into the synaptic cleft"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "leads to the opening of voltage dependent Ca2+ channels, and the Ca2+ influx causes transmitter substance to be released."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 5",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter05.html",
+     "quote": "interacting with proteins associated with synaptic vesicles leads to the release of the chemical transmitter substance."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "The rise in internal Ca2+ levels triggers neurotransmitter release by promoting the fusion of synaptic vesicles with the plasma membrane."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "the neurotransmitter molecules then diffuse across the synaptic cleft and bind to specific receptors on the post-synaptic membrane"
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "After travelling across the synaptic cleft, the transmitter will attach to neurotransmitter receptors on the postsynaptic side"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "brain-synapse-3"
+  },
+  {
+   "do": "ask",
+   "q": "brain-synapse-5"
+  },
+  {
+   "do": "read",
+   "title": "Then it's cleared away",
+   "text": [
+    "It's important that a message ends quickly, or the next cell would go on getting it. So enzymes break some messengers apart, others get pumped back into the sending end, where they can be used again, and some just drift off.",
+    "A minority of synapses skip the chemicals. These electrical synapses join two cells with channels, so charged atoms can pass straight through with almost no delay."
+   ],
+   "photo": {
+    "file": "brain-gap-diagram.jpg",
+    "alt": "Two pink cell membranes side by side, bridged by rows of green channels",
+    "shows": "Diagram: a gap junction, the link in an electrical synapse. Channels (green) join the two cell membranes (pink).",
+    "by": "Laboratoires Servier",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gap_junctions_--_Smart-Servier.jpg"
+   },
+   "sources": [
+    {
+     "name": "Frontiers in Pharmacology, Exploration of the potential neurotransmitter or neuromodulator-like properties of harmine",
+     "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1588105/full",
+     "quote": "There must be a mechanism to rapidly reduce the neurotransmitter concentration in the synaptic cleft, which can occur through enzymatic degradation, reuptake, or diffusion"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Once the neurotransmitter is released, it is important to remove it quickly in order to reset the system ready for the next action potential."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Typically, neurotransmitter is removed by enzyme action, reuptake, diffusion, or some combination of these mechanisms."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "Neostigmine blocks the action of AChE, and thereby makes the endplate potential larger and longer in duration."
+    },
+    {
+     "name": "CDC, Sarin fact sheet",
+     "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/sarin.html",
+     "quote": "When this enzyme does not work correctly, muscles are constantly being used."
+    },
+    {
+     "name": "PLOS One, (-)-Phenserine Attenuates Soman-Induced Neuropathology",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0099818",
+     "quote": "Sudden substantial loss of AChE leads to abnormal accumulation of ACh within cholinergic synapses, resulting in the excessive stimulation of muscarinic and nicotinic receptors"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "a substance in the synaptic cleft, called acetylcholinesterase (AChE), hydrolyzes or breaks down ACh."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Neurotransmitters such as glutamate and GABA are also transported back into the nerve terminal by specific neurotransmitter transporters"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Neurotransmitter is then packaged back into the vesicles by specific vesicular transporters"
+    },
+    {
+     "name": "PLOS Biology, Fat cells gobbling up norepinephrine?",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000138",
+     "quote": "it can be sequestered in NE storage vesicles to be used again as a neurotransmitter"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "First, ACh is removed by diffusion."
+    },
+    {
+     "name": "Frontiers in Cellular Neuroscience, Understanding electrical and chemical transmission in the brain",
+     "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2024.1398862/full",
+     "quote": "However, besides being present in all mammalian species they are a minority."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "The most predominant type of synapse is the chemical synapse"
+    },
+    {
+     "name": "eLife, digest, Expanding the knowledge of electrical synapses",
+     "url": "https://elifesciences.org/digests/91931/expanding-the-knowledge-of-electrical-synapses",
+     "quote": "At electrical synapses, however, neurons are directly connected via gap junctions, which are clusters of intercellular channels that allow ions and other small compounds to move from one cell to another."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Channels",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_6/C1_6.html",
+     "quote": "Gap junction channels are very large non-selective channels, which freely pass ions and small metabolites between cells."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "For electrical synapses, a minimal synaptic delay is present"
+    },
+    {
+     "name": "Frontiers in Physiology, A new player in circadian networks: role of electrical synapses",
+     "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2022.968574/full",
+     "quote": "Electrical synapses communicate with each other with little to no delay in the transmission rate"
+    },
+    {
+     "name": "PLOS Biology, Fat cells gobbling up norepinephrine?",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000138",
+     "quote": "The majority of NE (approximately 90%) is taken up by the presynaptic neuron through active transport"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Which kind of synapse is each one?",
+   "bins": [
+    "Chemical",
+    "Electrical"
+   ],
+   "items": [
+    {
+     "name": "Vesicles spill a messenger",
+     "bin": 0,
+     "why": "Release is the chemical way"
+    },
+    {
+     "name": "Receptors catch a neurotransmitter",
+     "bin": 0,
+     "why": "Needs a chemical"
+    },
+    {
+     "name": "Charged atoms pass straight through",
+     "bin": 1,
+     "why": "The cells are connected"
+    },
+    {
+     "name": "Almost no delay",
+     "bin": 1,
+     "why": "Nothing has to drift across"
+    }
+   ],
+   "why": "A chemical synapse takes a moment, because something has to cross the gap. An electrical one hardly waits, because the cells are already connected.",
+   "sources": [
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "which causes the vesicles containing neurotransmitter to fuse with the presynaptic cell membrane and release their contents into the synaptic cleft (exocytosis), the neurotransmitter molecules then diffuse across the synaptic cleft and bind to specific receptors on the post-synaptic membrane"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "The synaptic delay is due to the time necessary for transmitter to be released, diffuse across the cleft, and bind with receptors on the postsynaptic membrane."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Other processes, including exocytosis, diffusion, and activation of neurotransmitter receptors take time"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "Electrical synaptic transmission is mediated by specialized structures known as gap junctions"
+    },
+    {
+     "name": "eLife, digest, Expanding the knowledge of electrical synapses",
+     "url": "https://elifesciences.org/digests/91931/expanding-the-knowledge-of-electrical-synapses",
+     "quote": "At electrical synapses, however, neurons are directly connected via gap junctions, which are clusters of intercellular channels that allow ions and other small compounds to move from one cell to another."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "For electrical synapses, a minimal synaptic delay is present"
+    },
+    {
+     "name": "Frontiers in Physiology, A new player in circadian networks: role of electrical synapses",
+     "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2022.968574/full",
+     "quote": "Electrical synapses communicate with each other with little to no delay in the transmission rate"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "brain-synapse-4"
+  },
+  {
+   "do": "ask",
+   "q": "brain-synapse-1"
+  },
+  {
+   "do": "ask",
+   "q": "brain-synapse-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "A note across a gap",
+   "text": [
+    "The sending cell usually can't hand its spike over, because there's a gap in the way. So it tosses a chemical across, like a note. The next cell catches it with its receptors, and that nudges it toward firing or away from it."
+   ],
+   "photo": {
+    "file": "brain-active-zone.jpg",
+    "alt": "The sending side of a synapse, with small round packets lined up at its edge",
+    "shows": "Diagram: the sending end above, the receiving cell below.",
+    "by": "Curtis Neveu",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Active_zone3.JPG"
+   },
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "The most predominant type of synapse is the chemical synapse"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "chemical transmitters are released from the presynaptic terminal, which diffuse across the synaptic cleft and bind to receptor sites on the postsynaptic membrane."
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "the balance of hundreds of excitatory and inhibitory inputs to a neuron determines whether an action potential will result."
+    },
+    {
+     "name": "Queensland Brain Institute, What are neurotransmitters?",
+     "url": "https://qbi.uq.edu.au/brain/brain-functions/what-are-neurotransmitters",
+     "quote": "An excitatory transmitter promotes the generation of an electrical signal called an action potential in the receiving neuron, while an inhibitory transmitter prevents it."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Basic features of synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_1/C6_1.html",
+     "quote": "Activation of these inhibitory receptors moves the membrane potential away from the threshold potential."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Then tidy up",
+   "text": [
+    "If the chemical stayed in the gap, the next cell would keep getting the same message. That's why it gets broken down, taken back, or drifts away, and that's what ends the message."
+   ],
+   "photo": {
+    "file": "brain-synapse-fig.jpg",
+    "alt": "A cutaway of two nerve cell endings separated by a narrow gap",
+    "shows": "Diagram: a synapse cut open, with each part labeled.",
+    "by": "Curtis Neveu",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Synapse_figure.png"
+   },
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "This block leads to extreme levels of ACh in the synaptic cleft."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "Neostigmine blocks the action of AChE, and thereby makes the endplate potential larger and longer in duration."
+    },
+    {
+     "name": "CDC, Sarin fact sheet",
+     "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/sarin.html",
+     "quote": "When this enzyme does not work correctly, muscles are constantly being used."
+    },
+    {
+     "name": "PLOS One, (-)-Phenserine Attenuates Soman-Induced Neuropathology",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0099818",
+     "quote": "Sudden substantial loss of AChE leads to abnormal accumulation of ACh within cholinergic synapses, resulting in the excessive stimulation of muscarinic and nicotinic receptors"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Typically, neurotransmitter is removed by enzyme action, reuptake, diffusion, or some combination of these mechanisms."
+    },
+    {
+     "name": "Frontiers in Pharmacology, Exploration of the potential neurotransmitter or neuromodulator-like properties of harmine",
+     "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1588105/full",
+     "quote": "There must be a mechanism to rapidly reduce the neurotransmitter concentration in the synaptic cleft, which can occur through enzymatic degradation, reuptake, or diffusion"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "First, ACh is removed by diffusion."
+    },
+    {
+     "name": "PLOS Biology, Fat cells gobbling up norepinephrine?",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000138",
+     "quote": "NE signaling is terminated by two mechanisms"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Because of the rapid action of the acetylcholinesterase enzyme, the pulse of acetylcholine in the synaptic cleft following a presynaptic action potential is quite brief."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "brain-synapse-1",
+   "type": "pick",
+   "ask": "One nerve cell has fired. How does the message usually get to the next cell?",
+   "options": [
+    "The electric spike jumps the gap, like a small spark of current",
+    "The two cells are fused, so the spike simply carries straight on",
+    "It releases chemicals that cross a tiny gap between the two",
+    "It pokes the next cell, and the physical push sets it firing"
+   ],
+   "answer": 2,
+   "why": "A spark is a fair guess, since the spike is electrical. But at most synapses the spike stops at the end of the axon, and chemicals carry the message from there.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "chemical transmitters are released from the presynaptic terminal, which diffuse across the synaptic cleft and bind to receptor sites on the postsynaptic membrane."
+    },
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "When an action potential reaches the presynaptic terminal, it causes neurotransmitter to be released from the neuron into the synaptic cleft"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "The most predominant type of synapse is the chemical synapse"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Conduction of action potentials",
+     "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+     "quote": "This self-propagating wave of depolarization travels down the axon and ends in the nerve terminal."
+    },
+    {
+     "name": "Queensland Brain Institute, Axons: the cable transmission of neurons",
+     "url": "https://qbi.uq.edu.au/brain/brain-anatomy/axons-cable-transmission-neurons",
+     "quote": "electrical signals coming via the axon are converted into chemical signals through the release of neurotransmitters"
+    }
+   ]
+  },
+  {
+   "id": "brain-synapse-2",
+   "type": "pick",
+   "ask": "What are the little packets in the axon's end, the vesicles, holding?",
+   "options": [
+    "Neurotransmitter",
+    "Sodium from the spike",
+    "Spare myelin",
+    "Copies of DNA"
+   ],
+   "answer": 0,
+   "why": "Vesicles keep the chemical messenger ready to release. Sodium has a different job, which is to rush through gates in the cell's skin and make the spike.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "These synaptic vesicles contain neurotransmitter substances."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Basic features of synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_1/C6_1.html",
+     "quote": "The nerve terminal is filled with small spherical structures known as synaptic vesicles. These are membrane-bound spheres that are filled with neurotransmitter."
+    },
+    {
+     "name": "Nobel Prize, press release, medicine 2013",
+     "url": "https://www.nobelprize.org/prizes/medicine/2013/press-release/",
+     "quote": "These molecules are transported around the cell in small packages called vesicles."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "Once the threshold is reached, more sodium gates open and Na+ ions flood into the cell, raising the voltage rapidly."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "at the peak of the action potential, the membrane becomes highly permeable to sodium"
+    }
+   ]
+  },
+  {
+   "id": "brain-synapse-3",
+   "type": "recall",
+   "say": false,
+   "ask": "A spike reaches the end of the axon. What rushes into the ending, and what does that make the vesicles do?",
+   "answer": "Calcium rushes in, and the vesicles merge with the membrane and release neurotransmitter into the gap.",
+   "ideas": [
+    {
+     "text": "Calcium comes in",
+     "words": [
+      "calcium|\\bca\\b"
+     ]
+    },
+    {
+     "text": "Vesicles release the chemical",
+     "words": [
+      "release the|release their|release its|release neuro|release chem|release a |releases the|releases their|releases its|releases neuro|releases chem|releasing|transmitter is released|chemical is released|messenger is released|\\bmerg|\\bfuse|\\bfusing|\\bfusion|\\bdump|\\bempt|spill|let go|lets go"
+     ]
+    }
+   ],
+   "why": "Sodium is the easy one to say, because it drives the spike. But it's calcium that makes the vesicles let go.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 5",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter05.html",
+     "quote": "interacting with proteins associated with synaptic vesicles leads to the release of the chemical transmitter substance."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "leads to the opening of voltage dependent Ca2+ channels, and the Ca2+ influx causes transmitter substance to be released."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "The rise in internal Ca2+ levels triggers neurotransmitter release by promoting the fusion of synaptic vesicles with the plasma membrane."
+    },
+    {
+     "name": "Nobel Prize, press release, medicine 2013",
+     "url": "https://www.nobelprize.org/prizes/medicine/2013/press-release/",
+     "quote": "He identified molecular machinery that responds to an influx of calcium ions and directs neighbour proteins rapidly to bind vesicles to the outer membrane of the nerve cell."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Action Potentials",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actpot.html",
+     "quote": "Once the threshold is reached, more sodium gates open and Na+ ions flood into the cell, raising the voltage rapidly."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 2",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter02.html",
+     "quote": "at the peak of the action potential, the membrane becomes highly permeable to sodium"
+    }
+   ]
+  },
+  {
+   "id": "brain-synapse-4",
+   "type": "recall",
+   "say": true,
+   "ask": "Why doesn't one message keep stimulating the next cell forever?",
+   "answer": "The neurotransmitter gets cleared from the gap. It's broken down by enzymes, taken back up into cells, or drifts away.",
+   "ideas": [
+    {
+     "text": "The chemical is cleared from the gap",
+     "words": [
+      "\\bclear(?!ly)|remov|taken back|taken up|taken away|broken down|broken apart|breaks down|break down|drift|diffus|reuptake|recycl"
+     ]
+    },
+    {
+     "text": "By breakdown, reuptake, or drifting off",
+     "words": [
+      "broken down|broken apart|breaks down|break down|enzyme|taken back|taken up|pumped back|reuptake|recycl|drift|diffus"
+     ]
+    }
+   ],
+   "why": "Once the gap is cleared, that message is over.",
+   "sources": [
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Typically, neurotransmitter is removed by enzyme action, reuptake, diffusion, or some combination of these mechanisms."
+    },
+    {
+     "name": "Frontiers in Pharmacology, Exploration of the potential neurotransmitter or neuromodulator-like properties of harmine",
+     "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1588105/full",
+     "quote": "There must be a mechanism to rapidly reduce the neurotransmitter concentration in the synaptic cleft, which can occur through enzymatic degradation, reuptake, or diffusion"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "a substance in the synaptic cleft, called acetylcholinesterase (AChE), hydrolyzes or breaks down ACh."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "First, ACh is removed by diffusion."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Neurotransmitters such as glutamate and GABA are also transported back into the nerve terminal by specific neurotransmitter transporters"
+    },
+    {
+     "name": "PLOS Biology, Fat cells gobbling up norepinephrine?",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000138",
+     "quote": "NE signaling is terminated by two mechanisms"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "Because of the rapid action of the acetylcholinesterase enzyme, the pulse of acetylcholine in the synaptic cleft following a presynaptic action potential is quite brief."
+    }
+   ]
+  },
+  {
+   "id": "brain-synapse-5",
+   "type": "pick",
+   "ask": "A neuron gets an \"excite\" message from one neighbor. What decides whether it fires?",
+   "options": [
+    "That one message, since any signal sets it off",
+    "Whichever neighbor happens to be the closest",
+    "The size of the spike that neighbor sent over",
+    "The total of all its excite and hold-back inputs"
+   ],
+   "answer": 3,
+   "why": "A neuron keeps adding up what's pushing it toward firing and what's pushing it away. One small nudge usually isn't enough.",
+   "sources": [
+    {
+     "name": "Queensland Brain Institute, Action potentials and synapses",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses",
+     "quote": "the balance of hundreds of excitatory and inhibitory inputs to a neuron determines whether an action potential will result."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, introduction",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/introduction.html",
+     "quote": "They are constantly adding up the excitatory and the inhibitory synaptic input in time"
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 6",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter06.html",
+     "quote": "Note that a 1-mV EPSP is unlikely to be sufficient to drive the membrane potential of the motor neuron to threshold to fire a spike."
+    },
+    {
+     "name": "Queensland Brain Institute, How do neurons work?",
+     "url": "https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/how-do-neurons-work",
+     "quote": "In order to become active, the total input must reach a threshold at which excitation outweighs inhibition enough."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Synaptic transmission in the central nervous system",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_4/C6_4.html",
+     "quote": "As a consequence, when a single pre-synaptic axon fires the post-synaptic cell will generally not fire."
+    }
+   ]
+  },
+  {
+   "id": "brain-synapse-6",
+   "type": "pick",
+   "ask": "Some nerve gases stop the enzyme that breaks down the messenger acetylcholine. What happens in the gap?",
+   "options": [
+    "Acetylcholine runs out almost at once",
+    "Acetylcholine piles up and keeps acting",
+    "The spike can no longer move down axons",
+    "The gap closes and the two cells fuse"
+   ],
+   "answer": 1,
+   "why": "The enzyme does the cleaning up. With it blocked, acetylcholine stays in the gap and keeps hitting its receptors, so the message doesn't stop.",
+   "sources": [
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "This block leads to extreme levels of ACh in the synaptic cleft."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "Some AChE inhibitors such as Soman and Sarin form a fairly irreversible block of AChE."
+    },
+    {
+     "name": "PLOS One, (-)-Phenserine Attenuates Soman-Induced Neuropathology",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0099818",
+     "quote": "Organophosphorus (OP) nerve agents, such as soman, sarin, cyclosarin, tabun and VX, represent some of the most potent toxins known to man."
+    },
+    {
+     "name": "PLOS One, (-)-Phenserine Attenuates Soman-Induced Neuropathology",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0099818",
+     "quote": "The irreversible inhibition of the critical cholinergic degradative enzyme acetylcholinesterase (AChE) by OP nerve agents leads to cholinergic crisis."
+    },
+    {
+     "name": "PLOS One, (-)-Phenserine Attenuates Soman-Induced Neuropathology",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0099818",
+     "quote": "Sudden substantial loss of AChE leads to abnormal accumulation of ACh within cholinergic synapses, resulting in the excessive stimulation of muscarinic and nicotinic receptors"
+    },
+    {
+     "name": "CDC, Sarin fact sheet",
+     "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/sarin.html",
+     "quote": "Nerve agents stop certain enzymes from working."
+    },
+    {
+     "name": "CDC, Sarin fact sheet",
+     "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/sarin.html",
+     "quote": "When this enzyme does not work correctly, muscles are constantly being used."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Sequence of events during synaptic transmission",
+     "url": "https://neurotext.library.stonybrook.edu/C6/C6_2/C6_2.html",
+     "quote": "As an example, acetylcholine at the NMJ is quickly inactivated by the enzyme acetylcholinesterase."
+    },
+    {
+     "name": "UTHealth Houston, Neuroscience Online, chapter 4",
+     "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+     "quote": "Neostigmine blocks the action of AChE, and thereby makes the endplate potential larger and longer in duration."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

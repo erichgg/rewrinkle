@@ -1,0 +1,73 @@
+{
+ "id": "w3580082",
+ "title": "Desert of Maine",
+ "subject": "geography",
+ "kind": "attraction",
+ "hook": "Did you know that there is a \"desert\" in Maine?",
+ "hook_from": "Did you know",
+ "hook_date": "12 April 2023",
+ "odd": true,
+ "words": 582,
+ "intro_words": 62,
+ "photo": {
+  "file": "3580082.jpg",
+  "small": "3580082-s.jpg",
+  "alt": "Desert of Maine",
+  "shows": "Desert of Maine",
+  "w": 960,
+  "h": 720,
+  "by": "Daderot",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Desert_of_Maine_-_Freeport,_ME_-_IMG_8012.JPG",
+  "sha256": "6355d6c22b11cf36023d20a356f9304f477609c6ca89650f89dec0ec6b8294ce",
+  "small_sha256": "ec18d308c7c8f464665e4adef77973af55452c9eff99c916903cbe1be869db3d"
+ },
+ "ideas": [
+  "The Desert of Maine is a natural curiosity and privately owned tourist attraction whose main feature is a 20-acre (8.1 ha) expanse of barren glacial sand in the town of Freeport, Maine, United States.",
+  "The area was de‑vegetated by poor farming practices in the 19th century.",
+  "Despite the name, it is not an actual desert due to the location's high annual precipitation."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Desert of Maine",
+  "url": "https://en.wikipedia.org/wiki/Desert_of_Maine",
+  "revision": 1382458439,
+  "version": "https://en.wikipedia.org/w/index.php?title=Desert_of_Maine&oldid=1382458439",
+  "date": "2026-10-28",
+  "bytes": 14541,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "earth-and-environment"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "4a77444f4a44955a18d8c5394bc42e857461772d94c39f1d513387f40a9d5206",
+ "described": "Tourist attraction in Freeport, Maine, United States",
+ "intro": [
+  "The Desert of Maine is a natural curiosity and privately owned tourist attraction whose main feature is a 20-acre (8.1 ha) expanse of barren glacial sand in the town of Freeport, Maine, United States. The area was de‑vegetated by poor farming practices in the 19th century. Despite the name, it is not an actual desert due to the location's high annual precipitation."
+ ],
+ "rest": [
+  {
+   "h": "History",
+   "text": [
+    "The land that encompasses the Desert of Maine became a farm in 1821 when it was purchased by the Tuttle family. Like other Maine farmers of the era who were struggling to compete in an expanding agricultural market, the Tuttles' methods of farming gradually depleted the soil of essential nutrients. Subsequent overgrazing by large numbers of sheep produced widespread erosion of the topsoil, exposing a deposit of aeolian sand that was lying underneath. Eventually the entire farm became barren, and the Tuttles abandoned the land in 1890. For years, it was known as \"the sand farm\" and was a popular local feature. In 1925, Henry Goldrup purchased the land for US$300 (equivalent to about $5,500 in 2025) and developed it into a tourist attraction; he named it the \"Desert of Maine\"."
+   ]
+  },
+  {
+   "h": "Geology",
+   "text": [
+    "Toward the end of the last ice age, New England was completely covered by the Laurentide Ice Sheet, which was up to 3,000 meters (almost 2 miles) thick in the region at its maximum extent. The immense weight of the ice sheet at its maximum pushed the land of coastal Maine down below sea level, as much as 175–245 meters below current elevations.",
+    "As the glaciers in Maine started to melt, approximately 15,000 years ago, the land began to rebound. By about 13,500 years ago, the glaciers' retreat reached the Freeport area, where the land that would comprise the future Desert of Maine began to emerge from below the sea.",
+    "At some point after the Desert area emerged, it became a sink for wind-blown sand, probably around 12,500 years ago. Pioneer plants would have begun to stabilize the open sand deposits fairly quickly, perhaps within just a few hundred years. From those initial plants grew a forest, stabilizing the sand deposit until the Tuttles' farming practices uncovered it and allowed the wind to once again move the sand.",
+    "The Desert of Maine is not technically classified as a desert, as it receives an abundance of precipitation annually. The average annual snowfall is 72.1 inches, and the average annual precipitation is 50 inches, both far above the United States' averages, which are 28 inches and 38 inches respectively. To be considered a desert, the area must not receive more than 10 inches of precipitation a year."
+   ]
+  },
+  {
+   "h": "Tourism",
+   "text": [
+    "The Desert of Maine has been privately owned and maintained as a tourist attraction since 1925, with the most recent change in ownership in 2018 followed by a redevelopment campaign launched in 2020. This included excavating a house, built in 1938, that had become buried in sand during the park's closure in World War II. The town of Freeport has supported the development of the site, authorizing a special zoning district to enable the construction of new facilities and to keep the site intact and maintained. As of 2022, the site hosts a campground, rental cabins, a performing arts venue, and a miniature golf course. It also includes attractions that draw on the desert and its history, such as interpretive trails across the sand, historical buildings, and an original Ford Model T to commemorate the year of the site's opening as a tourist destination."
+   ]
+  }
+ ]
+}

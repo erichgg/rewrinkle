@@ -1,0 +1,811 @@
+{
+  "id": "chemistry",
+  "name": "Chemistry",
+  "based": "The order starts from the chemistry in England's national curriculum for science up to grade 10, is checked against Australia's version 9 science curriculum, and at college level is our own, compared with England's A level content for ages 16 to 18.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "chemistry-objects-and-materials",
+          "name": "What things are made of",
+          "about": "You'll be able to tell a thing from the stuff it's made of, and name and sort common materials by how they look and feel.",
+          "needs": [],
+          "matches": "England, Year 1 science: Everyday materials",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Foundation science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What's the difference between a thing and what it's made of",
+            "How to tell wood, metal, plastic, glass, and rock apart",
+            "What words like waterproof, see-through, and stiff describe",
+            "How to sort a drawer of odds and ends by material"
+          ]
+        },
+        {
+          "id": "chemistry-right-material",
+          "name": "The right material for the job",
+          "about": "You'll be able to say why a thing is made of what it's made of, and what would go wrong if it were made of something else.",
+          "needs": [
+            "chemistry-objects-and-materials"
+          ],
+          "matches": "England, Year 2 science: Uses of everyday materials",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why a window is glass and a pan is metal",
+            "How one material ends up in very different things",
+            "How to pick a material for a job from what it can do",
+            "Who came up with a material that didn't exist before"
+          ]
+        },
+        {
+          "id": "chemistry-changing-shape",
+          "name": "Bending, squashing, and stretching",
+          "about": "You'll be able to predict which solid things change shape when you push, pull, or twist them, and which ones spring back.",
+          "needs": [
+            "chemistry-objects-and-materials",
+            "physics-pushes-pulls"
+          ],
+          "matches": "England, Year 2 science: Uses of everyday materials",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 2 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What squashing, bending, twisting, and stretching each do",
+            "Why a rubber band springs back and clay doesn't",
+            "Is a bent spoon still the same material?",
+            "Which materials snap before they bend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "chemistry-solids-liquids-gases",
+          "name": "Solids, liquids, and gases",
+          "about": "You'll be able to sort almost anything into solid, liquid, or gas, and say what makes the tricky ones tricky.",
+          "needs": [
+            "chemistry-objects-and-materials"
+          ],
+          "matches": "England, Year 4 science: States of matter",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 3 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What makes something a solid, a liquid, or a gas",
+            "Is sand a liquid? It pours",
+            "How we know air is really there",
+            "Where toothpaste, jelly, and foam fit"
+          ]
+        },
+        {
+          "id": "chemistry-melting-and-boiling",
+          "name": "Melting, freezing, and boiling",
+          "about": "You'll be able to predict what heating or cooling will do to a material, and read the temperature where it changes.",
+          "needs": [
+            "chemistry-solids-liquids-gases",
+            "physics-hot-cold"
+          ],
+          "matches": "England, Year 4 science: States of matter",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 3 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "At what temperatures water freezes and boils",
+            "Does everything melt if it gets hot enough?",
+            "Where a puddle goes on a dry day",
+            "Why a cold glass gets wet on the outside",
+            "What the bubbles in boiling water are made of"
+          ]
+        },
+        {
+          "id": "chemistry-testing-materials",
+          "name": "Testing what materials can do",
+          "about": "You'll be able to compare materials with simple fair tests: how hard they are, what they let through, and whether a magnet pulls them.",
+          "needs": [
+            "chemistry-right-material",
+            "physics-magnets",
+            "physics-simple-circuits",
+            "physics-hot-cold"
+          ],
+          "matches": "England, Year 5 science: Properties and changes of materials",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 4 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to rank materials from soft to hard",
+            "Which materials let electricity through",
+            "Which materials let heat through, and how to test it fairly",
+            "What makes a test fair",
+            "How to choose a material from test results"
+          ]
+        },
+        {
+          "id": "chemistry-dissolving-and-separating",
+          "name": "Dissolving and separating",
+          "about": "You'll be able to say where sugar goes when it vanishes into tea, and get mixed things apart again by sieving, filtering, and evaporating.",
+          "needs": [
+            "chemistry-solids-liquids-gases",
+            "chemistry-melting-and-boiling"
+          ],
+          "matches": "England, Year 5 science: Properties and changes of materials",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the sugar goes when it disappears in tea",
+            "Why melting and dissolving aren't the same thing",
+            "How to get salt back out of salty water",
+            "Which to use: a sieve, a filter, or heat",
+            "Is there a limit to how much will dissolve?"
+          ]
+        },
+        {
+          "id": "chemistry-undo-or-not",
+          "name": "Changes you can undo, and can't",
+          "about": "You'll be able to tell a change that can be reversed, like melting, from one that makes a new material, like burning.",
+          "needs": [
+            "chemistry-melting-and-boiling",
+            "chemistry-dissolving-and-separating"
+          ],
+          "matches": "England, Year 5 science: Properties and changes of materials",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why you can refreeze melted ice but can't unburn toast",
+            "What the fizz is when vinegar meets baking soda",
+            "Is rusting more like melting or more like burning?",
+            "What signs show that something new was made",
+            "Is cooking an egg a change you can undo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "chemistry-particles",
+          "name": "Everything is particles",
+          "about": "You'll be able to explain melting, boiling, a smell spreading, and the push of a gas by picturing tiny particles that never stop moving.",
+          "needs": [
+            "chemistry-solids-liquids-gases",
+            "chemistry-melting-and-boiling"
+          ],
+          "matches": "England, key stage 3 science (Years 7 to 9), Chemistry: The particulate nature of matter",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why ice melts",
+            "What's between the particles of air",
+            "Why a smell crosses a room by itself",
+            "Why a pumped-up tire pushes back",
+            "Can a single particle melt?"
+          ]
+        },
+        {
+          "id": "chemistry-atoms-elements-compounds",
+          "name": "Atoms, elements, and compounds",
+          "about": "You'll be able to say what an element is, how a compound differs from a mixture, and read a formula like H2O.",
+          "needs": [
+            "chemistry-particles"
+          ],
+          "matches": "England, key stage 3 science (Years 7 to 9), Chemistry: Atoms, elements and compounds",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 8 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What an element is",
+            "How a compound differs from its elements stirred together",
+            "What the letters and small numbers in H2O mean",
+            "Is the smallest bit of water an atom?",
+            "How to tell an element, a compound, and a mixture apart in a drawing"
+          ]
+        },
+        {
+          "id": "chemistry-pure-and-mixed",
+          "name": "Pure substances and mixtures",
+          "about": "You'll be able to say what pure means to a chemist, and pick the right way to pull a mixture apart.",
+          "needs": [
+            "chemistry-dissolving-and-separating",
+            "chemistry-particles",
+            "chemistry-atoms-elements-compounds"
+          ],
+          "matches": "England, key stage 3 science (Years 7 to 9), Chemistry: Pure and impure substances",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why pure orange juice isn't pure to a chemist",
+            "What dissolving looks like, particle by particle",
+            "How distilling gets fresh water from salty water",
+            "How a spot of ink splits into colors on paper",
+            "How a melting point shows whether something's pure"
+          ]
+        },
+        {
+          "id": "chemistry-what-a-reaction-is",
+          "name": "What a chemical reaction is",
+          "about": "You'll be able to describe a reaction as atoms changing partners, write it as an equation, and say why nothing gets lost.",
+          "needs": [
+            "chemistry-undo-or-not",
+            "chemistry-atoms-elements-compounds",
+            "physics-energy"
+          ],
+          "matches": "England, key stage 3 science (Years 7 to 9), Chemistry: Chemical reactions",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 8 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What actually changes in a chemical reaction",
+            "How to read and write a simple equation",
+            "Where the mass goes when a log burns down to ash",
+            "Why some reactions get hot and others get cold",
+            "What a catalyst does",
+            "How to tell a chemical change from a physical one"
+          ]
+        },
+        {
+          "id": "chemistry-burning-rusting-metals",
+          "name": "Burning, rusting, and metals",
+          "about": "You'll be able to explain burning and rusting as reactions with oxygen, and predict which metal will push another out of a compound.",
+          "needs": [
+            "chemistry-what-a-reaction-is"
+          ],
+          "matches": "England, key stage 3 science (Years 7 to 9), Chemistry: Chemical reactions, and Materials",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What burning really is",
+            "Does a rusty nail weigh more or less than it did?",
+            "Which metals react most eagerly, and how we rank them",
+            "How carbon gets iron out of rock",
+            "What heat alone can break apart"
+          ]
+        },
+        {
+          "id": "chemistry-acids-and-bases",
+          "name": "Acids and bases",
+          "about": "You'll be able to read the pH scale, say what neutralizing does, and predict what an acid makes with a metal or a base.",
+          "needs": [
+            "chemistry-what-a-reaction-is"
+          ],
+          "matches": "England, key stage 3 science (Years 7 to 9), Chemistry: Chemical reactions",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What lemon juice and battery acid have in common",
+            "What the pH number tells you",
+            "How a color change can tell an acid from a base",
+            "What's left when an acid meets a base",
+            "What the fizz is when acid meets metal",
+            "What adding water does to an acid"
+          ]
+        },
+        {
+          "id": "chemistry-periodic-table",
+          "name": "The periodic table",
+          "about": "You'll be able to find an element on the table and predict how it behaves from its neighbors.",
+          "needs": [
+            "chemistry-atoms-elements-compounds",
+            "chemistry-burning-rusting-metals",
+            "chemistry-acids-and-bases"
+          ],
+          "matches": "England, key stage 3 science (Years 7 to 9), Chemistry: The periodic table",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How Mendeleev could describe elements nobody had found yet",
+            "What the elements in one column have in common",
+            "Where the metals are, and what makes them metals",
+            "How to predict a reaction from where an element sits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "chemistry-inside-the-atom",
+          "name": "Inside the atom",
+          "about": "You'll be able to say what an atom is made of, what makes each element itself, and why the periodic table has the shape it has.",
+          "needs": [
+            "chemistry-atoms-elements-compounds",
+            "chemistry-periodic-table",
+            "physics-electricity-magnets"
+          ],
+          "matches": "England, key stage 4 science (Years 10 and 11), Chemistry: Atomic structure and the Periodic Table",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 9 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            },
+            {
+              "who": "Australia, Year 10 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [
+            "matter-atoms",
+            "matter-elements"
+          ],
+          "skills": [],
+          "plan": [
+            "How the periodic table works",
+            "How an atom's electrons are arranged",
+            "Why the elements in one column behave alike",
+            "How an element's mass is worked out when its atoms differ"
+          ]
+        },
+        {
+          "id": "chemistry-bonds",
+          "name": "How atoms bond",
+          "about": "You'll be able to explain why atoms join, and tell apart the three ways they do it: giving electrons, sharing them, and pooling them.",
+          "needs": [
+            "chemistry-inside-the-atom"
+          ],
+          "matches": "England, key stage 4 science (Years 10 and 11), Chemistry: Structure, bonding and the properties of matter",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why atoms stick together",
+            "What happens when one atom hands an electron to another",
+            "How two atoms share electrons",
+            "How a formula follows from the charges of its ions",
+            "How to draw a molecule with dots and lines"
+          ]
+        },
+        {
+          "id": "chemistry-bonds-to-materials",
+          "name": "From bonds to materials",
+          "about": "You'll be able to explain why a material is hard, runny, bendy, or brittle from how its particles are held together.",
+          "needs": [
+            "chemistry-particles",
+            "chemistry-bonds"
+          ],
+          "matches": "England, key stage 4 science (Years 10 and 11), Chemistry: Structure, bonding and the properties of matter",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why metal bends and glass breaks",
+            "Why water's strange",
+            "How diamond and pencil lead can both be carbon",
+            "What holds one molecule to the next",
+            "Why some solids melt in your hand and others need a furnace",
+            "Why oil and water won't mix"
+          ]
+        },
+        {
+          "id": "chemistry-how-much-reacts",
+          "name": "How much reacts",
+          "about": "You'll be able to balance an equation and work out how much of each substance a reaction uses and makes.",
+          "needs": [
+            "chemistry-what-a-reaction-is",
+            "chemistry-bonds"
+          ],
+          "matches": "England, key stage 4 science (Years 10 and 11), Chemistry: Chemical changes, and Chemical analysis",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 9 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to balance an equation",
+            "How chemists count atoms by weighing them",
+            "What a mole is",
+            "How to work out how much a reaction will make",
+            "What decides when a reaction runs out",
+            "How to put a number on how strong a solution is"
+          ]
+        },
+        {
+          "id": "chemistry-acids-oxidation-electrolysis",
+          "name": "Acids, oxidation, and electrolysis",
+          "about": "You'll be able to say what gets handed over when an acid reacts, when a metal rusts, and when electricity splits a compound.",
+          "needs": [
+            "chemistry-burning-rusting-metals",
+            "chemistry-acids-and-bases",
+            "chemistry-bonds",
+            "chemistry-how-much-reacts",
+            "physics-electricity-magnets"
+          ],
+          "matches": "England, key stage 4 science (Years 10 and 11), Chemistry: Chemical changes",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What an acid gives away",
+            "Is a strong acid the same as a concentrated one?",
+            "How the pH scale counts",
+            "What oxidation means when there's no oxygen around",
+            "How electricity pulls a compound apart",
+            "Why some metals are won with carbon and others need electricity"
+          ]
+        },
+        {
+          "id": "chemistry-heat-in-reactions",
+          "name": "Heat in reactions",
+          "about": "You'll be able to say where the heat of a reaction comes from, and measure and calculate how much there is.",
+          "needs": [
+            "chemistry-what-a-reaction-is",
+            "chemistry-bonds",
+            "chemistry-how-much-reacts",
+            "physics-energy",
+            "physics-heat"
+          ],
+          "matches": "England, key stage 4 science (Years 10 and 11), Chemistry: Energy changes in chemistry",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the heat comes from when gas burns",
+            "Does breaking a bond give out energy or take it in?",
+            "Why a match needs striking before it burns",
+            "How much heat it takes to warm water by one degree",
+            "How the energy in food or fuel gets measured",
+            "How to work out the heat of a reaction you can't run directly"
+          ]
+        },
+        {
+          "id": "chemistry-reaction-speed",
+          "name": "How fast, and how far",
+          "about": "You'll be able to say what speeds a reaction up, and why some reactions stop partway and can run backward.",
+          "needs": [
+            "chemistry-particles",
+            "chemistry-heat-in-reactions"
+          ],
+          "matches": "England, key stage 4 science (Years 10 and 11), Chemistry: Rate and extent of chemical change",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 10 science, Chemical sciences",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why food keeps longer in the fridge",
+            "Why a powder reacts faster than a lump",
+            "What particles have to do before they can react",
+            "How a catalyst helps without being used up",
+            "What it means for a reaction to go both ways",
+            "What changes when you heat or squeeze a reaction that goes both ways"
+          ]
+        },
+        {
+          "id": "chemistry-carbon",
+          "name": "Carbon's chemistry",
+          "about": "You'll be able to say how carbon builds chains and rings, and recognize the families that fuels, plastics, and alcohols belong to.",
+          "needs": [
+            "chemistry-bonds",
+            "chemistry-bonds-to-materials"
+          ],
+          "matches": "England, key stage 4 science (Years 10 and 11), Chemistry: Chemical and allied industries",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How carbon builds chains and rings",
+            "What crude oil is, and how it's sorted",
+            "How a long chain gets cracked into short ones",
+            "What makes a plastic a plastic",
+            "How alcohol, vinegar, and fat are related",
+            "How two molecules with the same atoms can differ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "chemistry-electron-orbitals",
+          "name": "Where electrons really are",
+          "about": "You'll be able to describe an electron as a cloud with a set energy, and use that to explain the rows and trends of the periodic table.",
+          "needs": [
+            "chemistry-inside-the-atom",
+            "physics-waves-photons"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level chemistry (ages 16 to 18): Atomic structure, and Inorganic chemistry and the periodic table",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What the colors of a glowing gas say about its atoms",
+            "Why an electron can't have just any energy",
+            "What an orbital is, if it isn't an orbit",
+            "How to write out where an atom's electrons are",
+            "How an atom's size and grip on its electrons change across the table"
+          ]
+        },
+        {
+          "id": "chemistry-molecule-shapes",
+          "name": "The shapes of molecules",
+          "about": "You'll be able to predict the shape of a molecule from its electrons, and say what that shape does to how it behaves.",
+          "needs": [
+            "chemistry-bonds",
+            "chemistry-electron-orbitals"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to predict a molecule's shape from its electrons",
+            "Why some molecules have a positive end and a negative end",
+            "How orbitals blend when atoms bond",
+            "What a double bond is made of",
+            "What happens to orbitals that spread across a whole molecule"
+          ]
+        },
+        {
+          "id": "chemistry-gases",
+          "name": "Gases in numbers",
+          "about": "You'll be able to calculate how a gas's pressure, volume, and temperature move together, and say when the simple rule stops working.",
+          "needs": [
+            "chemistry-particles",
+            "chemistry-how-much-reacts",
+            "physics-pressure",
+            "physics-heat"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level physics (ages 16 to 18): Matter",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            },
+            {
+              "who": "England, AS and A level chemistry (ages 16 to 18): Formulae, equations and amounts of substance",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What gas pressure is, and how it's measured",
+            "How one equation ties pressure, volume, temperature, and amount",
+            "How much gas a reaction gives off",
+            "Which gases spread and leak fastest",
+            "When a real gas stops following the rule"
+          ]
+        },
+        {
+          "id": "chemistry-rate-laws",
+          "name": "Reaction speed in numbers",
+          "about": "You'll be able to turn measurements of a reaction into an equation for its speed, and use it to predict what's left at any time.",
+          "needs": [
+            "chemistry-reaction-speed",
+            "physics-radioactivity"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level chemistry (ages 16 to 18): Kinetics",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to measure how fast a reaction is going",
+            "How speed depends on how much is there",
+            "How a half-life falls out of the speed equation",
+            "How much faster a reaction runs when it's warmer",
+            "What steps a reaction really goes through"
+          ]
+        },
+        {
+          "id": "chemistry-equilibrium",
+          "name": "Balance in reactions",
+          "about": "You'll be able to calculate where a reaction that goes both ways settles, and predict which way it shifts when you disturb it.",
+          "needs": [
+            "chemistry-how-much-reacts",
+            "chemistry-reaction-speed"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level chemistry (ages 16 to 18): Equilibria",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Has a reaction at balance stopped?",
+            "What one number says about where a reaction ends up",
+            "Which way a reaction shifts when you disturb it",
+            "How to work out what's in the flask at the end"
+          ]
+        },
+        {
+          "id": "chemistry-acids-in-numbers",
+          "name": "Acids and bases in numbers",
+          "about": "You'll be able to calculate the pH of an acid, a base, or a mix of both, and say how a buffer holds it steady.",
+          "needs": [
+            "chemistry-acids-oxidation-electrolysis",
+            "chemistry-equilibrium"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level chemistry (ages 16 to 18): Equilibria",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to turn a concentration into a pH",
+            "What makes an acid weak",
+            "How a buffer holds its pH steady",
+            "How a titration finds an unknown strength",
+            "How much of a barely soluble salt dissolves"
+          ]
+        },
+        {
+          "id": "chemistry-energy-and-disorder",
+          "name": "Energy and disorder",
+          "about": "You'll be able to say whether a change can happen by itself, using heat and disorder together.",
+          "needs": [
+            "chemistry-heat-in-reactions",
+            "chemistry-equilibrium",
+            "physics-thermodynamics"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level chemistry (ages 16 to 18): Energetics",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why some changes happen by themselves and others never do",
+            "How to tell whether a change raises or lowers entropy",
+            "How heat and disorder together decide whether a reaction goes",
+            "How free energy is tied to where a reaction balances"
+          ]
+        },
+        {
+          "id": "chemistry-electrochemistry",
+          "name": "Electricity from reactions",
+          "about": "You'll be able to explain how a battery turns a reaction into current, and predict its voltage.",
+          "needs": [
+            "chemistry-acids-oxidation-electrolysis",
+            "chemistry-energy-and-disorder",
+            "physics-circuits-numbers"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level chemistry (ages 16 to 18): Redox",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            },
+            {
+              "who": "England, GCSE chemistry (ages 14 to 16): Chemical cells and fuel cells",
+              "source": "https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a battery turns a reaction into current",
+            "How to predict a cell's voltage",
+            "How a rechargeable battery runs backward",
+            "What a fuel cell does differently from a battery",
+            "How rusting can be slowed with another metal"
+          ]
+        }
+      ]
+    }
+  ]
+}

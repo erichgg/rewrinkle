@@ -1,0 +1,900 @@
+{
+ "id": "matter-elements",
+ "name": "What makes gold gold",
+ "hook": "Gold and lead are made of the same three particles. So what makes one of them gold?",
+ "photo": {
+  "file": "matter-nugget.jpg",
+  "alt": "A large, lumpy, shiny gold nugget",
+  "shows": "A natural gold nugget from Australia, displayed at the Field Museum.",
+  "by": "James St. John",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg"
+ },
+ "guess": "matter-elements-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "matter-elements-1"
+  },
+  {
+   "do": "bet",
+   "ask": "How many protons does every gold atom have?",
+   "unit": "protons",
+   "low": 1,
+   "high": 200,
+   "log": false,
+   "answer": 79,
+   "shown": "79",
+   "why": "It's the same for every gold atom there is. That count is called gold's atomic number.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Gold",
+     "url": "https://periodic-table.rsc.org/element/79/gold",
+     "quote": "Atomic number 79 Relative atomic mass"
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "To create gold (a nucleus containing 79 protons), three protons must be removed from a lead nucleus"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "One number names it",
+   "text": [
+    "An element is a kind of atom, like carbon, oxygen, or gold. You tell them apart by counting the protons in the nucleus, and that count is called the atomic number. An atom with 6 protons is carbon, and one with 79 is gold.",
+    "There's nothing special about gold's protons. Carbon has protons too, and gold just has more of them."
+   ],
+   "photo": {
+    "file": "matter-nugget.jpg",
+    "alt": "A large, lumpy, shiny gold nugget",
+    "shows": "A natural gold nugget from Australia, displayed at the Field Museum.",
+    "by": "James St. John",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "A substance made from the same kind of atoms that cannot be chemically interconverted or broken down into simpler substances."
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "The characteristic feature of atoms and what makes atoms different from each other, however, is the number of positive unit charges of electricity, or the number of protons, contained in the nucleus."
+    },
+    {
+     "name": "Royal Society of Chemistry, Gold",
+     "url": "https://periodic-table.rsc.org/element/79/gold",
+     "quote": "Atomic number The number of protons in an atom."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Protons",
+     "url": "https://www.energy.gov/science/doe-explainsprotons",
+     "quote": "The number of protons in an atom determines its atomic number in the Periodic Table of Elements."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "For example, carbon has six protons and is atomic number 6."
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "the atom of carbon has six protons and six neutrons"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "Atoms of each element possess a unique number of protons (for example, one for hydrogen, eight for oxygen)."
+    },
+    {
+     "name": "Royal Society of Chemistry, Oxygen",
+     "url": "https://periodic-table.rsc.org/element/8/oxygen",
+     "quote": "Atomic number 8 Relative atomic mass"
+    },
+    {
+     "name": "Royal Society of Chemistry, Gold",
+     "url": "https://periodic-table.rsc.org/element/79/gold",
+     "quote": "Atomic number 79 Relative atomic mass"
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "To create gold (a nucleus containing 79 protons), three protons must be removed from a lead nucleus"
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Protons",
+     "url": "https://www.energy.gov/science/doe-explainsprotons",
+     "quote": "They are found in every atomic nucleus of every element."
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "A particle with a positive charge found in the nuclei of all atoms."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "matter-elements-1"
+  },
+  {
+   "do": "order",
+   "ask": "Put these elements in order of protons per atom.",
+   "first": "Fewest protons",
+   "last": "Most protons",
+   "items": [
+    {
+     "name": "Hydrogen",
+     "value": "1"
+    },
+    {
+     "name": "Carbon",
+     "value": "6"
+    },
+    {
+     "name": "Gold",
+     "value": "79"
+    },
+    {
+     "name": "Lead",
+     "value": "82"
+    }
+   ],
+   "why": "Look how close gold and lead are. They're only three protons apart.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Hydrogen",
+     "url": "https://periodic-table.rsc.org/element/1/hydrogen",
+     "quote": "Atomic number 1 Relative atomic mass"
+    },
+    {
+     "name": "Royal Society of Chemistry, Carbon",
+     "url": "https://periodic-table.rsc.org/element/6/carbon",
+     "quote": "Atomic number 6 Relative atomic mass"
+    },
+    {
+     "name": "Royal Society of Chemistry, Gold",
+     "url": "https://periodic-table.rsc.org/element/79/gold",
+     "quote": "Atomic number 79 Relative atomic mass"
+    },
+    {
+     "name": "Royal Society of Chemistry, Lead",
+     "url": "https://periodic-table.rsc.org/element/82/lead",
+     "quote": "Atomic number 82 Relative atomic mass"
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Protons",
+     "url": "https://www.energy.gov/science/doe-explainsprotons",
+     "quote": "Hydrogen contains only a single proton and no neutrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "For example, carbon has six protons and is atomic number 6."
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "To create gold (a nucleus containing 79 protons), three protons must be removed from a lead nucleus"
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "the nucleus contains 82 protons"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "What can change",
+   "text": [
+    "The other two particles can change without changing the element. A neutral atom has as many electrons as protons, and if it gains or loses some, it becomes charged and we call it an ion. Atoms of one element can also have different numbers of neutrons, and those versions are called isotopes.",
+    "Change the protons, though, and you have a different element. Chemistry can't do that, because it only rearranges atoms and leaves each nucleus as it was."
+   ],
+   "photo": {
+    "file": "matter-crystals.jpg",
+    "alt": "Branching, shiny gold crystals on a white background",
+    "shows": "Gold crystals grown in a lab, over 99.99% gold. The photo combines 21 shots focused at different depths.",
+    "by": "Alchemist-hp, www.pse-mendelejew.de",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Atoms are neutral overall because they contain equal numbers of protons and electrons."
+    },
+    {
+     "name": "NASA, Imagine the Universe, Global Astronomy: Collaboration Across Cultures",
+     "url": "https://imagine.gsfc.nasa.gov/observatories/learning/globalastro/p1418.html",
+     "quote": "for an atom to have a neutral charge, it must have the same number of protons and electrons"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "An atom with one or more electrons removed (or added), giving the atom a net positive (or negative) charge."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Ions form when atoms gain or lose electrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "Isotopes are members of a family of an element that all have the same number of protons but different numbers of neutrons."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Isotopes are atoms of the same element with different numbers of neutrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "The number of protons in a nucleus determines the element’s atomic number on the Periodic Table."
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "The characteristic feature of atoms and what makes atoms different from each other, however, is the number of positive unit charges of electricity, or the number of protons, contained in the nucleus."
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "chemical methods are powerless to transmute one into the other"
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "originate in the outermost parts of the atom, in the light, negatively charged electrons orbiting around the nucleus"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "A substance made from the same kind of atoms that cannot be chemically interconverted or broken down into simpler substances."
+    },
+    {
+     "name": "Royal Society of Chemistry, Elements and compounds",
+     "url": "https://edu.rsc.org/cpd/elements-and-compounds/3009350.article",
+     "quote": "An atom is the smallest particle of an element that can take part in chemical reactions."
+    },
+    {
+     "name": "Royal Society of Chemistry, What happens to particles in chemical reactions?, quoting the CCEA exam specification",
+     "url": "https://edu.rsc.org/lesson-plans/what-happens-to-particles-in-chemical-reactions-11-14-years/72.article",
+     "quote": "in a chemical reaction no atoms are lost or made but they are rearranged"
+    },
+    {
+     "name": "University of Kentucky, Department of Physics and Astronomy, Temperature and Heat: Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The rules that describe what will stick to what are the subject of the field of chemistry"
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "The chemical properties of a substance are determined by the negatively charged electrons enshrouding the nucleus."
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Does this turn the atom into a different element?",
+   "bins": [
+    "New element",
+    "Same element"
+   ],
+   "items": [
+    {
+     "name": "Add one proton",
+     "bin": 0,
+     "why": "Protons set the element"
+    },
+    {
+     "name": "Add one neutron",
+     "bin": 1,
+     "why": "A different isotope"
+    },
+    {
+     "name": "Remove one electron",
+     "bin": 1,
+     "why": "It becomes an ion"
+    },
+    {
+     "name": "Take three protons from lead",
+     "bin": 0,
+     "why": "That leaves 79, which is gold"
+    }
+   ],
+   "why": "Only a change in protons does it. At CERN, physicists have knocked three protons out of lead nuclei and ended up with gold.",
+   "sources": [
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "The number of protons in a nucleus determines the element’s atomic number on the Periodic Table."
+    },
+    {
+     "name": "Royal Society of Chemistry, Gold",
+     "url": "https://periodic-table.rsc.org/element/79/gold",
+     "quote": "Atomic number The number of protons in an atom."
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "An atom with one or more electrons removed (or added), giving the atom a net positive (or negative) charge."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Ions form when atoms gain or lose electrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "Isotopes are members of a family of an element that all have the same number of protons but different numbers of neutrons."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Isotopes are atoms of the same element with different numbers of neutrons."
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "To create gold (a nucleus containing 79 protons), three protons must be removed from a lead nucleus"
+    },
+    {
+     "name": "American Physical Society, Physical Review C, ALICE proton emission in Pb-Pb collisions",
+     "url": "https://journals.aps.org/prc/abstract/10.1103/PhysRevC.111.054906",
+     "quote": "associated, respectively, with the production of various isotopes of Pb, Tl, Hg, and Au"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "matter-elements-2"
+  },
+  {
+   "do": "ask",
+   "q": "matter-elements-3"
+  },
+  {
+   "do": "read",
+   "title": "A lone atom isn't golden",
+   "text": [
+    "If you could pull one atom out of a gold ring, you might expect a tiny yellow bead. It wouldn't look like that, because color and shine only appear when huge numbers of atoms act together.",
+    "Even the size of the group matters. The bottles in this photo hold bits of gold too small to see one by one, and in liquid, bits that small can look red."
+   ],
+   "photo": {
+    "file": "matter-colloid.jpg",
+    "alt": "Ten small bottles of liquid ranging from purple to red",
+    "shows": "Bottles of liquid holding tiny gold particles of varying sizes.",
+    "by": "Kumarbarc",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gold_Colloid_of_varying_size.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Elements and compounds",
+     "url": "https://edu.rsc.org/cpd/elements-and-compounds/3009350.article",
+     "quote": "individual copper atoms have no colour, but billions of them joined together make a lustrous red metal"
+    },
+    {
+     "name": "Royal Society of Chemistry, Elements and compounds",
+     "url": "https://edu.rsc.org/cpd/elements-and-compounds/3009350.article",
+     "quote": "A common misconception is that atoms share the properties of the bulk material."
+    },
+    {
+     "name": "Frontiers in Education, Coexistence of Misconceptions and Scientific Conceptions in Chemistry Professors",
+     "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.542458/full",
+     "quote": "A gold atom appears purple (F)/A gold atom appears golden (F). (The atom has the physical properties of its element; Ben-Zvi et al., 1986)"
+    },
+    {
+     "name": "Frontiers in Education, Coexistence of Misconceptions and Scientific Conceptions in Chemistry Professors",
+     "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.542458/full",
+     "quote": "Correct answers (T or F) are in parentheses and corresponding misconceptions and a reference from the literature in chemistry education research that confirms their frequency are provided."
+    },
+    {
+     "name": "PLOS One, Abscisic acid biosensor using gold nanoparticles",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0185530",
+     "quote": "the well-dispersed AuNP solution is red"
+    },
+    {
+     "name": "Frontiers in Chemistry, gold nanoparticle synthesis",
+     "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2024.1482102/full",
+     "quote": "A color change was observed from colorless to wine red"
+    },
+    {
+     "name": "National Nanotechnology Initiative, What Is So Special about Nano?",
+     "url": "https://www.nano.gov/about-nanotechnology/what-is-so-special-about-nano/",
+     "quote": "Nanoscale gold can appear red or purple depending on the size of the particle."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "matter-elements-5"
+  },
+  {
+   "do": "ask",
+   "q": "matter-elements-4"
+  },
+  {
+   "do": "ask",
+   "q": "matter-elements-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Count the protons",
+   "text": [
+    "Treat the proton count like an ID number. Carbon's is 6, gold's is 79, and lead's is 82. Electrons can come and go, and neutrons can vary from atom to atom, but the ID stays the same until the protons change."
+   ],
+   "photo": {
+    "file": "matter-crystals.jpg",
+    "alt": "Branching, shiny gold crystals on a white background",
+    "shows": "Gold crystals grown in a lab, over 99.99% gold. The photo combines 21 shots focused at different depths.",
+    "by": "Alchemist-hp, www.pse-mendelejew.de",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg"
+   },
+   "sources": [
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "For example, carbon has six protons and is atomic number 6."
+    },
+    {
+     "name": "Royal Society of Chemistry, Carbon",
+     "url": "https://periodic-table.rsc.org/element/6/carbon",
+     "quote": "Atomic number 6 Relative atomic mass"
+    },
+    {
+     "name": "Royal Society of Chemistry, Gold",
+     "url": "https://periodic-table.rsc.org/element/79/gold",
+     "quote": "Atomic number 79 Relative atomic mass"
+    },
+    {
+     "name": "Royal Society of Chemistry, Lead",
+     "url": "https://periodic-table.rsc.org/element/82/lead",
+     "quote": "Atomic number 82 Relative atomic mass"
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "the nucleus contains 82 protons"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "An atom with one or more electrons removed (or added), giving the atom a net positive (or negative) charge."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Ions form when atoms gain or lose electrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "Isotopes are members of a family of an element that all have the same number of protons but different numbers of neutrons."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Isotopes are atoms of the same element with different numbers of neutrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "The number of protons in a nucleus determines the element’s atomic number on the Periodic Table."
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "The characteristic feature of atoms and what makes atoms different from each other, however, is the number of positive unit charges of electricity, or the number of protons, contained in the nucleus."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Why alchemy failed",
+   "text": [
+    "Alchemists tried to turn lead into gold with chemistry. But chemistry only changes which atoms are joined and where their electrons go, so every lead nucleus came out with the same 82 protons it went in with. Getting to gold means taking three of them out, and that takes nuclear physics."
+   ],
+   "photo": {
+    "file": "matter-nugget.jpg",
+    "alt": "A large, lumpy, shiny gold nugget",
+    "shows": "A natural gold nugget from Australia, displayed at the Field Museum.",
+    "by": "James St. John",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Gold",
+     "url": "https://periodic-table.rsc.org/element/79/gold",
+     "quote": "transmute base metals (usually lead) into gold"
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "we understand perfectly the hopeless task undertaken by alchemists of old, striving to transmute the different elements one to another, and to transform lead and mercury into gold"
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "chemical methods are powerless to transmute one into the other"
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "originate in the outermost parts of the atom, in the light, negatively charged electrons orbiting around the nucleus"
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "The chemical properties of a substance are determined by the negatively charged electrons enshrouding the nucleus."
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "the nucleus contains 82 protons"
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "To create gold (a nucleus containing 79 protons), three protons must be removed from a lead nucleus"
+    },
+    {
+     "name": "Nobel Prize, Physics 1967, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1967/ceremony-speech/",
+     "quote": "nuclear reactions, in contrast to chemical reactions, usually lead to transmutations of the chemical elements"
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "With the dawn of nuclear physics in the 20th century, it was discovered that heavy elements could transform into others"
+    },
+    {
+     "name": "Royal Society of Chemistry, What happens to particles in chemical reactions?, quoting the CCEA exam specification",
+     "url": "https://edu.rsc.org/lesson-plans/what-happens-to-particles-in-chemical-reactions-11-14-years/72.article",
+     "quote": "in a chemical reaction no atoms are lost or made but they are rearranged"
+    },
+    {
+     "name": "University of Kentucky, Department of Physics and Astronomy, Temperature and Heat: Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The rules that describe what will stick to what are the subject of the field of chemistry"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "matter-elements-1",
+   "type": "pick",
+   "ask": "What makes an atom a gold atom and not some other element?",
+   "options": [
+    "The number of protons in its nucleus",
+    "The yellow color of each of its atoms",
+    "The number of neutrons in its nucleus",
+    "A special particle found only in gold"
+   ],
+   "answer": 0,
+   "why": "Count the protons and you know the element. The number of neutrons can vary within one element, and a single atom doesn't have gold's color.",
+   "sources": [
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "The number of protons in a nucleus determines the element’s atomic number on the Periodic Table."
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "The characteristic feature of atoms and what makes atoms different from each other, however, is the number of positive unit charges of electricity, or the number of protons, contained in the nucleus."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Isotopes are atoms of the same element with different numbers of neutrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "Isotopes are members of a family of an element that all have the same number of protons but different numbers of neutrons."
+    },
+    {
+     "name": "Royal Society of Chemistry, Elements and compounds",
+     "url": "https://edu.rsc.org/cpd/elements-and-compounds/3009350.article",
+     "quote": "individual copper atoms have no colour, but billions of them joined together make a lustrous red metal"
+    },
+    {
+     "name": "Frontiers in Education, Coexistence of Misconceptions and Scientific Conceptions in Chemistry Professors",
+     "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.542458/full",
+     "quote": "A gold atom appears purple (F)/A gold atom appears golden (F). (The atom has the physical properties of its element; Ben-Zvi et al., 1986)"
+    },
+    {
+     "name": "Frontiers in Education, Coexistence of Misconceptions and Scientific Conceptions in Chemistry Professors",
+     "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.542458/full",
+     "quote": "Correct answers (T or F) are in parentheses and corresponding misconceptions and a reference from the literature in chemistry education research that confirms their frequency are provided."
+    }
+   ]
+  },
+  {
+   "id": "matter-elements-2",
+   "type": "recall",
+   "say": false,
+   "ask": "Two carbon atoms have different numbers of neutrons. What are they called, and are they still carbon?",
+   "answer": "They're isotopes, and they're both still carbon because they have the same number of protons.",
+   "ideas": [
+    {
+     "text": "They're isotopes",
+     "words": [
+      "isotope"
+     ]
+    },
+    {
+     "text": "Same protons, so both are carbon",
+     "words": [
+      "proton",
+      "carbon"
+     ]
+    }
+   ],
+   "why": "Extra neutrons make one of them heavier, but they don't change what it is, because that depends on the protons.",
+   "sources": [
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "Isotopes are members of a family of an element that all have the same number of protons but different numbers of neutrons."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Isotopes are atoms of the same element with different numbers of neutrons."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Nuclear Notation",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Nuclear/nucnot.html",
+     "quote": "The different isotopes of a given element have the same atomic number but different mass numbers since they have different numbers of neutrons."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "The number of protons in a nucleus determines the element’s atomic number on the Periodic Table."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "For example, carbon has six protons and is atomic number 6."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "Carbon occurs naturally in three isotopes: carbon 12, which has 6 neutrons (plus 6 protons equals 12), carbon 13, which has 7 neutrons, and carbon 14, which has 8 neutrons."
+    }
+   ]
+  },
+  {
+   "id": "matter-elements-3",
+   "type": "pick",
+   "ask": "A sodium atom loses one electron. What do you have now?",
+   "options": [
+    "A different element with one less proton",
+    "A sodium ion, still the same element",
+    "A sodium isotope with one less neutron",
+    "A neutral atom of some lighter element"
+   ],
+   "answer": 1,
+   "why": "Losing an electron leaves the atom charged, so it's now an ion. It still has all its protons, which is why it's still sodium.",
+   "sources": [
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "An atom with one or more electrons removed (or added), giving the atom a net positive (or negative) charge."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Ions form when atoms gain or lose electrons."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Common Salts",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Chemical/saltcom.html",
+     "quote": "When sodium loses an electron to form Na+, its effective size decreases to about half."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "The number of protons in a nucleus determines the element’s atomic number on the Periodic Table."
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "The characteristic feature of atoms and what makes atoms different from each other, however, is the number of positive unit charges of electricity, or the number of protons, contained in the nucleus."
+    }
+   ]
+  },
+  {
+   "id": "matter-elements-4",
+   "type": "recall",
+   "say": true,
+   "ask": "Why can't any chemical reaction turn lead into gold, and what would it take?",
+   "answer": "Chemical changes only rearrange atoms and leave the nucleus alone. To get gold you'd have to remove three protons from a lead nucleus, which takes a nuclear reaction.",
+   "ideas": [
+    {
+     "text": "Chemistry doesn't change the nucleus",
+     "words": [
+      "chemi",
+      "rearrang|nucle"
+     ]
+    },
+    {
+     "text": "Protons have to be removed by a nuclear process",
+     "words": [
+      "proton",
+      "nuclear|physic|collid|\\bcern"
+     ]
+    }
+   ],
+   "why": "A chemical reaction can change which atoms are joined together, but it can't take protons out of a nucleus.",
+   "sources": [
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "chemical methods are powerless to transmute one into the other"
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "we understand perfectly the hopeless task undertaken by alchemists of old, striving to transmute the different elements one to another, and to transform lead and mercury into gold"
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "originate in the outermost parts of the atom, in the light, negatively charged electrons orbiting around the nucleus"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "A substance made from the same kind of atoms that cannot be chemically interconverted or broken down into simpler substances."
+    },
+    {
+     "name": "CERN, ALICE detects lead turning into gold",
+     "url": "https://home.cern/news/news/physics/alice-detects-conversion-lead-gold-lhc",
+     "quote": "To create gold (a nucleus containing 79 protons), three protons must be removed from a lead nucleus"
+    },
+    {
+     "name": "Nobel Prize, Physics 1967, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1967/ceremony-speech/",
+     "quote": "nuclear reactions, in contrast to chemical reactions, usually lead to transmutations of the chemical elements"
+    },
+    {
+     "name": "Royal Society of Chemistry, What happens to particles in chemical reactions?, quoting the CCEA exam specification",
+     "url": "https://edu.rsc.org/lesson-plans/what-happens-to-particles-in-chemical-reactions-11-14-years/72.article",
+     "quote": "in a chemical reaction no atoms are lost or made but they are rearranged"
+    },
+    {
+     "name": "University of Kentucky, Department of Physics and Astronomy, Temperature and Heat: Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The rules that describe what will stick to what are the subject of the field of chemistry"
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Nuclei",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei",
+     "quote": "The chemical properties of a substance are determined by the negatively charged electrons enshrouding the nucleus."
+    }
+   ]
+  },
+  {
+   "id": "matter-elements-5",
+   "type": "recall",
+   "say": true,
+   "ask": "Explain why it's wrong to say each gold atom is yellow and shiny.",
+   "answer": "Color and shine belong to many atoms together. Very small bits of gold can even look red.",
+   "ideas": [
+    {
+     "text": "The look comes from many atoms together",
+     "words": [
+      "\\bmany|together|group|\\blots|numbers|\\bhuge|\\bbulk",
+      "\\batom"
+     ]
+    },
+    {
+     "text": "Tiny bits of gold look different",
+     "words": [
+      "\\bred\\b|different"
+     ]
+    }
+   ],
+   "why": "It's easy to picture an atom as a shrunken copy of the stuff it's part of. But color comes from many atoms together, so one atom doesn't have it.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Elements and compounds",
+     "url": "https://edu.rsc.org/cpd/elements-and-compounds/3009350.article",
+     "quote": "individual copper atoms have no colour, but billions of them joined together make a lustrous red metal"
+    },
+    {
+     "name": "PLOS One, Abscisic acid biosensor using gold nanoparticles",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0185530",
+     "quote": "the well-dispersed AuNP solution is red"
+    },
+    {
+     "name": "Frontiers in Chemistry, gold nanoparticle synthesis",
+     "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2024.1482102/full",
+     "quote": "A color change was observed from colorless to wine red"
+    },
+    {
+     "name": "Royal Society of Chemistry, Vanessa Kind, Beyond Appearances",
+     "url": "https://edu.rsc.org/resources/students-ideas-about-the-particulate-nature-of-matter-beyond-appearances/4017763.article",
+     "quote": "Students ascribe macroscopic properties to particles."
+    }
+   ]
+  },
+  {
+   "id": "matter-elements-6",
+   "type": "pick",
+   "ask": "A new atom has 6 protons, 8 neutrons, and 6 electrons. Which element is it?",
+   "options": [
+    "Oxygen, since it has 8 neutrons",
+    "Carbon, since it has 6 protons",
+    "An element with atomic number 14",
+    "Carbon, but only as a charged ion"
+   ],
+   "answer": 1,
+   "why": "Six protons make it carbon, no matter how many neutrons it has. It has six electrons to match, so it isn't charged either.",
+   "sources": [
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "For example, carbon has six protons and is atomic number 6."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "The number of protons in a nucleus determines the element’s atomic number on the Periodic Table."
+    },
+    {
+     "name": "US Department of Energy, DOE Explains Isotopes",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes",
+     "quote": "carbon 14, which has 8 neutrons"
+    },
+    {
+     "name": "Nobel Prize, Physics 1938, award ceremony speech",
+     "url": "https://www.nobelprize.org/prizes/physics/1938/ceremony-speech/",
+     "quote": "the atom of carbon has six protons and six neutrons"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "An atom with one or more electrons removed (or added), giving the atom a net positive (or negative) charge."
+    },
+    {
+     "name": "Royal Society of Chemistry, How to teach atomic structure",
+     "url": "https://edu.rsc.org/cpd/how-to-teach-atomic-structure-at-14-16/4020896.article",
+     "quote": "Atoms are neutral overall because they contain equal numbers of protons and electrons."
+    },
+    {
+     "name": "NASA, Imagine the Universe, Global Astronomy: Collaboration Across Cultures",
+     "url": "https://imagine.gsfc.nasa.gov/observatories/learning/globalastro/p1418.html",
+     "quote": "for an atom to have a neutral charge, it must have the same number of protons and electrons"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "w53307",
+ "title": "Lepidoptera",
+ "subject": "biology",
+ "kind": "insect",
+ "hook": "Lepidoptera or lepidopterans are an order of winged insects which include butterflies and moths.",
+ "hook_from": "first sentence",
+ "words": 1357,
+ "intro_words": 300,
+ "photo": {
+  "file": "53307.jpg",
+  "small": "53307-s.jpg",
+  "alt": "Peacock butterfly (Aglais io)",
+  "caption": "Peacock butterfly (Aglais io)",
+  "shows": "Lepidoptera",
+  "w": 960,
+  "h": 640,
+  "by": "Charles J. Sharp",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg",
+  "sha256": "ade9d663b9779249ef3d4aa94ab74b883202002a7861ce5ce1d82d50059d43a6",
+  "small_sha256": "e2c22d72e0d07db1672a68a090b4c231de1ab60cb354270f262156c213069da4"
+ },
+ "ideas": [
+  "Lepidoptera or lepidopterans are an order of winged insects which include butterflies and moths.",
+  "Lepidopterans have several distinctive features, especially colored scales that cover their bodies, large triangular wings, and a proboscis for drinking nectar.",
+  "Lepidopterans first appeared in the fossil record at the Triassic-Jurassic boundary.",
+  "Butterflies and moths are mostly herbivorous as caterpillars and nectar-feeding as adults."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Lepidoptera",
+  "url": "https://en.wikipedia.org/wiki/Lepidoptera",
+  "revision": 1390048075,
+  "version": "https://en.wikipedia.org/w/index.php?title=Lepidoptera&oldid=1390048075",
+  "date": "2026-12-07",
+  "bytes": 137189,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "biology"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "3ee67ece05de42b4757449dedb1ba1431d9f6508197522a2a1f39378bae5d78e",
+ "described": "Order of insects including moths and butterflies",
+ "intro": [
+  "Lepidoptera or lepidopterans are an order of winged insects which include butterflies and moths. About 180,000 species of the Lepidoptera have been described, representing 8.6% of the total described species of living organisms, making it the second largest insect order (behind Coleoptera) with 133 families and 43 superfamilies, and one of the most widespread and widely recognizable insect orders in the world.",
+  "Lepidopterans have several distinctive features, especially colored scales that cover their bodies, large triangular wings, and a proboscis for drinking nectar. Almost all species have membranous wings. Mating and egg-laying are normally near or on host plants for the larvae. Butterflies and moths undergo complete metamorphosis. The larva is called a caterpillar; it has a cylindrical body with a well-developed head, chewing mouthparts, three pairs of legs and up to five pairs of prolegs. As it grows, it changes in appearance, going through a series of stages called instars. Once mature, it develops into a pupa. A few butterflies and many moth species spin a silk casing or cocoon for protection prior to pupating, while others just go underground. A butterfly pupa, called a chrysalis, has a hard skin, usually with no cocoon. In the pupa, metamorphosis occurs, and a sexually mature adult emerges.",
+  "Lepidopterans first appeared in the fossil record at the Triassic-Jurassic boundary. They have coevolved with flowering plants since the angiosperm boom in the Cretaceous. They have evolved a wide range of wing patterns ranging from camouflaged moths to the vivid displays of butterflies. A person who studies this order is called a lepidopterist.",
+  "Butterflies and moths are mostly herbivorous as caterpillars and nectar-feeding as adults. They serve as economically useful pollinators; conversely, caterpillars are often pests in agriculture, as they can quickly consume large quantities of leaves. Females often produce up to 600 eggs."
+ ],
+ "rest": [
+  {
+   "h": "Etymology",
+   "text": [
+    "The term Lepidoptera was used in 1746 by Carl Linnaeus in his Fauna Svecica. The word is derived from Greek λεπίς lepís, gen. λεπίδος lepídos (\"scale\") and πτερόν (\"wing\"). The word \"butterfly\" is from Old English buttorfleoge, possibly from the pale butter color of some species' wings. The word \"moth\" is from Old English moððe from Common Germanic and German Motte meaning \"moth\". The word \"caterpillar\" is from Middle English catirpel, catirpeller, probably an alteration of Old North French catepelose (from Latin cattus, \"cat\" + pilosus, \"hairy\")."
+   ]
+  },
+  {
+   "h": "Distribution and diversity",
+   "text": [
+    "The Lepidoptera are among the most successful groups of insects. They are found on all continents, except Antarctica, and inhabit all terrestrial habitats ranging from desert to rainforest, from lowland grasslands to mountain plateaus, but almost always associated with higher plants, especially angiosperms (flowering plants). Among the most northern dwelling species of butterflies and moths is the Siberian Apollo (Parnassius arcticus), found in the Arctic Circle in northeastern Yakutia, at an altitude of 1,500 metres (4,900 ft) above sea level. In the Himalayas, Apollo species such as Parnassius epaphus occur up to an altitude of 6,000 metres (20,000 ft).",
+    "Some species are commensal or parasitic, inhabiting the bodies of organisms rather than the environment. Coprophagous pyralid moths, called sloth moths, such as Bradipodicola hahneli and Cryptoses choloepi, are unusual in that they are exclusively found in the fur of sloths. Two species of Tinea moths feed and breed on the horns of cattle. The larva of Zenodochium coccivorella is an internal parasite of Kermes scale insects. Many species breed in materials such as owl pellets, bat caves, honeycombs or diseased fruit.",
+    "As of 2007, there were roughly 174,250 lepidopteran species described, with butterflies estimated to comprise around 17,950, and moths making up the rest. The vast majority live in the tropics, but substantial diversity exists on most continents. North America has over 700 species of butterflies and over 11,000 species of moths, while Australia has about 400 species of butterflies and 14,000 species of moths."
+   ]
+  },
+  {
+   "h": "External morphology",
+   "text": [
+    "Lepidoptera are morphologically distinguished from other orders by the presence of scales on the body and appendages, especially the wings. Butterflies and moths vary in size from microlepidoptera only a few millimeters long, to conspicuous animals with a wingspan greater than 25 centimetres (9.8 in), such as Queen Alexandra's birdwing and Atlas moth.",
+    "The head houses sensing organs and mouthparts. Like the adult, the larva has a toughened, or sclerotized head capsule. Here, two compound eyes, and chaetosema, clusters of sensory bristles unique to Lepidoptera, occur, though many taxa have lost one or both of these clusters. The antennae vary widely in form among species and between the sexes. The antennae of butterflies are usually club-shaped, those of the skippers are hooked, while those of moths have segments variously enlarged or branched.",
+    "The maxillary galeae are modified to form an elongated proboscis. It consists of one to five segments, kept coiled up under the head by small muscles when it is not being used to suck up nectar from flowers.",
+    "The larvae, called caterpillars, have a toughened head capsule. Caterpillars lack the proboscis and have separate chewing mouthparts. These mouthparts, called mandibles, are used to chew up the plant matter that the larvae eat. The lower jaw, or labium, is weak, but may carry a spinneret, an organ used to create silk. The head is made of large lateral lobes, each having a group of up to six simple eyes.",
+    "The thorax is made of three fused segments, the prothorax, mesothorax, and metathorax, each with a pair of legs. In some males of the butterfly family Nymphalidae, the forelegs are greatly reduced and are not used for walking or perching. Lepidoptera have olfactory organs on their feet, which help them to \"taste\" or \"smell\" their food.",
+    "The two pairs of wings are on the middle and third segments, or mesothorax and metathorax, respectively. In the more recent genera, the wings of the second segment are much more pronounced, while some more primitive forms have similarly sized wings of both segments. The wings are covered in scales arranged like shingles, which form an extraordinary variety of colors and patterns. The mesothorax has more powerful muscles to propel the moth or butterfly through the air, with the wing of this segment (forewing) having a stronger vein structure. The largest superfamily, the Noctuoidea, has its wings modified as hearing organs.",
+    "The caterpillar has an elongated, soft body that may have hair-like scales, three pairs of true legs, with none to 11 pairs of abdominal prolegs (usually eight) with hook-like spines for gripping called crochets. The thorax usually has a pair of legs on each segment. The thorax is also lined with many spiracles on both the mesothorax and metathorax, except for a few aquatic species, which instead have a form of gills.",
+    "The abdomen, less sclerotized than the thorax, consists of 10 segments, the first sometimes reduced. The last two segments form the external genitalia. The genitalia are highly varied, and distinguish the species. The females of basal moths have only one sex organ, which is used for copulation and as an ovipositor, or egg-laying organ. About 98% of moth species have a separate organ for mating, and an external duct that carries the sperm from the male.",
+    "The abdomen of the caterpillar has four pairs of prolegs, normally located on the third to sixth segments of the abdomen, and a separate pair of prolegs by the anus, which have a pair of tiny hooks called crotchets. These aid in gripping and walking, especially in species that lack many prolegs (e. g. larvae of Geometridae). In some basal moths, these prolegs may be on every segment of the body, while prolegs may be completely absent in other groups more adapted to boring (e. g., Prodoxidae) or living in sand (e.g. Nepticulidae).",
+    "Much of the body is covered with minute scales. Most are lamellar, or blade-like, and attached with a pedicel. The surface of the lamella has a complex structure. It gives color through structural coloration, and may also be pigmented. Scales function in insulation, thermoregulation, producing pheromones (in males only), and aiding gliding flight, but the most important is the large diversity of patterns they create, enabling camouflage, mimicry, signalling to rivals, and potential mates. Hair-like (filamentous) scales around the head and abdomen are common, especially in moths."
+   ]
+  }
+ ]
+}
