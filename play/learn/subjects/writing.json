@@ -1,0 +1,878 @@
+{
+  "id": "writing",
+  "name": "Writing",
+  "based": "The order starts from England's national curriculum for English and its grammar and spelling appendices up to grade 10, is checked against Australia's curriculum, version 9, and is our own at college level.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "writing-whole-sentence",
+          "name": "A whole sentence",
+          "about": "You'll be able to tell a whole sentence from a piece of one, and fix the piece.",
+          "needs": [],
+          "matches": "England, Year 1 English: Writing - vocabulary, grammar and punctuation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---vocabulary-grammar-and-punctuation",
+          "also": [
+            {
+              "who": "Australia, Year 1 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-1"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What every whole sentence has",
+            "How to tell a sentence from a piece of one",
+            "How to fix a piece by adding what's missing",
+            "Why a long string of words can still fall short of a sentence"
+          ]
+        },
+        {
+          "id": "writing-end-marks",
+          "name": "Capitals and end marks",
+          "about": "You'll be able to show where each sentence starts and stops, and use capitals for names.",
+          "needs": [
+            "writing-whole-sentence"
+          ],
+          "matches": "England, Year 1 English: Writing - vocabulary, grammar and punctuation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---vocabulary-grammar-and-punctuation",
+          "also": [
+            {
+              "who": "Australia, Year 1 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-1"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where one sentence ends and the next begins",
+            "How to split two sentences that have run together",
+            "Which words take a capital",
+            "When a question mark is right, and when it isn't"
+          ]
+        },
+        {
+          "id": "writing-and-but-or",
+          "name": "Joining with and, but, and or",
+          "about": "You'll be able to join two short sentences into one with and, but, or or, and pick the word that fits.",
+          "needs": [
+            "writing-end-marks"
+          ],
+          "matches": "England, Year 2 English: Writing - vocabulary, grammar and punctuation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---vocabulary-grammar-and-punctuation-1",
+          "also": [
+            {
+              "who": "Australia, Year 2 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-2"
+            },
+            {
+              "who": "England, Functional Skills English for adults, Entry Level 2: Writing composition",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "When two short sentences are better as one",
+            "How and, but, and or each change the meaning",
+            "Where the comma goes when you join two sentences",
+            "How to tell when you've joined too many"
+          ]
+        },
+        {
+          "id": "writing-apostrophes",
+          "name": "Apostrophes: it's, its, and Sam's",
+          "about": "You'll be able to use an apostrophe for a shortened word and for something that belongs to someone, and leave it out of plain plurals.",
+          "needs": [
+            "writing-whole-sentence"
+          ],
+          "matches": "England, Year 2 English: Writing - vocabulary, grammar and punctuation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---vocabulary-grammar-and-punctuation-1",
+          "also": [
+            {
+              "who": "Australia, Year 3 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-3"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What letters an apostrophe stands in for",
+            "How to show that something belongs to someone",
+            "Why it's and its aren't the same word",
+            "Why a plain plural never takes an apostrophe"
+          ]
+        },
+        {
+          "id": "writing-sound-alike",
+          "name": "Words that sound the same",
+          "about": "You'll be able to choose the right spelling when two words sound alike, such as there, their, and they're.",
+          "needs": [
+            "writing-apostrophes"
+          ],
+          "matches": "England, Year 2 English: Writing - transcription",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---transcription-1",
+          "also": [
+            {
+              "who": "Australia, Year 3 English: Phonic and word knowledge",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-3"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to choose between there, their, and they're",
+            "How to choose between to, too, and two",
+            "How to choose between your and you're",
+            "Why a spelling checker won't catch these"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "writing-because-although",
+          "name": "Joining with because, if, and although",
+          "about": "You'll be able to join two ideas so the sentence shows how they're linked, whether by time, by cause, by condition, or by contrast.",
+          "needs": [
+            "writing-and-but-or"
+          ],
+          "matches": "England, Years 3 and 4 English: Writing - vocabulary, grammar and punctuation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---vocabulary-grammar-and-punctuation-2",
+          "also": [
+            {
+              "who": "Australia, Year 4 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-4"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How because and so point in opposite directions",
+            "What when, before, and after tell the reader",
+            "How although puts one idea behind another",
+            "What if and unless set up",
+            "Which idea should go first",
+            "Where the comma goes when the joining word comes first"
+          ]
+        },
+        {
+          "id": "writing-story-order",
+          "name": "Telling a story in order",
+          "about": "You'll be able to put a story's events in an order a reader can follow, and write a short one of your own with a start, some trouble, and an end.",
+          "needs": [
+            "writing-because-although",
+            "reading-story-built"
+          ],
+          "matches": "England, Years 3 and 4 English: Writing - composition",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---composition-2",
+          "also": [
+            {
+              "who": "Australia, Year 3 English: Creating literature",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-3"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to put a story's events in order",
+            "How then, soon, and the next morning carry a story forward",
+            "What a story's first lines have to tell the reader",
+            "How to get from the trouble to the ending",
+            "How to check your own short story against a list"
+          ]
+        },
+        {
+          "id": "writing-who-which",
+          "name": "Adding detail with who, which, that",
+          "about": "You'll be able to fold a second sentence into the first with who, which, or that, so the detail sits next to what it describes.",
+          "needs": [
+            "writing-because-although"
+          ],
+          "matches": "England, Years 5 and 6 English: Writing - vocabulary, grammar and punctuation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---vocabulary-grammar-and-punctuation-3",
+          "also": [
+            {
+              "who": "Australia, Year 5 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-5"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to fold one sentence inside another",
+            "When to use who, which, and that",
+            "When the added detail needs commas around it",
+            "How to keep a detail next to the thing it describes"
+          ]
+        },
+        {
+          "id": "writing-commas",
+          "name": "Commas",
+          "about": "You'll be able to put commas where they stop a reader from stumbling: in a list, after an opening phrase, and around an aside.",
+          "needs": [
+            "writing-who-which"
+          ],
+          "matches": "England, Years 5 and 6 English: Writing - vocabulary, grammar and punctuation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---vocabulary-grammar-and-punctuation-3",
+          "also": [
+            {
+              "who": "Australia, Year 5 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-5"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How commas keep the items in a list apart",
+            "Why an opening phrase gets a comma after it",
+            "How a pair of commas marks an aside",
+            "How a missing comma changes what a sentence says",
+            "Why a comma can't join two whole sentences by itself"
+          ]
+        },
+        {
+          "id": "writing-dialogue",
+          "name": "Writing what people say",
+          "about": "You'll be able to write a character's exact words inside quotation marks, put the comma and the end mark in the right place, and start a new line for each speaker.",
+          "needs": [
+            "writing-end-marks",
+            "writing-commas",
+            "writing-story-order"
+          ],
+          "matches": "England, Years 3 and 4 English: Writing - vocabulary, grammar and punctuation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---vocabulary-grammar-and-punctuation-2",
+          "also": [
+            {
+              "who": "Australia, Year 4 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-4"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the quotation marks open and close",
+            "Where the comma and the end mark go",
+            "Where to put she said, and when to leave it out",
+            "When a new speaker gets a new line",
+            "How to turn a report of what someone said into their exact words, and back"
+          ]
+        },
+        {
+          "id": "writing-matching",
+          "name": "Words that have to match",
+          "about": "You'll be able to keep a verb in step with its subject, keep to one tense, and make sure the reader knows who he, she, it, and they are.",
+          "needs": [
+            "writing-whole-sentence",
+            "writing-because-although"
+          ],
+          "matches": "England, Years 5 and 6 English: Writing - composition",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---composition-3",
+          "also": [
+            {
+              "who": "Australia, Year 3 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-3"
+            },
+            {
+              "who": "England, Functional Skills English for adults, Entry Level 3: Spelling, punctuation and grammar",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to find the subject when other words sit between it and the verb",
+            "How to keep to one tense, and when to change it",
+            "How to make sure the reader knows who they is",
+            "Why everyone and nobody take is, and not are"
+          ]
+        },
+        {
+          "id": "writing-spelling",
+          "name": "Spelling longer words",
+          "about": "You'll be able to spell longer words by building them from a base and its beginnings and endings, and know the few you just have to learn.",
+          "needs": [
+            "reading-long-words",
+            "writing-sound-alike"
+          ],
+          "matches": "England, Years 5 and 6 English: Writing - transcription",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---transcription-3",
+          "also": [
+            {
+              "who": "Australia, Year 5 English: Phonic and word knowledge",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-5"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "When to double a letter before an ending",
+            "What happens to a final e or y when you add an ending",
+            "How a word's family helps you spell it",
+            "How to choose between affect and effect, and other close pairs",
+            "Which common words don't follow any rule"
+          ]
+        },
+        {
+          "id": "writing-paragraphs",
+          "name": "Paragraphs",
+          "about": "You'll be able to group sentences into a paragraph about one thing, open it so the reader knows what's coming, and know when to start a new one.",
+          "needs": [
+            "reading-main-point",
+            "writing-because-although"
+          ],
+          "matches": "England, Years 3 and 4 English: Writing - composition",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---composition-2",
+          "also": [
+            {
+              "who": "Australia, Year 3 English: Text structure and organisation",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-3"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What makes a group of sentences one paragraph",
+            "What an opening sentence promises",
+            "When to start a new paragraph",
+            "How to put a paragraph's sentences in order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "writing-linking",
+          "name": "Making sentences follow each other",
+          "about": "You'll be able to link each sentence to the one before it, so a reader never has to guess how two ideas connect.",
+          "needs": [
+            "writing-paragraphs",
+            "writing-matching"
+          ],
+          "matches": "England, Years 5 and 6 English: Writing - composition (taught younger)",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#writing---composition-3",
+          "also": [
+            {
+              "who": "Australia, Year 4 English: Text structure and organisation (taught younger)",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-4"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to start a sentence with what the reader already knows",
+            "What however, so, and for example each tell the reader",
+            "How this and these tie a sentence to the last one",
+            "How to find the gap a reader would fall into"
+          ]
+        },
+        {
+          "id": "writing-cut-words",
+          "name": "Cutting extra words",
+          "about": "You'll be able to cut the words in a sentence that do no work, without losing any of its meaning.",
+          "needs": [
+            "writing-linking"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Which words does a sentence not need?",
+            "How to say something once",
+            "How to swap a phrase for a single word",
+            "When to say who did it, and when it doesn't matter",
+            "How to tell cutting from losing meaning"
+          ]
+        },
+        {
+          "id": "writing-semicolons",
+          "name": "Semicolons, colons, and dashes",
+          "about": "You'll be able to use a semicolon, a colon, or a dash where a comma isn't strong enough, and say what each one tells the reader.",
+          "needs": [
+            "writing-commas",
+            "writing-linking"
+          ],
+          "matches": "Australia, Year 8 English: Language for expressing and developing ideas",
+          "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-8",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a semicolon joins two sentences that belong together",
+            "What a colon promises the reader",
+            "What a dash does that a comma doesn't",
+            "How to fix two sentences joined by only a comma"
+          ]
+        },
+        {
+          "id": "writing-explaining",
+          "name": "A paragraph that explains",
+          "about": "You'll be able to write one clear paragraph that explains how something works or why something happens, in an order a newcomer can follow.",
+          "needs": [
+            "writing-paragraphs",
+            "writing-linking",
+            "writing-cut-words"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 7 English: Creating texts",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-7"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to decide what a newcomer needs first",
+            "How to order the steps of an explanation",
+            "When an example helps more than a definition",
+            "How to check a paragraph against what you meant to say"
+          ]
+        },
+        {
+          "id": "writing-summing-up",
+          "name": "Summing up a page",
+          "about": "You'll be able to sum up a page in a few sentences of your own that keep the main point and drop the rest.",
+          "needs": [
+            "reading-key-details",
+            "writing-cut-words"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 7 English: Analysing, interpreting and evaluating",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-7"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to decide what a summary has to keep",
+            "How to say it in your own words without changing it",
+            "How to cut a summary to half its length",
+            "How to check a summary against the page",
+            "What a summary must never add"
+          ]
+        },
+        {
+          "id": "writing-fitting-reader",
+          "name": "Fitting the words to the reader",
+          "about": "You'll be able to change how formal a piece of writing is to suit who'll read it, from a note to a friend to a letter to a stranger.",
+          "needs": [
+            "reading-word-choice",
+            "writing-cut-words"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Grammar and vocabulary",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 6 English: Language for interacting with others",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-6"
+            },
+            {
+              "who": "England, Functional Skills English for adults, Level 1: Writing composition",
+              "source": "https://www.gov.uk/government/publications/functional-skills-subject-content-english/english-functional-skills-subject-content"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How writing to a stranger differs from writing to a friend",
+            "Which words make a sentence formal, and which make it stiff",
+            "How to ask for something clearly and politely in writing",
+            "How to say the same thing to two different readers"
+          ]
+        },
+        {
+          "id": "writing-showing",
+          "name": "Showing with detail",
+          "about": "You'll be able to tell a sentence that shows from one that tells, and turn a statement that names a feeling, such as she was angry, into something a reader can see and hear.",
+          "needs": [
+            "writing-story-order",
+            "reading-why-they-did-it",
+            "reading-figurative"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "also": [
+            {
+              "who": "Australia, Year 7 English: Creating literature",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-7"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to tell a sentence that shows from one that tells",
+            "How to show a feeling through what someone does",
+            "How to pick the detail that only this place has",
+            "How to show with a comparison in place of a plain word",
+            "Where writers tell and don't show: to skip time, and to give a plain fact"
+          ]
+        },
+        {
+          "id": "writing-poem-form",
+          "name": "Writing a poem to a form",
+          "about": "You'll be able to write a haiku, a limerick, and a ballad verse that each keep their form's count of lines, syllables, and rhymes.",
+          "needs": [
+            "reading-poem-form"
+          ],
+          "matches": "England, Key stage 3 English (Years 7 to 9): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-3",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to write a haiku that keeps its count",
+            "How to write a limerick: five lines and two rhymes",
+            "How to write a ballad verse that keeps its beat",
+            "How to find a rhyme that fits the sentence you already have",
+            "How to give a poem a shape when it doesn't rhyme"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "writing-point",
+          "name": "Making a point and backing it up",
+          "about": "You'll be able to state a point in one sentence and back it with a reason and evidence in a single paragraph.",
+          "needs": [
+            "reading-argument",
+            "writing-explaining",
+            "reading-evidence"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 9 English: Creating texts",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-9"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to state a point someone could disagree with",
+            "How to choose evidence that fits the point",
+            "How to say why the evidence supports the point",
+            "How to build a paragraph from a point, a reason, and evidence",
+            "How to find the bare claim in your own paragraph, and back it up"
+          ]
+        },
+        {
+          "id": "writing-say-it",
+          "name": "Saying it out loud",
+          "about": "You'll be able to speak for a minute on a question, make your point, give your reasons, and then check what you covered.",
+          "needs": [
+            "writing-point"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Spoken English",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 9 English: Creating texts",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-9"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to plan a one-minute answer in four notes",
+            "How to open with your point",
+            "How to explain something to a friend who's never heard of it",
+            "How to check a recording of yourself against the key ideas",
+            "What to change the second time you say it"
+          ]
+        },
+        {
+          "id": "writing-quoting",
+          "name": "Using someone else's words",
+          "about": "You'll be able to quote or restate a source accurately, punctuate the quote, and say where it came from.",
+          "needs": [
+            "writing-dialogue",
+            "writing-summing-up",
+            "writing-point"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 9 English: Language for expressing and developing ideas",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-9"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "When to quote, and when to put it in your own words",
+            "How to punctuate a quotation",
+            "How to lead into a quote so it fits your sentence",
+            "How to restate a source without bending it",
+            "How to say where something came from"
+          ]
+        },
+        {
+          "id": "writing-order",
+          "name": "Putting paragraphs in order",
+          "about": "You'll be able to arrange several paragraphs so each one prepares the next, and write an opening and an ending that fit.",
+          "needs": [
+            "writing-point",
+            "reading-how-built"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 10 English: Text structure and organisation",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-10"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to decide which point goes first",
+            "What an opening paragraph owes the reader",
+            "How one paragraph hands off to the next",
+            "How to end without repeating yourself"
+          ]
+        },
+        {
+          "id": "writing-rewriting",
+          "name": "Rewriting a draft",
+          "about": "You'll be able to read your own draft as a stranger would, find what's unclear or out of place, and fix it in passes.",
+          "needs": [
+            "writing-order",
+            "writing-cut-words"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 10 English: Creating texts",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-10"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to read your own draft as a stranger would",
+            "What to fix first: the order, the sentences, or the commas?",
+            "How to find the sentence that isn't pulling its weight",
+            "How to proofread for the mistakes you make most"
+          ]
+        },
+        {
+          "id": "writing-essay",
+          "name": "A short essay, start to finish",
+          "about": "You'll be able to plan, write, and revise a short essay of four or five paragraphs that argues one point.",
+          "needs": [
+            "writing-rewriting",
+            "writing-quoting"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 10 English: Creating texts",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-10"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to turn a question into a point worth arguing",
+            "How to plan five paragraphs before writing one",
+            "How to keep every paragraph tied to the main point",
+            "How to check your finished essay against a model"
+          ]
+        },
+        {
+          "id": "writing-short-story",
+          "name": "A short story of your own",
+          "about": "You'll be able to plan, draft, and revise a short story of a page or two, with someone who wants something, trouble in the way, a turn, and an ending.",
+          "needs": [
+            "writing-showing",
+            "writing-dialogue",
+            "writing-rewriting",
+            "reading-short-story"
+          ],
+          "matches": "England, Key stage 4 English (Years 10 and 11): Writing",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study#key-stage-4",
+          "also": [
+            {
+              "who": "Australia, Year 10 English: Creating literature",
+              "source": "https://www.australiancurriculum.edu.au/f-10-curriculum/learning-areas/english/year-10"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to plan a story on five lines",
+            "How to choose who tells it",
+            "How to open so a reader knows who and where",
+            "How to move a story along with what people say and do",
+            "How to check your draft against a list, beside a real story"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "writing-explain-hard",
+          "name": "Explaining something hard",
+          "about": "You'll be able to explain a hard idea to someone new to it, in writing or out loud, without leaving a gap or saying anything false.",
+          "needs": [
+            "writing-essay",
+            "reading-dense-prose"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to find where a newcomer will get lost",
+            "When a comparison helps, and where it breaks",
+            "How to bring in a new term the moment it's needed",
+            "How to make it simple without making it wrong"
+          ]
+        },
+        {
+          "id": "writing-other-side",
+          "name": "Answering the other side",
+          "about": "You'll be able to state a view you disagree with so fairly that the people who hold it would accept your wording, and then answer it.",
+          "needs": [
+            "writing-essay",
+            "reading-long-argument"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to state the other side so the people who hold it would agree",
+            "When to grant a point, and how",
+            "How to answer the strongest form of an objection",
+            "How to tell answering from dismissing"
+          ]
+        },
+        {
+          "id": "writing-from-sources",
+          "name": "Writing from several sources",
+          "about": "You'll be able to write one account from several sources, keeping straight who said what and where they disagree.",
+          "needs": [
+            "writing-quoting",
+            "reading-sources-disagree"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to keep track of who said what",
+            "How to write about a disagreement without picking a side too early",
+            "How to combine sources without stitching quotes together",
+            "How to say what the sources leave open"
+          ]
+        },
+        {
+          "id": "writing-about-a-study",
+          "name": "Summing up a study",
+          "about": "You'll be able to sum up a research study for a general reader, including what it found, who was studied, and what it can't show.",
+          "needs": [
+            "reading-study-limits",
+            "writing-summing-up"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What a summary of a study has to include",
+            "How to report a number without overstating it",
+            "How to say what a study can't show",
+            "How to keep linked to from turning into causes"
+          ]
+        },
+        {
+          "id": "writing-spoken-essay",
+          "name": "A spoken essay",
+          "about": "You'll be able to speak for two or three minutes on a hard question, with a point, your reasons, the other side, and an ending, and then mark what you covered.",
+          "needs": [
+            "writing-say-it",
+            "writing-other-side",
+            "writing-explain-hard"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How to plan three minutes of talk on one card",
+            "How to keep a listener on track without headings",
+            "How to bring in the other side out loud",
+            "How to mark your own recording against the key ideas",
+            "What to keep and what to change on the second try"
+          ]
+        },
+        {
+          "id": "writing-sonnet",
+          "name": "Fourteen lines that turn",
+          "about": "You'll be able to write a sonnet that keeps its fourteen lines and its rhyme scheme, and turns from one thought to another where the form asks it to.",
+          "needs": [
+            "writing-poem-form",
+            "reading-poem-closely"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a sonnet's rhyme scheme divides it into parts",
+            "How to plan the turn before you write the first line",
+            "How to count a line to ten syllables, and fix one that runs long or short",
+            "How to check your sonnet against its form, beside a real one"
+          ]
+        }
+      ]
+    }
+  ]
+}

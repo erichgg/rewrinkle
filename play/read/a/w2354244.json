@@ -1,0 +1,63 @@
+{
+ "id": "w2354244",
+ "title": "Droste effect",
+ "subject": "art",
+ "kind": "effect",
+ "hook": "The Droste effect is the effect of a picture recursively appearing within itself, in a place where a similar picture would realistically be expected to appear.",
+ "hook_from": "first sentence",
+ "odd": true,
+ "words": 637,
+ "intro_words": 139,
+ "photo": {
+  "file": "2354244.jpg",
+  "small": "2354244-s.jpg",
+  "alt": "Droste effect by image manipulation",
+  "caption": "Droste effect by image manipulation",
+  "w": 960,
+  "h": 720,
+  "by": "Nevit Dilmen",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Droste_1260359-nevit.jpg",
+  "sha256": "a1607aca3e7a68fcc0124e99899ba4023625e2516a713fd768921b62b5a803ae",
+  "small_sha256": "9dbe9c48e0cb881bc1d210c861a32ff1dea5f3b99fcacfe5ef4b8a16535a18c2"
+ },
+ "ideas": [
+  "The Droste effect is the effect of a picture recursively appearing within itself, in a place where a similar picture would realistically be expected to appear.",
+  "In art history, the technique is known as mise en abyme.",
+  "The effect is named after Droste, a Dutch brand of cocoa, with an image designed by Jan Misset in 1904."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Droste effect",
+  "url": "https://en.wikipedia.org/wiki/Droste_effect",
+  "revision": 1374889461,
+  "version": "https://en.wikipedia.org/w/index.php?title=Droste_effect&oldid=1374889461",
+  "date": "2026-09-14",
+  "bytes": 15013,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "visual-arts"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "357fb53b9f0be92e6fb8d8b76d2486125d3680f8c206e8cf41076d605cfa5e85",
+ "described": "Recursive visual effect",
+ "intro": [
+  "The Droste effect is the effect of a picture recursively appearing within itself, in a place where a similar picture would realistically be expected to appear. In art history, the technique is known as mise en abyme. This produces a loop which in theory could go on forever, but in practice only continues as far as the image's resolution allows.",
+  "The effect is named after Droste, a Dutch brand of cocoa, with an image designed by Jan Misset in 1904. The Droste effect has since been used in the packaging of a variety of products. Apart from advertising, a variant of the effect is seen in the Dutch artist M. C. Escher's 1956 lithograph Print Gallery, which portrays a gallery that depicts itself. The effect has been widely used on the covers of comic books, mainly in the 1940s."
+ ],
+ "rest": [
+  {
+   "h": "Effect",
+   "text": [
+    "The Droste effect is named after the image on the tins and boxes of Droste cocoa powder which displayed a nurse carrying a serving tray with a cup of hot chocolate and a box with the same image, designed by Jan Misset. This familiar image was introduced in 1904 and maintained for decades with slight variations from 1912 by artists including Adolphe Mouron. The poet and columnist Nico Scheepmaker introduced wider usage of the term in the late 1970s.",
+    "The appearance is recursive: the smaller version contains an even smaller version of the picture, and so on. Only in theory could this go on forever, as fractals do; practically, it continues only as long as the resolution of the picture allows, which is relatively short, since each iteration geometrically reduces the picture's size.",
+    "The Droste effect was anticipated by Giotto early in the 14th century, in his Stefaneschi Triptych. The altarpiece portrays in its centre panel Cardinal Giacomo Gaetani Stefaneschi offering the triptych itself to St. Peter. There are also several examples from medieval times of books featuring images containing the book itself or window panels in churches depicting miniature copies of the window panel itself.",
+    "The Dutch artist M. C. Escher made use of the Droste effect in his 1956 lithograph Print Gallery, which portrays a gallery containing a print which depicts the gallery, each time both reduced and rotated, but with a void at the centre of the image. The work has attracted the attention of mathematicians including Hendrik Lenstra. They devised a method of filling in the artwork's central void in an additional application of the Droste effect by successively rotating and shrinking an image of the artwork.",
+    "In the 20th century, the Droste effect was used to market a variety of products. The packaging of Land O'Lakes butter featured a Native American woman holding a package of butter with a picture of herself. Morton Salt similarly made use of the effect. The cover of the 1969 vinyl album Ummagumma by Pink Floyd shows the band members sitting in various places, with a picture on the wall showing the same scene, but the order of the band members rotated. The logo of The Laughing Cow cheese spread brand pictures a cow with earrings. On closer inspection, these are seen to be images of the circular cheese spread package, each bearing the image of the mascot itself. The Droste effect is a theme in Russell Hoban's children's novel, The Mouse and His Child, appearing in the form of a label on a can of \"Bonzo Dog Food\" which depicts itself.",
+    "The Droste effect has been a motif for the cover of comic books for many years, known as an \"infinity cover\". Such covers were especially popular during the 1940s. Examples include Batman #8 (December 1941–January 1942), Action Comics #500 (October 1979), and Bongo Comics Free For All! (2007 ed.). Little Giant Comics #1 (July 1938) is said to be the first-published example of an infinity cover."
+   ]
+  }
+ ]
+}

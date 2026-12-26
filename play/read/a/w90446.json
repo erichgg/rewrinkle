@@ -1,0 +1,62 @@
+{
+ "id": "w90446",
+ "title": "Equality (mathematics)",
+ "subject": "math",
+ "kind": "notion",
+ "hook": "Did you know that the symbol for equality in mathematics was not used for 61 years after its introduction, and was later popularized by Isaac Newton?",
+ "hook_from": "Did you know",
+ "hook_date": "26 June 2025",
+ "words": 564,
+ "intro_words": 278,
+ "photo": {
+  "file": "90446.jpg",
+  "small": "90446-s.jpg",
+  "alt": "The substitution property of equality is also known as \"Leibniz's law\", after Gottfried Leibniz, a major contributor to 17th-century mathematics and philosophy of mathematics.",
+  "caption": "The substitution property of equality is also known as \"Leibniz's law\", after Gottfried Leibniz, a major contributor to 17th-century mathematics and philosophy of mathematics.",
+  "w": 960,
+  "h": 1185,
+  "by": "Christoph Bernhard Francke",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Gottfried_Wilhelm_Leibniz,_Bernhard_Christoph_Francke.jpg",
+  "sha256": "d36d1af2661e128184c7773ec2f23730393cbc30f20df0a82536be8b791fd1de",
+  "small_sha256": "70cabbbdb5c8f7290fb48cf21fe391120aea29623d01ec73323542dd6b76bcac"
+ },
+ "ideas": [
+  "In mathematics, equality is a relationship between two quantities or expressions, stating that they have the same value, or represent the same mathematical object.",
+  "Equality is often considered a primitive notion, meaning it is not formally defined, but rather informally said to be \"a relation each thing bears to itself and nothing else\".",
+  "There are generally two ways that equality is formalized in mathematics: through logic or through set theory."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Equality (mathematics)",
+  "url": "https://en.wikipedia.org/wiki/Equality_%28mathematics%29",
+  "revision": 1392273006,
+  "version": "https://en.wikipedia.org/w/index.php?title=Equality_%28mathematics%29&oldid=1392273006",
+  "date": "2026-12-18",
+  "bytes": 72832,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "mathematics"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "ec39bcca873edac93868e923fe0dbb4dd28ebf8122eb503b26060992bb1b41ba",
+ "described": "Basic notion of sameness in mathematics",
+ "intro": [
+  "In mathematics, equality is a relationship between two quantities or expressions, stating that they have the same value, or represent the same mathematical object. Equality between A and B is denoted with an equals sign as A = B, and read \"A equals B\". A written expression of equality is called an equation or identity depending on the context. Two objects that are not equal are said to be distinct.",
+  "Equality is often considered a primitive notion, meaning it is not formally defined, but rather informally said to be \"a relation each thing bears to itself and nothing else\". This characterization is notably circular (\"nothing else\"), reflecting a general conceptual difficulty in fully characterizing the concept. Basic properties about equality like reflexivity, symmetry, and transitivity have been understood intuitively since at least the ancient Greeks, but were not symbolically stated as general properties of relations until the late 19th century by Giuseppe Peano. Other properties like substitution and function application weren't formally stated until the development of symbolic logic.",
+  "There are generally two ways that equality is formalized in mathematics: through logic or through set theory. In logic, equality is a primitive predicate (a statement that may have free variables) with the reflexive property (called the law of identity), and the substitution property. From those, one can derive the rest of the properties usually needed for equality. After the foundational crisis in mathematics at the turn of the 20th century, set theory (specifically Zermelo–Fraenkel set theory) became the most common foundation of mathematics. In set theory, any two sets are defined to be equal if they have all the same members. This is called the axiom of extensionality."
+ ],
+ "rest": [
+  {
+   "h": "Etymology",
+   "text": [
+    "In English, the word equal is derived from the Latin aequālis ('like', 'comparable', 'similar'), which itself stems from aequus ('level', 'just'). The word entered Middle English around the 14th century, borrowed from Old French equalité (modern égalité). More generally, the interlingual synonyms of equal have been used more broadly throughout history.",
+    "Before the 16th century, there was no common symbol for equality, and equality was usually expressed with a word, such as aequales, aequantur, esgale, faciunt, ghelijck, or gleich, and sometimes by the abbreviated form aeq, or simply ⟨æ⟩ and ⟨œ⟩. Diophantus's use of ⟨ἴσ⟩, short for ἴσος (ísos 'equals'), in Arithmetica (c. 250 AD) is considered one of the first uses of an equals sign.",
+    "The sign =, now universally accepted in mathematics for equality, was first recorded by Welsh mathematician Robert Recorde in The Whetstone of Witte (1557), just one year before his death. The original form of the symbol was much wider than the present form. In his book, Recorde explains his symbol as \"Gemowe lines\", from the Latin gemellus ('twin'), using two parallel lines to represent equality because he believed that \"no two things could be more equal.\"",
+    "Recorde's symbol was not immediately popular. After its introduction, it wasn't used again in print until 1618 (61 years later), in an anonymous Appendix in Edward Wright's English translation of Descriptio, by John Napier. It wasn't until 1631 that it received more than general recognition in England, being adopted as the symbol for equality in a few influential works. Later used by several influential mathematicians, most notably, both Isaac Newton and Gottfried Leibniz, and due to the prevalence of calculus at the time, it quickly spread throughout the rest of Europe."
+   ]
+  }
+ ]
+}

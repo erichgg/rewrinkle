@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewrinkle: free lessons, articles, and brain games. No account, no ads</title>
+<meta name="description" content="A free, open source place to learn as an adult: school subjects laid out from kindergarten to college, real articles, 30 brain games, and a test. No account and no ads.">
+<link rel="canonical" href="https://erichgg.github.io/rewrinkle/">
+<link rel="icon" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rewrinkle">
+<meta property="og:title" content="Rewrinkle: give your brain something to do">
+<meta property="og:description" content="Lessons with sources you can open, real articles, 30 brain games, and a test. It's free and open source, with no account and no ads.">
+<meta property="og:url" content="https://erichgg.github.io/rewrinkle/">
+<meta property="og:image" content="https://erichgg.github.io/rewrinkle/social.png">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Give your brain something to do. Rewrinkle: free lessons, articles, and brain games. No account, no ads. Beside the words is the logo, a head with the top lifted off and the brain's folds showing.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06251f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Rewrinkle","applicationCategory":"EducationalApplication","operatingSystem":"Any with a web browser, Windows 10, Windows 11","description":"A free, open source place to learn. School subjects laid out from kindergarten to college, lessons with sources you can open, real articles, 30 brain games, and a 10-question test. No account and no ads. It runs in a web browser, and there's an app for Windows.","url":"https://erichgg.github.io/rewrinkle/","downloadUrl":"https://github.com/erichgg/rewrinkle/releases/latest","license":"https://opensource.org/license/mit","image":"https://erichgg.github.io/rewrinkle/social.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="preload" href="funnel-display.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: Funnel; src: url(funnel-display.woff2) format('woff2'); font-weight: 300 800; font-display: swap; }
+@font-face { font-family: Hanken; src: url(hanken-grotesk.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 450 1.12rem/1.55 Hanken, 'Segoe UI', sans-serif; color: #eafff7; background: #06251f; }
+a { color: #4be8b2; text-underline-offset: .18em; } a:focus-visible { outline: 3px solid #ffb52e; outline-offset: 3px; }
+h1, h2, h3 { font-family: Funnel, 'Segoe UI', sans-serif; font-weight: 550; line-height: 1.06; letter-spacing: -.02em; text-wrap: balance; }
+.wrap { padding-inline: clamp(1.1rem, 5vw, 5.5rem); }
+header { display: flex; align-items: center; gap: .7rem; padding-block: 1.1rem; font: 600 1.35rem/1 Funnel, sans-serif; } header img { width: 2.3rem; height: 2.3rem; } header a { margin-left: auto; font: 550 1.05rem/1 Hanken, sans-serif; padding: .7rem 0; }
+.top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: clamp(1.5rem, 3vw, 3.5rem); align-items: center; padding-block: 1.5rem 3.5rem; padding-right: 0; }
+.top h1 { font-size: clamp(2.6rem, 4.9vw, 5.4rem); } .top p { margin: 1.2rem 0 1.5rem; font-size: 1.22rem; color: #d3ece4; max-width: 32rem; }
+.top figure { overflow: hidden; border-radius: 1.4rem 0 0 1.4rem; } img { display: block; max-width: 100%; height: auto; }
+.also { display: inline-block; font-weight: 600; padding: .85rem .6rem; color: inherit; } .go { display: inline-block; background: #ffb52e; color: #2b1c00; font-weight: 700; text-decoration: none; border-radius: 10rem; padding: .85rem 1.7rem; } .go:hover { background: #ffc658; } .small { font-size: 1rem !important; color: #a5cabf !important; margin: .8rem 0 0 !important; }
+.why { background: #4be8b2; color: #0b3b33; padding-block: 3.2rem; display: grid; grid-template-columns: 1fr 1.35fr; gap: clamp(1.5rem, 3vw, 3.5rem); } .why h2 { font-size: clamp(2rem, 3.4vw, 3.4rem); } .why p + p { margin-top: .9rem; } .why p { font-size: 1.22rem; max-width: 42rem; } .why a { color: inherit; }
+section h2 { font-size: clamp(1.9rem, 3vw, 3rem); }
+.learn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: clamp(1.5rem, 3vw, 3.5rem); align-items: center; padding-block: 3.6rem; padding-right: 0; } .learn figure { overflow: hidden; border-radius: 1.4rem 0 0 1.4rem; } .learn p { margin-top: 1rem; max-width: 34rem; color: #d3ece4; }
+.read { background: #0b3b33; padding-block: 3.2rem; } .read p { margin-top: 1rem; max-width: 44rem; color: #d3ece4; }
+.games { padding-block: 3.6rem; } .games > p { margin: .8rem 0 1.8rem; max-width: 44rem; color: #d3ece4; }
+.skills { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.1rem; list-style: none; padding: 0; } .skills img { border-radius: .9rem; width: 100%; } .skills h3 { margin: .9rem 0 .3rem; font-size: 1.4rem; color: var(--c); } .skills p { font-size: 1rem; line-height: 1.45; color: #d3ece4; }
+.test { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 3.5rem); align-items: center; background: #0b3b33; padding-left: 0; padding-block: 3.2rem; } .test figure { overflow: hidden; border-radius: 0 1.4rem 1.4rem 0; } .test p { margin-top: 1rem; max-width: 32rem; color: #d3ece4; }
+.asks { padding-block: 3.6rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2.2rem clamp(1.5rem, 4vw, 4.5rem); } .asks h2 { grid-column: 1 / -1; } .asks h3 { font-size: 1.4rem; margin-bottom: .5rem; } .asks p { color: #d3ece4; max-width: 38rem; }
+footer { border-top: 1px solid #1f6a5e; padding-block: 1.6rem; color: #a5cabf; display: flex; flex-wrap: wrap; gap: .4rem 2rem; font-size: 1rem; }
+@media (max-width: 860px) { .top, .test, .why, .asks, .learn { grid-template-columns: 1fr; } .top, .learn { padding-right: clamp(1.1rem, 5vw, 5.5rem); } .top figure, .test figure, .learn figure { border-radius: 1rem; } .test { padding-left: clamp(1.1rem, 5vw, 5.5rem); } .test figure { order: 2; } .skills { grid-template-columns: 1fr 1fr; gap: 1.6rem 1rem; } }
+@media (max-width: 420px) { .top h1 { font-size: 2.5rem; } }
+</style>
+</head>
+<body>
+<header class="wrap"><img src="logo.png" alt="" width="37" height="37">Rewrinkle<a href="https://github.com/erichgg/rewrinkle">See the code</a></header>
+<main>
+<section class="top wrap">
+  <div><h1>Give your brain something to do.</h1>
+  <p>Rewrinkle is a free place to learn. It has lessons with sources you can open, real articles, 30 short brain games, and a test. There's no account and no ads.</p>
+  <a class="go" href="play/">Start now</a> <a class="also" href="https://github.com/erichgg/rewrinkle/releases/latest/download/Rewrinkle.zip">Download for Windows</a>
+  <p class="small">Works on phones, tablets, and computers.</p></div>
+  <figure><picture><source media="(max-width: 860px)" srcset="phone.jpg" width="780" height="1100"><img src="home.jpg" width="1600" height="826" alt="Rewrinkle's home screen: today's article, a test question, today's five games, and nine subjects along the bottom" fetchpriority="high"></picture></figure>
+</section>
+<section class="why wrap">
+  <h2>If you've been asking a chatbot before you try</h2>
+  <div><p>It's an easy habit to pick up, since the answer shows up in seconds and it's often a decent one. You do miss the part where you work it out, though, and that part is the practice. Rewrinkle has no chatbot in it, so for a few minutes a day the first try is yours.</p><p>A <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">2025 study</a> followed nearly a thousand high school math students. The ones who practiced with a plain AI chatbot did better while they had it. Once it was taken away, they scored 17% lower than students who never had it. That's one study about math class. It doesn't show that anything here fixes that, but it's a good reason to practice.</p></div>
+</section>
+<section class="learn wrap">
+  <div><h2>Nine subjects, from the basics up</h2>
+  <p>Math, biology, chemistry, physics, Earth and space, geography, history, reading, and writing. Eight of them are laid out in five levels, from kindergarten to college, so you can see what comes before what and start wherever you are. Math's outline is still being put in order.</p>
+  <p>The first lessons are in, on stars, atoms, waves, nerve cells, and the inside of the Earth. A lesson takes about eight minutes. It asks you to guess before it tells you, and its questions come back just before you'd likely forget them. Every fact has two trusted sources, and one small link opens them.</p>
+  <p>Most units don't have lessons yet. Each one says what it will teach, and lessons go in as they pass their checks.</p></div>
+  <figure><img src="learn.jpg" width="1600" height="826" loading="lazy" alt="The Learn screen: nine tall photos, one for each subject from math to writing"></figure>
+</section>
+<section class="read wrap">
+  <h2>Something real to read</h2>
+  <p>The articles come from Wikipedia's Featured and Good lists, shortened, each with a picture and a link back to the version it came from. They're labeled "From Wikipedia" because they're Wikipedia's words and not ours.</p>
+  <p>Highlight what you want to keep and add a note. Both go in your backpack, and each leads back to the place you marked.</p>
+</section>
+<section class="games wrap">
+  <h2>30 brain games, five skills</h2>
+  <p>You get one game from each skill every day. They get harder as you do, up to level 20.</p>
+  <ul class="skills">
+    <li style="--c:#b9a2ff"><img src="memory.png" width="620" height="440" loading="lazy" alt="Grid recall, a memory game where you click the squares that were lit"><h3>Memory</h3><p>Grid recall, Steps back, Errand list, Double back, Light path, and Who's who</p></li>
+    <li style="--c:#6fd3cf"><img src="focus.png" width="620" height="440" loading="lazy" alt="Middle arrow, a focus game that asks which way the middle arrow points"><h3>Focus</h3><p>Ink color, Rule switch, Middle arrow, Keep track, One glance, and Number hunt</p></li>
+    <li style="--c:#8fb6ff"><img src="math.png" width="620" height="440" loading="lazy" alt="Hit the number, a math game where you combine numbers to reach a target"><h3>Math</h3><p>Quick sums, Close enough, Better deal, Missing signs, Running total, and Hit the number</p></li>
+    <li style="--c:#ff9fc0"><img src="words.png" width="620" height="440" loading="lazy" alt="Unscramble, a word game with mixed-up letters to put back in order"><h3>Words</h3><p>On the tip, Right word, Cut it down, Unscramble, Five letters, and Word sprint</p></li>
+    <li style="--c:#b3d67a"><img src="reasoning.png" width="620" height="440" loading="lazy" alt="Finish the grid, a logic puzzle where you pick the missing tile"><h3>Reasoning</h3><p>Next number, Finish order, The briefing, Turn it over, Finish the grid, and Crack the code</p></li>
+  </ul>
+</section>
+<section class="test wrap">
+  <figure><img src="test.png" width="1600" height="826" loading="lazy" alt="A practice test math question, its answer choices, and a graphing calculator with two lines plotted"></figure>
+  <div><h2>A 10-question test, modeled on the SAT and ACT</h2><p>Pick math, reading and writing, data and science, or a mix. None of the questions are copied from a real test. There's a graphing calculator, a sketch pad that tidies up your math, and a reason for every answer.</p><p>There's no clock unless you want one.</p></div>
+</section>
+<section class="asks wrap">
+  <h2>Questions people ask</h2>
+  <div><h3>Do I have to quit using AI?</h3><p>No. Keep using it for whatever you like. Rewrinkle is just a place to work some things out on your own, whether you use AI all day or never touch it.</p></div>
+  <div><h3>Does brain training work?</h3><p>You'll get better at the games you practice. Beyond that, a 2016 review found <a href="https://news.illinois.edu/review-finds-little-evidence-that-brain-training-games-yield-real-world-benefits/">"little evidence to date of real-world benefits"</a>. So don't expect a higher IQ from this. What you do get is practice at working things out yourself.</p></div>
+  <div><h3>Is Rewrinkle really free?</h3><p>Yes. The code is open under the MIT license, and there's nothing to buy inside.</p></div>
+  <div><h3>What happens to my progress?</h3><p>It stays on your device, in your browser or in the Windows app's own folder. There's no account and no tracking. Clearing your browser's data clears it, so Settings can save a backup file. GitHub hosts this page, so it sees visits the way any web host does.</p></div>
+  <div><h3>Does it work on a phone or a Mac?</h3><p>Yes. Use it in the browser, and add it to your home screen to use it offline. An article is kept for offline once you've opened it. On an iPhone, that also keeps Safari from clearing your scores after a week away. The copy on your home screen starts empty, so save a backup in Settings first, then open Rewrinkle from the home screen and restore it there. There's a separate app for Windows.</p></div>
+  <div><h3>How do I know a lesson is right?</h3><p>Every fact in a lesson needs two trusted sources from different organizations, and the lesson links to them. Each lesson is checked against those sources twice before it shows. No teacher has reviewed them, so if something looks wrong, use Report a problem below and it gets checked again.</p></div>
+</section>
+</main>
+<footer class="wrap"><span>Rewrinkle, MIT license</span><span>Articles from Wikipedia are under CC BY-SA 4.0. Photo credits are listed with the code.</span><span>Built with AI tools. There's no chatbot in it, and no AI pictures.</span><a href="https://github.com/erichgg/rewrinkle">Code</a><a href="https://github.com/erichgg/rewrinkle/issues">Report a problem</a><span>SAT is a trademark of the College Board, and ACT is a trademark of ACT. Neither one is connected to this project.</span></footer>
+</body>
+</html>

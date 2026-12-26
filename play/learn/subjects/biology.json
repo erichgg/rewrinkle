@@ -1,0 +1,863 @@
+{
+  "id": "biology",
+  "name": "Biology",
+  "based": "The order starts from England's national curriculum for science up to grade 10, is checked against Australia's curriculum, version 9, and England's GCSE biology content, and at college level is our own, compared with England's A level content for ages 16 to 18.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "biology-living-or-not",
+          "name": "Alive, dead, or never alive",
+          "about": "You'll be able to say what makes something alive, and tell living things from dead ones and from things that never lived.",
+          "needs": [],
+          "matches": "England, Year 2 science: Living things and their habitats",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#living-things-and-their-habitats",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What every living thing does that a rock can't",
+            "Why a seed counts as alive and a flame doesn't",
+            "What changes when something dies",
+            "Is a tree alive in winter?"
+          ]
+        },
+        {
+          "id": "biology-plant-parts",
+          "name": "The parts of a plant",
+          "about": "You'll be able to name the main parts of a plant and say what each one is for.",
+          "needs": [
+            "biology-living-or-not"
+          ],
+          "matches": "England, Year 1 and Year 3 science: Plants",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#plants",
+          "also": [
+            {
+              "who": "Australia, Foundation science: Biological sciences (AC9SFU01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What roots, stems, and leaves are each for",
+            "What a flower is for",
+            "Is a tree a plant?",
+            "Why some trees drop their leaves and others keep them"
+          ]
+        },
+        {
+          "id": "biology-animal-groups",
+          "name": "Kinds of animals",
+          "about": "You'll be able to sort animals into fish, amphibians, reptiles, birds, and mammals, and say which eat plants, meat, or both.",
+          "needs": [
+            "biology-living-or-not"
+          ],
+          "matches": "England, Year 1 science: Animals, including humans",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#animals-including-humans",
+          "also": [
+            {
+              "who": "Australia, Foundation science: Biological sciences (AC9SFU01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What makes a mammal a mammal",
+            "How to tell a reptile from an amphibian",
+            "Is a bat a bird? Is a whale a fish?",
+            "Who eats plants, who eats meat, and who eats both",
+            "Where people fit among the animals"
+          ]
+        },
+        {
+          "id": "biology-needs",
+          "name": "What living things need",
+          "about": "You'll be able to say what plants and animals each need to stay alive, and what a seed needs to start growing.",
+          "needs": [
+            "biology-plant-parts",
+            "biology-animal-groups"
+          ],
+          "matches": "England, Year 2 science: Plants, and Animals, including humans",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#plants-1",
+          "also": [
+            {
+              "who": "Australia, Year 1 science: Biological sciences (AC9S1U01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What a plant needs that an animal doesn't",
+            "Why most seeds can sprout in the dark",
+            "What air, water, and food each do for an animal",
+            "How a young animal becomes an adult"
+          ]
+        },
+        {
+          "id": "biology-habitats",
+          "name": "Where living things live",
+          "about": "You'll be able to explain why a plant or animal lives where it does, and draw a simple chain of who eats what.",
+          "needs": [
+            "biology-needs"
+          ],
+          "matches": "England, Year 2 science: Living things and their habitats",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#living-things-and-their-habitats",
+          "also": [
+            {
+              "who": "Australia, Year 1 science: Biological sciences (AC9S1U01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why a frog lives by a pond and a cactus doesn't",
+            "What lives under a log, and why there",
+            "Who eats whom in a simple food chain",
+            "What a food chain starts with"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "biology-plant-life",
+          "name": "How a plant lives and spreads",
+          "about": "You'll be able to explain how water moves through a plant, what flowers are for, and how seeds get made and travel.",
+          "needs": [
+            "biology-plant-parts",
+            "biology-needs"
+          ],
+          "matches": "England, Year 3 science: Plants",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#plants-2",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How water gets from the roots to the top leaf",
+            "What a plant takes from the soil, and what it doesn't",
+            "Why flowers have color and scent",
+            "How pollen turns a flower into a seed",
+            "How seeds travel without legs"
+          ]
+        },
+        {
+          "id": "biology-life-cycles",
+          "name": "Life cycles",
+          "about": "You'll be able to compare how a mammal, a bird, an amphibian, an insect, and a flowering plant each get from one generation to the next.",
+          "needs": [
+            "biology-needs",
+            "biology-plant-life"
+          ],
+          "matches": "England, Year 5 science: Living things and their habitats",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#living-things-and-their-habitats-2",
+          "also": [
+            {
+              "who": "Australia, Year 3 science: Biological sciences (AC9S3U01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a caterpillar becomes a butterfly",
+            "Why a tadpole doesn't look like a frog",
+            "Eggs or live birth: how animals start out",
+            "How a plant can make a new plant without a seed",
+            "How people change from birth to old age"
+          ]
+        },
+        {
+          "id": "biology-bones-muscles",
+          "name": "Bones and muscles",
+          "about": "You'll be able to say what a skeleton does, how muscles move it, and how animals without bones manage.",
+          "needs": [
+            "biology-animal-groups",
+            "biology-needs"
+          ],
+          "matches": "England, Year 3 science: Animals, including humans",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#animals-including-humans-2",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What your skeleton does besides hold you up",
+            "How a muscle moves a bone",
+            "Why muscles come in pairs",
+            "How animals with no bones keep their shape"
+          ]
+        },
+        {
+          "id": "biology-food-and-blood",
+          "name": "Food, blood, and the heart",
+          "about": "You'll be able to follow a bite of food through the body, and explain how blood carries what you eat and breathe to every part of you.",
+          "needs": [
+            "biology-needs"
+          ],
+          "matches": "England, Year 4 and Year 6 science: Animals, including humans",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#animals-including-humans-3",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What each kind of tooth is for",
+            "Where food goes after you swallow",
+            "What the heart does with each beat",
+            "How blood gets to your toes and back",
+            "How food and air reach every part of you",
+            "What exercise changes in your body"
+          ]
+        },
+        {
+          "id": "biology-food-chains",
+          "name": "Food chains",
+          "about": "You'll be able to build a food chain, name the producers, predators, and prey in it, and predict what happens when one link goes missing.",
+          "needs": [
+            "biology-habitats",
+            "biology-plant-life"
+          ],
+          "matches": "England, Year 4 science: Animals, including humans",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#animals-including-humans-3",
+          "also": [
+            {
+              "who": "Australia, Year 4 science: Biological sciences (AC9S4U01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why plants are called producers",
+            "What makes an animal a predator, prey, or both",
+            "What happens to a chain when one link disappears",
+            "What eats the dead"
+          ]
+        },
+        {
+          "id": "biology-sorting-life",
+          "name": "Sorting living things",
+          "about": "You'll be able to use a key to identify a plant or animal, and explain how living things are put into groups, down to the ones too small to see.",
+          "needs": [
+            "biology-animal-groups",
+            "biology-plant-parts"
+          ],
+          "matches": "England, Year 6 science: Living things and their habitats",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#living-things-and-their-habitats-3",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a yes-or-no key names an animal you've never seen",
+            "Animals with backbones and animals without",
+            "Plants that flower and plants that don't",
+            "Where living things too small to see belong",
+            "Is a mushroom a plant?"
+          ]
+        },
+        {
+          "id": "biology-change-over-time",
+          "name": "How living things change over time",
+          "about": "You'll be able to explain what fossils show, why offspring aren't exact copies of their parents, and how a living thing fits the place it lives.",
+          "needs": [
+            "biology-life-cycles",
+            "biology-habitats",
+            "biology-sorting-life",
+            "space-rocks-and-soil"
+          ],
+          "matches": "England, Year 6 science: Evolution and inheritance",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#evolution-and-inheritance",
+          "also": [
+            {
+              "who": "Australia, Year 5 science: Biological sciences (AC9S5U01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What a fossil tells us about life long ago",
+            "Why puppies in one litter don't all look alike",
+            "How a polar bear and a desert fox each fit where they live",
+            "How small differences add up over many generations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "biology-cells",
+          "name": "Cells, the units of life",
+          "about": "You'll be able to name the main parts of a plant cell and an animal cell, say what each part does, and explain how cells build up into a whole body.",
+          "needs": [
+            "biology-living-or-not",
+            "biology-sorting-life",
+            "chemistry-particles"
+          ],
+          "matches": "England, Key Stage 3 science, Biology: Cells and organisation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#cells-and-organisation",
+          "also": [
+            {
+              "who": "Australia, Year 8 science: Biological sciences (AC9S8U01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What you see when you put onion skin under a microscope",
+            "What a plant cell has that an animal cell doesn't",
+            "How a living thing gets by as a single cell",
+            "How things drift into and out of a cell",
+            "How cells build tissues, organs, and a body"
+          ]
+        },
+        {
+          "id": "biology-breathing-digestion",
+          "name": "Breathing and digestion",
+          "about": "You'll be able to explain how your lungs swap gases, how your gut breaks food down, and how both keep your cells supplied.",
+          "needs": [
+            "biology-cells",
+            "biology-food-and-blood",
+            "physics-pressure",
+            "chemistry-what-a-reaction-is"
+          ],
+          "matches": "England, Key Stage 3 science, Biology: Nutrition and digestion, and Gas exchange systems",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#nutrition-and-digestion",
+          "also": [
+            {
+              "who": "Australia, Year 8 science: Biological sciences (AC9S8U02)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What each kind of food is for",
+            "How enzymes take food apart",
+            "What the bacteria in your gut do for you",
+            "How air gets in and out of your lungs",
+            "How oxygen crosses from air into blood",
+            "What smoking and asthma do to the lungs"
+          ]
+        },
+        {
+          "id": "biology-energy-for-life",
+          "name": "How living things get energy",
+          "about": "You'll be able to say how plants make food from light, air, and water, and how every cell, plant or animal, gets energy back out of food.",
+          "needs": [
+            "biology-cells",
+            "biology-plant-life",
+            "biology-breathing-digestion",
+            "chemistry-what-a-reaction-is",
+            "physics-energy"
+          ],
+          "matches": "England, Key Stage 3 science, Biology: Photosynthesis, and Cellular respiration",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#photosynthesis",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where the stuff a tree is made of comes from",
+            "What goes into a leaf and what comes out",
+            "Why nearly everything alive depends on plants and algae",
+            "How your cells get energy out of food",
+            "What your muscles do when oxygen runs short",
+            "Do plants breathe?"
+          ]
+        },
+        {
+          "id": "biology-ecosystems",
+          "name": "Ecosystems",
+          "about": "You'll be able to read a food web, follow energy and materials through it, and predict what a change does to the living things in it.",
+          "needs": [
+            "biology-food-chains",
+            "biology-energy-for-life"
+          ],
+          "matches": "England, Key Stage 3 science, Biology: Relationships in an ecosystem",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#relationships-in-an-ecosystem",
+          "also": [
+            {
+              "who": "Australia, Year 7 science: Biological sciences (AC9S7U02)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a food web differs from a food chain",
+            "Why there are fewer predators than prey",
+            "What happens when a poison builds up along a food chain",
+            "Why many crops need insects",
+            "What a change in water or weather does to who can live somewhere"
+          ]
+        },
+        {
+          "id": "biology-reproduction",
+          "name": "How new life starts",
+          "about": "You'll be able to explain how an egg and a sperm make a new person, how a baby grows before birth, and how flowering plants do the same job with pollen and seeds.",
+          "needs": [
+            "biology-cells",
+            "biology-life-cycles"
+          ],
+          "matches": "England, Key Stage 3 science, Biology: Reproduction",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#reproduction",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What an egg cell and a sperm cell each bring",
+            "What happens at fertilization",
+            "How a baby is fed before it's born",
+            "What the monthly cycle is for",
+            "How a flower does the same job with pollen"
+          ]
+        },
+        {
+          "id": "biology-genes",
+          "name": "Genes and inheritance",
+          "about": "You'll be able to say what DNA, genes, and chromosomes are, where they sit in a cell, and how they pass from parents to children.",
+          "needs": [
+            "biology-cells",
+            "biology-reproduction",
+            "biology-change-over-time"
+          ],
+          "matches": "England, Key Stage 3 science, Biology: Inheritance, chromosomes, DNA and genes",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#inheritance-chromosomes-dna-and-genes",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How DNA, a gene, and a chromosome differ",
+            "Why you got half your genes from each parent",
+            "Do plants and mushrooms have DNA?",
+            "Does a skin cell carry the same DNA as a muscle cell?",
+            "How the shape of DNA was worked out",
+            "Which differences between people come from genes, and which don't"
+          ]
+        },
+        {
+          "id": "biology-natural-selection",
+          "name": "Variation and natural selection",
+          "about": "You'll be able to explain how differences within a species let some survive and breed more than others, and why a species can die out.",
+          "needs": [
+            "biology-genes",
+            "biology-ecosystems",
+            "biology-change-over-time"
+          ],
+          "matches": "England, Key Stage 3 science, Biology: Inheritance, chromosomes, DNA and genes",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#inheritance-chromosomes-dna-and-genes",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why no two members of a species are quite alike",
+            "How a helpful difference spreads through a population",
+            "Does a living thing change because it needs to?",
+            "Why species die out",
+            "Why keeping many kinds of life matters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "biology-inside-a-cell",
+          "name": "Inside a cell",
+          "about": "You'll be able to explain how a cell is built, how it controls what crosses its border, and how it gets usable energy from food and light.",
+          "needs": [
+            "biology-cells",
+            "biology-energy-for-life",
+            "chemistry-atoms-elements-compounds",
+            "chemistry-bonds"
+          ],
+          "matches": "England, Key Stage 4 science, Biology: Cell biology, and Photosynthesis",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#cell-biology",
+          "checked": "2026-12-26",
+          "lessons": [
+            "cell-size",
+            "cell-border"
+          ],
+          "skills": [],
+          "plan": [
+            "What the four kinds of big molecule in a cell are for",
+            "What an enzyme does, and why heat can ruin it",
+            "How a cell gets its energy",
+            "How a leaf cell turns light into sugar",
+            "What limits how fast a plant can make food",
+            "What a stem cell is"
+          ]
+        },
+        {
+          "id": "biology-dna-to-protein",
+          "name": "From DNA to protein",
+          "about": "You'll be able to explain how DNA stores instructions, how a cell copies them, and how it reads a gene to build a protein.",
+          "needs": [
+            "biology-genes",
+            "biology-inside-a-cell"
+          ],
+          "matches": "England, GCSE biology (ages 14 to 16): The genome and gene expression",
+          "source": "https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+          "also": [
+            {
+              "who": "England, AS and A level biology (ages 16 to 18): Biological molecules, and Genetics and evolution",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "What DNA stores",
+            "How DNA gets copied before a cell divides",
+            "From DNA to a working part",
+            "How three letters at a time spell out a protein",
+            "What a mutation is, and when it matters",
+            "How a genome gets read, letter by letter"
+          ]
+        },
+        {
+          "id": "biology-inheritance",
+          "name": "How traits are passed on",
+          "about": "You'll be able to explain how cells divide, how egg and sperm end up with half the chromosomes, and how to predict what a child may inherit.",
+          "needs": [
+            "biology-genes",
+            "biology-reproduction",
+            "biology-dna-to-protein"
+          ],
+          "matches": "England, Key Stage 4 science, Biology: Evolution, inheritance and variation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#evolution-inheritance-and-variation",
+          "also": [
+            {
+              "who": "Australia, Year 10 science: Biological sciences (AC9S10U01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How one cell becomes two",
+            "How an egg or sperm ends up with half the chromosomes",
+            "What Mendel's peas showed, and why a trait can skip a generation",
+            "What decides whether a baby is a boy or a girl",
+            "If one child inherits a condition, what are the odds for the next?",
+            "Why most traits don't follow simple rules"
+          ]
+        },
+        {
+          "id": "biology-evolution",
+          "name": "Evolution",
+          "about": "You'll be able to explain how natural selection changes a population over generations, weigh the evidence for it, and say how living things are related.",
+          "needs": [
+            "biology-natural-selection",
+            "biology-inheritance",
+            "space-rocks-over-time"
+          ],
+          "matches": "England, Key Stage 4 science, Biology: Evolution, inheritance and variation",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#evolution-inheritance-and-variation",
+          "also": [
+            {
+              "who": "Australia, Year 10 science: Biological sciences (AC9S10U02)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How natural selection works, step by step",
+            "What the evidence for evolution is",
+            "Did people come from monkeys?",
+            "How bacteria become resistant to antibiotics",
+            "How one species splits into two",
+            "How farmers have steered what plants and animals become"
+          ]
+        },
+        {
+          "id": "biology-immune",
+          "name": "Germs and the immune system",
+          "about": "You'll be able to tell bacteria from viruses, explain how the body recognizes and fights an invader, and say what vaccines and antibiotics each do.",
+          "needs": [
+            "biology-inside-a-cell",
+            "biology-dna-to-protein"
+          ],
+          "matches": "England, Key Stage 4 science, Biology: Health, disease and the development of medicines",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#health-disease-and-the-development-of-medicines",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How cells talk",
+            "How your body spots an invader",
+            "How a virus differs from a bacterium",
+            "Why antibiotics don't work on a cold",
+            "How a vaccine prepares the body ahead of time",
+            "How a new medicine gets tested"
+          ]
+        },
+        {
+          "id": "biology-nerves",
+          "name": "How the brain sends signals",
+          "about": "You'll be able to explain how a nerve cell fires, how the signal crosses to the next cell, and which parts of the brain do what.",
+          "needs": [
+            "biology-inside-a-cell",
+            "physics-electricity-magnets"
+          ],
+          "matches": "England, Key Stage 4 science, Biology: Coordination and control",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#coordination-and-control",
+          "also": [
+            {
+              "who": "Australia, Year 9 science: Biological sciences (AC9S9U01)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [
+            "brain-neuron",
+            "brain-synapse"
+          ],
+          "skills": [],
+          "plan": [
+            "Which part of the brain does what",
+            "Do you only use 10% of your brain?",
+            "How a reflex acts before you've decided anything",
+            "How a hormone's message differs from a nerve's",
+            "How your body holds its temperature and blood sugar steady"
+          ]
+        },
+        {
+          "id": "biology-senses-memory",
+          "name": "Seeing, memory, and learning",
+          "about": "You'll be able to explain how the brain builds what you see, how a memory forms, and what sleep and practice change in the brain.",
+          "needs": [
+            "biology-nerves",
+            "physics-light"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How you see",
+            "How memories form",
+            "What sleep does for memory",
+            "How learning changes the brain",
+            "How you hear, and how you keep your balance",
+            "How touch and pain reach the brain"
+          ]
+        },
+        {
+          "id": "biology-carbon-cycle",
+          "name": "Ecosystems and the carbon cycle",
+          "about": "You'll be able to follow carbon, water, and energy through an ecosystem, and explain how living things shape the climate and are shaped by it.",
+          "needs": [
+            "biology-ecosystems",
+            "biology-inside-a-cell",
+            "chemistry-what-a-reaction-is",
+            "space-climate",
+            "space-carbon-and-air"
+          ],
+          "matches": "England, Key Stage 4 science, Biology: Ecosystems",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study#ecosystems",
+          "also": [
+            {
+              "who": "Australia, Year 9 science: Earth and space sciences (AC9S9U03)",
+              "source": "https://v9.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/science/science-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Where a carbon atom goes after a leaf takes it in",
+            "What decomposers give back",
+            "What a warmer climate does to where things can live",
+            "How to count the living things in a field",
+            "What people do that helps or harms an ecosystem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "biology-energy-in-detail",
+          "name": "Cell energy, step by step",
+          "about": "You'll be able to trace the steps that turn sugar into usable energy in a cell, and the steps that turn light into sugar in a leaf.",
+          "needs": [
+            "biology-inside-a-cell",
+            "chemistry-heat-in-reactions",
+            "chemistry-reaction-speed",
+            "chemistry-acids-oxidation-electrolysis"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level biology (ages 16 to 18): Energy for biological processes",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why a cell needs enzymes to get anything done",
+            "What ATP is, and why cells keep spending it",
+            "How one sugar molecule gets taken apart",
+            "How a flow of electrons ends up making ATP",
+            "How a leaf catches light",
+            "How a plant builds sugar out of air"
+          ]
+        },
+        {
+          "id": "biology-gene-control",
+          "name": "How genes switch on and off",
+          "about": "You'll be able to explain how cells with the same DNA come to do different jobs, and how people read and edit genes.",
+          "needs": [
+            "biology-dna-to-protein",
+            "biology-inheritance"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level biology (ages 16 to 18): Control systems, and Genetics and evolution",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a liver cell and a nerve cell differ with the same DNA",
+            "How a bacterium switches a gene on only when it's needed",
+            "What can change on DNA without changing its letters",
+            "What goes wrong with gene control in cancer",
+            "How a genome gets sequenced",
+            "How genes get edited"
+          ]
+        },
+        {
+          "id": "biology-populations-evolve",
+          "name": "How populations evolve",
+          "about": "You'll be able to use gene counts to tell whether a population is evolving, explain how new species form, and read a family tree of life.",
+          "needs": [
+            "biology-evolution",
+            "biology-inheritance"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How gene counts show whether a population is evolving",
+            "What chance does to a small population",
+            "How new species form",
+            "How to read a tree of life",
+            "How DNA shows which species are closest relatives"
+          ]
+        },
+        {
+          "id": "biology-diversity",
+          "name": "The diversity of life",
+          "about": "You'll be able to place viruses, bacteria, protists, fungi, plants, and animals on the tree of life, and say what sets each group apart.",
+          "needs": [
+            "biology-populations-evolve",
+            "biology-sorting-life",
+            "biology-immune",
+            "space-deep-past"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Is a virus alive?",
+            "What bacteria and archaea can do that we can't",
+            "Where cells with a nucleus came from",
+            "What a fungus is",
+            "How plants moved onto land",
+            "What makes an animal an animal"
+          ]
+        },
+        {
+          "id": "biology-body-control",
+          "name": "How the body keeps itself steady",
+          "about": "You'll be able to explain how feedback loops and hormones hold temperature, blood sugar, and water steady, and what happens when a loop fails.",
+          "needs": [
+            "biology-nerves",
+            "biology-inside-a-cell"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, GCSE biology (ages 14 to 16): Coordination and control",
+              "source": "https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf"
+            },
+            {
+              "who": "England, AS and A level biology (ages 16 to 18): Control systems",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "How a feedback loop holds a value steady",
+            "How a hormone finds the right cells",
+            "How the body controls blood sugar",
+            "How kidneys balance water and salt",
+            "How hormones run the reproductive cycle"
+          ]
+        },
+        {
+          "id": "biology-ecology-in-numbers",
+          "name": "Populations and ecosystems in numbers",
+          "about": "You'll be able to model how a population grows and levels off, follow energy and nutrients through an ecosystem with numbers, and weigh the threats to biodiversity.",
+          "needs": [
+            "biology-carbon-cycle",
+            "biology-populations-evolve",
+            "space-climate-change"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level biology (ages 16 to 18): Ecosystems",
+              "source": "https://assets.publishing.service.gov.uk/media/5a807949e5274a2e8ab50599/Science_AS_and_level_formatted.pdf"
+            }
+          ],
+          "checked": "2026-12-26",
+          "lessons": [],
+          "skills": [],
+          "plan": [
+            "Why no population grows forever",
+            "How predators and prey keep each other in check",
+            "How much energy makes it up each step of a food web",
+            "How the climate decides what lives where",
+            "What's driving species extinct today, and what protects them"
+          ]
+        }
+      ]
+    }
+  ]
+}

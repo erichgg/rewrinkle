@@ -1,0 +1,72 @@
+{
+ "id": "w84840",
+ "title": "Kite (geometry)",
+ "subject": "math",
+ "kind": "quadrilateral",
+ "hook": "Did you know that ten-sided gaming dice have kite-shaped faces?",
+ "hook_from": "Did you know",
+ "hook_date": "4 November 2022",
+ "words": 891,
+ "intro_words": 215,
+ "photo": {
+  "file": "84840.jpg",
+  "small": "84840-s.jpg",
+  "alt": "Ten-sided dice",
+  "caption": "Ten-sided dice",
+  "w": 960,
+  "h": 636,
+  "by": "Clément Bucco-Lechat",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2_10-sided_dice.jpg",
+  "sha256": "8ad08b54a97b91e463864b8f3187d9f31c214af10de7b0cbe9f6f3b4ded8e524",
+  "small_sha256": "dd1b8df7eb176694a5ae719ba37e5b782513b8c37fc5290ca702e836dffdf8cb"
+ },
+ "ideas": [
+  "In Euclidean geometry, a kite is a quadrilateral with reflection symmetry across a diagonal.",
+  "Every kite is an orthodiagonal quadrilateral (its diagonals are at right angles) and, when convex, a tangential quadrilateral (its sides are tangent to an inscribed circle).",
+  "The quadrilateral with the greatest ratio of perimeter to diameter is a kite, with 60°, 75°, and 150° angles."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Kite (geometry)",
+  "url": "https://en.wikipedia.org/wiki/Kite_%28geometry%29",
+  "revision": 1384915918,
+  "version": "https://en.wikipedia.org/w/index.php?title=Kite_%28geometry%29&oldid=1384915918",
+  "date": "2026-11-10",
+  "bytes": 38977,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "mathematics"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "aa799b8bc1759e7efe50f87e497576754cfe41c9aec3c07ada60a2ffc9c26f91",
+ "described": "Quadrilateral symmetric across a diagonal",
+ "intro": [
+  "In Euclidean geometry, a kite is a quadrilateral with reflection symmetry across a diagonal. Because of this symmetry, a kite has two equal angles and two pairs of adjacent equal-length sides. Kites are also known as deltoids, but the word deltoid may also refer to a deltoid curve, an unrelated geometric object sometimes studied in connection with quadrilaterals. A kite may also be called a dart, particularly if it is not convex.",
+  "Every kite is an orthodiagonal quadrilateral (its diagonals are at right angles) and, when convex, a tangential quadrilateral (its sides are tangent to an inscribed circle). The convex kites are exactly the quadrilaterals that are both orthodiagonal and tangential. They include as special cases the right kites, with two opposite right angles; the rhombi, with two diagonal axes of symmetry; and the squares, which are also special cases of both right kites and rhombi.",
+  "The quadrilateral with the greatest ratio of perimeter to diameter is a kite, with 60°, 75°, and 150° angles. Kites of two shapes (one convex and one non-convex) form the prototiles of one of the forms of the Penrose tiling. Kites also form the faces of several face-symmetric polyhedra and tessellations, and have been studied in connection with outer billiards, a problem in the advanced mathematics of dynamical systems."
+ ],
+ "rest": [
+  {
+   "h": "Definition and classification",
+   "text": [
+    "A kite is a quadrilateral with reflection symmetry across one of its diagonals. Equivalently, it is a quadrilateral whose four sides can be grouped into two pairs of adjacent equal-length sides. A kite can be constructed from the centers and crossing points of any two intersecting circles. Kites as described here may be either convex or concave, although some sources restrict kite to mean only convex kites.",
+    "Kite quadrilaterals are named for the wind-blown, flying kites, which often have this shape and which are in turn named for a hovering bird and the sound it makes. According to Olaus Henrici, the name \"kite\" was given to these shapes by James Joseph Sylvester.",
+    "Quadrilaterals can be classified hierarchically, meaning that some classes of quadrilaterals include other classes, or partitionally, meaning that each quadrilateral is in only one class. Classified hierarchically, kites include the rhombi (quadrilaterals with four equal sides), squares, and Apollonius quadrilaterals (in which the products of opposite sides are equal). All equilateral kites are rhombi, and all equiangular kites are squares. By avoiding the need to consider special cases, this classification can simplify some facts about kites.",
+    "Like kites, a parallelogram also has two pairs of equal-length sides, but they are opposite to each other rather than adjacent. Any non-self-crossing quadrilateral that has an axis of symmetry must be either a kite, with a diagonal axis of symmetry; or an isosceles trapezoid, with an axis of symmetry through the midpoints of two sides. These include as special cases the rhombus and the rectangle respectively, and the square, which is a special case of both. The self-crossing quadrilaterals include another class of symmetric quadrilaterals, the antiparallelograms."
+   ]
+  },
+  {
+   "h": "Special cases",
+   "text": [
+    "The right kites have two opposite right angles. The right kites are exactly the kites that are cyclic quadrilaterals, meaning that there is a circle that passes through all their vertices. The cyclic quadrilaterals may equivalently defined as the quadrilaterals in which two opposite angles are supplementary (they add to 180°); if one pair is supplementary the other is as well. Therefore, the right kites are the kites with two opposite supplementary angles, for either of the two opposite pairs of angles. Because right kites circumscribe one circle and are inscribed in another circle, they are bicentric quadrilaterals (actually tricentric, as they also have a third circle externally tangent to the extensions of their sides). If the sizes of an inscribed and a circumscribed circle are fixed, the right kite has the largest area of any quadrilateral trapped between them.",
+    "Among all quadrilaterals, the shape that has the greatest ratio of its perimeter to its diameter (maximum distance between any two points) is an equidiagonal kite with angles 60°, 75°, 150°, 75°. Its four vertices lie at the three corners and one of the side midpoints of the Reuleaux triangle. An equidiagonal kite is a special case of a midsquare quadrilateral. When an equidiagonal kite has side lengths less than or equal to its diagonals, like this one or the square, it is one of the quadrilaterals with the greatest ratio of area to diameter.",
+    "A kite with three 108° angles and one 36° angle forms the convex hull of the lute of Pythagoras, a fractal made of nested pentagrams. The four sides of this kite lie on four of the sides of a regular pentagon, with a golden triangle glued onto the fifth side.",
+    "There are only eight polygons that can tile the plane such that reflecting any tile across any one of its edges produces another tile; this arrangement is called an edge tessellation. One of them is a tiling by a right kite, with 60°, 90°, and 120° angles. It produces the deltoidal trihexagonal tiling. A prototile made by eight of these kites tiles the plane only aperiodically, key to a claimed solution of the einstein problem.",
+    "In non-Euclidean geometry, a kite can have three right angles and one non-right angle, forming a special case of a Lambert quadrilateral. The fourth angle is acute in hyperbolic geometry and obtuse in spherical geometry."
+   ]
+  }
+ ]
+}

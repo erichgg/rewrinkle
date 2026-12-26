@@ -1,0 +1,67 @@
+{
+ "id": "w8227",
+ "title": "Danish language",
+ "subject": "writing",
+ "kind": "language",
+ "hook": "Danish is a North Germanic language from the Indo-European language family spoken by about 5.5 million people, principally in and around Denmark.",
+ "hook_from": "first sentence",
+ "words": 1067,
+ "intro_words": 502,
+ "photo": {
+  "file": "8227.jpg",
+  "small": "8227-s.jpg",
+  "alt": "Danish keyboard with keys for ⟨Æ⟩, ⟨Ø⟩, and ⟨Å⟩",
+  "caption": "Danish keyboard with keys for ⟨Æ⟩, ⟨Ø⟩, and ⟨Å⟩",
+  "w": 960,
+  "h": 720,
+  "by": "Ysangkok",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Illuminated_keyboard_2.JPG",
+  "sha256": "e6cfca2ee21ce92413233528bdd0df91dbc3068173fb788624149ddfefca313d",
+  "small_sha256": "6c7da8f56979c61b450f48f415b5c4487a2545d9be576acc44fc3ddd72a658de"
+ },
+ "ideas": [
+  "Danish is a North Germanic language from the Indo-European language family spoken by about 5.5 million people, principally in and around Denmark.",
+  "Along with the other North Germanic languages, Danish is a descendant of Old Norse, the common language of the Germanic peoples who lived in Scandinavia during the Viking Era.",
+  "Until the 16th century, Danish was a continuum of dialects spoken from Southern Jutland and Schleswig to Scania with no standard variety or spelling conventions.",
+  "Danish has a very large vowel inventory consisting of 27 phonemically distinctive vowels, and its prosody is characterized by the distinctive phenomenon stød, a kind of laryngeal phonation type."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Danish language",
+  "url": "https://en.wikipedia.org/wiki/Danish_language",
+  "revision": 1391612091,
+  "version": "https://en.wikipedia.org/w/index.php?title=Danish_language&oldid=1391612091",
+  "date": "2026-12-15",
+  "bytes": 94939,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "linguistics"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "a960786fffec29df3d69e70eca60175558abf12e07ff2f2d2047e2eabef6c831",
+ "described": "North Germanic language",
+ "intro": [
+  "Danish is a North Germanic language from the Indo-European language family spoken by about 5.5 million people, principally in and around Denmark. Communities of Danish speakers are also found in Greenland, the Faroe Islands, Iceland and the northern German region of Southern Schleswig, where it has minority language status. Minor Danish-speaking communities are also found in Norway, Sweden, the United States, Canada, Brazil, and Argentina.",
+  "Along with the other North Germanic languages, Danish is a descendant of Old Norse, the common language of the Germanic peoples who lived in Scandinavia during the Viking Era. Danish, together with Swedish, derives from the East Norse dialect group, while the Middle Norwegian language (before the influence of Danish) and Norwegian Nynorsk are classified as West Norse along with Faroese and Icelandic (Norwegian Bokmål may be thought of as mixed Danish-Norwegian, therefore mixed East-West Norse). However, the \"mainland (or continental) Scandinavian\" languages — modern spoken Danish, Norwegian, and Swedish — are largely mutually intelligible with each other, but not with \"insular Scandinavian\", i.e. Icelandic and Faroese. Although the written languages are compatible, spoken Danish is distinctly different from Norwegian and Swedish and thus the degree of mutual intelligibility with either varies between regions and speakers.",
+  "Until the 16th century, Danish was a continuum of dialects spoken from Southern Jutland and Schleswig to Scania with no standard variety or spelling conventions. With the Protestant Reformation and the introduction of the printing press, a standard language was developed which was based on the dialect of Copenhagen. It spread through use in the education system and administration, though German and Latin continued to be the most important written languages well into the 17th century. Following the loss of territory to Germany and Sweden, a nationalist movement adopted the language as a token of Danish identity, and the language experienced a strong surge in use and popularity, with major works of literature produced in the 18th and 19th centuries. Today, traditional Danish dialects have all but disappeared, though regional variants of the standard language exist. The main differences in language are between generations, with youth language being particularly innovative.",
+  "Danish has a very large vowel inventory consisting of 27 phonemically distinctive vowels, and its prosody is characterized by the distinctive phenomenon stød, a kind of laryngeal phonation type. Due to the many pronunciation differences that set Danish apart from its neighboring languages, particularly the vowels, difficult prosody and \"weakly\" pronounced consonants, it is sometimes considered to be a \"difficult language to learn, acquire and understand\", and some evidence shows that children are slower to acquire the phonological distinctions of Danish compared with other languages. The grammar is moderately inflective with strong (irregular) and weak (regular) conjugations and inflections. Nouns, adjectives, and demonstrative pronouns distinguish common and neutral gender. Like English, Danish only has remnants of a former case system, particularly in the pronouns. Unlike English, it has lost all person marking on verbs. Its word order is V2, with the finite verb always occupying the second slot in the sentence."
+ ],
+ "rest": [
+  {
+   "h": "Classification",
+   "text": [
+    "Danish is a Germanic language of the North Germanic branch. Other names for this group are the Nordic or Scandinavian languages. Along with Swedish, Danish descends from the Eastern dialects of the Old Norse language; Danish and Swedish are also classified as East Scandinavian or East Nordic languages. Scandinavian languages are often considered a dialect continuum, where no sharp dividing lines are seen between the different vernacular languages.",
+    "Like Norwegian and Swedish, Danish was significantly influenced by Low German in the Middle Ages, and has been influenced by English since the turn of the 20th century.",
+    "Danish itself can be divided into three main dialect areas: Jutlandic (West Danish), Insular Danish (including the standard variety), and East Danish (including Bornholmian and Scanian). According to the view that Scandinavian is a dialect continuum, East Danish can be considered intermediary between Danish and Swedish, while Scanian can be considered a Swedified East Danish dialect, and Bornholmian is its closest relative.",
+    "Approximately 2,000 uncompounded Danish words are derived from Old Norse and ultimately from Proto Indo-European. Of these 2,000, 1,200 are nouns, 500 are verbs and 180 are adjectives. Danish has also absorbed many loanwords, most of which were borrowed from Low German of the Late Middle Ages. Out of the 500 most frequently used Danish words, 100 are loans from Middle Low German; this is because Low German was the second official language of Denmark–Norway. In the 17th and 18th centuries, standard German and French superseded Low German influence, and in the 20th century, English became the main supplier of loanwords, especially after World War II. Although many old Nordic words remain, some were replaced with borrowed synonyms, for example æde 'eat' was mostly supplanted by the Low German spise. As well as loanwords, new words can be freely formed by compounding existing words. In standard texts of contemporary Danish, Middle Low German loans account for about 16–17% of the vocabulary, Graeco-Latin loans 4–8%, French 2–4% and English about 1%.",
+    "The shared Germanic heritage of Danish and English is demonstrated with many common words that are very similar in the two languages. For example, when written, commonly used Danish verbs, nouns, and prepositions such as have, over, under, for, give, flag, salt, and arm are easily recognizable to English speakers.",
+    "Danish is largely mutually intelligible with Norwegian and Swedish. A proficient speaker of any of the three languages can often understand the others fairly well, though studies have shown that the mutual intelligibility is asymmetric: Norwegian speakers generally understand both Danish and Swedish far better than Swedes or Danes understand each other. Concomitantly, Swedes and Danes understand Norwegian better than they understand each other's languages.",
+    "Norwegian occupies the middle position in terms of intelligibility because of its shared border with Sweden, resulting in a similarity in pronunciation, combined with the long tradition of having Danish as a written language, which has led to similarities in vocabulary. Among younger Danes, Copenhageners are worse at understanding Swedish than Danes from the provinces. In general, younger Danes are not as good at understanding the neighboring languages as the young in Norway and Sweden.",
+    "Danish is sometimes grouped with Norwegian and Swedish together as \"mainland Scandinavian\" languages. This contrasts with the \"insular Scandinavian\" languages Icelandic and Faroese. The Mainland Scandinavian languages have undergone some of the same changes in terms of vocabulary and inflection because of shared geographical proximity and history."
+   ]
+  }
+ ]
+}

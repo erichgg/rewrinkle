@@ -1,0 +1,72 @@
+{
+ "id": "w3397",
+ "title": "Bridge",
+ "subject": "art",
+ "kind": "structure",
+ "hook": "Did you know that cables of large suspension bridges can reach over 1 metre (3.3 ft) in diameter and weigh more than 20,000 tonnes?",
+ "hook_from": "Did you know",
+ "hook_date": "24 November 2025",
+ "words": 1457,
+ "intro_words": 395,
+ "photo": {
+  "file": "3397.jpg",
+  "small": "3397-s.jpg",
+  "alt": "The mass production of steel enabled the construction of large suspension bridges. The Brooklyn Bridge, built in the 1870s, was the first suspension bridge to use steel for its cables.",
+  "caption": "The mass production of steel enabled the construction of large suspension bridges. The Brooklyn Bridge, built in the 1870s, was the first suspension bridge to use steel for its cables.",
+  "w": 960,
+  "h": 640,
+  "by": "Suiseiseki",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Manhattan.jpg",
+  "sha256": "c1216428277305191409630556ec0ee461b9273c07a68beb5488e7bd0f9180f4",
+  "small_sha256": "b355f765012d3f127971393dea8c6b123cb3e9d3ce91e1bfb15cf040c5b086b1"
+ },
+ "ideas": [
+  "A bridge is a structure designed to span an obstacle, such as a river or railway, allowing vehicles, pedestrians, and other loads to pass across.",
+  "Bridges can be constructed in a wide variety of forms, determined by the location, intended purpose, and available construction technologies.",
+  "With the Industrial Revolution came mass-produced steel, which enabled the creation of more complex forms – including truss and cantilever bridges – that permitted bridges to cross wide rivers or deep valleys.",
+  "The design of a bridge must satisfy many requirements, namely connecting to a transportation network, providing adequate clearances, and safely transporting its users.",
+  "Many bridges are admired for their beauty, and some spectacular bridges serve as iconic landmarks that provide a sense of pride and identity for the local community."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Bridge",
+  "url": "https://en.wikipedia.org/wiki/Bridge",
+  "revision": 1389175083,
+  "version": "https://en.wikipedia.org/w/index.php?title=Bridge&oldid=1389175083",
+  "date": "2026-12-02",
+  "bytes": 226802,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Featured",
+  "topic": "architecture"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "8e545191c2baaec5aa1992acb2c4d643bb7ed9309ab7d175bac64dc801db74b0",
+ "described": "Structure built to span physical obstacles",
+ "intro": [
+  "A bridge is a structure designed to span an obstacle, such as a river or railway, allowing vehicles, pedestrians, and other loads to pass across. Most bridges consist of a flat deck, supported by beams, arches, or cables. These structures rest on a foundation that is carefully designed to transfer the weight of the bridge to the subsoil without settling.",
+  "Bridges can be constructed in a wide variety of forms, determined by the location, intended purpose, and available construction technologies. Simple bridge structures include beam bridges made from logs, and suspension bridges made of ropes or vines. The Romans and ancient Chinese built major arch bridges of timber, stone, and brick. During the Renaissance, advances in science and engineering led to wider bridge spans and more elegant designs. Concrete was perfected in the early 19th century, and arch bridges are now built primarily of concrete or steel.",
+  "With the Industrial Revolution came mass-produced steel, which enabled the creation of more complex forms – including truss and cantilever bridges – that permitted bridges to cross wide rivers or deep valleys. The longest spans use suspension or cable-stayed designs, both of which rely on high-strength steel cables to support the deck. Over time, the maximum achievable span of bridges has steadily increased, reaching 2 kilometers (1.2 miles) in 2022. Other bridge forms include multi-span viaducts, which can cross wide valleys; trestles, a common design for carrying heavy trains; and movable bridges including drawbridges and swing bridges.",
+  "The design of a bridge must satisfy many requirements, namely connecting to a transportation network, providing adequate clearances, and safely transporting its users. A bridge must be strong enough to support its own weight as well as the weight of the traffic passing over it. It must also tolerate violent, hard-to-predict stresses imposed by the environment, including winds, floods, and earthquakes. To meet all these goals, bridge engineers typically use limit state design processes and the finite element method.",
+  "Many bridges are admired for their beauty, and some spectacular bridges serve as iconic landmarks that provide a sense of pride and identity for the local community. In art and literature, bridges are frequently used as metaphors to represent connection or transition. Bridges can create beneficial impacts on a community, including shorter transport times and increased gross domestic product; and also negative effects such as increased pollution and contributions to global warming."
+ ],
+ "rest": [
+  {
+   "h": "History",
+   "text": [
+    "The earliest forms of bridges were simple structures for crossing wetlands and creeks, consisting of wooden boardwalks or logs. Pilings – which are critical elements of bridge construction – were used in Switzerland around 4,000 BC to support stilt houses built over water. Several corbel arch bridges were built c. 13th century BC by the Mycenaean Greece culture, including the Arkadiko Bridge, which is still in existence. In the 7th century BC, Assyrian king Sennacherib constructed stone aqueducts to carry water near the city of Nineveh; one of the aqueducts crossed a small valley at Jerwan with five corbelled arches, and was 280 meters (920 ft) long and 20 meters (66 ft) wide. In Babylonia in 626 BC, a bridge across the Euphrates was built with an estimated length of 120 to 200 meters (390 to 660 ft). In India, the Arthashastra treatise by Kautilya mentions the construction of bridges and dams. Ancient China has an extensive history of bridge construction, including cantilever bridges, rope bridges, and bridges built across floating boats.",
+    "The ancient Romans built many durable bridges using advanced engineering techniques. Many Roman aqueducts – some still standing today – used a semicircular arch style. Examples include the Alcántara Bridge in Spain and the Pont du Gard in France. The Romans used cement as a construction material, which could be mixed with small rocks to form concrete, or mixed with sand to form mortar to join bricks or stones. Some Roman cements, particularly those containing volcanic ash, were waterproof. The enormous timber and stone Trajan's Bridge (c. 105 AD) crossed the Danube river and was over 900 meters (3,000 ft) long.",
+    "The oldest surviving stone bridge in China is the Anji Bridge, built from 595 to 605 AD during the Sui dynasty. This bridge is also historically significant as it is the world's oldest open-spandrel stone segmental arch bridge. Rope bridges, a simple type of suspension bridge, were used by the Inca civilization in the Andes mountains of South America prior to European colonization in the 16th century.",
+    "In Medieval Europe, bridge design capabilities declined after the fall of Rome, but revived in the High Middle Ages in France, England, and Italy with the construction of bridges like the Pont d'Avignon, bridges of the Durance river, and the Old London Bridge. Surviving examples include the Ponte Vecchio in Florence, the Old Exe Bridge, and the Monnow Bridge in Wales.",
+    "In 15th- and 16th-century Europe, the Renaissance brought a new emphasis on science and engineering. Figures such as Galileo Galilei, Fausto Veranzio, and Andrea Palladio (author of I quattro libri dell'architettura) wrote treatises that applied a rigorous, analytic approach to architecture and building. Their innovations included truss bridges and stone segmental arches, resulting in Florence's Ponte Santa Trinita, the Rialto Bridge in Venice, and Paris's Pont Neuf. Military and commercial bridges were constructed in India by the Mughal administration. The Asante Empire in Africa built bridges over streams and rivers using tree trunks and beams.",
+    "In the late 18th century, the design of arch bridges was revolutionized in Europe by Jean-Rodolphe Perronet and John Rennie. They designed arches that were flatter than semicircular Roman arches, which yielded faster construction times, better water flow under the bridge, and slimmer piers. These designs were used for the Pont de la Concorde and New London Bridge.",
+    "With the advent of the Industrial Revolution, iron became an important construction material for bridges. Both cast iron (which is strong under compression, but brittle) and wrought iron (which was more ductile and better under tension) were used for building bridges. The Iron Bridge in England – made of cast iron and completed in 1781 – was the first major bridge made entirely of metal. Several long suspension bridges were built in the early 19th century using iron eyebars (steel wire, vastly superior, became available later in the century).",
+    "The age of railways began in the 1820s, and led to major innovations in bridge design. Britain is representative of how railways influenced bridge-building in industrialized nations: led by designers Isambard Kingdom Brunel, Robert Stephenson, and Joseph Locke, British railway bridges steadily grew in size as the decades passed. Notable bridges of that era include the High Level Bridge (1849), Royal Border Bridge (1850), Britannia Bridge (1850), Royal Albert Bridge (1859), and Clifton Suspension Bridge (1864). The number of railway bridges in Britain increased from 30,000 to 60,000 during the Railway Mania era. Railway bridges primarily used masonry and stone arch designs, because those could withstand the tremendous loads imposed by trains, but iron beam designs (on masonry or stone piers) were also used. The abundance of inexpensive lumber in North America led that continent to favor timber as a bridge material: using truss designs (for long spans) and trestle designs (for spanning deep ravines).",
+    "The mass production of steel in the late 19th century provided a new material for bridges, enabling lighter, stronger truss bridges and cantilever bridges; and steel wires replaced iron bars as the preferred material for suspension bridge cables. Concrete – which was originally used within the Roman Empire – was improved with the invention of Portland cement in the early 19th century, and replaced stone and masonry as the primary material for bridge foundations. When iron or steel is embedded in the concrete, as in reinforced concrete or prestressed concrete, it is a strong, inexpensive material that can be used for horizontal elements of beam bridges and box girder bridges.",
+    "Throughout the 20th century, new bridges – by designer Othmar Ammann and others – repeatedly broke records for span distances, enabling transportation networks to cross increasingly wider rivers and valleys. Cable-stayed bridges – which use cable-stays as the exclusive means of support – became a popular bridge design following World War II. The late 20th century saw several major innovations in bridge design. Extradosed bridges were introduced and found widespread use, predominantly in Japan. In China, concrete-filled steel tubes were adopted as a new approach to building arch bridges. Fiber-reinforced polymers – which do not suffer from the rust problems that plague steel – were used in bridges for many applications, such as beams, deck slabs, prestressing cables, wraps on the exterior of concrete elements, and internal reinforcing within concrete. In the 21st century, a bridge span exceeded 2 kilometers (1.2 mi) for the first time with the construction of the 1915 Çanakkale Bridge."
+   ]
+  }
+ ]
+}

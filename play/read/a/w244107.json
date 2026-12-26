@@ -1,0 +1,72 @@
+{
+ "id": "w244107",
+ "title": "Euclid's Elements",
+ "subject": "math",
+ "kind": "treatise",
+ "hook": "Did you know that Euclid's Elements has been estimated to be second only to the Bible in its number of published editions?",
+ "hook_from": "Did you know",
+ "hook_date": "23 October 2025",
+ "words": 1046,
+ "intro_words": 182,
+ "photo": {
+  "file": "244107.jpg",
+  "small": "244107-s.jpg",
+  "alt": "Papyrus Oxyrhynchus 29, a fragment of Euclid's Elements dated to c. 3rd–4th century AD. Found at Oxyrhynchus, the diagram accompanies Book II, Proposition 5.",
+  "caption": "Papyrus Oxyrhynchus 29, a fragment of Euclid's Elements dated to c. 3rd–4th century AD. Found at Oxyrhynchus, the diagram accompanies Book II, Proposition 5.",
+  "shows": "Euclid's Elements",
+  "w": 960,
+  "h": 595,
+  "by": "University of Pennsylvania Museum of Archaeology and Anthropology",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:P.Penn._Museum_inv._E02748_Euclid%27s_Elements_2.5.jpg",
+  "sha256": "f32d41a4464b4c66da2bbfec85fe2c6bc742c37a79ec01b2e1eec1fc88f12166",
+  "small_sha256": "d1520a32b5f0648a613d43872e7ce966e6fd25f17253bbdf6889ad8e6ea3a6d9"
+ },
+ "ideas": [
+  "The Elements (Ancient Greek: Στοιχεῖα Stoikheîa) is a mathematical treatise written c. 300 BC by the Ancient Greek mathematician Euclid.",
+  "The Elements is the oldest extant large-scale deductive treatment of mathematics.",
+  "Often referred to as the most successful textbook ever written, the Elements has continued to be used for introductory geometry."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Euclid's Elements",
+  "url": "https://en.wikipedia.org/wiki/Euclid%27s_Elements",
+  "revision": 1389268871,
+  "version": "https://en.wikipedia.org/w/index.php?title=Euclid%27s_Elements&oldid=1389268871",
+  "date": "2026-12-02",
+  "bytes": 98457,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "mathematics"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "8a2df4f531bff0e1dd4a8de697c753d197f0c86d5f962e1918d4c156dad3cc91",
+ "described": "Mathematical treatise by Euclid",
+ "intro": [
+  "The Elements (Ancient Greek: Στοιχεῖα Stoikheîa) is a mathematical treatise written c. 300 BC by the Ancient Greek mathematician Euclid.",
+  "The Elements is the oldest extant large-scale deductive treatment of mathematics. Drawing on the works of earlier mathematicians such as Hippocrates of Chios, Eudoxus of Cnidus, and Theaetetus, the Elements is a collection in 13 books of definitions, postulates, geometric constructions, and theorems with their proofs that covers plane and solid Euclidean geometry, elementary number theory, and incommensurability. These include the Pythagorean theorem, Thales' theorem, the Euclidean algorithm for greatest common divisors, Euclid's theorem that there are infinitely many prime numbers, and the construction of regular polygons and polyhedra.",
+  "Often referred to as the most successful textbook ever written, the Elements has continued to be used for introductory geometry. It was translated into Arabic and Latin in the medieval period, where it exerted a great deal of influence on mathematics in the medieval Islamic world and in Western Europe. It has proven instrumental in the development of logic and modern science, where its logical rigor was not surpassed until the 19th century."
+ ],
+ "rest": [
+  {
+   "h": "Background",
+   "text": [
+    "Euclid's Elements is the oldest extant large-scale deductive treatment of mathematics. Proclus, a Greek mathematician who lived around seven centuries after Euclid, wrote in his commentary on the Elements: \"Euclid, who put together the Elements, collecting many of Eudoxus's theorems, perfecting many of Theaetetus's, and also bringing to irrefragable demonstration the things which were only somewhat loosely proved by his predecessors\". Scholars believe that the Elements is largely a compilation of propositions based on books by earlier Greek mathematicians, including Eudoxus, Hippocrates of Chios, Thales, and Theaetetus, while other theorems are mentioned by Plato and Aristotle. It is difficult to differentiate the work of Euclid from that of his predecessors, especially because the Elements essentially superseded much earlier and now-lost Greek mathematics. The Elements version available today also includes \"post-Euclidean\" mathematics, probably added later by later editors such as the mathematician Theon of Alexandria in the 4th century. The classicist Markus Asper concludes that \"apparently Euclid's achievement consists of assembling accepted mathematical knowledge into a cogent order and adding new proofs to fill in the gaps\" and the historian Serafina Cuomo described it as a \"reservoir of results\". Despite this, historian Michalis Sialaros opines that its \"remarkably tight structure\" suggests that Euclid wrote the Elements himself rather than merely editing together the works of others.",
+    "The detailed attribution of parts of the Elements to specific mathematicians is still the subject of scholarly debate. According to W. W. Rouse Ball, Pythagoras was probably the source for most of books I and II, Hippocrates of Chios for book III, and Eudoxus of Cnidus for book V, while books IV, VI, XI, and XII probably came from other Pythagorean or Athenian mathematicians. The Elements may have been based on an earlier textbook by Hippocrates of Chios, who also may have originated the use of letters to refer to figures. Wilbur Knorr ascribes the origin of the material in Books I, III, and VI of the Elements to the time of Hippocrates of Chios, and of the material in books II, IV, X, and XIII to the later period of Theodorus of Cyrene, Theaetetus, and Eudoxos. However, this suggested history has been criticized by van der Waerden, who believed that books I through IV were largely due to the much earlier Pythagorean school.",
+    "Other similar works are also reported to have been written by Hippocrates of Chios, Theudius of Magnesia, and Leon, but are now lost."
+   ]
+  },
+  {
+   "h": "Euclid's method and style of presentation",
+   "text": [
+    "Euclid's axiomatic approach and constructive methods were widely influential.",
+    "Many of Euclid's propositions were constructive, demonstrating the existence of some figure by detailing the steps he used to construct the object using a compass (circle-drawing tool) and straightedge (unmarked ruler). His constructive approach appears even in his geometry's postulates, as the first and third postulates stating the existence of a line and circle are constructive. Instead of stating that lines and circles exist per his prior definitions, he states that it is possible to 'construct' a line and circle. It also appears that, for him to use a figure in one of his proofs, he needs to construct it in an earlier proposition. For example, he proves the Pythagorean theorem by first inscribing a square on the sides of a right triangle, but only after constructing a square on a given line one proposition earlier.",
+    "The presentation of each result is given in a stylized form, which, although not invented by Euclid, is recognized as typically classical. It has six different parts: First is the 'enunciation', which states the result in general terms (i.e., the statement of the proposition). Then comes the 'setting-out', which gives the figure and denotes particular geometrical objects by letters. Next comes the 'definition' or 'specification', which restates the enunciation in terms of the particular figure. Then the 'construction' or 'machinery' follows. Here, the original figure is extended to forward the proof. Then, the 'proof' itself follows. Finally, the 'conclusion' connects the proof to the enunciation by stating the specific conclusions drawn in the proof, in the general terms of the enunciation.",
+    "No indication is given of the method of reasoning that led to the result, although a different book by Euclid, Data, does provide instruction about how to approach the types of problems encountered in the first four books of the Elements. For proofs involving case analysis, the Elements often includes details only of the most difficult case; some of these case analyses have been filled out by later editors such as Theon.",
+    "Euclid's presentation was limited by the mathematical ideas and notations in common currency in his era, and this causes the treatment to seem awkward to the modern reader in some places. For example, there was no notion of an angle greater than two right angles, the number 1 was sometimes treated separately from other positive integers, and, as multiplication was treated geometrically, as the area of a rectangle with given side lengths, he did not use the product of more than 3 different numbers. The geometrical treatment of number theory may have been because the alternative would have been the extremely awkward Alexandrian system of numerals, an alphabetic numeral system in which each Greek letter represented a single-digit multiple of a power of ten."
+   ]
+  }
+ ]
+}

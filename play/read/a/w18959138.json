@@ -1,0 +1,74 @@
+{
+ "id": "w18959138",
+ "title": "Antarctica",
+ "subject": "geography",
+ "kind": "continent",
+ "hook": "Antarctica is Earth's southernmost and least-populated continent.",
+ "hook_from": "first sentence",
+ "odd": true,
+ "words": 1267,
+ "intro_words": 427,
+ "photo": {
+  "file": "18959138.jpg",
+  "small": "18959138-s.jpg",
+  "alt": "Vinson Massif from the northwest, the highest peak in Antarctica",
+  "caption": "Vinson Massif from the northwest, the highest peak in Antarctica",
+  "w": 960,
+  "h": 680,
+  "by": "Christian Stangl",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mount_Vinson_from_NW_at_Vinson_Plateau_by_Christian_Stangl_(flickr).jpg",
+  "sha256": "bdbdc899bd56736b1450e620457e07881284771d5da1d17b1eb0e142502e0420",
+  "small_sha256": "d7899f6a60e8265249eb70f6fc7298ad7b2354d05d9758ceb68f2ca98f00c59e"
+ },
+ "ideas": [
+  "Antarctica is Earth's southernmost and least-populated continent.",
+  "Antarctica is the coldest, driest, and windiest continent on average, and has the highest average elevation.",
+  "The ice shelves of Antarctica were probably first seen in 1820, during a Russian expedition led by Fabian Gottlieb von Bellingshausen and Mikhail Lazarev.",
+  "Antarctica is governed by 29 countries, all of which are parties of the 1959 Antarctic Treaty System."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "Antarctica",
+  "url": "https://en.wikipedia.org/wiki/Antarctica",
+  "revision": 1391602206,
+  "version": "https://en.wikipedia.org/w/index.php?title=Antarctica&oldid=1391602206",
+  "date": "2026-12-15",
+  "bytes": 157638,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Featured",
+  "topic": "earth-and-environment"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "94219fc8b0fe0215886ced500ecb209e98dcfb42990b1cde23e960c70ff2617c",
+ "described": "Earth's southernmost continent",
+ "intro": [
+  "Antarctica is Earth's southernmost and least-populated continent. Situated almost entirely south of the Antarctic Circle and surrounded by the Southern Ocean (also known as the Antarctic Ocean), it contains the geographic South Pole. Antarctica is the fifth-largest continent, being about 40% larger than Europe, and has an area of 14,200,000 km² (5,500,000 sq mi). Most of Antarctica is covered by the Antarctic ice sheet, with an average thickness of 1.9 km (1.2 mi).",
+  "Antarctica is the coldest, driest, and windiest continent on average, and has the highest average elevation. It is mainly a polar desert, with annual precipitation of over 200 mm (8 in) along the coast and far less inland. About 70% of the world's freshwater reserves are frozen in Antarctica, which, if melted, would raise global sea levels by almost 60 metres (200 ft). Antarctica holds the record for the lowest temperature recorded on Earth, −89.2 °C (−128.6 °F). The coastal regions can reach temperatures over 10 °C (50 °F) in the summer. Native species of animals include mites, nematodes, penguins, seals and tardigrades. Where vegetation occurs, it is mostly in the form of lichen or moss.",
+  "The ice shelves of Antarctica were probably first seen in 1820, during a Russian expedition led by Fabian Gottlieb von Bellingshausen and Mikhail Lazarev. The decades that followed saw further exploration by French, American, and British expeditions. The first confirmed landing was by a Norwegian team in 1895. In the early 20th century, there were a few expeditions into the interior of the continent. British explorers Douglas Mawson, Edgeworth David, and Alistair Mackay were the first to reach the magnetic South Pole in 1909, and the geographic South Pole was first reached in 1911 by Norwegian explorer Roald Amundsen.",
+  "Antarctica is governed by 29 countries, all of which are parties of the 1959 Antarctic Treaty System. According to the terms of the treaty, military activity, mining, nuclear explosions, and nuclear waste disposal are all prohibited in Antarctica. Tourism, fishing and research are the main human activities in and around Antarctica. During the summer months, about 5,000 people reside at research stations, a figure that drops to around 1,000 in the winter. Despite the continent's remoteness, human activity has a significant effect on it via pollution, ozone depletion, and climate change. The melting of the potentially unstable West Antarctic ice sheet causes the most uncertainty in century-scale projections of sea level rise, and the same melting also affects the Southern Ocean overturning circulation, which can eventually lead to significant impacts on the Southern Hemisphere climate and Southern Ocean productivity."
+ ],
+ "rest": [
+  {
+   "h": "Etymology",
+   "text": [
+    "The name given to the continent originates from the word antarctic, which comes from Middle French antartique or antarctique ('opposite to the Arctic') and the Latin antarcticus ('opposite to the north'). Antarcticus is derived from the Greek ἀντι- ('anti-') and ἀρκτικός (arktikos, 'of the Bear [Ursa Major], northern'). The Greek philosopher Aristotle wrote in Meteorology about an \"Antarctic region\" in c. 350 BC.",
+    "The Greek geographer Marinus of Tyre reportedly used the name in his world map in the second century AD. The Roman authors Gaius Julius Hyginus and Apuleius used for the South Pole the romanised Greek name polus antarcticus, from which derived the Old French pole antartike (modern pôle antarctique) attested in 1270, and from there the Middle English pol antartik, found first in a treatise written by the English author Geoffrey Chaucer.",
+    "European ideas regarding the existence of a Terra Australis—a vast continent in the far south of the globe to balance the northern lands of Europe, Asia, and North Africa—had existed as an intellectual concept since classical antiquity. Terra Australis was therefore the name used to refer to all hypothetical landmasses proposed to be where Antarctica is now known to exist. Assertion of the presence of such a land lasted until the European discovery of Australia.",
+    "In the early 19th century, explorer Matthew Flinders doubted the existence of a detached continent south of Australia, then called New Holland, and advocated for the \"Terra Australis\" name to be used for Australia instead. In 1824, the colonial authorities in Sydney renamed the continent of New Holland to Australia, leaving the term \"Terra Australis\" unavailable as a reference to Antarctica. Over the following decades, geographers used phrases such as \"the Antarctic Continent\". They searched for a more poetic replacement, suggesting names such as Ultima and Antipodea. Antarctica was adopted in the 1890s, with the first use of the name being attributed to the Scottish cartographer John George Bartholomew."
+   ]
+  },
+  {
+   "h": "Geography",
+   "text": [
+    "Positioned asymmetrically around the South Pole and largely south of the Antarctic Circle (one of the five major circles of latitude that mark maps of the world), Antarctica is surrounded by the Southern Ocean. Rivers exist in Antarctica; the longest is the Onyx. Antarctica covers more than 14.2 million km² (5,500,000 sq mi), almost double the area of Australia, making it the fifth-largest continent, and comparable to the surface area of Pluto. Its coastline is almost 18,000 km (11,200 mi) long. As of 1983, of the four coastal types, 44% of the coast is floating ice in the form of an ice shelf, 38% consists of ice walls that rest on rock, 13% is ice streams or the edge of glaciers, and the remaining 5% is exposed rock.",
+    "The lakes that lie at the base of the continental ice sheet occur mainly in the McMurdo Dry Valleys or various oases. Lake Vostok, discovered beneath Russia's Vostok Station, is the largest subglacial lake globally and one of the largest lakes in the world. It was once believed that the lake had been sealed off for millions of years. Scientists now estimate its water is replaced by the slow melting and freezing of ice caps every 13,000 years. During the summer, the ice at the edges of the lakes can melt, and liquid moats temporarily form. Antarctica has both saline and freshwater lakes.",
+    "Antarctica is divided into West Antarctica and East Antarctica by the Transantarctic Mountains, which stretch from Victoria Land to the Ross Sea. The vast majority of Antarctica is covered by the Antarctic ice sheet, which averages 1.9 km (1.2 mi) in thickness. The ice sheet extends to all but a few oases, which, with the exception of the McMurdo Dry Valleys, are located in coastal areas. Several Antarctic ice streams flow to one of the many Antarctic ice shelves, a process described by ice-sheet dynamics.",
+    "East Antarctica comprises Coats Land, Queen Maud Land, Enderby Land, Mac. Robertson Land, Wilkes Land, and Victoria Land. All but a small portion of the region lies within the Eastern Hemisphere. East Antarctica is largely covered by the East Antarctic Ice Sheet. There are numerous islands surrounding Antarctica, most of which are volcanic and very young by geological standards. The most prominent exceptions to this are the islands of the Kerguelen Plateau, the earliest of which formed around 40 Ma.",
+    "Vinson Massif, in the Ellsworth Mountains, is the highest peak in Antarctica at 4,892 m (16,050 ft). Mount Erebus on Ross Island is the world's southernmost active volcano and erupts around 10 times each day. Ash from eruptions has been found 300 kilometres (190 mi) from the volcanic crater. There is evidence of a large number of volcanoes under the ice, which could pose a risk to the ice sheet if activity levels were to rise. The ice dome known as Dome Argus in East Antarctica is the highest Antarctic ice feature, at 4,091 metres (13,422 ft). It is one of the world's coldest and driest places—temperatures there reach as low as −90 °C (−130 °F), and the annual precipitation is 1–3 cm (0.39–1.18 in)."
+   ]
+  }
+ ]
+}

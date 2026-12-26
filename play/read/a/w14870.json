@@ -1,0 +1,82 @@
+{
+ "id": "w14870",
+ "title": "International Union of Pure and Applied Chemistry",
+ "subject": "chemistry",
+ "kind": "communication",
+ "hook": "The International Union of Pure and Applied Chemistry is an international federation of National Adhering Organizations working for the advancement of the chemical sciences, especially by developing nomenclature and terminology.",
+ "hook_from": "first sentence",
+ "words": 952,
+ "intro_words": 260,
+ "photo": {
+  "file": "14870.jpg",
+  "small": "14870-s.jpg",
+  "alt": "Friedrich August Kekulé von Stradonitz",
+  "caption": "Friedrich August Kekulé von Stradonitz",
+  "w": 960,
+  "h": 1056,
+  "by": "Unknown",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Friedrich_August_Kekul%C3%A9_von_Stradonitz_(1890er).jpg",
+  "sha256": "f4f1bcb667769e64149954f384a1448ed1e718399e1f97c40fbb835190952ac1",
+  "small_sha256": "807488663c57ba9b7fd337f971c7513b77cb183bd18dde8b1ce5316d9a791283"
+ },
+ "ideas": [
+  "The International Union of Pure and Applied Chemistry is an international federation of National Adhering Organizations working for the advancement of the chemical sciences, especially by developing nomenclature and terminology.",
+  "IUPAC was established in 1919 as the successor of the International Congress of Applied Chemistry for the advancement of chemistry.",
+  "IUPAC is best known for its works standardizing nomenclature in chemistry, but they have publications in many science fields including chemistry, biology, and physics."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "International Union of Pure and Applied Chemistry",
+  "url": "https://en.wikipedia.org/wiki/International_Union_of_Pure_and_Applied_Chemistry",
+  "revision": 1371400110,
+  "version": "https://en.wikipedia.org/w/index.php?title=International_Union_of_Pure_and_Applied_Chemistry&oldid=1371400110",
+  "date": "2026-08-26",
+  "bytes": 56202,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "chemistry"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "791ff9602170a07ac27a53c1ef943e2d8b3ca1ef278582cb3f592366b058441b",
+ "described": "NGO enabling communication about chemistry",
+ "intro": [
+  "The International Union of Pure and Applied Chemistry is an international federation of National Adhering Organizations working for the advancement of the chemical sciences, especially by developing nomenclature and terminology. It is a member of the International Science Council (ISC). IUPAC is registered in Zürich, Switzerland, and its administrative office, known as the \"IUPAC Secretariat\", is in Research Triangle Park, North Carolina, United States.",
+  "IUPAC was established in 1919 as the successor of the International Congress of Applied Chemistry for the advancement of chemistry. Its members, the National Adhering Organizations, can be national chemistry societies, national academies of sciences, or just other bodies representing chemists. There are a total of fifty-four National Adhering Organizations and three Associate National Adhering Organizations. IUPAC's Inter-divisional Committee on Nomenclature and Symbols (IUPAC nomenclature) is the recognized world authority in developing standards for naming chemical elements and compounds. Since its creation, IUPAC has been run by many different committees with different responsibilities. These committees run different projects; of those which include standardizing nomenclature, finding ways to bring chemistry to the world, and publishing works.",
+  "IUPAC is best known for its works standardizing nomenclature in chemistry, but they have publications in many science fields including chemistry, biology, and physics. Some important work IUPAC has done in these fields includes standardizing nucleotide base sequence code names; publishing books for environmental scientists, chemists, and physicists; and improving education in science. IUPAC is also known for standardizing the atomic weights of the elements through one of its oldest standing committees, the Commission on Isotopic Abundances and Atomic Weights (CIAAW)."
+ ],
+ "rest": [
+  {
+   "h": "Creation and history",
+   "text": [
+    "The need for an international standard for chemistry was first addressed in 1860 by a committee headed by German scientist Friedrich August Kekulé von Stradonitz. This committee was the first international conference to create an international naming system for organic compounds. The ideas that were formulated at that conference evolved into the official IUPAC nomenclature of organic chemistry. IUPAC is a legacy of this meeting, making it one of the most important historical international collaborations of chemistry societies. IUPAC as such was established in 1919.Since this time, IUPAC has been the official organization with the responsibility of updating and maintaining official organic nomenclature.",
+    "One notable country excluded from early IUPAC was Germany. Germany's exclusion was a result of prejudice towards it by the Allied powers after World War I. Germany was finally admitted into IUPAC in 1929. However, Nazi Germany was removed from IUPAC during World War II. At this time, IUPAC was affiliated with the Allied powers, but had little involvement with the war effort itself. East and West Germany were only readmitted to IUPAC in 1973. Since World War II, IUPAC has focused on standardizing nomenclature and methods in science.",
+    "In 2016, IUPAC denounced the use of chlorine as a chemical weapon. In a letter to Ahmet Üzümcü, director of the Organisation for the Prohibition of Chemical Weapons (OPCW), the organization pointed out their concerns in regards to chlorine weapon usage in the Syrian civil war and other places. The letter stated, \"Our organizations deplore the use of chlorine in this manner. The indiscriminate attacks, possibly carried out by a member state of the Chemical Weapons Convention (CWC), are of concern to chemical scientists and engineers around the globe and we stand ready to support your mission of implementing the CWC.\" According to the CWC, \"the use, stockpiling, distribution, development or storage of any chemical weapons is forbidden by any of the 192 state party signatories.\""
+   ]
+  },
+  {
+   "h": "Nomenclature",
+   "text": [
+    "Scientists framed a systematic method for naming organic compounds based on their structures. Hence, the naming rules were formulated by IUPAC.",
+    "IUPAC establishes rules for harmonized spelling of some chemicals to reduce variation among different local English-language variants. For example, they recommend \"aluminium\" rather than \"aluminum\", \"sulfur\" rather than \"sulphur\", and \"caesium\" rather than \"cesium\".",
+    "IUPAC organic nomenclature has three main parts: the substituents, carbon chain length, and chemical affix. The substituents are any functional groups tied to the main carbon chain. The main carbon chain is the longest possible continuous chain. The chemical affix denotes what type of molecule it is. For example, the ending ane conveys a single bonded carbon chain, as in \"hexane\" (C₆H₁₄).",
+    "Basic IUPAC inorganic nomenclature has two main parts: the cation and the anion. The cation is the name for the positively charged ion and the anion is the name for the negatively charged ion."
+   ]
+  },
+  {
+   "h": "Amino acid and nucleotide base codes",
+   "text": [
+    "IUPAC also has a system for giving codes to identify amino acids and nucleotide bases. It needed a coding system that represented long sequences of amino acids. This would allow for these sequences to be compared to try to find homologies. These codes can consist of either a one-letter code, or a three-letter code.",
+    "These codes make it easier and shorter to write down the amino acid sequences that make up proteins. The nucleotide bases are made up of purines (adenine and guanine) and pyrimidines (cytosine and thymine or uracil). These nucleotide bases make up DNA and RNA. And they make the genome of an organism much smaller and easier to read."
+   ]
+  },
+  {
+   "h": "International Year of Chemistry",
+   "text": [
+    "IUPAC and UNESCO were the lead organizations coordinating events for the International Year of Chemistry, which took place in 2011. The International Year of Chemistry was originally proposed by IUPAC at the general assembly in Turin, Italy. This motion was adopted by UNESCO at a meeting in 2008. The main objectives of the International Year of Chemistry were to increase public appreciation of chemistry and gain more interest in the world of chemistry. This event is also being held to encourage young people to get involved and contribute to chemistry. A further reason for this event being held is to honour how chemistry has made improvements to everyone's way of life."
+   ]
+  }
+ ]
+}

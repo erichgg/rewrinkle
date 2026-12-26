@@ -1,0 +1,71 @@
+{
+ "id": "w18842395",
+ "title": "River",
+ "subject": "geography",
+ "kind": "stream",
+ "hook": "Did you know that rivers form up to 23% of international borders?",
+ "hook_from": "Did you know",
+ "hook_date": "4 September 2024",
+ "words": 1578,
+ "intro_words": 407,
+ "photo": {
+  "file": "18842395.jpg",
+  "small": "18842395-s.jpg",
+  "alt": "A boat floats on the Mekong in Laos.",
+  "caption": "A boat floats on the Mekong in Laos.",
+  "shows": "River",
+  "w": 960,
+  "h": 640,
+  "by": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_golden_hour_between_Don_Det_and_Don_Khon_Laos.jpg",
+  "sha256": "deb433559ec3b72bc6635195d18985510145bacdc47e3f2cafc12a2260ec229b",
+  "small_sha256": "6800cd27ed6b938f16f17f412ee4cefcaf8c1223528e14c2aef936788a52cf5c"
+ },
+ "ideas": [
+  "A river is a natural stream of fresh water that flows on land or inside caves towards another body of water at a lower elevation, such as an ocean, lake, or another river.",
+  "Rivers flow in channeled watercourses and merge in confluences to form drainage basins, areas where surface water eventually flows to a common outlet.",
+  "Rivers have sustained human and animal life for millennia, including the first human civilizations.",
+  "Rivers and river ecosystems are threatened by water pollution, climate change, and human activity."
+ ],
+ "source": {
+  "name": "Wikipedia",
+  "title": "River",
+  "url": "https://en.wikipedia.org/wiki/River",
+  "revision": 1387385839,
+  "version": "https://en.wikipedia.org/w/index.php?title=River&oldid=1387385839",
+  "date": "2026-11-23",
+  "bytes": 63134,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shortened": true,
+  "quality": "Good",
+  "topic": "earth-and-environment"
+ },
+ "pulled": "2026-12-26",
+ "fingerprint": "239a2d0b0e42b63911cb613ed014150db45dff77f7fecedab91e7b3a21f92551",
+ "described": "Natural flowing freshwater stream",
+ "intro": [
+  "A river is a natural stream of fresh water that flows on land or inside caves towards another body of water at a lower elevation, such as an ocean, lake, or another river. A river may run dry before reaching the end of its course if it runs out of water, or only flow during certain seasons. Rivers are regulated by the water cycle, the processes by which water moves around the Earth. Water first enters rivers through precipitation, whether from rainfall, the runoff of water down a slope, the melting of glaciers or snow, or seepage from aquifers beneath the surface of the Earth.",
+  "Rivers flow in channeled watercourses and merge in confluences to form drainage basins, areas where surface water eventually flows to a common outlet. Drainage divides keep rivers separated from other courses of water and causes upstream water within the confines of the divide to fall into the downhill stream. Rivers have a great effect on the landscape around them. They may regularly overflow their banks and flood the surrounding area, spreading nutrients to it. Sediment or alluvium carried by rivers shapes the landscape around it, forming deltas and islands where the flow slows down. Rivers seldom run a straight course, but instead meander (bend); the locations of a river's banks can change frequently. Rivers take up their alluvium by erosion of their beds, which carves rock and soil into canyons and valleys.",
+  "Rivers have sustained human and animal life for millennia, including the first human civilizations. The organisms that live around or in a river such as fish, aquatic plants, and insects have different roles, including processing organic matter and predation. Rivers have produced abundant resources for humans, including food, transportation, drinking water, and recreation. Humans have engineered rivers to prevent flooding, irrigate crops, perform work with water wheels, and produce hydroelectricity from dams. People associate rivers with life and fertility and have strong religious, political, social, and mythological attachments to them.",
+  "Rivers and river ecosystems are threatened by water pollution, climate change, and human activity. The construction of dams, canals, levees, and other engineered structures has eliminated habitats, has caused the extinction of some species, and lowered the amount of alluvium flowing through rivers. Decreased snowfall from climate change has resulted in less water available for rivers during the summer. Regulation of industrial and agricultural pollution, dam removal, and sewage treatment have helped to improve water quality and restore river habitats."
+ ],
+ "rest": [
+  {
+   "h": "Topography",
+   "text": [
+    "A river is a natural flow of freshwater that flows on or through land towards another body of water downhill. This flow can be into a lake, an ocean, or another river. A stream refers to water that flows in a natural channel, a geographic feature that can contain flowing water. A stream may also be referred to as a watercourse. The study of the movement of water as it occurs on Earth is called hydrology, and their effect on the landscape is covered by geomorphology.",
+    "Rivers are part of the water cycle, the continuous processes by which water moves about Earth. This means that all water that flows in rivers must ultimately come from precipitation. The sides of rivers have land that is at a higher elevation than the river itself, and in these areas, water flows downhill into the river. The headwaters of a river are the smaller streams that feed a river, and make up the river's source. These streams may be small and flow rapidly down the sides of mountains. All of the land uphill of a river that feeds it with water in this way is in that river's drainage basin or watershed. A ridge of higher elevation land is what typically separates drainage basins; water on one side of a ridge will flow into one set of rivers, and water on the other side will flow into another. One example of this is the Continental Divide of the Americas in the Rocky Mountains. Water on the western side of the divide flows into the Pacific Ocean, whereas water on the other side flows into the Atlantic Ocean.",
+    "Not all precipitation flows directly into rivers; some water seeps into underground aquifers. These, in turn, can still feed rivers via the water table, the groundwater beneath the surface of the land stored in the soil. Water flows into rivers in places where the river's elevation is lower than that of the water table. This phenomenon is why rivers can still flow even during times of drought. Rivers are also fed by the melting of snow glaciers present in higher elevation regions. In summer months, higher temperatures melt snow and ice, causing additional water to flow into rivers. Glacier melt can supplement snow melt in times like the late summer, when there may be less snow left to melt, helping to ensure that the rivers downstream of the glaciers have a continuous supply of water.",
+    "Rivers flow downhill, with their direction determined by gravity. A common misconception holds that all or most rivers flow from North to South, but this is not true. As rivers flow downstream, they eventually merge to form larger rivers. A river that feeds into another is a tributary, and the place they meet is a confluence. Rivers must flow to lower altitudes due to gravity. The bed of a river is typically within a river valley between hills or mountains. Rivers flowing through an impermeable section of land such as rocks will erode the slopes on the sides of the river. When a river carves a plateau or a similar high-elevation area, a canyon can form, with cliffs on either side of the river. Areas of a river with softer rock weather faster than areas with harder rock, causing a difference in elevation between two points of a river. This can cause the formation of a waterfall as the river's flow falls down a vertical drop.",
+    "A river in a permeable area does not exhibit this behavior and may even have raised banks due to sediment. Rivers also change their landscape through their transportation of sediment, often known as alluvium when applied specifically to rivers. This debris comes from erosion performed by the rivers themselves, debris swept into rivers by rainfall, as well as erosion caused by the slow movement of glaciers. The sand in deserts and the sediment that forms bar islands is from rivers. The particle size of the debris is gradually sorted by the river, with heavier particles like rocks sinking to the bottom, and finer particles like sand or silt carried further downriver. This sediment may be deposited in river valleys or carried to the sea.",
+    "The sediment yield of a river is the quantity of sand per unit area within a watershed that is removed over a period of time. The monitoring of the sediment yield of a river is important for ecologists to understand the health of its ecosystems, the rate of erosion of the river's environment, and the effects of human activity.",
+    "Rivers rarely run in a straight direction, instead preferring to bend or meander. This is because any natural impediment to the flow of the river may cause the current to deflect in a different direction. When this happens, the alluvium carried by the river can build up against this impediment, redirecting the course of the river. The flow is then directed against the opposite bank of the river, which will erode into a more concave shape to accommodate the flow. The bank will still block the flow, causing it to reflect in the other direction. Thus, a bend in the river is created.",
+    "Rivers may run through low, flat regions on their way to the sea. These places may have floodplains that are periodically flooded when there is a high level of water running through the river. These events may be referred to as \"wet seasons' and \"dry seasons\" when the flooding is predictable due to the climate. The alluvium carried by rivers, laden with minerals, is deposited into the floodplain when the banks spill over, providing new nutrients to the soil, allowing them to support human activity like farming as well as a host of plant and animal life. Deposited sediment from rivers can form temporary or long-lasting fluvial islands. These islands exist in almost every river.",
+    "About half of all waterways on Earth are intermittent rivers, which do not always have a continuous flow of water throughout the year. This may be because an arid climate is too dry depending on the season to support a stream, or because a river is seasonally frozen in the winter (such as in an area with substantial permafrost), or in the headwaters of rivers in mountains, where snowmelt is required to fuel the river. These rivers can appear in a variety of climates, and still provide a habitat for aquatic life and perform other ecological functions.",
+    "Subterranean rivers may flow underground through flooded caves. This can happen in karst systems, where rock dissolves to form caves. These rivers provide a habitat for diverse microorganisms and have become an important target of study by microbiologists. Other rivers and streams have been covered over or converted to run in tunnels due to human development. These rivers do not typically host any life, and are often used only for stormwater or flood control. One such example is the Sunswick Creek in New York City, which was covered in the 1800s and now exists only as a sewer-like pipe."
+   ]
+  }
+ ]
+}
