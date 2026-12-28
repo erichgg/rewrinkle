@@ -1,0 +1,904 @@
+{
+ "id": "sentences-length",
+ "name": "Long, and still not a sentence",
+ "hook": "Twenty words can go by without ever making a sentence. What are they all doing?",
+ "photo": {
+  "file": "sentences-freight.jpg",
+  "alt": "A black steam locomotive on a snowy track under a tall cloud of steam",
+  "shows": "A Santa Fe freight train about to leave Chicago for the West Coast",
+  "by": "Jack Delano",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Santa_Fe_RR_freight_train_about_to_leave_for_the_West_Coast_from_Corwith_yard,_Chicago,_Ill.jpg"
+ },
+ "guess": "sentences-length-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "sentences-length-1"
+  },
+  {
+   "do": "read",
+   "title": "Where the words went",
+   "text": [
+    "\"The freight train, black with soot, with its headlamp and its tall column of white steam, waiting in the snow.\" That's twenty words. It feels finished because there's so much in it, but every detail only tells you more about the train.",
+    "Strip the details away and you're left with \"The freight train\", and you still don't know what it does. \"The freight train waits\" takes four words, and it's whole, because one of them is a verb that goes with the train."
+   ],
+   "photo": {
+    "file": "sentences-freight.jpg",
+    "alt": "A black steam locomotive on a snowy track under a tall cloud of steam",
+    "shows": "A Santa Fe freight train about to leave Chicago for the West Coast",
+    "by": "Jack Delano",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Santa_Fe_RR_freight_train_about_to_leave_for_the_West_Coast_from_Corwith_yard,_Chicago,_Ill.jpg"
+   },
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "You can't tell whether or not a phrase is a sentence by its length"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "Complete Sentence: I am. Fragment: The baby who hit her head, crawling into the room."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Sensing that something was very wrong although she couldn't put her finger on it."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Just because a sentence is short does not mean it is a sentence fragment. Sentences as short as two words can express a complete thought, a subject, and a verb."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Example of this type of error: Thousands of whales in the Arctic Ocean because of an early winter."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO verb in your sentence, then you have a fragment."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-length-2"
+  },
+  {
+   "do": "sort",
+   "ask": "Don't count the words. Which of these are whole sentences?",
+   "bins": [
+    "Whole sentence",
+    "Piece"
+   ],
+   "items": [
+    {
+     "name": "Snow fell.",
+     "bin": 0,
+     "why": "Snow, and what it did"
+    },
+    {
+     "name": "The small gray station at the far end of the line.",
+     "bin": 1,
+     "why": "No verb"
+    },
+    {
+     "name": "It was late.",
+     "bin": 0,
+     "why": "\"Was\" is the verb"
+    },
+    {
+     "name": "Waiting on the platform with two suitcases and a sleeping child.",
+     "bin": 1,
+     "why": "Who was waiting?"
+    },
+    {
+     "name": "Behind the station, past the last row of parked cars, a fox trotted by.",
+     "bin": 0,
+     "why": "A fox trotted"
+    },
+    {
+     "name": "The last train home on a wet Sunday night in March.",
+     "bin": 1,
+     "why": "No verb"
+    }
+   ],
+   "why": "Two of the whole ones are the shortest on the list. The long one about the fox is whole because \"a fox trotted by\" is in there, and the place words in front of it only set the scene.",
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "You can't tell whether or not a phrase is a sentence by its length"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "Complete Sentence: I am. Fragment: The baby who hit her head, crawling into the room."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "S: dog. V: sat. (Same as \"a yellow dog sat under the tree.\") Not a fragment."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Just because a sentence is short does not mean it is a sentence fragment. Sentences as short as two words can express a complete thought, a subject, and a verb."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "To be complete, a sentence must contain a subject, a predicate or complete verb, and function as an independent clause."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "SEEMS and IS are also verbs. But are they actions? Not exactly."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "If your string of words has a subject and a verb, it's probably a sentence. If not, it's a fragment"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-length-6"
+  },
+  {
+   "do": "read",
+   "title": "A verb that's already taken",
+   "text": [
+    "\"The astronaut who repaired the telescope.\" has a verb in it, and yet it's a piece. That's because \"repaired\" belongs to \"who repaired the telescope\", and all of that only tells you which astronaut.",
+    "The words \"who\", \"which\", and \"that\" often start a describing part like this one. The verb inside it is taken, so the astronaut still needs another: \"The astronaut who repaired the telescope wore a white suit.\" Lift the describing part out, and \"The astronaut wore a white suit\" is what holds it up."
+   ],
+   "photo": {
+    "file": "sentences-astronaut.jpg",
+    "alt": "An astronaut in a white spacesuit working beside gold foil, with the Earth behind",
+    "shows": "Mike Massimino on a spacewalk in 2009, during repairs to the Hubble Space Telescope",
+    "by": "NASA",
+    "license": "Not copyrighted in the US",
+    "url": "https://images.nasa.gov/details/s125e008728"
+   },
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Adjective clauses modify nouns and pronouns, providing necessary or helpful information. These clauses usually begin with a relative pronoun, such as who, whom, whose, which, and that."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the dependent clause (\"who always gets to class early\") modifies the word \"girl.\""
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "because it begins with a subordinating conjunction or relative pronoun"
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "in The apple that I ate was sour, the clause that I ate is subordinate to apple (which it modifies)"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"won\" is part of a description because it follows \"that,\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"lent\" is part of a description because it follows \"which.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "if your fragment already contains a subject, the words you connect it to just need a verb"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "If a word or expression like one of these appears before either the subject or verb in the words in front of you, that word turns them into a fragment"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Relative pronouns create subordinated clauses called adjective clauses and noun clauses. The relative pronouns are that, what, which, who, whoever, whom, whomever, whose."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-length-4"
+  },
+  {
+   "do": "sort",
+   "ask": "Each group has at least one verb. Is there a verb for the main subject outside any part that describes it?",
+   "bins": [
+    "Whole sentence",
+    "Piece"
+   ],
+   "items": [
+    {
+     "name": "The dog chased the truck.",
+     "bin": 0,
+     "why": "The dog chased"
+    },
+    {
+     "name": "The dog that chased the truck.",
+     "bin": 1,
+     "why": "Which dog?"
+    },
+    {
+     "name": "The dog that chased the truck limped home.",
+     "bin": 0,
+     "why": "The dog limped"
+    },
+    {
+     "name": "A letter that nobody opened.",
+     "bin": 1,
+     "why": "Which letter?"
+    },
+    {
+     "name": "The cook who trained in Rome.",
+     "bin": 1,
+     "why": "Which cook?"
+    },
+    {
+     "name": "The cook who trained in Rome owns this place.",
+     "bin": 0,
+     "why": "The cook owns"
+    }
+   ],
+   "why": "Cover the \"who\" or \"that\" part with your thumb and read what's left. \"The dog limped home\" is whole, while \"The dog\", \"A letter\", and \"The cook\" are only names for something.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Adjective clauses modify nouns and pronouns, providing necessary or helpful information. These clauses usually begin with a relative pronoun, such as who, whom, whose, which, and that."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the dependent clause (\"who always gets to class early\") modifies the word \"girl.\""
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "in The apple that I ate was sour, the clause that I ate is subordinate to apple (which it modifies)"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"won\" is part of a description because it follows \"that,\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"lent\" is part of a description because it follows \"which.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "if your fragment already contains a subject, the words you connect it to just need a verb"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Relative pronouns create subordinated clauses called adjective clauses and noun clauses. The relative pronouns are that, what, which, who, whoever, whom, whomever, whose."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "A sentence is a complete thought that consists of a subject and a verb."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-length-3"
+  },
+  {
+   "do": "order",
+   "ask": "Put these pieces in order to make one whole sentence.",
+   "first": "Starts the sentence",
+   "last": "Ends the sentence",
+   "items": [
+    {
+     "name": "The man",
+     "value": "The subject"
+    },
+    {
+     "name": "who fixed our roof",
+     "value": "Which man"
+    },
+    {
+     "name": "moved",
+     "value": "The verb that goes with him"
+    },
+    {
+     "name": "to Ohio.",
+     "value": "Where he moved"
+    }
+   ],
+   "why": "There are two verbs here, and only one of them runs the sentence. \"Fixed\" belongs to the \"who\" part, and \"moved\" says what the man did.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Adjective clauses modify nouns and pronouns, providing necessary or helpful information. These clauses usually begin with a relative pronoun, such as who, whom, whose, which, and that."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the dependent clause (\"who always gets to class early\") modifies the word \"girl.\""
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "in The apple that I ate was sour, the clause that I ate is subordinate to apple (which it modifies)"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"won\" is part of a description because it follows \"that,\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "if your fragment already contains a subject, the words you connect it to just need a verb"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The subject of a sentence is the \"who\" or \"what\" the sentence is about."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the predicate or complete verb says something about the subject"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "When a piece is the right choice",
+   "text": [
+    "The sign over these bears reads \"Lunch counter for bears only.\" It has no verb, and it does its job. You'll find pieces all over published writing, in ads, news stories, and novels, because a short one can add rhythm or stress a point.",
+    "Writers can choose a piece for that effect. In a formal report or a school paper, though, it's usually safer to finish the sentence."
+   ],
+   "photo": {
+    "file": "sentences-counter.jpg",
+    "alt": "Bears eating at log troughs under a small sign while a ranger sits on a horse nearby",
+    "shows": "Bears at a feeding station in Yellowstone in June 1932",
+    "by": "George A. Grant, US National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm"
+   },
+   "sources": [
+    {
+     "name": "US National Park Service, Feeding the Habit",
+     "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm",
+     "quote": "The sign reads, \"Lunch Counter for Bears Only.\""
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "fragments are everywhere outside of formal writing"
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "In advertising and journalism: \"No rules. Just right.\" \"A city on edge.\" These are short, punchy, and dramatic. Editors love them."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "Used deliberately, fragments can create rhythm, mood, or emphasis."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "stick with complete sentences unless your instructor tells you otherwise"
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "In academic writing (especially in Lit Crit and writing classes) they're usually not acceptable."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Sometimes writers choose to use sentence fragments as a stylistic choice. This often occurs in fiction writing."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "These fragments emphasize how much Lily had to do; each action stands out in its own fragment."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "people often use sentence fragments in casual writing, such as in their emails"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Sentence fragments are usually not permitted in formal or professional writing"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-length-5"
+  },
+  {
+   "do": "ask",
+   "q": "sentences-length-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Cut it down",
+   "text": [
+    "Cross out the details that describe the subject and see what survives. \"The tall woman in the green coat near the back of the room sneezed\" comes down to \"The woman sneezed\", so it's whole.",
+    "Now take \"The tall woman in the green coat near the back of the room\". It comes down to \"The woman\", and there's nothing to say what she did, even though you started with thirteen words."
+   ],
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The subject of a sentence is the \"who\" or \"what\" the sentence is about."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the predicate or complete verb says something about the subject"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "You can't tell whether or not a phrase is a sentence by its length"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "Complete Sentence: I am. Fragment: The baby who hit her head, crawling into the room."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "What about the tall one? Did he do something? (Missing verb)"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "You could add more information to the sentence, but you don't need to for it to stand alone."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "One verb each",
+   "text": [
+    "A describing part that starts with who, which, or that uses up the verb inside it. In \"The bus that broke down\", the verb \"broke\" is spent on telling you which bus, so the bus has none left for itself.",
+    "Give it one and the sentence is done: \"The bus that broke down blocked the road.\""
+   ],
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Adjective clauses modify nouns and pronouns, providing necessary or helpful information. These clauses usually begin with a relative pronoun, such as who, whom, whose, which, and that."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the dependent clause (\"who always gets to class early\") modifies the word \"girl.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"won\" is part of a description because it follows \"that,\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"lent\" is part of a description because it follows \"which.\""
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "in The apple that I ate was sour, the clause that I ate is subordinate to apple (which it modifies)"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "if your fragment already contains a subject, the words you connect it to just need a verb"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Relative pronouns create subordinated clauses called adjective clauses and noun clauses. The relative pronouns are that, what, which, who, whoever, whom, whomever, whose."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "sentences-length-1",
+   "type": "pick",
+   "ask": "\"The freight train, black with soot, with its headlamp and its tall column of white steam, waiting in the snow.\" What does this need to become a whole sentence?",
+   "options": [
+    "A verb that goes with the train",
+    "More detail about the train",
+    "A shorter list of details",
+    "Nothing, as it's long enough"
+   ],
+   "answer": 0,
+   "why": "Adding or cutting details doesn't change what's missing. \"Waiting\" can't do the job by itself, but \"was waiting\" or \"waits\" could.",
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "You can't tell whether or not a phrase is a sentence by its length"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Add a helping verb to form a predicate or complete verb."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "look like regular verbs, but they cannot function as the main verb of a sentence"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    }
+   ]
+  },
+  {
+   "id": "sentences-length-2",
+   "type": "recall",
+   "say": false,
+   "ask": "Being long doesn't make a group of words a whole sentence. What does?",
+   "answer": "It needs a subject and a verb that goes with it, and it has to be able to stand by itself.",
+   "ideas": [
+    {
+     "text": "A subject",
+     "words": [
+      "subject|\\bwho\\b"
+     ]
+    },
+    {
+     "text": "A verb that goes with it",
+     "words": [
+      "\\bverb"
+     ]
+    },
+    {
+     "text": "A thought that can stand alone",
+     "words": [
+      "\\bcomplete (thought|\\bidea|meaning|sentence)|\\bstand(s|ing)? (alone|\\bon|\\bby)|independent clause|makes? sense|finished thought|nothing missing|without waiting|no(t)? .{0,16}(wait|hang)|doesn't .{0,15}(wait|hang)|can stop|self.contained|\\bon (its|their) own|\\bby (itself|themselves)|(full|whole) (thought|idea)"
+     ]
+    }
+   ],
+   "why": "\"Snow fell\" has both in two words. A line full of details can run on and on without ever getting a verb.",
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "You can't tell whether or not a phrase is a sentence by its length"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Just because a sentence is short does not mean it is a sentence fragment. Sentences as short as two words can express a complete thought, a subject, and a verb."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This means it needs a subject, a verb, and a complete thought."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "To be complete, a sentence must contain a subject, a predicate or complete verb, and function as an independent clause."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "A sentence is a complete thought that consists of a subject and a verb."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "it must contain a subject, a verb, and form a complete thought"
+    }
+   ]
+  },
+  {
+   "id": "sentences-length-3",
+   "type": "pick",
+   "ask": "Which of these is a whole sentence?",
+   "options": [
+    "The dog that bit the mail carrier ran off.",
+    "The dog that bit the mail carrier last week.",
+    "The dog that bit the carrier on our street.",
+    "The big brown dog that bit the mail carrier."
+   ],
+   "answer": 0,
+   "why": "All four have the verb \"bit\", but it's taken by the part that tells you which dog. Only \"ran off\" gives the dog a verb of its own.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Adjective clauses modify nouns and pronouns, providing necessary or helpful information. These clauses usually begin with a relative pronoun, such as who, whom, whose, which, and that."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the dependent clause (\"who always gets to class early\") modifies the word \"girl.\""
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "in The apple that I ate was sour, the clause that I ate is subordinate to apple (which it modifies)"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"won\" is part of a description because it follows \"that,\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "if your fragment already contains a subject, the words you connect it to just need a verb"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Relative pronouns create subordinated clauses called adjective clauses and noun clauses. The relative pronouns are that, what, which, who, whoever, whom, whomever, whose."
+    }
+   ]
+  },
+  {
+   "id": "sentences-length-4",
+   "type": "recall",
+   "say": true,
+   "ask": "\"The woman who runs the corner bakery.\" has the verb \"runs\" in it. Why isn't it a whole sentence?",
+   "answer": "Runs belongs to the part that describes which woman you mean. The main subject still needs a verb of its own.",
+   "ideas": [
+    {
+     "text": "Runs is taken by the who part",
+     "words": [
+      "\\bwho\\b (part|\\bruns|clause|phrase)|describ|which woman|part of|goes with|belong|\\btaken|relative clause|subordinate|modif"
+     ]
+    },
+    {
+     "text": "The main subject needs a verb of its own",
+     "words": [
+      "nothing|needs? .{0,18}verb|no .{0,15}verb|doesn't (say|\\btell|\\bdo\\b|have .{0,18}\\bverb)|never (says|tells)|(missing|lack(s|ing)?) .{0,18}\\bverb|\\bverb\\b.{0,12}missing|without .{0,15}verb|another verb|second verb|(?:not|n.t) .{0,10}main verb|what she|what the woman|what about"
+     ]
+    }
+   ],
+   "why": "Add one and it's finished: \"The woman who runs the corner bakery sings.\" Take out the \"who\" part and you can hear it, because \"The woman sings\" is whole.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Adjective clauses modify nouns and pronouns, providing necessary or helpful information. These clauses usually begin with a relative pronoun, such as who, whom, whose, which, and that."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the dependent clause (\"who always gets to class early\") modifies the word \"girl.\""
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "in The apple that I ate was sour, the clause that I ate is subordinate to apple (which it modifies)"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"won\" is part of a description because it follows \"that,\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "\"lent\" is part of a description because it follows \"which.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "if your fragment already contains a subject, the words you connect it to just need a verb"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Relative pronouns create subordinated clauses called adjective clauses and noun clauses. The relative pronouns are that, what, which, who, whoever, whom, whomever, whose."
+    }
+   ]
+  },
+  {
+   "id": "sentences-length-5",
+   "type": "pick",
+   "ask": "A novelist writes, \"Midnight. An empty street.\" What's the best way to describe those two?",
+   "options": [
+    "Pieces, used on purpose",
+    "Whole sentences, just short",
+    "Mistakes, even in a novel",
+    "Commands with no subject"
+   ],
+   "answer": 0,
+   "why": "Neither one has a verb, so they aren't whole, however clear they are. A novelist can choose that for the mood. In a report, you'd want \"The street was empty at midnight.\"",
+   "sources": [
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Sometimes writers choose to use sentence fragments as a stylistic choice. This often occurs in fiction writing."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "Used deliberately, fragments can create rhythm, mood, or emphasis."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "fragments are everywhere outside of formal writing"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Sentence fragments are usually not permitted in formal or professional writing"
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "stick with complete sentences unless your instructor tells you otherwise"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO verb in your sentence, then you have a fragment."
+    }
+   ]
+  },
+  {
+   "id": "sentences-length-6",
+   "type": "pick",
+   "ask": "\"The old man with the telescope on the roof of the building across from ours\" goes on and on. Which ending makes it a whole sentence?",
+   "options": [
+    "waves to us",
+    "and his brother",
+    "in a green coat",
+    "looking at Mars"
+   ],
+   "answer": 0,
+   "why": "\"The old man waves to us\" is what's left when you strip out the details. \"Looking\" seems to say what he's doing, but without a helper it only describes him.",
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Include a predicate or complete verb to form an independent clause."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "look like regular verbs, but they cannot function as the main verb of a sentence"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "A sentence is a complete thought that consists of a subject and a verb."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

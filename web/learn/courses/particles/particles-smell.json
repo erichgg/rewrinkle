@@ -1,0 +1,742 @@
+{
+ "id": "particles-smell",
+ "name": "How a smell crosses a room",
+ "hook": "If a scent can spread in still air, why does a draft make such a difference?",
+ "photo": {
+  "file": "particles-scent.jpg",
+  "alt": "A street vendor sitting beside rows of small perfume bottles",
+  "shows": "A perfume seller in Hyderabad, India.",
+  "by": "Koshy Koshy",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Itar_vendor_in_Hyderabad.JPG"
+ },
+ "guess": "particles-smell-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "particles-smell-1"
+  },
+  {
+   "do": "read",
+   "title": "Just above the bottle",
+   "text": [
+    "Suppose some perfume molecules are already in the air near the mouth of a bottle. Even if there's no breeze, they're moving. They bump into other molecules and change direction.",
+    "Lots of perfume molecules start near the bottle and few start farther away. As they wander, they spread out. The name for this mixing by random motion is diffusion."
+   ],
+   "photo": {
+    "file": "particles-scent.jpg",
+    "alt": "A street vendor sitting beside rows of small perfume bottles",
+    "shows": "A perfume seller in Hyderabad, India.",
+    "by": "Koshy Koshy",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Itar_vendor_in_Hyderabad.JPG"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "When it diffuses the scent particles spread out as they move from an area of high concentration to an area of low concentration."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diffusion happens as particles move around and collide with each other."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "Diffusion refers to the process by which molecules intermingle as a result of their kinetic energy of random motion."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "If the partition is removed as in the lower illustration, the gases will mix because of the random velocities of their molecules. In time a uniform mixture of A and B molecules will be produced in the container."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-smell-2"
+  },
+  {
+   "do": "read",
+   "title": "Count the crossings",
+   "text": [
+    "Add a drop of blue food coloring to water and leave it alone. When the dye has spread evenly, equal volumes of water hold about the same amount of dye. They have the same concentration.",
+    "How can a scent spread if molecules move both ways? Say most of it starts in the left half of a box. More molecules are there to wander right than left, so 10 might cross the middle to the right while 3 cross back. The right side gains 7."
+   ],
+   "photo": {
+    "file": "particles-diffusion.jpg",
+    "alt": "A row of seven small glass beakers of colored liquid",
+    "shows": "Food colors in glass beakers.",
+    "by": "Skoot13",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rainbow_of_food_natural_food_colors.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Diffusion of colour in water",
+     "url": "https://edu.rsc.org/download?ac=541884",
+     "quote": "They spread out and mix with the water particles."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion of colour in water",
+     "url": "https://edu.rsc.org/download?ac=541884",
+     "quote": "Particles in a liquid move randomly. When they collide with each other they change direction."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Diffusion is the tendency for molecules of any substance to spread out into the available space."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diffusion is the movement of a substance from an area of high concentration to an area of low concentration."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diagrams should show particles moving from high to low concentration and the final diagram being evenly spread."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "If the partition is removed as in the lower illustration, the gases will mix because of the random velocities of their molecules. In time a uniform mixture of A and B molecules will be produced in the container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    },
+    {
+     "name": "University of Utah, Physical Principles in Biology, chapter 4, Diffusion",
+     "url": "https://goldenberg.biology.utah.edu/courses/biol3550/courseMaterial/notes/3550_notes_4diffusion.pdf",
+     "quote": "the probability for moving from a high concentration to a lower concentration is higher than the reverse simply because there are more molecules in the high-concentration region"
+    },
+    {
+     "name": "University of Maryland, MathBench, Diffusion, The Gradient",
+     "url": "https://mathbench.umd.edu/modules/cell-processes_diffusion/page06.htm",
+     "quote": "the NET movement of particles is PROPORTIONAL to the difference between the particle density of two sides"
+    }
+   ]
+  },
+  {
+   "do": "bet",
+   "ask": "In a closed box, 14 scent molecules cross from left to right and 9 cross back. How many extra molecules does the right half end up with?",
+   "unit": "molecules",
+   "low": 0,
+   "high": 15,
+   "answer": 5,
+   "shown": "5 molecules",
+   "log": false,
+   "why": "Count arrivals and subtract departures. The arithmetic is 14 minus 9, so the gain is 5 even though there were 23 crossings.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "Diffusion refers to the process by which molecules intermingle as a result of their kinetic energy of random motion."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-smell-3"
+  },
+  {
+   "do": "order",
+   "ask": "One puff of scent diffuses in a closed box. Put these views of the whole cloud in order.",
+   "first": "Just released",
+   "last": "Well mixed",
+   "items": [
+    {
+     "name": "A tight patch by one wall",
+     "value": "Most of the scent in one spot"
+    },
+    {
+     "name": "A wider patch, still strongest by that wall",
+     "value": "Partly mixed"
+    },
+    {
+     "name": "About as much scent in each half, evenly spread",
+     "value": "Mixed throughout"
+    }
+   ],
+   "why": "The scent spreads from where it's concentrated until equal volumes contain about the same amount on average.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diffusion is the movement of a substance from an area of high concentration to an area of low concentration."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diagrams should show particles moving from high to low concentration and the final diagram being evenly spread."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "If the partition is removed as in the lower illustration, the gases will mix because of the random velocities of their molecules. In time a uniform mixture of A and B molecules will be produced in the container."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Molecules generally travel from areas of high concentration to areas of low concentration"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-smell-4"
+  },
+  {
+   "do": "read",
+   "title": "Across the room",
+   "text": [
+    "It's tempting to give diffusion all the credit when you smell perfume across a room. But each collision can turn a molecule back, so the journey by random motion alone is slow.",
+    "When a fan sets the air moving, the air carries the wandering molecules with it. Even a weak current can do most of the work over that distance."
+   ],
+   "photo": {
+    "file": "particles-fan.jpg",
+    "alt": "A five-bladed ceiling fan with a light in the middle",
+    "shows": "A ceiling fan can set the air in a room moving.",
+    "by": "Hans Olav Lien",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_with_lamp.jpg"
+   },
+   "sources": [
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "there are always air currents"
+    },
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "Almost no matter how weak those currents are, they are much more efficient at transporting the perfume molecules than diffusion is."
+    },
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "Random walks across long distances are slow!"
+    },
+    {
+     "name": "University of Maryland, MathBench, Diffusion, A fragrant example",
+     "url": "https://mathbench.umd.edu/modules/cell-processes_diffusion/page13.htm",
+     "quote": "What actually happens, the reason why a person all the way across the room can smell you within seconds, is that there are also air currents carrying the perfume"
+    },
+    {
+     "name": "University of Maryland, MathBench, Diffusion, A fragrant example",
+     "url": "https://mathbench.umd.edu/modules/cell-processes_diffusion/page13.htm",
+     "quote": "And diffusion to the object of your desire, a person standing a meter or more away, occurs at a glacial pace."
+    },
+    {
+     "name": "University of Cambridge, DoITPoMS, Diffusion, Introduction (CC BY-NC-SA 4.0)",
+     "url": "https://www.doitpoms.ac.uk/tlplib/diffusion/intro.php",
+     "quote": "Atomic motion in fluids is rarely due to diffusion, as convection currents often produce a much greater effect, and are very difficult to avoid."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The entire fluid can be made to move as well in an ordered motion (flow). The ordered motion is superimposed, or added to, the normal random motion of the molecules."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "Diffusion refers to the process by which molecules intermingle as a result of their kinetic energy of random motion."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-smell-1"
+  },
+  {
+   "do": "sort",
+   "ask": "A scent spreads through a room. Which part of the motion does each description pick out? Both can happen at once.",
+   "bins": [
+    "Random motion",
+    "Airflow"
+   ],
+   "items": [
+    {
+     "name": "A single molecule zigzags after collisions",
+     "bin": 0,
+     "why": "Each bump can turn it."
+    },
+    {
+     "name": "A breeze carries the scent toward a door",
+     "bin": 1,
+     "why": "The air moves as a group."
+    },
+    {
+     "name": "Molecules mix even in still air",
+     "bin": 0,
+     "why": "Diffusion needs no breeze."
+    },
+    {
+     "name": "A draft carries a whole patch down a hall",
+     "bin": 1,
+     "why": "A current moves the patch."
+    }
+   ],
+   "why": "Moving air carries molecules along while they keep changing direction relative to one another.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The entire fluid can be made to move as well in an ordered motion (flow). The ordered motion is superimposed, or added to, the normal random motion of the molecules."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "Diffusion refers to the process by which molecules intermingle as a result of their kinetic energy of random motion."
+    },
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "Almost no matter how weak those currents are, they are much more efficient at transporting the perfume molecules than diffusion is."
+    },
+    {
+     "name": "University of Cambridge, DoITPoMS, Diffusion, Introduction (CC BY-NC-SA 4.0)",
+     "url": "https://www.doitpoms.ac.uk/tlplib/diffusion/intro.php",
+     "quote": "Atomic motion in fluids is rarely due to diffusion, as convection currents often produce a much greater effect, and are very difficult to avoid."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-smell-5"
+  },
+  {
+   "do": "ask",
+   "q": "particles-smell-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Watch one molecule",
+   "text": [
+    "In still air, a perfume molecule can cross a line and then cross back after a collision. Even though it's moving quickly, it can end up close to where it started."
+   ],
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "Diffusion refers to the process by which molecules intermingle as a result of their kinetic energy of random motion."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Watch a whole patch",
+   "text": [
+    "If the air drifts toward a window, the patch of scent goes with it. The individual molecules keep wandering while the air carries them across the room."
+   ],
+   "sources": [
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "there are always air currents"
+    },
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "Almost no matter how weak those currents are, they are much more efficient at transporting the perfume molecules than diffusion is."
+    },
+    {
+     "name": "University of Maryland, MathBench, Diffusion, A fragrant example",
+     "url": "https://mathbench.umd.edu/modules/cell-processes_diffusion/page13.htm",
+     "quote": "What actually happens, the reason why a person all the way across the room can smell you within seconds, is that there are also air currents carrying the perfume"
+    },
+    {
+     "name": "University of Cambridge, DoITPoMS, Diffusion, Introduction (CC BY-NC-SA 4.0)",
+     "url": "https://www.doitpoms.ac.uk/tlplib/diffusion/intro.php",
+     "quote": "Atomic motion in fluids is rarely due to diffusion, as convection currents often produce a much greater effect, and are very difficult to avoid."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The entire fluid can be made to move as well in an ordered motion (flow). The ordered motion is superimposed, or added to, the normal random motion of the molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "particles-smell-1",
+   "type": "pick",
+   "ask": "Someone opens a perfume bottle across the room. You soon catch the scent. What most likely carried it most of the way?",
+   "options": [
+    "Small currents of air in the room",
+    "Random motion alone in perfectly still air",
+    "Particles flying straight to your nose",
+    "A push from particles still in the bottle"
+   ],
+   "answer": 0,
+   "why": "Individual perfume molecules can wander through still air, but that's slow across a room. Even weak air currents can carry them much faster.",
+   "sources": [
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "there are always air currents"
+    },
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "Almost no matter how weak those currents are, they are much more efficient at transporting the perfume molecules than diffusion is."
+    },
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "Random walks across long distances are slow!"
+    },
+    {
+     "name": "University of Maryland, MathBench, Diffusion, A fragrant example",
+     "url": "https://mathbench.umd.edu/modules/cell-processes_diffusion/page13.htm",
+     "quote": "What actually happens, the reason why a person all the way across the room can smell you within seconds, is that there are also air currents carrying the perfume"
+    },
+    {
+     "name": "University of Maryland, MathBench, Diffusion, A fragrant example",
+     "url": "https://mathbench.umd.edu/modules/cell-processes_diffusion/page13.htm",
+     "quote": "And diffusion to the object of your desire, a person standing a meter or more away, occurs at a glacial pace."
+    },
+    {
+     "name": "University of Cambridge, DoITPoMS, Diffusion, Introduction (CC BY-NC-SA 4.0)",
+     "url": "https://www.doitpoms.ac.uk/tlplib/diffusion/intro.php",
+     "quote": "Atomic motion in fluids is rarely due to diffusion, as convection currents often produce a much greater effect, and are very difficult to avoid."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "When it diffuses the scent particles spread out as they move from an area of high concentration to an area of low concentration."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "Diffusion refers to the process by which molecules intermingle as a result of their kinetic energy of random motion."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The entire fluid can be made to move as well in an ordered motion (flow). The ordered motion is superimposed, or added to, the normal random motion of the molecules."
+    }
+   ]
+  },
+  {
+   "id": "particles-smell-2",
+   "type": "pick",
+   "ask": "A perfume molecule in still air has just moved away from the bottle. Which prediction about collisions makes sense?",
+   "options": [
+    "It can turn back toward the bottle",
+    "Every collision sends it farther out",
+    "It has to stop until a breeze comes",
+    "It always turns toward the nearest nose"
+   ],
+   "answer": 0,
+   "why": "A collision can send it back the way it came. It's the whole cloud that spreads, even though one particle can double back.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "If the partition is removed as in the lower illustration, the gases will mix because of the random velocities of their molecules. In time a uniform mixture of A and B molecules will be produced in the container."
+    }
+   ]
+  },
+  {
+   "id": "particles-smell-3",
+   "type": "recall",
+   "say": true,
+   "ask": "In still air, what kind of motion causes diffusion, and what happens to a patch of concentrated scent?",
+   "answer": "The particles move randomly, so the scent spreads out.",
+   "ideas": [
+    {
+     "text": "Motion in many directions",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:(?<!not in )(?<!n't move in )(?<!n't go in )one direction|straight line|not random|isn't random|only outward|not moving|don't move|doesn't spread|does not spread|never spreads?|stays put|(?:becomes?|gets?) more concentrated|(?:currents?|breeze|\\bwind|draft) (?:blows?|\\bcarr|\\bpush|moves?)|clumps|stays concentrated|keeps it concentrated|low to high|gathers))[\\s\\S]*(?:random|different directions|every direction|all directions|any direction|zigzag|zig.zag|wander|bounc|\\bbump|colli|jostl)"
+     ]
+    },
+    {
+     "text": "The scent spreads out",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:(?<!not in )(?<!n't move in )(?<!n't go in )one direction|straight line|not random|isn't random|only outward|not moving|don't move|doesn't spread|does not spread|never spreads?|stays put|(?:becomes?|gets?) more concentrated|(?:currents?|breeze|\\bwind|draft) (?:blows?|\\bcarr|\\bpush|moves?)|clumps|stays concentrated|keeps it concentrated|low to high|gathers))[\\s\\S]*(?:spread|\\bmix|\\bevenly|\\bevens|\\beven\\b|less concentrated|dispers|high.{0,35}low|diffuse|thin out|dilut|scatter)"
+     ]
+    }
+   ],
+   "why": "The molecules keep changing direction. That makes them mix with the surrounding air even without a breeze.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diffusion happens as particles move around and collide with each other."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "When it diffuses the scent particles spread out as they move from an area of high concentration to an area of low concentration."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "If the partition is removed as in the lower illustration, the gases will mix because of the random velocities of their molecules. In time a uniform mixture of A and B molecules will be produced in the container."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "Diffusion refers to the process by which molecules intermingle as a result of their kinetic energy of random motion."
+    }
+   ]
+  },
+  {
+   "id": "particles-smell-4",
+   "type": "pick",
+   "ask": "A scent has mixed evenly through a closed box of air. What would you see if you could track the molecules?",
+   "options": [
+    "They still cross the middle both ways",
+    "They hover in place once evenly spaced",
+    "They move only toward the far wall",
+    "They stop colliding with air particles"
+   ],
+   "answer": 0,
+   "why": "The mixture looks steady because the two sides gain about as much as they lose on average. Individual molecules still move at random.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "If the partition is removed as in the lower illustration, the gases will mix because of the random velocities of their molecules. In time a uniform mixture of A and B molecules will be produced in the container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diagrams should show particles moving from high to low concentration and the final diagram being evenly spread."
+    }
+   ]
+  },
+  {
+   "id": "particles-smell-5",
+   "type": "recall",
+   "say": true,
+   "ask": "Why can a weak draft carry a scent across a room faster than diffusion alone?",
+   "answer": "A draft carries the scent along with the moving air. Diffusion is slow because the particles keep changing direction.",
+   "ideas": [
+    {
+     "text": "Air carries the scent along",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:air stays still|draft is slower|diffusion is faster|(?:diffusion|random motion).{0,22}(?:faster than|straight along|straight across|straight to|(?<!not in )(?<!n't move in )(?<!n't go in )one direction)|(?:draft|current|breeze) moves randomly))[\\s\\S]*(?:carr|\\bpush|\\bblow|sweep|transport|drift|\\bflow|moving air|air current|bulk movement|air moves|together|one way|same direction|moves the|one direction|takes (?:the|\\bit))"
+     ]
+    },
+    {
+     "text": "Random paths slow the spread",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:air stays still|draft is slower|diffusion is faster|(?:diffusion|random motion).{0,22}(?:faster than|straight along|straight across|straight to|(?<!not in )(?<!n't move in )(?<!n't go in )one direction)|(?:draft|current|breeze) moves randomly))[\\s\\S]*(?:random|wander|zig.?zag|back and forth|doubl.{0,5}back|chang.{0,8}direction|\\bbump|colli|bounc|turn back)"
+     ]
+    }
+   ],
+   "why": "A particle can undo part of its own trip with each change of direction. A current moves all the air, so the scent goes with it.",
+   "sources": [
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "there are always air currents"
+    },
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "Almost no matter how weak those currents are, they are much more efficient at transporting the perfume molecules than diffusion is."
+    },
+    {
+     "name": "MIT, S. Mahajan and R. Abeyaratne, Art of Approximation, Spring 2009, Solution set 05, Perfume",
+     "url": "https://web.mit.edu/6.055J/old/S2009/hw/sol05.pdf",
+     "quote": "Random walks across long distances are slow!"
+    },
+    {
+     "name": "University of Maryland, MathBench, Diffusion, A fragrant example",
+     "url": "https://mathbench.umd.edu/modules/cell-processes_diffusion/page13.htm",
+     "quote": "What actually happens, the reason why a person all the way across the room can smell you within seconds, is that there are also air currents carrying the perfume"
+    },
+    {
+     "name": "University of Maryland, MathBench, Diffusion, A fragrant example",
+     "url": "https://mathbench.umd.edu/modules/cell-processes_diffusion/page13.htm",
+     "quote": "And diffusion to the object of your desire, a person standing a meter or more away, occurs at a glacial pace."
+    },
+    {
+     "name": "University of Cambridge, DoITPoMS, Diffusion, Introduction (CC BY-NC-SA 4.0)",
+     "url": "https://www.doitpoms.ac.uk/tlplib/diffusion/intro.php",
+     "quote": "Atomic motion in fluids is rarely due to diffusion, as convection currents often produce a much greater effect, and are very difficult to avoid."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The entire fluid can be made to move as well in an ordered motion (flow). The ordered motion is superimposed, or added to, the normal random motion of the molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "Diffusion refers to the process by which molecules intermingle as a result of their kinetic energy of random motion."
+    }
+   ]
+  },
+  {
+   "id": "particles-smell-6",
+   "type": "pick",
+   "ask": "Two still gases are separated by a divider in a sealed box. You remove it without stirring. What happens over time?",
+   "options": [
+    "The gases mix throughout the box",
+    "They stay on their original sides",
+    "They mix only where the divider was",
+    "They swap sides and stay separate"
+   ],
+   "answer": 0,
+   "why": "Each gas already has moving particles. Once the divider is gone, those particles can wander into the other half and keep going.",
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "If the partition is removed as in the lower illustration, the gases will mix because of the random velocities of their molecules. In time a uniform mixture of A and B molecules will be produced in the container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "diffusion happens in all directions because the movement of particles in gases is random"
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diagrams should show particles moving from high to low concentration and the final diagram being evenly spread."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

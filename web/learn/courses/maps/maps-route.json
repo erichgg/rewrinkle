@@ -1,0 +1,623 @@
+{
+ "id": "maps-route",
+ "name": "Giving directions that work",
+ "hook": "You tell a friend the café is on the left. They walk right past it. What went wrong?",
+ "photo": {
+  "file": "maps-paradise.jpg",
+  "alt": "A black-and-white trail map with small numbers between dots and a compass rose",
+  "shows": "The National Park Service's trail map for Paradise, Mount Rainier",
+  "by": "National Park Service",
+  "license": "Public domain",
+  "url": "https://www.nps.gov/mora/planyourvisit/upload/2019-Paradise-Area-Trails_508.pdf"
+ },
+ "guess": "maps-route-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "maps-route-1"
+  },
+  {
+   "do": "read",
+   "title": "Your left isn't always my left",
+   "text": [
+    "Two people can stand on the same street and disagree about which side a shop is on, and both be right. If they're facing opposite ways, one person's left is the other's right.",
+    "East and west don't have that problem, because they stay put whichever way you turn. If a street runs north and south, \"on the east side\" means the same side to everyone walking along it, which is why map directions are so useful to pass on."
+   ],
+   "photo": {
+    "file": "maps-workshop.jpg",
+    "alt": "People practicing outdoors with maps spread on the ground",
+    "shows": "People learning to use maps and compasses at a workshop in Warrensburg, New York",
+    "by": "Anne LaBastille",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:MEMBERS_OF_A_WORKSHOP_IN_OUTDOOR_ORIENTATION_LEARN_TO_READ_MAPS_AND_USE_COMPASSES_AT_WARRENSBURG._THE_NEW_YORK_STATE..._-_NARA_-_554666.jpg"
+   },
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "while students on the opposite side will say \"move left.\""
+    },
+    {
+     "name": "Frontiers in Human Neuroscience, 2015, left and right",
+     "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00648/full",
+     "quote": "the definition of left and right depends on the egocentric perspective"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "maps use a much more effective set of directions: north, south, east, and west"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "Because those directions are fixed"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "You turn around to face the other way. Which of these descriptions of a tree would change, and which would stay the same?",
+   "bins": [
+    "It changes",
+    "It stays the same"
+   ],
+   "items": [
+    {
+     "name": "It's on my left",
+     "bin": 0,
+     "why": "Now it's on your right"
+    },
+    {
+     "name": "It's north of me",
+     "bin": 1,
+     "why": "North didn't move"
+    },
+    {
+     "name": "It's right behind me",
+     "bin": 0,
+     "why": "Now it's ahead"
+    },
+    {
+     "name": "It's west of the river",
+     "bin": 1,
+     "why": "Neither one moved"
+    },
+    {
+     "name": "It's straight ahead",
+     "bin": 0,
+     "why": "Now it's behind you"
+    },
+    {
+     "name": "It's on the east bank",
+     "bin": 1,
+     "why": "East didn't move"
+    }
+   ],
+   "why": "Left, right, ahead, and behind are measured from your own body, so they turn when you do. The compass directions are fixed to the ground.",
+   "sources": [
+    {
+     "name": "Frontiers in Human Neuroscience, 2015, left and right",
+     "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00648/full",
+     "quote": "the definition of left and right depends on the egocentric perspective"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "while students on the opposite side will say \"move left.\""
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "Because those directions are fixed"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "maps use a much more effective set of directions: north, south, east, and west"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-route-1"
+  },
+  {
+   "do": "ask",
+   "q": "maps-route-2"
+  },
+  {
+   "do": "read",
+   "title": "Say where, then which way",
+   "text": [
+    "\"Turn right\" leaves out the hard part, which is where to turn. Tie the turn to something that's easy to spot, and the other person knows when they've reached it. \"At the bridge, turn right\" will do it, and a thing used that way is called a landmark.",
+    "If there's nothing easy to spot, give a distance. On this trail map, the number between two black dots tells you how many miles to walk from one to the next."
+   ],
+   "photo": {
+    "file": "maps-paradise.jpg",
+    "alt": "A black-and-white trail map with small numbers between dots and a compass rose",
+    "shows": "The National Park Service's trail map for Paradise, Mount Rainier",
+    "by": "National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/mora/planyourvisit/upload/2019-Paradise-Area-Trails_508.pdf"
+   },
+   "sources": [
+    {
+     "name": "Frontiers in Computer Science, 2022, landmarks in route instructions",
+     "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.1044151/full",
+     "quote": "good landmarks–salient objects in the environment–make it easier for recipients of route instructions to find their way to the destination"
+    },
+    {
+     "name": "National Park Service, Hot Springs, Directions to Trails",
+     "url": "https://www.nps.gov/hosp/planyourvisit/directions-to-trails.htm",
+     "quote": "Pass the hotel, turn left on Whittington Ave (by the second water fountain)."
+    },
+    {
+     "name": "National Park Service, Hike the Western Mountain Loop",
+     "url": "https://www.nps.gov/thingstodo/hike-western-mountain-loop.htm",
+     "quote": "Walk 0.2 miles before reaching the second trail junction, where you will turn left"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "go south to the first path. Turn east and continue to the tower. At the tower turn south and meet me under the tree!"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 7",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-7.pdf",
+     "quote": "The scale of the map is the relationship between a distance on the map and actual distance on the ground."
+    },
+    {
+     "name": "Frontiers in Virtual Reality, 2022, wayfinding maps",
+     "url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2022.971310/full",
+     "quote": "Identifying landmarks can help in understanding and updating one’s location in an environment as navigation occurs."
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "North is up. From the Visitor Center, cross the river going north. Follow the first dashed trail on your right. Tap the list of distances at its end.",
+   "photo": {
+    "file": "maps-bridge-detail.jpg",
+    "alt": "Two dashed trails leading away from a road on opposite banks of a river",
+    "shows": "A crop of the National Park Service's map of Ohanapecosh Campground, Mount Rainier",
+    "by": "National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/mora/planyourvisit/upload/Ohanapecosh7-2019_.pdf"
+   },
+   "x": 0.61,
+   "y": 0.035,
+   "w": 0.3,
+   "h": 0.095,
+   "why": "The trail north of the bridge lists Silver Falls at 1.3 miles. The trail by Loop B lists it at 1.1 miles, but that trail starts south of the river.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "go south to the first path. Turn east and continue to the tower. At the tower turn south and meet me under the tree!"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "National Park Service, Hike the Western Mountain Loop",
+     "url": "https://www.nps.gov/thingstodo/hike-western-mountain-loop.htm",
+     "quote": "At the next junction, turn right (north) on the Razorback Trail."
+    },
+    {
+     "name": "National Park Service, Ohanapecosh Campground",
+     "url": "https://www.nps.gov/mora/planyourvisit/upload/Ohanapecosh7-2019_.pdf",
+     "quote": "Cowlitz Divide Tr. - 1.0 mi. Eastside Trail - 1.2 mi. Silver Falls - 1.3 mi."
+    },
+    {
+     "name": "National Park Service, Ohanapecosh Campground",
+     "url": "https://www.nps.gov/mora/planyourvisit/upload/Ohanapecosh7-2019_.pdf",
+     "quote": "Silver Falls - 1.1 mi. Laughingwater Creek Trail - 1 mi."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-route-3"
+  },
+  {
+   "do": "ask",
+   "q": "maps-route-4"
+  },
+  {
+   "do": "read",
+   "title": "Walk it on paper first",
+   "text": [
+    "On this map, start at Cowles Bog Trailhead on the right and follow the dashes west. The trail bends southwest before it reaches a circle where it splits, 0.8 miles from the start. Take the branch heading south. It curves southwest, and you'll reach the next circle after another 0.3 miles.",
+    "To retrace that route, walk the shorter stretch first and follow each bend in reverse. Where you walked south you'll walk north, and where you walked west you'll walk east."
+   ],
+   "photo": {
+    "file": "maps-cowles.jpg",
+    "alt": "Trail map with dashed black trails, distances in miles, and a north arrow pointing up",
+    "shows": "The National Park Service's map of the Cowles Bog Trail, Indiana Dunes",
+    "by": "National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/indu/planyourvisit/images/Cowles-Bog-Map-North-2022-web.jpg"
+   },
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "go south to the first path. Turn east and continue to the tower. At the tower turn south and meet me under the tree!"
+    },
+    {
+     "name": "National Park Service, Hike the Western Mountain Loop",
+     "url": "https://www.nps.gov/thingstodo/hike-western-mountain-loop.htm",
+     "quote": "Walk 0.2 miles before reaching the second trail junction, where you will turn left"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "the direction opposite south will be north"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "It sets in the opposite direction, and that will be west."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 7",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-7.pdf",
+     "quote": "The scale of the map is the relationship between a distance on the map and actual distance on the ground."
+    }
+   ]
+  },
+  {
+   "do": "order",
+   "ask": "These directions to a waterfall got shuffled. Put them in the order you'd follow them.",
+   "first": "First",
+   "last": "Last",
+   "items": [
+    {
+     "name": "From the parking lot, walk north to the river",
+     "value": "Head north"
+    },
+    {
+     "name": "Cross the river on the footbridge",
+     "value": "Cross"
+    },
+    {
+     "name": "Just past the footbridge, turn east onto the trail",
+     "value": "Turn east"
+    },
+    {
+     "name": "Follow the trail for a mile, up to the waterfall",
+     "value": "Arrive"
+    }
+   ],
+   "why": "Each step starts where the one before it ended, so there's only one order that works. You can't turn just past the footbridge until you've crossed it.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "go south to the first path. Turn east and continue to the tower. At the tower turn south and meet me under the tree!"
+    },
+    {
+     "name": "National Park Service, Hike the Western Mountain Loop",
+     "url": "https://www.nps.gov/thingstodo/hike-western-mountain-loop.htm",
+     "quote": "Walk 0.2 miles before reaching the second trail junction, where you will turn left"
+    },
+    {
+     "name": "Frontiers in Computer Science, 2022, landmarks in route instructions",
+     "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.1044151/full",
+     "quote": "good landmarks–salient objects in the environment–make it easier for recipients of route instructions to find their way to the destination"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-route-5"
+  },
+  {
+   "do": "ask",
+   "q": "maps-route-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Facing a friend",
+   "text": [
+    "Stand face to face with someone and both raise your right hands. The hands go up on opposite sides, because each of you has your own right. Now both point north, and your arms go the same way. That's why a direction like north is safer to hand to someone else."
+   ],
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "while students on the opposite side will say \"move left.\""
+    },
+    {
+     "name": "Frontiers in Human Neuroscience, 2015, left and right",
+     "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00648/full",
+     "quote": "the definition of left and right depends on the egocentric perspective"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "Because those directions are fixed"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "maps use a much more effective set of directions: north, south, east, and west"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "One turn at a time",
+   "text": [
+    "Take a trip you know well, like the way to a store. Write one line for each turn, with the place first and the way second. \"At the gas station, turn west\" is a whole step. Then read it as if you'd never been there, and check whether you could tell where to make each turn."
+   ],
+   "sources": [
+    {
+     "name": "Frontiers in Computer Science, 2022, landmarks in route instructions",
+     "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.1044151/full",
+     "quote": "good landmarks–salient objects in the environment–make it easier for recipients of route instructions to find their way to the destination"
+    },
+    {
+     "name": "National Park Service, Hot Springs, Directions to Trails",
+     "url": "https://www.nps.gov/hosp/planyourvisit/directions-to-trails.htm",
+     "quote": "Pass the hotel, turn left on Whittington Ave (by the second water fountain)."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "go south to the first path. Turn east and continue to the tower. At the tower turn south and meet me under the tree!"
+    },
+    {
+     "name": "National Park Service, Hike the Western Mountain Loop",
+     "url": "https://www.nps.gov/thingstodo/hike-western-mountain-loop.htm",
+     "quote": "At the next junction, turn right (north) on the Razorback Trail."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "maps-route-1",
+   "type": "pick",
+   "ask": "Walking down a street, you pass a café on your left. A friend will walk the same street later. Which side will it be on for them?",
+   "options": [
+    "It depends which way they walk",
+    "On their left, the same as yours",
+    "On their right, the opposite of yours",
+    "In the middle, whichever way they go"
+   ],
+   "answer": 0,
+   "why": "If they come from the same end as you, it's on their left. From the other end, it's on their right. Saying which side is north, south, east, or west would cover both.",
+   "sources": [
+    {
+     "name": "Frontiers in Human Neuroscience, 2015, left and right",
+     "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00648/full",
+     "quote": "the definition of left and right depends on the egocentric perspective"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "while students on the opposite side will say \"move left.\""
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "maps use a much more effective set of directions: north, south, east, and west"
+    }
+   ]
+  },
+  {
+   "id": "maps-route-2",
+   "type": "recall",
+   "say": true,
+   "ask": "What could you say in place of \"left\" or \"right\" so your directions work for someone coming from the other way? Why does it work?",
+   "answer": "Use north, south, east, and west, because they stay the same whichever way a person is facing.",
+   "ideas": [
+    {
+     "text": "Use compass directions",
+     "words": [
+      "\\bnorth|\\bsouth|\\beast\\b|\\bwest\\b|compass|cardinal",
+      "^(?![\\s\\S]*(?:\\b(?:north|south|\\beast|\\bwest|compass directions?) (?:changes?|switches|flips?) when))"
+     ]
+    },
+    {
+     "text": "They don't depend on which way you face",
+     "words": [
+      "\\bsame|\\bfixed|\\bstay|don.t change|doesn.t change|never chang|not chang|independent|regardless|no matter|don.t depend|doesn.t depend|constant|unchang|won.t change|always point|\\bno difference|\\babsolute|\\bdoesn.t matter"
+     ]
+    }
+   ],
+   "why": "Left and right belong to the person walking. North belongs to the ground, so it's the same for both of you.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "maps use a much more effective set of directions: north, south, east, and west"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "Because those directions are fixed"
+    },
+    {
+     "name": "Frontiers in Human Neuroscience, 2015, left and right",
+     "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00648/full",
+     "quote": "the definition of left and right depends on the egocentric perspective"
+    }
+   ]
+  },
+  {
+   "id": "maps-route-3",
+   "type": "pick",
+   "ask": "A friend is walking north through a town they've never seen. Which instruction gives them a turn they can spot and check?",
+   "options": [
+    "At the bridge, turn right, which is east",
+    "Turn right once you've gone far enough",
+    "Turn right where the old bakery used to be",
+    "Take the same right turn I always take"
+   ],
+   "answer": 0,
+   "why": "The bridge marks where to turn, and a right turn from north takes them east. The other directions leave them guessing where to turn.",
+   "sources": [
+    {
+     "name": "Frontiers in Computer Science, 2022, landmarks in route instructions",
+     "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.1044151/full",
+     "quote": "good landmarks–salient objects in the environment–make it easier for recipients of route instructions to find their way to the destination"
+    },
+    {
+     "name": "National Park Service, Hike the Western Mountain Loop",
+     "url": "https://www.nps.gov/thingstodo/hike-western-mountain-loop.htm",
+     "quote": "At the next junction, turn right (north) on the Razorback Trail."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "go south to the first path. Turn east and continue to the tower. At the tower turn south and meet me under the tree!"
+    },
+    {
+     "name": "National Park Service, Hot Springs, Directions to Trails",
+     "url": "https://www.nps.gov/hosp/planyourvisit/directions-to-trails.htm",
+     "quote": "Pass the hotel, turn left on Whittington Ave (by the second water fountain)."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    }
+   ]
+  },
+  {
+   "id": "maps-route-4",
+   "type": "recall",
+   "say": true,
+   "ask": "You're writing directions for someone. What two things should you tell them about each turn?",
+   "answer": "Tell them where to turn, using a landmark or a distance, and which way to turn.",
+   "ideas": [
+    {
+     "text": "Where to turn",
+     "words": [
+      "\\bwhere(?! .{0,16}\\b(?:starts|ends))|landmark|\\bdistan|\\bhow far|\\bspot\\b|\\bplace|\\bmile|\\bstreet|\\blocation|\\bwhen\\b|junction|intersection|corner|bridge"
+     ]
+    },
+    {
+     "text": "Which way to turn",
+     "words": [
+      "\\bwhich way|\\bwhat way|direction|\\bnorth|\\bleft\\b|\\bright\\b|\\beast\\b|\\bwest\\b|\\bsouth|\\bwhich side|\\bwhat side|\\bwhich road|\\bwhich path|\\bwhich turn"
+     ]
+    }
+   ],
+   "why": "One without the other leaves them stuck. If you only say \"turn left,\" they don't know where, and if you only name the bridge, they don't know which way to go when they get there.",
+   "sources": [
+    {
+     "name": "Frontiers in Computer Science, 2022, landmarks in route instructions",
+     "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.1044151/full",
+     "quote": "good landmarks–salient objects in the environment–make it easier for recipients of route instructions to find their way to the destination"
+    },
+    {
+     "name": "National Park Service, Hike the Western Mountain Loop",
+     "url": "https://www.nps.gov/thingstodo/hike-western-mountain-loop.htm",
+     "quote": "Walk 0.2 miles before reaching the second trail junction, where you will turn left"
+    },
+    {
+     "name": "National Park Service, Hot Springs, Directions to Trails",
+     "url": "https://www.nps.gov/hosp/planyourvisit/directions-to-trails.htm",
+     "quote": "Pass the hotel, turn left on Whittington Ave (by the second water fountain)."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "go south to the first path. Turn east and continue to the tower. At the tower turn south and meet me under the tree!"
+    }
+   ]
+  },
+  {
+   "id": "maps-route-5",
+   "type": "pick",
+   "ask": "You walk north for a mile, then east for half a mile. How do you go back exactly the way you came?",
+   "options": [
+    "West half a mile, then south a mile",
+    "South a mile, then west half a mile",
+    "East half a mile, then north a mile",
+    "West a mile, then south half a mile"
+   ],
+   "answer": 0,
+   "why": "The last stretch comes first on the way back, and each direction flips. If you start by going south, you leave your original path right away.",
+   "sources": [
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "the direction opposite south will be north"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "It sets in the opposite direction, and that will be west."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "When facing west, north is to the right, south is to the left, and east is behind."
+    }
+   ]
+  },
+  {
+   "id": "maps-route-6",
+   "type": "recall",
+   "say": true,
+   "ask": "There's one red barn on the road. Why is \"turn at the red barn\" clearer than \"turn after a while\"?",
+   "answer": "A red barn is easy to spot, so the person knows exactly where to turn. \"A while\" could mean any distance.",
+   "ideas": [
+    {
+     "text": "The barn is easy to spot",
+     "words": [
+      "\\bsee\\b|\\bseen|\\bspot|\\bnotice|\\brecogni|\\bfind|landmark|\\bvisible|stands? out|\\blook|distinct|obvious|identif|\\bpick out"
+     ]
+    },
+    {
+     "text": "It says exactly where to turn",
+     "words": [
+      "exact|\\bwhere|\\bwhen\\b|\\bvague|\\bknow|\\bspecific|\\bclear|differ|\\bprecise|\\bunclear|location|\\bpoint|\\bplace|ambiguous",
+      "^(?![\\s\\S]*(?:\\b(?:nothing about|doesn.t (?:tell|show)|does not (?:tell|show)) where))"
+     ]
+    }
+   ],
+   "why": "A while could mean a few minutes to one person and much longer to another. A single red barn gives both of them the same place to turn.",
+   "sources": [
+    {
+     "name": "Frontiers in Computer Science, 2022, landmarks in route instructions",
+     "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.1044151/full",
+     "quote": "good landmarks–salient objects in the environment–make it easier for recipients of route instructions to find their way to the destination"
+    },
+    {
+     "name": "National Park Service, Hot Springs, Directions to Trails",
+     "url": "https://www.nps.gov/hosp/planyourvisit/directions-to-trails.htm",
+     "quote": "Pass the hotel, turn left on Whittington Ave (by the second water fountain)."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

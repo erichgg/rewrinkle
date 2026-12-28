@@ -1,0 +1,26 @@
+{
+ "id": "maps",
+ "name": "Reading a map",
+ "subject": "Geography",
+ "order": 7,
+ "about": "How a map shows a real place, what its symbols mean, and how to find your way with one.",
+ "photo": {
+  "file": "maps-pinnacles.jpg",
+  "alt": "Park map with a road, trails, and small black-and-white symbols",
+  "shows": "Part of the National Park Service's map of Pinnacles National Park, California",
+  "by": "National Park Service",
+  "license": "Public domain",
+  "url": "https://www.nps.gov/pinn/planyourvisit/maps.htm"
+ },
+ "units": [
+  {
+   "name": "Reading a simple map",
+   "lessons": [
+    "maps-above",
+    "maps-symbols",
+    "maps-north",
+    "maps-route"
+   ]
+  }
+ ]
+}

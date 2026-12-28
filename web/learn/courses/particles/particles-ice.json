@@ -1,0 +1,742 @@
+{
+ "id": "particles-ice",
+ "name": "Why ice melts",
+ "hook": "Why does a cube keep the shape of the tray until it melts?",
+ "photo": {
+  "file": "particles-tray.jpg",
+  "alt": "Ice cubes beside a partly emptied tray",
+  "shows": "The loose cubes still have the shape of the pockets in the tray.",
+  "by": "Prácticas Intraescolares",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hielos.jpg"
+ },
+ "guess": "particles-ice-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "particles-ice-1"
+  },
+  {
+   "do": "read",
+   "title": "Out of the tray",
+   "text": [
+    "See how the loose cubes still have corners? The tiny particles that make up water are called molecules. In ice, they sit close together in a regular pattern.",
+    "You might expect everything inside a frozen cube to stop moving. Each molecule still vibrates, which means it moves back and forth around its own spot. Because those spots stay fixed, the cube keeps its shape."
+   ],
+   "photo": {
+    "file": "particles-tray.jpg",
+    "alt": "Ice cubes beside a partly emptied tray",
+    "shows": "The loose cubes still have the shape of the pockets in the tray.",
+    "by": "Prácticas Intraescolares",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hielos.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "The particles in a solid are packed tightly with a regular pattern. They are held in place, giving solids a fixed shape and a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "Water is an example of a compound which is found naturally in all three states of matter – ice as a solid, water as a liquid and water vapour as a gas."
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-ice-2"
+  },
+  {
+   "do": "sort",
+   "ask": "Which descriptions fit the inside of a solid ice cube?",
+   "bins": [
+    "Fits",
+    "Doesn't fit"
+   ],
+   "items": [
+    {
+     "name": "Molecules close together",
+     "bin": 0,
+     "why": "They're packed close."
+    },
+    {
+     "name": "Molecules completely still",
+     "bin": 1,
+     "why": "They vibrate."
+    },
+    {
+     "name": "A repeating arrangement",
+     "bin": 0,
+     "why": "Each has a place in the pattern."
+    },
+    {
+     "name": "Molecules sliding past one another",
+     "bin": 1,
+     "why": "That's how liquid water flows."
+    }
+   ],
+   "why": "The arrangement stays in place even though the molecules keep moving around their spots.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "The particles in a solid are packed tightly with a regular pattern. They are held in place, giving solids a fixed shape and a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquids can flow and take the shape of their container, because their particles can move around each other."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Energy for melting",
+   "text": [
+    "When ice melts, it takes in energy as heat. At the melting point, that energy lets water molecules leave their fixed spots and move past one another.",
+    "The puddle on the pond can flow even though its molecules are still close together. They keep changing neighbors."
+   ],
+   "photo": {
+    "file": "particles-pond.jpg",
+    "alt": "Pieces of ice in a shallow pool on a frozen pond",
+    "shows": "A pond in France as the ice melts.",
+    "by": "Philippe Alès",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Melting_ice,_pond.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "When a solid reaches its melting point, it gains energy and turns into a liquid (melting). The forces between particles are overcome and the particles can slide past each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "Water is an example of a compound which is found naturally in all three states of matter – ice as a solid, water as a liquid and water vapour as a gas."
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy (often in the form of temperature, or heat)"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "Melting occurs when particles in a solid are heated and gain energy."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-ice-1"
+  },
+  {
+   "do": "ask",
+   "q": "particles-ice-3"
+  },
+  {
+   "do": "order",
+   "ask": "A cube on a warm plate melts from the outside toward the center. Put these snapshots in time order.",
+   "first": "Earliest",
+   "last": "Latest",
+   "items": [
+    {
+     "name": "All the molecules vibrate in fixed spots",
+     "value": "Solid ice"
+    },
+    {
+     "name": "Only the center still has a fixed pattern",
+     "value": "Part ice, part liquid"
+    },
+    {
+     "name": "Molecules can change neighbors throughout",
+     "value": "Liquid water"
+    }
+   ],
+   "why": "When just the outside has melted, water can run off a piece that still holds its shape.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "When a solid reaches its melting point, it gains energy and turns into a liquid (melting). The forces between particles are overcome and the particles can slide past each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquids can flow and take the shape of their container, because their particles can move around each other."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Inside a drop",
+   "text": [
+    "A drop of water loses its round shape when it lands. Its molecules can slide around one another while staying close, so the drop can change shape.",
+    "If you supply enough energy to boil liquid water, the molecules that enter the gas spread much farther apart. We call that gas water vapor."
+   ],
+   "photo": {
+    "file": "particles-drop.jpg",
+    "alt": "A round drop just above a splash",
+    "shows": "A drop of liquid water above the surface.",
+    "by": "José Manuel Suárez from Spain",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_drop_001.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquids can flow and take the shape of their container, because their particles can move around each other."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquid → gas (eg water to steam) is known as boiling."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "Boiling point – the temperature at which the substance changes from a liquid to a gas or vapour"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "Water is an example of a compound which is found naturally in all three states of matter – ice as a solid, water as a liquid and water vapour as a gas."
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Does each description fit liquid water or water vapor in a jar?",
+   "bins": [
+    "Liquid",
+    "Vapor"
+   ],
+   "items": [
+    {
+     "name": "Close neighbors sliding past each other",
+     "bin": 0,
+     "why": "The molecules stay close."
+    },
+    {
+     "name": "Large gaps between molecules",
+     "bin": 1,
+     "why": "Gas molecules are far apart."
+    },
+    {
+     "name": "Spreads to fill all the available space",
+     "bin": 1,
+     "why": "A gas fills its container."
+    },
+    {
+     "name": "Keeps its volume when poured",
+     "bin": 0,
+     "why": "Only its shape changes."
+    }
+   ],
+   "why": "Both can change shape, so look at the gaps. Only the gas spreads out to fill whatever space is available.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a liquid, molecules are also closely packed together, but there is enough space for them to move freely. A liquid has a definite volume, but it takes the shape of its container."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-ice-4"
+  },
+  {
+   "do": "ask",
+   "q": "particles-ice-5"
+  },
+  {
+   "do": "ask",
+   "q": "particles-ice-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Follow two neighbors",
+   "text": [
+    "Pick two molecules next to each other in the middle of an ice cube. Both jiggle, but each stays in its own spot, so the two stay neighbors."
+   ],
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Watch them part",
+   "text": [
+    "As the ice takes in heat and melts, one of those molecules can slip past the other. It can have a whole new set of neighbors and still be close to all of them."
+   ],
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "When a solid reaches its melting point, it gains energy and turns into a liquid (melting). The forces between particles are overcome and the particles can slide past each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy"
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy (often in the form of temperature, or heat)"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "Melting occurs when particles in a solid are heated and gain energy."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "particles-ice-1",
+   "type": "pick",
+   "ask": "A cube melts on a plate. What can its water particles do now that they couldn't do in the ice?",
+   "options": [
+    "Slip past their neighbors",
+    "Vibrate around fixed spots",
+    "Move for the very first time",
+    "Fill the room like a gas"
+   ],
+   "answer": 0,
+   "why": "The cube looks still, but its particles already vibrate. Once they can move past each other, the water can spread across the plate.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquids can flow and take the shape of their container, because their particles can move around each other."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    }
+   ]
+  },
+  {
+   "id": "particles-ice-2",
+   "type": "pick",
+   "ask": "If you could follow a water molecule deep inside a solid ice cube for an instant, what motion would you expect?",
+   "options": [
+    "A jiggle around one spot",
+    "A trip across the whole cube",
+    "A slide past several neighbors",
+    "A complete stop until it melts"
+   ],
+   "answer": 0,
+   "why": "A fixed spot still leaves room for a little movement. That's why a solid can hold its shape even while its molecules vibrate.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    }
+   ]
+  },
+  {
+   "id": "particles-ice-3",
+   "type": "recall",
+   "say": true,
+   "ask": "What does ice take in as it melts, and how can the molecules move once they're in liquid water?",
+   "answer": "Ice takes in heat, and its molecules can slide past each other.",
+   "ideas": [
+    {
+     "text": "Takes in energy",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:releases? (?:heat|energy)|loses? (?:heat|energy)|gives? off|heat leaves|energy leaves|(?<!no longer )(?<!not )(?<!n't )stay (?:fixed|still|in place|\\bput)|(?<!not )(?<!n't )(?:get|become) (?:bigger|larger)|stop moving|(?:molecules?|particles?) (?:themselves )?melts?\\b|(?:can't|cannot|don't) (?:move|slide|\\bpass|slip)))[\\s\\S]*(?:energy|\\bheat|warmth)"
+     ]
+    },
+    {
+     "text": "Moves past neighbors",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:releases? (?:heat|energy)|loses? (?:heat|energy)|gives? off|heat leaves|energy leaves|(?<!no longer )(?<!not )(?<!n't )stay (?:fixed|still|in place|\\bput)|(?<!not )(?<!n't )(?:get|become) (?:bigger|larger)|stop moving|(?:molecules?|particles?) (?:themselves )?melts?\\b|(?:can't|cannot|don't) (?:move|slide|\\bpass|slip)))[\\s\\S]*(?:past|around each|around one|switch|\\bswap|chang.{0,12}(?:neigh|place|position)|freely|\\bflow|move around|\\bflow|move by|travel around|change neighbors|slide|slip)"
+     ]
+    }
+   ],
+   "why": "Movement alone doesn't explain melting, because the molecules already vibrated in the ice. Taking in energy lets them move from place to place.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "When a solid reaches its melting point, it gains energy and turns into a liquid (melting). The forces between particles are overcome and the particles can slide past each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy"
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy (often in the form of temperature, or heat)"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "Melting occurs when particles in a solid are heated and gain energy."
+    }
+   ]
+  },
+  {
+   "id": "particles-ice-4",
+   "type": "pick",
+   "ask": "Water boils. What changes when a water molecule goes from the liquid into the vapor?",
+   "options": [
+    "Its neighbors are much farther away on average",
+    "It changes into a different kind of molecule",
+    "It stays close to the same neighbors as before",
+    "It settles into a regular pattern of fixed spots"
+   ],
+   "answer": 0,
+   "why": "The vapor is still water. Its molecules move through much larger gaps than they did in the liquid.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquid → gas (eg water to steam) is known as boiling."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "Boiling point – the temperature at which the substance changes from a liquid to a gas or vapour"
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "Water is an example of a compound which is found naturally in all three states of matter – ice as a solid, water as a liquid and water vapour as a gas."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    }
+   ]
+  },
+  {
+   "id": "particles-ice-5",
+   "type": "recall",
+   "say": true,
+   "ask": "In liquid water, how far apart are neighboring molecules, and what lets the liquid change shape?",
+   "answer": "They're close together, but they can slide past one another.",
+   "ideas": [
+    {
+     "text": "Close together",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:(?<!no longer )(?<!not )(?<!n't )far apart|large gaps?|wide gaps?|not close|(?<!no longer )(?<!not )(?<!n't )stay (?:fixed|still|in place)|(?:molecules?|particles?) (?:themselves )?(?:change shape|stretch)|(?:can't|cannot|don't) (?:move|slide|\\bpass|slip)))[\\s\\S]*(?:close|\\bnear|touch|\\bpack|crowd|tight|little space|small gap|next to)"
+     ]
+    },
+    {
+     "text": "Free to move past each other",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:(?<!no longer )(?<!not )(?<!n't )far apart|large gaps?|wide gaps?|not close|(?<!no longer )(?<!not )(?<!n't )stay (?:fixed|still|in place)|(?:molecules?|particles?) (?:themselves )?(?:change shape|stretch)|(?:can't|cannot|don't) (?:move|slide|\\bpass|slip)))[\\s\\S]*(?:slide|\\bslip|\\bpass|\\bpast|around(?! in place)(?! (?:their |\\ba |\\bone |the )?(?:own |same )?(?:fixed )?(?:spots?|positions?|points?)\\b)|freely|change neighbors|swap places|travel by|\\bflow|change places|swap)"
+     ]
+    }
+   ],
+   "why": "Having close neighbors doesn't make water solid. It can flow because those neighbors can trade places.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquids can flow and take the shape of their container, because their particles can move around each other."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    }
+   ]
+  },
+  {
+   "id": "particles-ice-6",
+   "type": "pick",
+   "ask": "You pour water into a round mold, freeze it solid, and tip it out. Why does the ice keep the round shape?",
+   "options": [
+    "Its molecules now vibrate around fixed spots",
+    "Freezing has stopped every molecule moving",
+    "Each molecule has taken on the mold's shape",
+    "Its molecules now slide around more freely"
+   ],
+   "answer": 0,
+   "why": "The mold sets the shape while the water can flow. As the water freezes, its molecules settle into places they can vibrate around.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquids can flow and take the shape of their container, because their particles can move around each other."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquid → solid (eg water to ice) is known as freezing."
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "below 0 degrees Celsius, or 32 degrees Fahrenheit, water changes its phase into a solid called ice."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "A common misconception is assuming particles have the same property as the substance they make up; that they can expand, contract, melt, boil, etc. Learners need to realise that the particles stay the same."
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

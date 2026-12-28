@@ -48,7 +48,7 @@ const votes = (a, m) => [1, -1].map(v => `<button class="vote" data-vote="${v}" 
 app.addEventListener('click', async e => {
   const link = e.target.closest('[data-open]'), flag = e.target.closest('[data-flag]'), keep = e.target.closest('[data-keep]'), vote = e.target.closest('[data-vote]');
   if (link) openLink(link.dataset.open);
-  if (keep) { const id = keep.dataset.keep, q = [...content.courses.flatMap(c => c.lessons), ...content.articles].flatMap(x => x.questions).find(q => q.id === id), k = `question-${id}`, on = !state.kept[k]; if (q && await save({ kept: { [k]: on ? { type: 'question', ask: q.ask, answer: q.options ? q.options[q.answer] : q.answer, why: q.why, t: Date.now() } : null } })) keep.textContent = on ? 'In your backpack' : 'Keep this'; }
+  if (keep) { const id = keep.dataset.keep, q = [...content.courses.flatMap(c => c.lessons), ...content.articles].flatMap(x => x.questions).find(q => q.id === id), k = `question-${id}`, on = !state.kept[k]; if (q && await save({ kept: { [k]: on ? { type: 'question', in: picture().home[id]?.article?.id, ask: q.ask, answer: q.options ? q.options[q.answer] : q.answer, why: q.why, t: Date.now() } : null } })) keep.textContent = on ? 'In your backpack' : 'Keep this'; }
   // Lesson and article questions can be brought back from Progress. Test questions can't.
   const gone = flag && (content && [...content.courses.flatMap(c => c.lessons), ...content.articles].some(x => x.questions.some(q => q.id === flag.dataset.flag)) ? 'It won\'t come up again unless you bring it back.' : 'It won\'t come up again.');
   if (flag) modal(`<h2>What looks wrong?</h2><textarea rows="3" aria-label="What looks wrong" placeholder="Optional. What did you expect it to say?"></textarea><p>${gone}</p><div class="actions"><button class="go" data-do="yes">Take it out</button><button data-do="no">Cancel</button></div>`, {
@@ -134,7 +134,7 @@ export async function article(id, at, back = learn) {
   if (a.pulled && !a.source) return back();
   const m = picture(), q = a.questions.find(x => x.id === a.guess), read = state.learn.some(e => e.k === 'read' && e.id === id), box = `article-${id}`;
   // Decision: which articles open with a guess is settled by chance, so "How you learn" can tell whether guessing helps you.
-  const guess = !a.pulled && !read && !at && m.guesses(id), gloss = t => (Array.isArray(a.words) ? a.words : []).reduce((s, [w, x]) => s.replace(new RegExp(`\\b${w}\\b`, 'i'), k => `<span class="gloss" tabindex="0" data-tip="${esc(x)}">${k}</span>`), esc(t));
+  const guess = !a.pulled && !read && !at && back === learn && m.guesses(id), gloss = t => (Array.isArray(a.words) ? a.words : []).reduce((s, [w, x]) => s.replace(new RegExp(`\\b${w}\\b`, 'i'), k => `<span class="gloss" tabindex="0" data-tip="${esc(x)}">${k}</span>`), esc(t));
   const paras = a.body.flatMap(b => b.text); let n = 0;
   const page = () => {
     player = null; n = 0; screenIs(page);
@@ -204,10 +204,20 @@ export function lesson(id) {
 }
 
 /* Reviews */
+// A backpack review uses the same questions, history and grading as today's queue.
+export function packReview(ids, back) {
+  const m = picture(), list = ids.filter(id => m.home[id] && !m.flagged.has(id)).map(id =>
+    ({ ...m.home[id], id, history: m.memory.find(c => c.id === id)?.history || [] }));
+  if (list.length) askAgain(list, back);
+  else back();
+}
 export function review() {
   const m = picture(), list = m.queue.slice(0, m.reviewsLeft);
   if (!list.length) return learn();
-  run({ title: 'Review', subject: list[0].subject, steps: list.map(c => ({ do: 'ask', q: c.id, from: c.name, subject: c.subject, history: c.history, photo: (c.lesson || c.article).photo })), questions: list.map(c => c.q), as: 'review', leave: learn, end: r => finish({ title: 'Review', subject: list[0].subject, r, photo: (list[0].lesson || list[0].article).photo, next: learn }) });
+  askAgain(list, learn);
+}
+function askAgain(list, back) {
+  run({ title: 'Review', subject: list[0].subject, steps: list.map(c => ({ do: 'ask', q: c.id, from: c.name, subject: c.subject, history: c.history, photo: (c.lesson || c.article).photo })), questions: list.map(c => c.q), as: 'review', leave: back, end: r => finish({ title: 'Review', subject: list[0].subject, r, photo: (list[0].lesson || list[0].article).photo, next: back, nextName: back === learn ? "Back to Learn" : "Back to the backpack" }) });
 }
 
 function finish({ title, subject, r, photo: p, next, nextName = 'Back to Learn', also }) {
@@ -374,7 +384,7 @@ export function run({ title, note = '', under = '', subject, steps, questions, a
     };
     const reveal = sure => {
       if (how === 'type' && sure !== null && !text.trim()) { $('textarea').focus(); $('textarea').classList.add('empty'); return; }
-      const low = text.toLowerCase(), had = q.ideas.map(x => sure !== null && how === 'type' && x.words.every(w => new RegExp(w).test(low))), ms = Math.round(performance.now() - began);
+      const low = text.toLowerCase().replace(/[‘’]/g, '\''), had = q.ideas.map(x => sure !== null && how === 'type' && x.words.every(w => new RegExp(w).test(low))), ms = Math.round(performance.now() - began);
       const marks = () => {
         shell(`${photo(look)}<div class="paper quiz"><h1>${esc(q.ask)}</h1>${how === 'type' && text.trim() ? `<p class="said">${esc(text)}</p>` : ''}<p class="answer">${esc(q.answer)}</p>${sure === null ? '' : `<h2>Tick what you ${how === 'say' ? 'said' : 'had'}</h2><div class="ideas">${q.ideas.map((x, n) => `<button data-idea="${n}" aria-pressed="${had[n]}"><i></i>${esc(x.text)}</button>`).join('')}</div>`}${q.why ? `<p class="mute">${esc(q.why)}</p>` : ''}${sources(q.sources, q.id)}<div class="row"><button class="go" id="mark">${sure === null ? 'Got it now' : 'Done'}</button></div></div>`, '', 'reading');
         $$('[data-idea]').forEach(b => b.onclick = () => { had[b.dataset.idea] = !had[b.dataset.idea]; b.setAttribute('aria-pressed', had[b.dataset.idea]); });

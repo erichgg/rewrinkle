@@ -1,0 +1,640 @@
+{
+ "id": "maps-symbols",
+ "name": "What a map's symbols mean",
+ "hook": "A map can show a whole campground with a mark smaller than a fingernail. How do you know what it means?",
+ "photo": {
+  "file": "maps-pinnacles.jpg",
+  "alt": "Park map with a road, trails, and small black-and-white symbols",
+  "shows": "Part of the National Park Service's map of Pinnacles National Park, California",
+  "by": "National Park Service",
+  "license": "Public domain",
+  "url": "https://www.nps.gov/pinn/planyourvisit/maps.htm"
+ },
+ "guess": "maps-symbols-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "maps-symbols-1"
+  },
+  {
+   "do": "read",
+   "title": "One small mark for a whole place",
+   "text": [
+    "Near the bottom of this list is a small red tent. It stands for a campground, and it can mark any campground on the map without a drawing of the real place. A school can get a mark too, like a square with a flag on top.",
+    "Marks like these are called symbols. A map is far smaller than the place it shows, so if you drew everything you'd have a mess nobody could read. The mapmaker picks what matters and gives each kind of thing its own symbol."
+   ],
+   "photo": {
+    "file": "maps-usgs-key.jpg",
+    "alt": "A printed list of small map symbols beside their meanings",
+    "shows": "Diagram: some of the symbols the US Geological Survey uses for buildings and related features",
+    "by": "US Geological Survey",
+    "license": "Public domain",
+    "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf"
+   },
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "mapmakers will not draw a separate picture of every school. Instead, they draw a square with a flag on top as a symbol of a school."
+    },
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "b. picnic area (symbol picnic table), c. campground (symbol tent)"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "A map symbol represents a feature or object on the ground."
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 5",
+     "url": "https://open.lib.umn.edu/mapping/chapter/5-simplification/",
+     "quote": "Maps are, by necessity, smaller than what they portray in the real world. Because of this, only a limited number of features can be represented on them."
+    },
+    {
+     "name": "USGS, Map Adventures",
+     "url": "https://pubs.usgs.gov/gip/70043846/information.pdf",
+     "quote": "It is not possible to show everything about a place on one map and still make it easy to read and understand. So mapmakers use symbols for many different kinds of features or objects."
+    },
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "Various point symbols are used to depict features such as buildings, campgrounds, springs, water tanks, mines, survey control points, and wells."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-symbols-2"
+  },
+  {
+   "do": "read",
+   "title": "The box that explains the marks",
+   "text": [
+    "A mark only helps if you know what it stands for. So a map can carry a list of its symbols with the meaning beside each one, and that list is called the key, or the legend. You can see one here in the corner of a very old map of Virginia.",
+    "Some features have labels right on the map. If you come across a mark you don't recognize, look for it in the key."
+   ],
+   "photo": {
+    "file": "maps-smith-key.jpg",
+    "alt": "Corner of an old engraved map with a few small symbols and old-fashioned writing beside them",
+    "shows": "The key on John Smith's map of Virginia, first published in 1612",
+    "by": "John Smith, engraved by William Hole",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/articles/000/smith-map-of-virginia.htm"
+   },
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "On a map, symbols are identified in an area called the legend."
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "map legend—a list of shapes and symbols used on a map and an explanation of what each one represents"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    },
+    {
+     "name": "National Park Service, Smith Map of Virginia",
+     "url": "https://www.nps.gov/articles/000/smith-map-of-virginia.htm",
+     "quote": "The map has a KEY to tell readers what the different symbols on the map mean."
+    },
+    {
+     "name": "Penn State, Cartography and Visualization",
+     "url": "https://courses.ems.psu.edu/geog486/book/export/html/6",
+     "quote": "A map legend is a key composed of graphics and text that explains the meaning of any non-obvious map symbols."
+    },
+    {
+     "name": "Penn State, Cartography and Visualization",
+     "url": "https://courses.ems.psu.edu/geog486/book/export/html/6",
+     "quote": "map graphics are often augmented with text, either on the map itself (as in map labels), or in the margins"
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "You want to know where a path goes underground. Tap the entry in this key that would help.",
+   "photo": {
+    "file": "maps-cave-detail.jpg",
+    "alt": "Three entries in a map key with symbols beside their meanings",
+    "shows": "A crop of the National Park Service's map key for Pinnacles National Park, California",
+    "by": "National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/pinn/planyourvisit/maps.htm"
+   },
+   "x": 0.08,
+   "y": 0.09,
+   "w": 0.82,
+   "h": 0.245,
+   "why": "The dots mean a trail through a cave. Without the key, you might have taken them for an ordinary path.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "On a map, symbols are identified in an area called the legend."
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "map legend—a list of shapes and symbols used on a map and an explanation of what each one represents"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    },
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "trail through cave (symbol black dotted line)"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-symbols-3"
+  },
+  {
+   "do": "find",
+   "ask": "Tap the symbol that tells you there's a campground here.",
+   "photo": {
+    "file": "maps-tent-detail.jpg",
+    "alt": "A campground label above four black squares with different symbols",
+    "shows": "A crop of the National Park Service's map of Pinnacles National Park, California",
+    "by": "National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/pinn/planyourvisit/maps.htm"
+   },
+   "x": 0.334,
+   "y": 0.398,
+   "w": 0.098,
+   "h": 0.197,
+   "why": "The white tent marks the campground. The other squares show services you can find there.",
+   "sources": [
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "b. picnic area (symbol picnic table), c. campground (symbol tent)"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "A map symbol represents a feature or object on the ground."
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Color is a clue, but the key decides",
+   "text": [
+    "On this US Geological Survey chart, blue marks water. Look for the black lines across the blue at the dams. Green often marks plants, so color can give you a clue.",
+    "Check dashed lines too. On the Park Service's map of Pinnacles, black dashes mark maintained trails, while its map of Mount Rainier uses purple dashes for the Pacific Crest Trail. Even maps in one series can differ a little, so a symbol you learned on one map might not carry over to the next."
+   ],
+   "photo": {
+    "file": "maps-usgs-water.jpg",
+    "alt": "Blue water symbols with black lines marking dams near the bottom",
+    "shows": "Diagram: US Geological Survey symbols for rivers, lakes, and canals",
+    "by": "US Geological Survey",
+    "license": "Public domain",
+    "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf"
+   },
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "water features such as rivers and lakes are shown as blue; vegetation cover such as trees, shrubs, and grass are shown as green; and constructed features such as buildings and streets are shown as black."
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "we associate certain colors with certain real-world things: blue (water), green (forest), and red (fire or heat)"
+    },
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "lakes, streams, irrigation ditches, and other hydrographic features (blue); land grids and important roads (red); and other roads and trails, railroads, boundaries, and other cultural features (black)"
+    },
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "a. maintained trail (symbol black dashed line)"
+    },
+    {
+     "name": "National Park Service, Mount Rainier brochure",
+     "url": "https://www.nps.gov/mora/planyourvisit/park-brochure.htm",
+     "quote": "Pacific Crest Trail (symbol - purple bold dashed line)"
+    },
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "within the same series, maps may have slightly different symbols for the same feature"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "On the US Geological Survey maps that use the chart you just saw, which features are usually blue?",
+   "bins": [
+    "Blue",
+    "Another color"
+   ],
+   "items": [
+    {
+     "name": "A lake",
+     "bin": 0,
+     "why": "It's water"
+    },
+    {
+     "name": "A forest",
+     "bin": 1,
+     "why": "Green often marks vegetation"
+    },
+    {
+     "name": "A stream",
+     "bin": 0,
+     "why": "It's water"
+    },
+    {
+     "name": "A river",
+     "bin": 0,
+     "why": "It's water"
+    },
+    {
+     "name": "A railroad",
+     "bin": 1,
+     "why": "Usually black"
+    },
+    {
+     "name": "A hiking trail",
+     "bin": 1,
+     "why": "Usually black"
+    }
+   ],
+   "why": "Blue marks water, so it works for a narrow stream as well as a wide lake. Trails and railroads can be lines too, but they're usually black.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "water features such as rivers and lakes are shown as blue; vegetation cover such as trees, shrubs, and grass are shown as green; and constructed features such as buildings and streets are shown as black."
+    },
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "lakes, streams, irrigation ditches, and other hydrographic features (blue); land grids and important roads (red); and other roads and trails, railroads, boundaries, and other cultural features (black)"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "we associate certain colors with certain real-world things: blue (water), green (forest), and red (fire or heat)"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-symbols-1"
+  },
+  {
+   "do": "ask",
+   "q": "maps-symbols-4"
+  },
+  {
+   "do": "ask",
+   "q": "maps-symbols-5"
+  },
+  {
+   "do": "ask",
+   "q": "maps-symbols-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "A note on the fridge",
+   "text": [
+    "Say you mark a calendar with a red dot on days you work and a blue dot on days off. You can read it at a glance, but a visitor can't until you write down what the dots mean. That little note is a key, and a map's key does the same job for its symbols."
+   ],
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "On a map, symbols are identified in an area called the legend."
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "map legend—a list of shapes and symbols used on a map and an explanation of what each one represents"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Reading a new map",
+   "text": [
+    "Start with the key, because it tells you what this mapmaker's marks mean. Then find one of those marks on the map itself. If the key pairs a tent with a campground, each tent on that map marks a campground. A symbol tells you what's there, and its position tells you where."
+   ],
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "On a map, symbols are identified in an area called the legend."
+    },
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "b. picnic area (symbol picnic table), c. campground (symbol tent)"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "A map symbol represents a feature or object on the ground."
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "maps-symbols-1",
+   "type": "pick",
+   "ask": "On one park map, a dashed line is a hiking trail. You open a different map and see a dashed line. What does it mean?",
+   "options": [
+    "Whatever that map's key says it means",
+    "A hiking trail, as on every map",
+    "A road that isn't finished yet",
+    "A trail that's closed to the public"
+   ],
+   "answer": 0,
+   "why": "Black dashes mark a maintained trail at Pinnacles, so a trail is a good guess. Symbols vary even between maps in one series, so check the key before you decide.",
+   "sources": [
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "within the same series, maps may have slightly different symbols for the same feature"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "On a map, symbols are identified in an area called the legend."
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "map legend—a list of shapes and symbols used on a map and an explanation of what each one represents"
+    },
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "Interpreting the colored lines, areas, and other symbols is the first step in using topographic maps."
+    },
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "a. maintained trail (symbol black dashed line)"
+    }
+   ]
+  },
+  {
+   "id": "maps-symbols-2",
+   "type": "recall",
+   "say": true,
+   "ask": "Why do maps use small symbols and not a detailed drawing of every building?",
+   "answer": "A map is much smaller than the real place, so there isn't room to draw everything. Simple symbols keep it easy to read.",
+   "ideas": [
+    {
+     "text": "There isn't enough room",
+     "words": [
+      "\\broom\\b|\\bspace|small|\\btiny|\\bfit\\b|\\bbig\\b|\\bscale|too much|too many|crowd|clutter|\\bmess",
+      "^(?![\\s\\S]*(?:\\bsymbols? .{0,25}(?:harder|more difficult|less readable)))"
+     ]
+    },
+    {
+     "text": "Symbols keep it easy to read",
+     "words": [
+      "\\beasy|\\beasier|\\beasily|\\breadable|\\breadability|\\bclear|\\bsimpl|\\bquick|understand|\\bavoid clutter|\\bless clutter|\\btoo crowded|\\btoo cluttered|\\bwould be hard to read|\\bfast|\\bcan read|\\bease|\\bsee at a glance"
+     ]
+    }
+   ],
+   "why": "Every extra drawing takes space from something else. One plain mark tells you there's a school there, and that's usually all you needed.",
+   "sources": [
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 5",
+     "url": "https://open.lib.umn.edu/mapping/chapter/5-simplification/",
+     "quote": "Maps are, by necessity, smaller than what they portray in the real world. Because of this, only a limited number of features can be represented on them."
+    },
+    {
+     "name": "USGS, Map Adventures",
+     "url": "https://pubs.usgs.gov/gip/70043846/information.pdf",
+     "quote": "It is not possible to show everything about a place on one map and still make it easy to read and understand. So mapmakers use symbols for many different kinds of features or objects."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "mapmakers will not draw a separate picture of every school. Instead, they draw a square with a flag on top as a symbol of a school."
+    }
+   ]
+  },
+  {
+   "id": "maps-symbols-3",
+   "type": "recall",
+   "say": true,
+   "ask": "What does a map's key, or legend, tell you?",
+   "answer": "It shows what the symbols listed in the key stand for.",
+   "ideas": [
+    {
+     "text": "It lists the marks used on the map",
+     "words": [
+      "symbol|\\bmark|\\bpicture|\\bicon|\\bcolor|\\bline|\\bsign|\\bshape",
+      "^(?![\\s\\S]*\\bwhat .{0,20}(?:symbol|\\bicon|mark)s? (?:looks? like|is (?:shaped|colored|next to))(?!.*(?:mean|stand for|represent)))"
+     ]
+    },
+    {
+     "text": "It gives their meaning",
+     "words": [
+      "\\bmean|\\bstands? for|\\bstood for|represent|explain|\\bidentif|\\bdefin|\\bdenote|\\bsignif|\\bwhat .{0,24}show|\\brefer to|\\bindicate|\\bcorrespond|\\bwhat .{0,20}is for|\\bwhat each \\w+ is(?: on the map)?(?=\\s*(?:$|[.,!?]))",
+      "^(?![\\s\\S]*\\bwhat .{0,20}(?:symbol|\\bicon|mark)s? (?:looks? like|is (?:shaped|colored|next to))(?!.*(?:mean|stand for|represent)))"
+     ]
+    }
+   ],
+   "why": "The key pairs a mark with its meaning. To find a place, look for that mark on the map itself.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "On a map, symbols are identified in an area called the legend."
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "map legend—a list of shapes and symbols used on a map and an explanation of what each one represents"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    }
+   ]
+  },
+  {
+   "id": "maps-symbols-4",
+   "type": "pick",
+   "ask": "A hiking map uses black dashes for trails, thin blue lines for streams, and blue patches for lakes. A black dashed line crosses a thin blue line. What's there?",
+   "options": [
+    "A trail crossing a stream",
+    "A stream crossing a paved road",
+    "A trail running around a lake",
+    "Two hiking trails that meet"
+   ],
+   "answer": 0,
+   "why": "The dashes are the trail and the thin blue line is the stream. A lake would be a blue patch, and a second trail would have dashes of its own.",
+   "sources": [
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "a. maintained trail (symbol black dashed line)"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "water features such as rivers and lakes are shown as blue; vegetation cover such as trees, shrubs, and grass are shown as green; and constructed features such as buildings and streets are shown as black."
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "we associate certain colors with certain real-world things: blue (water), green (forest), and red (fire or heat)"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    },
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "lakes, streams, irrigation ditches, and other hydrographic features (blue); land grids and important roads (red); and other roads and trails, railroads, boundaries, and other cultural features (black)"
+    }
+   ]
+  },
+  {
+   "id": "maps-symbols-5",
+   "type": "pick",
+   "ask": "One map marks campgrounds with a red tent. Another uses a white tent on a black square. What's the likeliest reason?",
+   "options": [
+    "Each mapmaker chose a different symbol",
+    "One of the two maps has a mistake",
+    "The red one is closed for the season",
+    "White tents are for smaller campgrounds"
+   ],
+   "answer": 0,
+   "why": "Mapmakers can choose different marks for the same feature. Check each key before you draw conclusions about the campground's size or whether it's open.",
+   "sources": [
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "within the same series, maps may have slightly different symbols for the same feature"
+    },
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "b. picnic area (symbol picnic table), c. campground (symbol tent)"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    },
+    {
+     "name": "USGS, What Do Maps Show? Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70039472/lesson-3.pdf",
+     "quote": "Mapmakers choose to emphasize different characteristics depending on the intended use of the map."
+    }
+   ]
+  },
+  {
+   "id": "maps-symbols-6",
+   "type": "recall",
+   "say": true,
+   "ask": "You know one map's symbols by heart. Why check the key when you pick up a different map?",
+   "answer": "The new map might use different symbols, or use the same symbol to mean something else.",
+   "ideas": [
+    {
+     "text": "Symbols can differ from map to map",
+     "words": [
+      "different (?:map )?(?:symbol|meaning|\\bmark|color|\\bline|\\bicon|\\bkey|legend|convention)|\\bchang|\\bvary|\\bvarie|not the same|\\bown (?:symbols|legend|marks|\\bkey)|something else|isn.t the same|aren.t the same|not match|not universal|\\bmean .{0,16}different|\\b(?:symbols?|meanings?|icons?|marks?) .{0,15}differ|\\bused differently|\\bnot standardized|\\bnot consistent|\\bnot always|\\bdon.t always|\\bdoesn.t always|\\bvarying|\\bnot be the same|\\bnot (?:all|every) maps? .{0,25}same (?:symbol|meaning|\\bmark|\\bicon|\\bsign|\\bcolor|\\bkey|legend)|\\b(?:don.t|doesn.t|not) (?:all )?(?:\\buse|\\bhave) the same (?:symbol|meaning|\\bmark|\\bicon|\\bsign|\\bcolor|\\bkey|legend)|\\b(?:don.t|doesn.t|not) mean the same|\\b(?:aren.t|isn.t) always the same(?! (?:size|scale))",
+      "^(?!(?![\\s\\S]*\\bnot (?:all|every) maps?)[\\s\\S]*(?:\\b(?:every|all) maps? (?!don.t|do not|doesn.t|does not|might not|may not|won.t).{0,45}(?:same|identical) (?:symbols|meanings|marks)(?!.*(?:different|\\bvary|change))))",
+      "^(?![\\s\\S]*(?:\\b(?:never|\\bnot|don.t|doesn.t) (?:change|\\bvary|differ)\\b|\\b(?:symbols?|meanings?|marks?) (?:are|\\bis|mean) (?:always )?(?:identical|the same)\\b(?!.*(?:different|\\bvary|change|something else))|\\b(?:(?:symbols?|marks?|icons?) always mean the same|cannot be the same|not be the same (?:size|scale))\\b))"
+     ]
+    },
+    {
+     "text": "A familiar mark can have a different meaning",
+     "words": [
+      "symbol|\\bmean|\\bmark|\\bline|\\bcolor|\\bstand|\\bicon|\\bsign|convention|\\blegend|\\bkey\\b",
+      "^(?!(?![\\s\\S]*\\bnot (?:all|every) maps?)[\\s\\S]*(?:\\b(?:every|all) maps? (?!don.t|do not|doesn.t|does not|might not|may not|won.t).{0,45}(?:same|identical) (?:symbols|meanings|marks)(?!.*(?:different|\\bvary|change))))",
+      "^(?![\\s\\S]*(?:\\b(?:never|\\bnot|don.t|doesn.t) (?:change|\\bvary|differ)\\b|\\b(?:symbols?|meanings?|marks?) (?:are|\\bis|mean) (?:always )?(?:identical|the same)\\b(?!.*(?:different|\\bvary|change|something else))|\\b(?:(?:symbols?|marks?|icons?) always mean the same|cannot be the same|not be the same (?:size|scale))\\b))"
+     ]
+    }
+   ],
+   "why": "A familiar mark can fool you. The key tells you what the mapmaker meant by it on this particular map.",
+   "sources": [
+    {
+     "name": "USGS, Topographic Map Symbols",
+     "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+     "quote": "within the same series, maps may have slightly different symbols for the same feature"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "On a map, symbols are identified in an area called the legend."
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "The legend lists the symbols used and explains what is being mapped."
+    },
+    {
+     "name": "National Park Service, Pinnacles brochure",
+     "url": "https://www.nps.gov/pinn/planyourvisit/park-brochure.htm",
+     "quote": "a. maintained trail (symbol black dashed line)"
+    },
+    {
+     "name": "National Park Service, Mount Rainier brochure",
+     "url": "https://www.nps.gov/mora/planyourvisit/park-brochure.htm",
+     "quote": "Pacific Crest Trail (symbol - purple bold dashed line)"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

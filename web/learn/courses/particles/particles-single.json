@@ -1,0 +1,802 @@
+{
+ "id": "particles-single",
+ "name": "Can a single particle melt?",
+ "hook": "A small chip of ice can melt. How far can you take that idea?",
+ "photo": {
+  "file": "particles-creek.jpg",
+  "alt": "Icicles hanging from the lip of a waterfall",
+  "shows": "A frozen waterfall on Wappinger Creek, New York.",
+  "by": "Juliancolton",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Frozen_Wappinger_Creek.JPG"
+ },
+ "guess": "particles-single-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "particles-single-1"
+  },
+  {
+   "do": "read",
+   "title": "The smallest chip",
+   "text": [
+    "Break off the tip of an icicle and you still have ice. Since even a small chip can melt, it's tempting to think each molecule can melt too.",
+    "But what makes ice solid is the way many water molecules hold their places beside one another. A molecule on its own has no neighbors, so there's no solid arrangement to melt."
+   ],
+   "photo": {
+    "file": "particles-creek.jpg",
+    "alt": "Icicles hanging from the lip of a waterfall",
+    "shows": "A frozen waterfall on Wappinger Creek, New York.",
+    "by": "Juliancolton",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Frozen_Wappinger_Creek.JPG"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Chemical axioms",
+     "url": "https://edu.rsc.org/download?ac=527332",
+     "quote": "molecular level particles should not be said to melt during melting, or expand during thermal expansion"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "There is no such thing as liquid particles, just the particle arrangement of a liquid state."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "Water is an example of a compound which is found naturally in all three states of matter – ice as a solid, water as a liquid and water vapour as a gas."
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-single-1"
+  },
+  {
+   "do": "sort",
+   "ask": "Which descriptions can apply to one water molecule, and which need a group?",
+   "bins": [
+    "One can do it",
+    "Needs a group"
+   ],
+   "items": [
+    {
+     "name": "Move through space",
+     "bin": 0,
+     "why": "One molecule can travel."
+    },
+    {
+     "name": "Melt into liquid water",
+     "bin": 1,
+     "why": "A solid arrangement breaks up."
+    },
+    {
+     "name": "Have a particular speed",
+     "bin": 0,
+     "why": "You can follow a single molecule."
+    },
+    {
+     "name": "Form a repeating pattern of neighbors",
+     "bin": 1,
+     "why": "A pattern needs other molecules."
+    }
+   ],
+   "why": "You can track one molecule's motion. To decide whether you have ice, you also need to know how the neighbors are arranged.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Chemical axioms",
+     "url": "https://edu.rsc.org/download?ac=527332",
+     "quote": "molecular level particles should not be said to melt during melting, or expand during thermal expansion"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "There is no such thing as liquid particles, just the particle arrangement of a liquid state."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-single-2"
+  },
+  {
+   "do": "read",
+   "title": "Same molecule, different neighbors",
+   "text": [
+    "Look at the frost tracing the strands of this web. If some of that ice melts, the water molecules can change neighbors without changing their own size or shape.",
+    "The same water molecules can also end up in a gas. When water boils, the big gaps in the vapor come from the molecules spreading apart. Drawing each one bigger would give the wrong idea."
+   ],
+   "photo": {
+    "file": "particles-web.jpg",
+    "alt": "White ice crystals tracing the strands of a spiderweb",
+    "shows": "Frost on a web.",
+    "by": "Heggyhomolit",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Frostweb.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "A common misconception is assuming particles have the same property as the substance they make up; that they can expand, contract, melt, boil, etc. Learners need to realise that the particles stay the same."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquid → gas (eg water to steam) is known as boiling."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "Boiling point – the temperature at which the substance changes from a liquid to a gas or vapour"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "Water is an example of a compound which is found naturally in all three states of matter – ice as a solid, water as a liquid and water vapour as a gas."
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical axioms",
+     "url": "https://edu.rsc.org/download?ac=527332",
+     "quote": "molecular level particles should not be said to melt during melting, or expand during thermal expansion"
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-single-3"
+  },
+  {
+   "do": "order",
+   "ask": "You melt ice completely and then boil the liquid into vapor. Order these views of the water molecules.",
+   "first": "Ice at the start",
+   "last": "Vapor at the end",
+   "items": [
+    {
+     "name": "Vibrating in a repeating pattern",
+     "value": "Solid"
+    },
+    {
+     "name": "Sliding past close neighbors",
+     "value": "Liquid"
+    },
+    {
+     "name": "Traveling across large gaps",
+     "value": "Gas"
+    }
+   ],
+   "why": "The molecules stay water molecules through both changes. It's their motion and their arrangement that tell you which state you're looking at.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "Water is an example of a compound which is found naturally in all three states of matter – ice as a solid, water as a liquid and water vapour as a gas."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "When a solid reaches its melting point, it gains energy and turns into a liquid (melting). The forces between particles are overcome and the particles can slide past each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquid → gas (eg water to steam) is known as boiling."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "Boiling point – the temperature at which the substance changes from a liquid to a gas or vapour"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Can one molecule be hot?",
+   "text": [
+    "You can measure the temperature of a whole ice cube. In the particle model, even though a single molecule has energy, it doesn't have a temperature of its own.",
+    "It's easiest to see why in a gas. Temperature tells you about the energy of motion averaged over the molecules. When you warm the gas, they move faster on average."
+   ],
+   "photo": {
+    "file": "particles-tray.jpg",
+    "alt": "Ice cubes beside a partly emptied tray",
+    "shows": "The loose cubes still have the shape of the pockets in the tray.",
+    "by": "Prácticas Intraescolares",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hielos.jpg"
+   },
+   "sources": [
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The atoms do not themselves have a temperature. The only effect that temperature has on them is how fast they move."
+    },
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "The temperature of a gas is a measure of the average translational kinetic energy of the molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "temperature is a measure of average kinetic energy of the particles (how much the particles are moving on average)."
+    },
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "In a hot gas, the molecules move faster than in a cold gas"
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter and particle theory",
+     "url": "https://edu.rsc.org/cpd/states-of-matter-and-particle-theory/3010239.article",
+     "quote": "As temperature increases, the particles move faster."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The temperature of a gas is a measure of the mean kinetic energy of the gas."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "Small molecules, like the molecules of air, also do not change with temperature, except that they can move and rotate."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The individual molecules possess the standard physical properties of mass, momentum, and energy."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "Temperature is a macroscopic property of matter"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "The particles in a hot liquid have more energy and move more than the particles in a cold liquid."
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "You get one glimpse of a single air molecule in motion. Which details describe the molecule itself, and which describe the whole sample?",
+   "bins": [
+    "One molecule",
+    "Whole sample"
+   ],
+   "items": [
+    {
+     "name": "Its speed",
+     "bin": 0,
+     "why": "You can measure one speed."
+    },
+    {
+     "name": "The temperature of the gas",
+     "bin": 1,
+     "why": "You need an average over the gas."
+    },
+    {
+     "name": "Its direction of travel",
+     "bin": 0,
+     "why": "One path has a direction."
+    },
+    {
+     "name": "The average energy of motion across the sample",
+     "bin": 1,
+     "why": "One measurement can't give the average."
+    }
+   ],
+   "why": "A single molecule can have a speed and direction. Temperature depends on how the collection moves, so one molecule's speed won't give it to you.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "The temperature of a gas is a measure of the average translational kinetic energy of the molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "temperature is a measure of average kinetic energy of the particles (how much the particles are moving on average)."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The atoms do not themselves have a temperature. The only effect that temperature has on them is how fast they move."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-single-4"
+  },
+  {
+   "do": "ask",
+   "q": "particles-single-5"
+  },
+  {
+   "do": "ask",
+   "q": "particles-single-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Cover the neighbors",
+   "text": [
+    "Cover all but one molecule in a drawing of ice. You can't tell whether the drawing shows ice or liquid water from that one molecule, because its size and shape are the same in both."
+   ],
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "A common misconception is assuming particles have the same property as the substance they make up; that they can expand, contract, melt, boil, etc. Learners need to realise that the particles stay the same."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "NASA Glenn, States of Matter",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/state.html",
+     "quote": "A molecule of water vapor has the same chemical composition, H2O, as a molecule of liquid water or a molecule of ice."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "There is no such thing as liquid particles, just the particle arrangement of a liquid state."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Uncover them and watch",
+   "text": [
+    "If the molecules jiggle around fixed spots in a pattern, you're looking at ice. When they start slipping past one another while still close together, you're watching the ice melt."
+   ],
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "When a solid reaches its melting point, it gains energy and turns into a liquid (melting). The forces between particles are overcome and the particles can slide past each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy"
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "particles-single-1",
+   "type": "pick",
+   "ask": "You take a single water molecule away from all the others in an ice cube. Can that molecule melt on its own?",
+   "options": [
+    "No, melting needs a group of molecules",
+    "Yes, if it absorbs enough heat",
+    "Yes, because each molecule is a tiny ice cube",
+    "No, because a lone molecule can't move"
+   ],
+   "answer": 0,
+   "why": "Melting is what happens when the arrangement in a piece of ice breaks up. A lone molecule has no arrangement to lose, however much energy it takes in.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Chemical axioms",
+     "url": "https://edu.rsc.org/download?ac=527332",
+     "quote": "molecular level particles should not be said to melt during melting, or expand during thermal expansion"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "A common misconception is assuming particles have the same property as the substance they make up; that they can expand, contract, melt, boil, etc. Learners need to realise that the particles stay the same."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    }
+   ]
+  },
+  {
+   "id": "particles-single-2",
+   "type": "recall",
+   "say": true,
+   "ask": "Why can a chip of ice melt while a lone water molecule can't?",
+   "answer": "The chip has many molecules in a fixed pattern. When it melts, they can move past one another.",
+   "ideas": [
+    {
+     "text": "Many molecules held in place",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:(?:a|\\bone|\\beach|every) molecule melts|molecules melt|each melts?\\b|lone molecule can melt|they stay fixed|they stay in place|(?:cannot|can't) move past (?:each|one another)))[\\s\\S]*(?:pattern|arrang|lattice|fixed|\\bheld|structure|locked|neighbo|group|several|collection|\\bmany|lots of|together|multiple|other molecules)"
+     ]
+    },
+    {
+     "text": "The pattern gives way",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:(?:a|\\bone|\\beach|every) molecule melts|molecules melt|each melts?\\b|lone molecule can melt|they stay fixed|they stay in place|(?:cannot|can't) move past (?:each|one another)))[\\s\\S]*(?:past|slide|freely|\\bslip|change.{0,8}(?:place|position|neighbor)|break.{0,6}(?:up|\\bdown|apart)|lose.{0,15}(?:pattern|structure)|rearrang|move around|\\bflow|moves? relative|can move|no other molecules|change.{0,10}(?:arrangement|pattern|structure)|nothing to (?:melt|change)|no (?:neighbo|pattern|arrangement|structure))"
+     ]
+    }
+   ],
+   "why": "Melting is a change in how the molecules move relative to one another. You need more than one for that comparison.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In solids, the particles are very close together in a regular pattern. The particles vibrate around a fixed position. Solids have a fixed shape."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In solid matter, molecules are closely packed very closely together; the molecules can vibrate but they do not move freely. A solid has a definite shape and volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter",
+     "url": "https://edu.rsc.org/states-of-matter/everything-you-need-to-teach-states-of-matter/4021964.article",
+     "quote": "When a solid reaches its melting point, it gains energy and turns into a liquid (melting). The forces between particles are overcome and the particles can slide past each other"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "For matter to change from a solid to a liquid, or a liquid to a gas, requires additional energy"
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "Royal Society of Chemistry, Chemical axioms",
+     "url": "https://edu.rsc.org/download?ac=527332",
+     "quote": "molecular level particles should not be said to melt during melting, or expand during thermal expansion"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "There is no such thing as liquid particles, just the particle arrangement of a liquid state."
+    }
+   ]
+  },
+  {
+   "id": "particles-single-3",
+   "type": "pick",
+   "ask": "A drawing shows a water molecule as a small circle in ice. How should the same molecule look in liquid water?",
+   "options": [
+    "The same size, free to change neighbors",
+    "Larger, because the ice took in heat",
+    "Smaller, to squeeze between other molecules",
+    "A different shape that matches the container"
+   ],
+   "answer": 0,
+   "why": "The water changes shape when it flows around a container. The molecule keeps its size and shape as it moves past its neighbors.",
+   "sources": [
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "A water molecule in liquid water and a water molecule in ice have the same shape and size, and only differ in that in ice the molecules wiggle in place, while in water they manage to sneak past each other"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "A common misconception is assuming particles have the same property as the substance they make up; that they can expand, contract, melt, boil, etc. Learners need to realise that the particles stay the same."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquids can flow and take the shape of their container, because their particles can move around each other."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    }
+   ]
+  },
+  {
+   "id": "particles-single-4",
+   "type": "pick",
+   "ask": "You know the speed of one air molecule at one instant. What else would you need to judge how hot the gas is?",
+   "options": [
+    "The average energy of motion across the gas",
+    "Which way that one molecule is going",
+    "The shape of that one molecule",
+    "The distance from that molecule to the wall"
+   ],
+   "answer": 0,
+   "why": "Even a very precise speed tells you about just that one molecule. The temperature depends on an average over the gas.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "The temperature of a gas is a measure of the average translational kinetic energy of the molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "temperature is a measure of average kinetic energy of the particles (how much the particles are moving on average)."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The temperature of a gas is a measure of the mean kinetic energy of the gas."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Ideal Gas Law",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/idegas.html",
+     "quote": "The temperature is taken to be proportional to this average kinetic energy"
+    }
+   ]
+  },
+  {
+   "id": "particles-single-5",
+   "type": "recall",
+   "say": true,
+   "ask": "You warm a sealed sample of air in a rigid jar. What happens to the average speed of its molecules and to their size in the particle model?",
+   "answer": "They move faster on average, and their size stays the same.",
+   "ideas": [
+    {
+     "text": "Higher average speed",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:slower|slow down|same speed|speed stays|speed decreases|don't move faster|not faster|no faster|speed doesn't change|size increases|size goes up|size decreases|(?:and |they |also )(?:(?:get|become) (?:bigger|larger|smaller)|swell|expand|grow)))[\\s\\S]*(?:faster|quicker|more quickly|speed.{0,13}(?:up|increas|\\brise|higher|goes up)|higher.{0,9}speed|move more|more rapid)"
+     ]
+    },
+    {
+     "text": "No swelling",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:slower|slow down|same speed|speed stays|speed decreases|don't move faster|not faster|no faster|speed doesn't change|size increases|size goes up|size decreases|(?:and |they |also )(?:(?:get|become) (?:bigger|larger|smaller)|swell|expand|grow)))[\\s\\S]*(?:same size|size.{0,20}(?:same|unchanged|constant|doesn't change|does not change|stays put)|(?:don't|do not|doesn't|does not|won't|never|\\bno|without) (?:get(?:ting)? (?:bigger|larger)|growing|swelling|expanding|\\bgrow|expand|swell|change size|change in size)|unchanged size|size.{0,6}same|no change to.{0,8}size|no change in.{0,8}size|size is unaffected|size remains|stay the same|remain the same|no bigger|no larger)"
+     ]
+    }
+   ],
+   "why": "Heating the gas increases the average energy of motion. Drawing larger molecules would confuse a change in motion with a change in size.",
+   "sources": [
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "Small molecules, like the molecules of air, also do not change with temperature, except that they can move and rotate."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "A common misconception is assuming particles have the same property as the substance they make up; that they can expand, contract, melt, boil, etc. Learners need to realise that the particles stay the same."
+    },
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "In a hot gas, the molecules move faster than in a cold gas"
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter and particle theory",
+     "url": "https://edu.rsc.org/cpd/states-of-matter-and-particle-theory/3010239.article",
+     "quote": "As temperature increases, the particles move faster."
+    },
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "The temperature of a gas is a measure of the average translational kinetic energy of the molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "temperature is a measure of average kinetic energy of the particles (how much the particles are moving on average)."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "The particles in a hot liquid have more energy and move more than the particles in a cold liquid."
+    }
+   ]
+  },
+  {
+   "id": "particles-single-6",
+   "type": "pick",
+   "ask": "You're drawing a mystery substance whose particles move past close neighbors. A friend says each particle is a little drop of liquid. What should your drawing show?",
+   "options": [
+    "A group flowing as its particles trade places",
+    "Each particle as a smaller drop of liquid",
+    "Every particle fixed in a neat row",
+    "Wide gaps between all the particles"
+   ],
+   "answer": 0,
+   "why": "A liquid drop already contains a group of particles. What makes the group liquid is that the particles stay close while changing neighbors.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "There is no such thing as liquid particles, just the particle arrangement of a liquid state."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In liquids, the particles are very close together and are randomly arranged, but still touching. The particles move around each other"
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "In a liquid, particles are closely packed but lack a regular pattern, allowing them to slide past one another. This gives liquids an indefinite shape that conforms to their container, while maintaining a fixed volume."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a liquid, molecules are also closely packed together, but there is enough space for them to move freely. A liquid has a definite volume, but it takes the shape of its container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Liquids can flow and take the shape of their container, because their particles can move around each other."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

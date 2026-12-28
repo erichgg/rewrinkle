@@ -1,0 +1,26 @@
+{
+ "id": "time",
+ "name": "How we count time",
+ "subject": "History",
+ "about": "You'll be able to say how long ago something happened, read a timeline, and put events in order from oldest to newest.",
+ "order": 8,
+ "photo": {
+  "file": "time-chart.jpg",
+  "alt": "A wide printed chart with dates along the top and colored bands for empires",
+  "shows": "Diagram: Joseph Priestley's A New Chart of History, first published in 1769. Time runs from left to right",
+  "by": "Joseph Priestley",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:A_New_Chart_of_History_color.jpg"
+ },
+ "units": [
+  {
+   "name": "How we count time",
+   "lessons": [
+    "time-units",
+    "time-line",
+    "time-lifetime",
+    "time-long-ago"
+   ]
+  }
+ ]
+}

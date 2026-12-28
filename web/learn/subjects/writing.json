@@ -20,7 +20,12 @@
             }
           ],
           "checked": "2026-12-26",
-          "lessons": [],
+          "lessons": [
+            "sentences-parts",
+            "sentences-pieces",
+            "sentences-fixing",
+            "sentences-length"
+          ],
           "skills": [],
           "plan": [
             "What every whole sentence has",

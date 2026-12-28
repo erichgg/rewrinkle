@@ -1,0 +1,637 @@
+{
+ "id": "maps-above",
+ "name": "Why maps look straight down",
+ "hook": "From one corner of a fort, how much of its shape can you see?",
+ "photo": {
+  "file": "maps-fort-map.jpg",
+  "alt": "Park map with a star-shaped fort, green lawns, paths, and blue water",
+  "shows": "The National Park Service's map of Fort McHenry",
+  "by": "National Park Service",
+  "license": "Public domain",
+  "url": "https://www.nps.gov/fomc/planyourvisit/maps.htm"
+ },
+ "guess": "maps-above-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "maps-above-1"
+  },
+  {
+   "do": "read",
+   "title": "What you can see from one corner",
+   "text": [
+    "Stand at one corner of Fort McHenry in Baltimore and you can see a brick wall with grass along the top. It's hard to tell what shape the whole fort is, because much of it is out of sight.",
+    "Climb higher and more comes into view, although familiar things can look strange. From straight above, a leafy tree can look like a round patch, and you see a building's roof."
+   ],
+   "photo": {
+    "file": "maps-fort-ravelin.jpg",
+    "alt": "A cannon above a grass-covered brick wall, with water beyond it",
+    "shows": "A view from one corner of Fort McHenry in Baltimore, Maryland, in July 1958",
+    "by": "Jack Boucher",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:July_1958_RAVELIN_FROM_NORTHEAST_BASTION_OF_FORT_-_Fort_McHenry_National_Monument_and_Historic_Shrine,_East_Fort_Avenue_at_Whetstone_Point,_Baltimore,_Independent_City,_MD_HABS_MD,4-BALT,5-9.tif"
+   },
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 1",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-1.pdf",
+     "quote": "People cannot see everything from a ground view."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 2",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-2.pdf",
+     "quote": "More objects can be seen from a higher point of view."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-3.pdf",
+     "quote": "From above, the trees may look like circles and the buildings like squares."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-3.pdf",
+     "quote": "although this is an unfamiliar view, it is the one used in most maps"
+    },
+    {
+     "name": "National Park Service, The Star Fort",
+     "url": "https://www.nps.gov/fomc/learn/historyculture/the-star-fort.htm",
+     "quote": "The walls of Fort McHenry and the buildings within were constructed of brick."
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 1",
+     "url": "https://open.lib.umn.edu/mapping/chapter/1-maps-society-and-technology/",
+     "quote": "Show an area larger than we can see. Most often, this view is from above, but not always."
+    },
+    {
+     "name": "Penn State, The Nature of Geographic Information",
+     "url": "https://courses.ems.psu.edu/natureofgeoinfo/node/1815",
+     "quote": "A planimetric (plan) view, by contrast, looks as though every position on the ground is being viewed from directly above. Scale varies in perspective views. In plan views, scale is everywhere consistent"
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "This is the same place from high above. Tap the star-shaped fort.",
+   "photo": {
+    "file": "maps-fort-air.jpg",
+    "alt": "Black-and-white photo from high above a point of land with water around it",
+    "shows": "Fort McHenry and the land around it, photographed at an angle from high above in 1984",
+    "by": "NASA/USGS",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ft._McHenry_1984_D3C1219-300947A001.jpg"
+   },
+   "x": 0.56,
+   "y": 0.37,
+   "r": 0.099,
+   "why": "From one corner you saw only part of the fort. From here you can trace all five points of the star at once.",
+   "sources": [
+    {
+     "name": "National Park Service, The Star Fort",
+     "url": "https://www.nps.gov/fomc/learn/historyculture/the-star-fort.htm",
+     "quote": "It was in the shape of a five-pointed star"
+    },
+    {
+     "name": "NASA Earth Observatory, Star-Spangled City",
+     "url": "https://earthobservatory.nasa.gov/images/84346/star-spangled-city",
+     "quote": "Fort McHenry and its star-shaped ramparts"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 2",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-2.pdf",
+     "quote": "More objects can be seen from a higher point of view."
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Look straight down at a house with a roof that overhangs the walls. The path and pond are in the open, and the tree has a thick cover of leaves. What can you see?",
+   "bins": [
+    "You can see it",
+    "It's hidden"
+   ],
+   "items": [
+    {
+     "name": "The outline of the roof",
+     "bin": 0,
+     "why": "It faces up at you"
+    },
+    {
+     "name": "The front door",
+     "bin": 1,
+     "why": "It's in an upright wall"
+    },
+    {
+     "name": "The curve of the path",
+     "bin": 0,
+     "why": "It lies flat on the ground"
+    },
+    {
+     "name": "The trunk beneath the leaves",
+     "bin": 1,
+     "why": "The leaves cover it"
+    },
+    {
+     "name": "The shape of the pond",
+     "bin": 0,
+     "why": "It lies flat on the ground"
+    },
+    {
+     "name": "The windows in the walls",
+     "bin": 1,
+     "why": "They face sideways"
+    }
+   ],
+   "why": "You can trace the outlines of the roof, path, and pond from above. The overhanging roof hides the walls below it, and the leaves hide the trunk.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-3.pdf",
+     "quote": "From above, the trees may look like circles and the buildings like squares."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 2",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-2.pdf",
+     "quote": "Note that with the tree, you now see less of the trunk and branches."
+    },
+    {
+     "name": "Penn State, The Nature of Geographic Information",
+     "url": "https://courses.ems.psu.edu/natureofgeoinfo/node/1815",
+     "quote": "A planimetric (plan) view, by contrast, looks as though every position on the ground is being viewed from directly above. Scale varies in perspective views. In plan views, scale is everywhere consistent"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-above-2"
+  },
+  {
+   "do": "read",
+   "title": "The trouble with a tilted view",
+   "text": [
+    "This painting shows the same fort from above and off to one side. You get roofs and walls together, so it's good for showing what a place is like.",
+    "In a tilted view, things look smaller the farther away they are, so it's hard to judge distance. An inch across the foreground can cover less ground than an inch farther back. A town map drawn to scale shows each spot as if you were right above it, so an inch covers about the same distance anywhere on the page."
+   ],
+   "photo": {
+    "file": "maps-fort-painting.jpg",
+    "alt": "Painting of a star-shaped fort seen from above and to one side, with ships in the distance",
+    "shows": "A crop of a National Park Service illustration showing Fort McHenry during the bombardment of 1814",
+    "by": "National Park Service, L. Kenneth Townsend",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Fort_McHenry_National_Monument_and_Historic_Shrine,_Maryland_LOC_2010588166.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA, The Rule of 57",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1929/determining_apdxA_ruleof57.pdf",
+     "quote": "The farther away an object is, the smaller it appears."
+    },
+    {
+     "name": "Penn State, The Nature of Geographic Information",
+     "url": "https://courses.ems.psu.edu/natureofgeoinfo/node/1815",
+     "quote": "A planimetric (plan) view, by contrast, looks as though every position on the ground is being viewed from directly above. Scale varies in perspective views. In plan views, scale is everywhere consistent"
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "gives an impression of three-dimensional relationships and is not planimetrically accurate"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 2",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-2.pdf",
+     "quote": "one can now see both the side and the top of these items"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-above-1"
+  },
+  {
+   "do": "ask",
+   "q": "maps-above-3"
+  },
+  {
+   "do": "read",
+   "title": "More than a photo from the sky",
+   "text": [
+    "Look for the parking lots on this map. You can find them by the letter P, but you won't see the cars. A photo might show you the cars parked there at that moment, even though they could all be gone tomorrow.",
+    "The mapmaker picked out what visitors need and added labels like East Lawn. A photo can show you the grass, but how would you know what to call it?"
+   ],
+   "photo": {
+    "file": "maps-fort-map.jpg",
+    "alt": "Park map with a star-shaped fort, green lawns, paths, and blue water",
+    "shows": "The National Park Service's map of Fort McHenry",
+    "by": "National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/fomc/planyourvisit/maps.htm"
+   },
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "only a permanent feature or object on the ground would be included on a map. Consequently, things such as the animals or people would not be included on a map or in the legend."
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "They should not include all the information you would see in a photograph or on the ground."
+    },
+    {
+     "name": "Penn State, Cartography and Visualization",
+     "url": "https://courses.ems.psu.edu/geog486/book/export/html/6",
+     "quote": "map graphics are often augmented with text, either on the map itself (as in map labels), or in the margins"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 5",
+     "url": "https://open.lib.umn.edu/mapping/chapter/5-simplification/",
+     "quote": "A mapmaker has to choose what features of the map are most important to include and what can be simplified."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-3.pdf",
+     "quote": "A map is a drawing, usually on a flat surface, of a part of the Earth."
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Compare a plain overhead photo with a park map like the one you just saw. Where would you expect each detail?",
+   "bins": [
+    "In the photo",
+    "On the map"
+   ],
+   "items": [
+    {
+     "name": "The shadow of a tree",
+     "bin": 0,
+     "why": "It moves all day"
+    },
+    {
+     "name": "A trail name printed beside a sample dashed line",
+     "bin": 1,
+     "why": "Someone wrote it in"
+    },
+    {
+     "name": "A person on the lawn",
+     "bin": 0,
+     "why": "A photo can catch someone walking by"
+    },
+    {
+     "name": "A symbol for a restroom",
+     "bin": 1,
+     "why": "Someone drew it in"
+    },
+    {
+     "name": "A parked car",
+     "bin": 0,
+     "why": "The car could move"
+    },
+    {
+     "name": "A bar showing how long 200 feet is",
+     "bin": 1,
+     "why": "Someone drew it in"
+    }
+   ],
+   "why": "The photo catches what was there at that moment. A visitor map usually leaves out passing details and adds labels and symbols to help you find your way.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "only a permanent feature or object on the ground would be included on a map. Consequently, things such as the animals or people would not be included on a map or in the legend."
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "They should not include all the information you would see in a photograph or on the ground."
+    },
+    {
+     "name": "Penn State, Cartography and Visualization",
+     "url": "https://courses.ems.psu.edu/geog486/book/export/html/6",
+     "quote": "map graphics are often augmented with text, either on the map itself (as in map labels), or in the margins"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 3",
+     "url": "https://open.lib.umn.edu/mapping/chapter/3-scale-and-projections/",
+     "quote": "Scale bars are graphical representations of distance on a map."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "On a map, symbols are identified in an area called the legend."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-above-4"
+  },
+  {
+   "do": "ask",
+   "q": "maps-above-5"
+  },
+  {
+   "do": "ask",
+   "q": "maps-above-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "A mug on a table",
+   "text": [
+    "Look at a round mug from the side with its handle facing left and you'll see its height and its handle. Lean over until you're right above it, and it turns into a circle with a small bump. You've lost the height, but you can now see exactly where it sits on the table, which is what a map is for."
+   ],
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 2",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-2.pdf",
+     "quote": "The appearance of objects change as the view point changes."
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "a drawing that shows what places look like from above and where they are located"
+    },
+    {
+     "name": "Penn State, The Nature of Geographic Information",
+     "url": "https://courses.ems.psu.edu/natureofgeoinfo/node/1815",
+     "quote": "A planimetric (plan) view, by contrast, looks as though every position on the ground is being viewed from directly above. Scale varies in perspective views. In plan views, scale is everywhere consistent"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Two streets the same length",
+   "text": [
+    "Suppose two equally long, parallel streets run across your view, and you photograph them from a hill. The far one comes out shorter in the picture, because distant things look smaller. A street map drawn to scale makes them the same length, so you can compare them with a ruler."
+   ],
+   "sources": [
+    {
+     "name": "NASA, The Rule of 57",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1929/determining_apdxA_ruleof57.pdf",
+     "quote": "The farther away an object is, the smaller it appears."
+    },
+    {
+     "name": "Penn State, The Nature of Geographic Information",
+     "url": "https://courses.ems.psu.edu/natureofgeoinfo/node/1815",
+     "quote": "A planimetric (plan) view, by contrast, looks as though every position on the ground is being viewed from directly above. Scale varies in perspective views. In plan views, scale is everywhere consistent"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 7",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-7.pdf",
+     "quote": "The scale of the map is the relationship between a distance on the map and actual distance on the ground."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "maps-above-1",
+   "type": "pick",
+   "ask": "Why do most maps show a place from straight above?",
+   "options": [
+    "So distances aren't distorted by a slanted view",
+    "So you can see what the buildings look like",
+    "Because maps are traced from satellite photos",
+    "Because it's the view we're most used to"
+   ],
+   "answer": 0,
+   "why": "In a tilted photo, distant things look smaller, so you can't compare lengths directly. A town map drawn to scale keeps distances in proportion, even though the tilted view shows you more of each building.",
+   "sources": [
+    {
+     "name": "Penn State, The Nature of Geographic Information",
+     "url": "https://courses.ems.psu.edu/natureofgeoinfo/node/1815",
+     "quote": "A planimetric (plan) view, by contrast, looks as though every position on the ground is being viewed from directly above. Scale varies in perspective views. In plan views, scale is everywhere consistent"
+    },
+    {
+     "name": "NASA, The Rule of 57",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1929/determining_apdxA_ruleof57.pdf",
+     "quote": "The farther away an object is, the smaller it appears."
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "gives an impression of three-dimensional relationships and is not planimetrically accurate"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-3.pdf",
+     "quote": "Many maps show an overhead view."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-3.pdf",
+     "quote": "although this is an unfamiliar view, it is the one used in most maps"
+    }
+   ]
+  },
+  {
+   "id": "maps-above-2",
+   "type": "pick",
+   "ask": "You're drawing a room from straight above. A table has a solid rectangular top with four legs tucked underneath. How should you draw it?",
+   "options": [
+    "As a rectangle with no legs showing",
+    "As a rectangle with four legs below it",
+    "As a thin flat line with two legs",
+    "As a square, whatever its real shape"
+   ],
+   "answer": 0,
+   "why": "The top hides the legs when you're right over it. Drawing legs is tempting because that's how a table looks from across the room, but then you've switched to a side view.",
+   "sources": [
+    {
+     "name": "Penn State, The Nature of Geographic Information",
+     "url": "https://courses.ems.psu.edu/natureofgeoinfo/node/1815",
+     "quote": "A planimetric (plan) view, by contrast, looks as though every position on the ground is being viewed from directly above. Scale varies in perspective views. In plan views, scale is everywhere consistent"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-3.pdf",
+     "quote": "From above, the trees may look like circles and the buildings like squares."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 2",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-2.pdf",
+     "quote": "The appearance of objects change as the view point changes."
+    }
+   ]
+  },
+  {
+   "id": "maps-above-3",
+   "type": "recall",
+   "say": true,
+   "ask": "A picture shows a town from above, but at a slant. Why is it hard to judge distances in it?",
+   "answer": "Things farther away look smaller, so the same length on the picture covers more ground in the distance than it does up close.",
+   "ideas": [
+    {
+     "text": "Far things look smaller",
+     "words": [
+      "\\bfar|\\bfurther|\\bdistan|\\baway|\\bback|\\bclose|\\bnear",
+      "small|shrink|shrunk|\\btiny|\\bless (?:big|large)|\\bclose.{0,25}\\b(?:bigger|larger)|\\bnear.{0,25}\\b(?:bigger|larger)",
+      "^(?![\\s\\S]*(?:\\b(?:far|farther|further|distant|faraway)\\b(?:(?!\\bnear|\\bclose|small).){0,35}\\b(?:larger|bigger)|\\b(?:close|\\bnear)\\w*(?:(?!\\bfar|further|\\baway|bigger|larger).){0,35}\\b(?:small|\\btiny|shrink)))"
+     ]
+    },
+    {
+     "text": "So one length means different distances",
+     "words": [
+      "differ|varies|\\bvary|chang|uneven|inconsisten|more ground|more distance|less ground|less distance|distort|isn't constant|isn't uniform|not constant|not uniform|can't compare|cannot compare|\\bvar[yi]|not the same|isn.t the same|\\bmore land|\\bless land|\\bmore space|\\bless space|\\bunequal|\\bnot fixed",
+      "^(?![\\s\\S]*(?:\\b(?:far|farther|further|distant|faraway)\\b(?:(?!\\bnear|\\bclose|small).){0,35}\\b(?:larger|bigger)|\\b(?:close|\\bnear)\\w*(?:(?!\\bfar|further|\\baway|bigger|larger).){0,35}\\b(?:small|\\btiny|shrink)))"
+     ]
+    }
+   ],
+   "why": "In a slanted view, a street in the back can be as long as one in front and look half the size. On a town map drawn to scale, they'd match.",
+   "sources": [
+    {
+     "name": "NASA, The Rule of 57",
+     "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/downloads/lessons/1929/determining_apdxA_ruleof57.pdf",
+     "quote": "The farther away an object is, the smaller it appears."
+    },
+    {
+     "name": "Penn State, The Nature of Geographic Information",
+     "url": "https://courses.ems.psu.edu/natureofgeoinfo/node/1815",
+     "quote": "A planimetric (plan) view, by contrast, looks as though every position on the ground is being viewed from directly above. Scale varies in perspective views. In plan views, scale is everywhere consistent"
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "gives an impression of three-dimensional relationships and is not planimetrically accurate"
+    }
+   ]
+  },
+  {
+   "id": "maps-above-4",
+   "type": "pick",
+   "ask": "You have a sharp overhead photo of a town. What would help you turn it into a map for finding streets by name?",
+   "options": [
+    "Someone to choose what matters and label it",
+    "Brighter colors and a much sharper camera",
+    "A second photo taken from the side",
+    "Every car and person drawn in by hand"
+   ],
+   "answer": 0,
+   "why": "You already have a clear view of the streets from above. What helps you find a particular one is a label with its name.",
+   "sources": [
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 5",
+     "url": "https://open.lib.umn.edu/mapping/chapter/5-simplification/",
+     "quote": "A mapmaker has to choose what features of the map are most important to include and what can be simplified."
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "They should not include all the information you would see in a photograph or on the ground."
+    },
+    {
+     "name": "Penn State, Cartography and Visualization",
+     "url": "https://courses.ems.psu.edu/geog486/book/export/html/6",
+     "quote": "map graphics are often augmented with text, either on the map itself (as in map labels), or in the margins"
+    }
+   ]
+  },
+  {
+   "id": "maps-above-5",
+   "type": "recall",
+   "say": true,
+   "ask": "How does a street map differ from a plain overhead photo of the same town?",
+   "answer": "A mapmaker leaves things out, like cars, people, and shadows, and adds things a photo doesn't have, like names and symbols.",
+   "ideas": [
+    {
+     "text": "Maps leave things out",
+     "words": [
+      "\\bleaves? out|\\bleav\\w* .{1,35}out|\\bleft out|\\bomit|missing|\\bremov|choos|\\bchose|\\bpick|\\bselect|simplif|\\bno cars|\\bno people|\\bno shadows|\\bdoesn't show|\\bnot show|\\bmaps? (?:doesn't|don't|does not|do not) (?:\\bshow|\\bhave|include)|\\bskip|\\bcut out|\\bfilter|\\bexclude|\\bignore|\\bfewer|\\bless detail|\\bhide|\\bdoes not show|\\bwhat matters|\\bonly (?:shows?|includes?|keeps?|\\bhas|\\bthe )|\\b(?:shows?|includes?|keeps?) (?:the |only )?(?:most )?important\\b|\\bimportant (?:things|features|places|details|stuff)",
+      "^(?![\\s\\S]*\\bmaps? (?:also |really |still |always )?(?:shows?|includes?|keeps?) everything\\b)",
+      "^(?![\\s\\S]*\\bmaps? (?:doesn.t|don.t|does not|do not) (?:show|\\bhave|include) (?:any )?(?:street |road |place )?(?:names?|labels?|symbols?|icons?|words)\\b)",
+      "^(?![\\s\\S]*\\bphotos? (?:has|\\bhave|shows?|includes?|\\badds?) (?:the )?(?:street |road |place )?(?:names?|labels?|symbols?|icons?)\\b)",
+      "^(?![\\s\\S]*\\bmaps? shows? (?:cars|shadows|people(?! (?:where|\\bhow|\\bwhat|\\bthe)))\\b)"
+     ]
+    },
+    {
+     "text": "Maps add names or symbols",
+     "words": [
+      "\\bname|\\blabel|symbol|\\bwords|\\btext|\\bkey\\b|legend|\\bicons?|\\bmarkings?",
+      "^(?![\\s\\S]*\\bmaps? (?:also |really |still |always )?(?:shows?|includes?|keeps?) everything\\b)",
+      "^(?![\\s\\S]*\\bmaps? (?:doesn.t|don.t|does not|do not) (?:show|\\bhave|include) (?:any )?(?:street |road |place )?(?:names?|labels?|symbols?|icons?|words)\\b)",
+      "^(?![\\s\\S]*\\bphotos? (?:has|\\bhave|shows?|includes?|\\badds?) (?:the )?(?:street |road |place )?(?:names?|labels?|symbols?|icons?)\\b)"
+     ]
+    }
+   ],
+   "why": "Both show the town from above, so they're easy to mix up. The mapmaker chooses which features to show and can label them by name.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 4",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-4.pdf",
+     "quote": "only a permanent feature or object on the ground would be included on a map. Consequently, things such as the animals or people would not be included on a map or in the legend."
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "They should not include all the information you would see in a photograph or on the ground."
+    },
+    {
+     "name": "Penn State, Cartography and Visualization",
+     "url": "https://courses.ems.psu.edu/geog486/book/export/html/6",
+     "quote": "map graphics are often augmented with text, either on the map itself (as in map labels), or in the margins"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 5",
+     "url": "https://open.lib.umn.edu/mapping/chapter/5-simplification/",
+     "quote": "A mapmaker has to choose what features of the map are most important to include and what can be simplified."
+    }
+   ]
+  },
+  {
+   "id": "maps-above-6",
+   "type": "recall",
+   "say": true,
+   "ask": "In your own words, what is a map?",
+   "answer": "It's a drawing of a place, usually as seen from above, that shows where things are.",
+   "ideas": [
+    {
+     "text": "It's a drawing of a place",
+     "words": [
+      "drawing|\\bdrawn|picture|represent|diagram|\\bsketch|\\bmodel|\\bshows|\\bshowing|depict|illustrat|visual|\\bplan\\b|\\bview\\b|\\bimage|\\blayout",
+      "\\bplace|\\bworld|\\btown|\\bcity|\\bregion|\\barea|\\bland|\\bearth|\\broom|\\bpark|\\bcountry|\\bwhere|\\blocat|\\bposition|\\blayout|\\bgeograph|\\bspace|\\barrang"
+     ]
+    },
+    {
+     "text": "It shows where things are",
+     "words": [
+      "\\bwhere|\\blocat|\\blayout|\\bposition|\\brelative|\\barrang|\\bhow to get|\\bfind|\\bwhat.s where|\\bfrom above|\\boverhead|\\bstraight down|\\bbird.s.eye"
+     ]
+    }
+   ],
+   "why": "It can be a scrap of paper with three lines on it. If it shows where things are in a place, it's doing a map's job.",
+   "sources": [
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "a drawing that shows what places look like from above and where they are located"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 1",
+     "url": "https://open.lib.umn.edu/mapping/chapter/1-maps-society-and-technology/",
+     "quote": "a map is a representation, usually on a flat surface, of an area"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 1",
+     "url": "https://open.lib.umn.edu/mapping/chapter/1-maps-society-and-technology/",
+     "quote": "Most often, this view is from above, but not always."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 3",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-3.pdf",
+     "quote": "A map is a drawing, usually on a flat surface, of a part of the Earth."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,717 @@
+{
+ "id": "time-lifetime",
+ "name": "A life beside a century",
+ "hook": "The first airplane flight and the first walk on the Moon feel like two different ages. How many lifetimes separate them?",
+ "photo": {
+  "file": "time-flight.jpg",
+  "alt": "A biplane just off the ground on a flat beach, with a man beside it",
+  "shows": "The Wright brothers' first powered flight, December 17, 1903. Orville is lying on the lower wing, and Wilbur, who ran alongside, is at the right",
+  "by": "John T. Daniels",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+ },
+ "guess": "time-lifetime-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "time-lifetime-1"
+  },
+  {
+   "do": "read",
+   "title": "From the sand to the Moon",
+   "text": [
+    "On December 17, 1903, Orville Wright flew a powered airplane about 120 feet before it came down on the sand. On July 20, 1969, people walked on the Moon for the first time.",
+    "They look like events from separate worlds, but 1969 take away 1903 is 66, so a child who was born the week of that flight could have watched the Moon landing at 65, a few months short of 66. When something seems ancient, it helps to measure it in lives."
+   ],
+   "photo": {
+    "file": "time-flight.jpg",
+    "alt": "A biplane just off the ground on a flat beach, with a man beside it",
+    "shows": "The Wright brothers' first powered flight, December 17, 1903. Orville is lying on the lower wing, and Wilbur, who ran alongside, is at the right",
+    "by": "John T. Daniels",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+   },
+   "sources": [
+    {
+     "name": "Smithsonian, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903"
+    },
+    {
+     "name": "US National Park Service, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Orville takes off with Wilbur running beside, December 17, 1903."
+    },
+    {
+     "name": "US National Park Service, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "he kept it aloft until it hit the sand about 120 feet from the rail"
+    },
+    {
+     "name": "Smithsonian, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "traveling 36 m (120 ft), with Orville piloting"
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-lifetime-5"
+  },
+  {
+   "do": "place",
+   "ask": "Jimmy Carter, the 39th U.S. president, was born in October 1924 and lived to be 100. How old was he at each of these?",
+   "unit": "His age, in years.",
+   "go": "Run his life",
+   "low": 0,
+   "high": 100,
+   "items": [
+    {
+     "name": "India independent, August 1947",
+     "value": 22,
+     "shown": "22"
+    },
+    {
+     "name": "Moon landing, July 1969",
+     "value": 44,
+     "shown": "44"
+    },
+    {
+     "name": "Berlin Wall opens, November 1989",
+     "value": 65,
+     "shown": "65"
+    },
+    {
+     "name": "21st century begins, January 2001",
+     "value": 76,
+     "shown": "76"
+    }
+   ],
+   "why": "Take the year he was born from the year of the event, then take off 1 if his October birthday hadn't come yet. One long life covers a lot of what's in a history book.",
+   "sources": [
+    {
+     "name": "Nobel Prize, James Earl Carter",
+     "url": "https://www.nobelprize.org/prizes/peace/2002/carter/facts/",
+     "quote": "Born: 1 October 1924, Plains, GA, USA Died: 29 December 2024, Plains, GA, USA"
+    },
+    {
+     "name": "US National Park Service, Remembering President Jimmy Carter",
+     "url": "https://www.nps.gov/jica/carterlanding.htm",
+     "quote": "passed away on Sunday, December 29, 2024, at 100 years old"
+    },
+    {
+     "name": "US National Park Service, Frequently Asked Questions",
+     "url": "https://www.nps.gov/jica/faqs.htm",
+     "quote": "Jimmy Carter's birthday - October 1, 1924"
+    },
+    {
+     "name": "US Office of the Historian, India",
+     "url": "https://history.state.gov/countries/india",
+     "quote": "The United States recognized the Union of India as an independent state on August 15, 1947"
+    },
+    {
+     "name": "The National Archives, UK, Partition of British India",
+     "url": "https://cdn.nationalarchives.gov.uk/documents/education/partition-of-british-india.pdf",
+     "quote": "Independence was declared on 14th and 15th August 1947"
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    },
+    {
+     "name": "US Office of the Historian, Fall of Communism in Eastern Europe",
+     "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+     "quote": "On November 9, 1989, thousands of jubilant Germans brought down the most visible symbol of division at the heart of Europe—the Berlin Wall."
+    },
+    {
+     "name": "US National Park Service, Fall of the Berlin Wall",
+     "url": "https://www.nps.gov/articles/000/b-reactor-history-room-fall-of-the-berlin-wall.htm",
+     "quote": "On November 9, 1989, after months of protests and East German refugees leaving the country, the German Democratic Republic announced that East Germans were free to visit West Germany."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 20th century comprises the years AD 1901-2000. Therefore, the 21st century began on 1 January 2001"
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "we merely arrived at the last year of the 20th century"
+    }
+   ]
+  },
+  {
+   "do": "bet",
+   "ask": "If the U.S. death rates recorded in 1900 stayed the same throughout a baby's life, how long could that baby expect to live, on average?",
+   "unit": "years",
+   "low": 10,
+   "high": 100,
+   "answer": 47,
+   "shown": "about 47 years",
+   "why": "It's less than half a century. Before you decide that people were old at 45, find out what goes into that average.",
+   "sources": [
+    {
+     "name": "CDC, Health, United States, 2017, Table 15",
+     "url": "https://www.cdc.gov/nchs/data/hus/2017/015.pdf",
+     "quote": "At birth Life expectancy in years 19003,4 47.3 46.3 48.3 47.6 46.6 48.7"
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from about 47 years in 1900 to about 77 years in 2000"
+    },
+    {
+     "name": "University of Oxford, Our World in Data, Life Expectancy",
+     "url": "https://ourworldindata.org/life-expectancy",
+     "quote": "it represents the average lifespan for a hypothetical group of people, if they experienced the same age-specific death rates throughout their whole lives as the age-specific death rates seen in that particular year"
+    },
+    {
+     "name": "CDC, United States Life Tables, 2003",
+     "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr54/nvsr54_14.pdf",
+     "quote": "the period life table presents what would happen to a hypothetical (or synthetic) cohort if it experienced throughout its entire life the mortality conditions of a particular period in time"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "What an average hides",
+   "text": [
+    "An average of 47 sounds as if people wore out in their forties, but they didn't. In 1900, at least one U.S. baby in ten died before turning 1, and deaths that early pull an average down hard.",
+    "Take one person who dies at 80 and one who dies as a newborn. Their average is 40, but neither of them came anywhere near 40. People who made it through childhood often lived well past 47."
+   ],
+   "photo": {
+    "file": "time-infants.jpg",
+    "alt": "An old newspaper page about babies, with photos of infants being fed and washed",
+    "shows": "A page of The Evening World, New York, July 14, 1906, telling mothers how to protect their babies",
+    "by": "The Evening World",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:NewsPaperArticleChildMortality-TheWorld-SaturdayEvening-1906-07-14.jpg"
+   },
+   "sources": [
+    {
+     "name": "CDC, Health, United States, 2017, Table 15",
+     "url": "https://www.cdc.gov/nchs/data/hus/2017/015.pdf",
+     "quote": "At birth Life expectancy in years 19003,4 47.3 46.3 48.3 47.6 46.6 48.7"
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from about 47 years in 1900 to about 77 years in 2000"
+    },
+    {
+     "name": "CDC, Healthier Mothers and Babies",
+     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm4838a2.htm",
+     "quote": "approximately 100 infants died before age 1 year"
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from a rate well in excess of 100 per 1,000 births at the start of the century"
+    },
+    {
+     "name": "University of Oxford, Our World in Data, Life Expectancy",
+     "url": "https://ourworldindata.org/life-expectancy",
+     "quote": "Child mortality used to be high and contributed significantly to short lifespans in the past"
+    },
+    {
+     "name": "CDC, United States Life Tables, 2003",
+     "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr54/nvsr54_14.pdf",
+     "quote": "1900, the median age at death was 58 years"
+    },
+    {
+     "name": "CDC, United States Life Tables, 2003",
+     "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr54/nvsr54_14.pdf",
+     "quote": "only 87.6 percent of infants born in 1900 survived the first year"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-lifetime-3"
+  },
+  {
+   "do": "ask",
+   "q": "time-lifetime-2"
+  },
+  {
+   "do": "read",
+   "title": "Lives laid end to end",
+   "text": [
+    "Jimmy Carter's life ran from 1924 to 2024. Put another life of 100 years before his and you're back at 1824. Put one more before that and you're at 1724, which is earlier than the Declaration of Independence in 1776.",
+    "So it takes only three very long lives to reach back past the start of the United States. Most lives are shorter than a century, so with ordinary ones you'd need a few more, but not as many as you'd expect."
+   ],
+   "photo": {
+    "file": "time-carter.jpg",
+    "alt": "A smiling man in a dark suit in front of a flag",
+    "shows": "Jimmy Carter's official portrait as president",
+    "by": "Department of Defense, Naval Photographic Center",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait2.jpg"
+   },
+   "sources": [
+    {
+     "name": "Nobel Prize, James Earl Carter",
+     "url": "https://www.nobelprize.org/prizes/peace/2002/carter/facts/",
+     "quote": "Born: 1 October 1924, Plains, GA, USA Died: 29 December 2024, Plains, GA, USA"
+    },
+    {
+     "name": "US National Park Service, Remembering President Jimmy Carter",
+     "url": "https://www.nps.gov/jica/carterlanding.htm",
+     "quote": "passed away on Sunday, December 29, 2024, at 100 years old"
+    },
+    {
+     "name": "US National Archives, Declaration of Independence",
+     "url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+     "quote": "The Continental Congress adopted the Declaration of Independence on July 4, 1776."
+    },
+    {
+     "name": "US Office of the Historian, The Declaration of Independence",
+     "url": "https://history.state.gov/milestones/1776-1783/declaration",
+     "quote": "adopted by the Continental Congress on July 4, 1776, the 13 American colonies severed their political connections to Great Britain"
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from about 47 years in 1900 to about 77 years in 2000"
+    },
+    {
+     "name": "CDC, Health, United States, 2017, Table 15",
+     "url": "https://www.cdc.gov/nchs/data/hus/2017/015.pdf",
+     "quote": "2000 76.8 74.1 79.3 77.3 74.7 79.9 71.8 68.2"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-lifetime-4"
+  },
+  {
+   "do": "order",
+   "ask": "Which of these lasted longest? Put them in order, from shortest to longest.",
+   "first": "Shortest",
+   "last": "Longest",
+   "items": [
+    {
+     "name": "From the first airplane flight to the Moon landing",
+     "value": "About 66 years"
+    },
+    {
+     "name": "The average life expected for a U.S. baby born in 2000",
+     "value": "About 77 years"
+    },
+    {
+     "name": "Jimmy Carter's life",
+     "value": "100 years"
+    },
+    {
+     "name": "From the Declaration of Independence to 2026",
+     "value": "250 years"
+    },
+    {
+     "name": "From Magna Carta to the Declaration of Independence",
+     "value": "561 years"
+    }
+   ],
+   "why": "Getting from the first airplane to the Moon took less time than one average life. Magna Carta was already more than five centuries old when the Declaration was written.",
+   "sources": [
+    {
+     "name": "US National Park Service, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Orville takes off with Wilbur running beside, December 17, 1903."
+    },
+    {
+     "name": "Smithsonian, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903"
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from about 47 years in 1900 to about 77 years in 2000"
+    },
+    {
+     "name": "CDC, Health, United States, 2017, Table 15",
+     "url": "https://www.cdc.gov/nchs/data/hus/2017/015.pdf",
+     "quote": "2000 76.8 74.1 79.3 77.3 74.7 79.9 71.8 68.2"
+    },
+    {
+     "name": "Nobel Prize, James Earl Carter",
+     "url": "https://www.nobelprize.org/prizes/peace/2002/carter/facts/",
+     "quote": "Born: 1 October 1924, Plains, GA, USA Died: 29 December 2024, Plains, GA, USA"
+    },
+    {
+     "name": "US National Park Service, Remembering President Jimmy Carter",
+     "url": "https://www.nps.gov/jica/carterlanding.htm",
+     "quote": "passed away on Sunday, December 29, 2024, at 100 years old"
+    },
+    {
+     "name": "US National Archives, Declaration of Independence",
+     "url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+     "quote": "The Continental Congress adopted the Declaration of Independence on July 4, 1776."
+    },
+    {
+     "name": "US Office of the Historian, The Declaration of Independence",
+     "url": "https://history.state.gov/milestones/1776-1783/declaration",
+     "quote": "adopted by the Continental Congress on July 4, 1776, the 13 American colonies severed their political connections to Great Britain"
+    },
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-lifetime-6"
+  },
+  {
+   "do": "ask",
+   "q": "time-lifetime-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Your own yardstick",
+   "text": [
+    "Take the oldest person you've known well, and work out the year they were born. If they turned 85 in 2010, they were born in 1925. In 1930, when they turned 5, they may have known a neighbor who turned 80 that year. That neighbor was born in 1850.",
+    "So the two lives together reach back 160 years from 2010. A century is only a little longer than one long life."
+   ],
+   "sources": [
+    {
+     "name": "Nobel Prize, James Earl Carter",
+     "url": "https://www.nobelprize.org/prizes/peace/2002/carter/facts/",
+     "quote": "Born: 1 October 1924, Plains, GA, USA Died: 29 December 2024, Plains, GA, USA"
+    },
+    {
+     "name": "US National Park Service, Remembering President Jimmy Carter",
+     "url": "https://www.nps.gov/jica/carterlanding.htm",
+     "quote": "passed away on Sunday, December 29, 2024, at 100 years old"
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from about 47 years in 1900 to about 77 years in 2000"
+    },
+    {
+     "name": "CDC, Health, United States, 2017, Table 15",
+     "url": "https://www.cdc.gov/nchs/data/hus/2017/015.pdf",
+     "quote": "2000 76.8 74.1 79.3 77.3 74.7 79.9 71.8 68.2"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "One early death, one low average",
+   "text": [
+    "Four people live to be 70, and a fifth dies as a newborn. Add up the ages and you get 280, and 280 shared among five is 56.",
+    "Nobody in that group died at 56. The average is low because of one very early death, and in 1900 there were a lot of those. When fewer babies died, the average went up, and it kept rising as older people lived longer too."
+   ],
+   "sources": [
+    {
+     "name": "CDC, Healthier Mothers and Babies",
+     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm4838a2.htm",
+     "quote": "approximately 100 infants died before age 1 year"
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from a rate well in excess of 100 per 1,000 births at the start of the century"
+    },
+    {
+     "name": "University of Oxford, Our World in Data, Life Expectancy",
+     "url": "https://ourworldindata.org/life-expectancy",
+     "quote": "Child mortality used to be high and contributed significantly to short lifespans in the past"
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from about 47 years in 1900 to about 77 years in 2000"
+    },
+    {
+     "name": "University of Oxford, Our World in Data, Life Expectancy",
+     "url": "https://ourworldindata.org/life-expectancy",
+     "quote": "large declines in mortality are seen across all age groups"
+    },
+    {
+     "name": "CDC, United States Life Tables, 2003",
+     "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr54/nvsr54_14.pdf",
+     "quote": "Between 1949–51 and 2003, improvements occurred primarily for the older population."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "time-lifetime-1",
+   "type": "pick",
+   "ask": "The first airplane flew in 1903, and people walked on the Moon in 1969. How many long human lives does it take to cover that stretch?",
+   "options": [
+    "Less than one",
+    "About two",
+    "About three",
+    "About five"
+   ],
+   "answer": 0,
+   "why": "It's about 66 years, so a child of 10 at the first flight would have been about 76 for the Moon landing. The change was so big that it's easy to think it took longer.",
+   "sources": [
+    {
+     "name": "US National Park Service, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Orville takes off with Wilbur running beside, December 17, 1903."
+    },
+    {
+     "name": "Smithsonian, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903"
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    }
+   ]
+  },
+  {
+   "id": "time-lifetime-2",
+   "type": "recall",
+   "say": false,
+   "ask": "About how long could a U.S. baby born in 1900 expect to live, on average? What about one born in 2000?",
+   "answer": "About 47 years in 1900, and about 77 years in 2000.",
+   "ideas": [
+    {
+     "text": "About 47 in 1900",
+     "words": [
+      "^(?!(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b1900(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b7[5-9]\\b|\\bseventy)|\\b2000(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b4[5-9]\\b|\\bforty)|(?:\\b7[5-9]\\b|\\bseventy)(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*\\b1900|(?:\\b7[5-9]\\b|\\bseventy)(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b4[5-9]\\b|\\bforty)|(?:\\b4[5-9]\\b|\\bforty)(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*\\b2000(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b7[5-9]\\b|\\bseventy)(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*\\b1900))[\\s\\S]*(?:\\b4[5-9]\\b|\\bforty)"
+     ]
+    },
+    {
+     "text": "About 77 in 2000",
+     "words": [
+      "^(?!(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b1900(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b7[5-9]\\b|\\bseventy)|\\b2000(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b4[5-9]\\b|\\bforty)|(?:\\b7[5-9]\\b|\\bseventy)(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*\\b1900|(?:\\b7[5-9]\\b|\\bseventy)(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b4[5-9]\\b|\\bforty)|(?:\\b4[5-9]\\b|\\bforty)(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*\\b2000(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*(?:\\b7[5-9]\\b|\\bseventy)(?:(?!\\b1900|\\b2000|\\b[47][5-9]\\b|\\bforty|\\bseventy)[\\s\\S])*\\b1900))[\\s\\S]*(?:\\b7[5-9]\\b|\\bseventy)"
+     ]
+    }
+   ],
+   "why": "That's about 30 extra years in one century. In 1900 the average was less than half a century, and by 2000 it was more than three-quarters of one.",
+   "sources": [
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from about 47 years in 1900 to about 77 years in 2000"
+    },
+    {
+     "name": "CDC, Health, United States, 2017, Table 15",
+     "url": "https://www.cdc.gov/nchs/data/hus/2017/015.pdf",
+     "quote": "At birth Life expectancy in years 19003,4 47.3 46.3 48.3 47.6 46.6 48.7"
+    },
+    {
+     "name": "CDC, Health, United States, 2017, Table 15",
+     "url": "https://www.cdc.gov/nchs/data/hus/2017/015.pdf",
+     "quote": "2000 76.8 74.1 79.3 77.3 74.7 79.9 71.8 68.2"
+    }
+   ]
+  },
+  {
+   "id": "time-lifetime-3",
+   "type": "recall",
+   "say": true,
+   "ask": "In 1900, the average U.S. life was about 47 years. Why doesn't that mean most people died in their forties?",
+   "answer": "Many babies died in their first year, and those very early deaths pulled the average down. People who got through childhood often lived much longer than 47.",
+   "ideas": [
+    {
+     "text": "Many babies and children died",
+     "words": [
+      "\\bbab|infant|child|newborn|\\byoung|\\bkids?\\b|toddler|\\bbirth",
+      "^(?!.*\\b(?:babies|infants|children|\\bkids) lived (?:much )?longer)"
+     ]
+    },
+    {
+     "text": "That pulled the average down, while others lived longer",
+     "words": [
+      "pulled|\\bpull|lower|\\blow\\b|\\bdrag|\\bskew|\\bdown|smaller|reduc|decreas|longer|\\bolder|\\bold\\b|brought"
+     ]
+    }
+   ],
+   "why": "An average mixes the very young with the very old, so it can land on an age when not many people died at all.",
+   "sources": [
+    {
+     "name": "CDC, Healthier Mothers and Babies",
+     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm4838a2.htm",
+     "quote": "approximately 100 infants died before age 1 year"
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from a rate well in excess of 100 per 1,000 births at the start of the century"
+    },
+    {
+     "name": "University of Oxford, Our World in Data, Life Expectancy",
+     "url": "https://ourworldindata.org/life-expectancy",
+     "quote": "Child mortality used to be high and contributed significantly to short lifespans in the past"
+    },
+    {
+     "name": "CDC, United States Life Tables, 2003",
+     "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr54/nvsr54_14.pdf",
+     "quote": "1900, the median age at death was 58 years"
+    },
+    {
+     "name": "CDC, United States Life Tables, 2003",
+     "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr54/nvsr54_14.pdf",
+     "quote": "only 87.6 percent of infants born in 1900 survived the first year"
+    }
+   ]
+  },
+  {
+   "id": "time-lifetime-4",
+   "type": "pick",
+   "ask": "Lay lives of 80 years end to end, going back from 2026. About how many does it take to reach 1776, when the United States declared independence?",
+   "options": [
+    "About 3",
+    "About 6",
+    "About 12",
+    "About 25"
+   ],
+   "answer": 0,
+   "why": "From 1776 to 2026 is 250 years, and three lives of 80 cover 240 of them. It feels like it ought to take far more, because we learn it as distant history.",
+   "sources": [
+    {
+     "name": "US National Archives, Declaration of Independence",
+     "url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+     "quote": "The Continental Congress adopted the Declaration of Independence on July 4, 1776."
+    },
+    {
+     "name": "US Office of the Historian, The Declaration of Independence",
+     "url": "https://history.state.gov/milestones/1776-1783/declaration",
+     "quote": "adopted by the Continental Congress on July 4, 1776, the 13 American colonies severed their political connections to Great Britain"
+    }
+   ]
+  },
+  {
+   "id": "time-lifetime-5",
+   "type": "recall",
+   "say": false,
+   "ask": "How many years passed between the first airplane flight in 1903 and the Moon landing in 1969? Could one person have seen both?",
+   "answer": "It was about 66 years, so yes, one person could have been alive for both.",
+   "ideas": [
+    {
+     "text": "66 years",
+     "words": [
+      "\\b6[56]\\b|\\bsixty[- ](?:five|\\bsix)\\b"
+     ]
+    },
+    {
+     "text": "One life can cover it",
+     "words": [
+      "\\byes|\\byeah|\\byep|\\bsure\\b|\\bpossible|definitely|\\bone (person|life)|person could|someone could|somebody could|\\balive|\\bsame person",
+      "^(?!.*\\b(?:no|nobody|never|impossible|couldn.t|could not|\\bnot possible|\\bnot one|(?<!not )too long)\\b)"
+     ]
+    }
+   ],
+   "why": "1969 take away 1903 is 66. That's shorter than the average U.S. life by the year 2000, which was about 77.",
+   "sources": [
+    {
+     "name": "US National Park Service, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Orville takes off with Wilbur running beside, December 17, 1903."
+    },
+    {
+     "name": "Smithsonian, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903"
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    },
+    {
+     "name": "US Census Bureau, Demographic Trends in the 20th Century",
+     "url": "https://www.census.gov/content/dam/Census/library/publications/2002/dec/censr-4.pdf",
+     "quote": "from about 47 years in 1900 to about 77 years in 2000"
+    },
+    {
+     "name": "CDC, Health, United States, 2017, Table 15",
+     "url": "https://www.cdc.gov/nchs/data/hus/2017/015.pdf",
+     "quote": "2000 76.8 74.1 79.3 77.3 74.7 79.9 71.8 68.2"
+    }
+   ]
+  },
+  {
+   "id": "time-lifetime-6",
+   "type": "pick",
+   "ask": "A woman born in 1840 died on her 90th birthday in 1930. Her great-grandson was born on her 88th birthday in 1928 and died on his 90th in 2018. How many years do their two lives cover?",
+   "options": [
+    "178 years",
+    "180 years",
+    "90 years",
+    "88 years"
+   ],
+   "answer": 0,
+   "why": "This is plain arithmetic. From 1840 to 2018 is 178. Each of them lived 90 years, but adding those gives 180, which counts the two years they shared twice.",
+   "sources": [
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten decades (which is one hundred years) is called a century"
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

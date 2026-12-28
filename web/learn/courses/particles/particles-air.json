@@ -1,0 +1,632 @@
+{
+ "id": "particles-air",
+ "name": "What's between the particles of air",
+ "hook": "A syringe full of air still has room for the plunger to move. Where does that room come from?",
+ "photo": {
+  "file": "particles-syringe.jpg",
+  "alt": "A glass syringe with a scale from 2 to 10 milliliters, shown assembled and in pieces",
+  "shows": "The end of the plunger lines up with the scale on the barrel.",
+  "by": "Nwbeeson",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:SyringeAllGlass.jpg"
+ },
+ "guess": "particles-air-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "particles-air-1"
+  },
+  {
+   "do": "read",
+   "title": "A full balloon",
+   "text": [
+    "Say you fill a balloon with air. Its particles move in all directions and spread throughout the balloon, so in that sense the balloon is full.",
+    "It's easy to picture the particles floating in a background of air. But those particles are the air. They're tiny compared with the distances between them, and the gaps are empty."
+   ],
+   "photo": {
+    "file": "particles-balloons.jpg",
+    "alt": "Red and green balloons tied together",
+    "shows": "A cluster of inflated balloons in Prato, Italy.",
+    "by": "Massimilianogalardi",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Units_of_Italy_in_Prato_3.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The model, called the kinetic theory of gases, assumes that the molecules are very small relative to the distance between molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Many learners have difficulty with the concept of empty space between particles in a gas, assuming it is occupied by something else with gas particles in it."
+    },
+    {
+     "name": "Royal Society of Chemistry, Beyond appearances, The particulate nature of matter",
+     "url": "https://edu.rsc.org/particle-diagrams/students-ideas-about-the-particulate-nature-of-matter-beyond-appearances/4017763.article",
+     "quote": "Space between particles is “empty”"
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter, teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=541447",
+     "quote": "the gap between circles in a particle diagram represents empty space"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-air-1"
+  },
+  {
+   "do": "ask",
+   "q": "particles-air-2"
+  },
+  {
+   "do": "sort",
+   "ask": "Which details belong in a model of the air inside a closed jar?",
+   "bins": [
+    "Include",
+    "Leave out"
+   ],
+   "items": [
+    {
+     "name": "Particles moving in different directions",
+     "bin": 0,
+     "why": "The motion is random."
+    },
+    {
+     "name": "A layer of gas between all the particles",
+     "bin": 1,
+     "why": "Gas would need particles of its own."
+    },
+    {
+     "name": "Gaps wider than the particles",
+     "bin": 0,
+     "why": "The particles are tiny compared with the gaps."
+    },
+    {
+     "name": "A permanent spot for each particle",
+     "bin": 1,
+     "why": "The particles roam through the jar."
+    }
+   ],
+   "why": "The particles fill the jar by moving all through it. Most of the space is empty at any one instant.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The model, called the kinetic theory of gases, assumes that the molecules are very small relative to the distance between molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Many learners have difficulty with the concept of empty space between particles in a gas, assuming it is occupied by something else with gas particles in it."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter, teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=541447",
+     "quote": "the gap between circles in a particle diagram represents empty space"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "A shorter column of air",
+   "text": [
+    "Suppose the plunger starts at the 10-milliliter mark and you seal the tip. Push it to 8 milliliters (mL). You've compressed the air, which means you've made the same amount fit in less space.",
+    "The particles can move closer together because there's so much empty space between them. You can account for the whole change by narrowing the gaps."
+   ],
+   "photo": {
+    "file": "particles-syringe.jpg",
+    "alt": "A glass syringe with a scale from 2 to 10 milliliters, shown assembled and in pieces",
+    "shows": "The end of the plunger lines up with the scale on the barrel.",
+    "by": "Nwbeeson",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SyringeAllGlass.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The model, called the kinetic theory of gases, assumes that the molecules are very small relative to the distance between molecules."
+    },
+    {
+     "name": "NASA Glenn, Air Density",
+     "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/fluden.html",
+     "quote": "we kept the same number of molecules, that density would increase to .52 kg/cubic meter. (Notice that we have the same amount of material; it is just contained in a smaller volume."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "A common misconception is assuming particles have the same property as the substance they make up; that they can expand, contract, melt, boil, etc. Learners need to realise that the particles stay the same."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-air-3"
+  },
+  {
+   "do": "order",
+   "ask": "The same air is trapped in a syringe at three different settings. Rank the settings by how crowded the particles are.",
+   "first": "Least crowded",
+   "last": "Most crowded",
+   "items": [
+    {
+     "name": "Plunger at 10 mL",
+     "value": "Most room per particle"
+    },
+    {
+     "name": "Plunger at 7 mL",
+     "value": "Less room per particle"
+    },
+    {
+     "name": "Plunger at 4 mL",
+     "value": "Least room per particle"
+    }
+   ],
+   "why": "The marks give the space available in milliliters (mL). With the same number of particles each time, the smallest space is the most crowded.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "NASA Glenn, Air Density",
+     "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/fluden.html",
+     "quote": "we kept the same number of molecules, that density would increase to .52 kg/cubic meter. (Notice that we have the same amount of material; it is just contained in a smaller volume."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Pull the handle back",
+   "text": [
+    "Suppose you trap some air inside this bicycle pump. If you pull the handle up and give that air twice as much room, where will the particles go?",
+    "Because gas particles move freely, they spread through the extra space too. Once they've spread out, each half of the tube holds about half the particles on average."
+   ],
+   "photo": {
+    "file": "particles-floor.jpg",
+    "alt": "A tall silver bicycle pump with a blue hose and a handle across the top",
+    "shows": "A bicycle pump with a handle you push down.",
+    "by": "US Consumer Product Safety Commission, uploaded by Ewok Slayer",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Bike_pump.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "The particles in a gas move quickly and are far apart from each other. This allows gas to take the shape of the container by filling the space."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "NASA Glenn, Air Density",
+     "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/fluden.html",
+     "quote": "Because there are so many molecules, and the motion of each molecule is random, the value of the density is the same throughout the container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diagrams should show particles moving from high to low concentration and the final diagram being evenly spread."
+    }
+   ]
+  },
+  {
+   "do": "bet",
+   "ask": "A drawing uses 60 dots for trapped air. You double the space without letting air in or out. How many dots do you need for the whole sample now?",
+   "unit": "dots",
+   "low": 0,
+   "high": 180,
+   "answer": 60,
+   "shown": "60 dots",
+   "log": false,
+   "why": "No particles entered or left, so the total is still 60. It's the amount of space per dot that doubled.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, Air Density",
+     "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/fluden.html",
+     "quote": "we kept the same number of molecules, that density would increase to .52 kg/cubic meter. (Notice that we have the same amount of material; it is just contained in a smaller volume."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-air-4"
+  },
+  {
+   "do": "ask",
+   "q": "particles-air-5"
+  },
+  {
+   "do": "ask",
+   "q": "particles-air-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Count the dots",
+   "text": [
+    "Draw a box around a few scattered dots. If each dot stands for an air particle, the blank paper inside the box stands for empty space."
+   ],
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Many learners have difficulty with the concept of empty space between particles in a gas, assuming it is occupied by something else with gas particles in it."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The model, called the kinetic theory of gases, assumes that the molecules are very small relative to the distance between molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter, teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=541447",
+     "quote": "the gap between circles in a particle diagram represents empty space"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Move one wall",
+   "text": [
+    "Redraw the same dots in a narrower box. You've squeezed the air into less room, even though you haven't erased a dot or made one smaller."
+   ],
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "A common misconception is assuming particles have the same property as the substance they make up; that they can expand, contract, melt, boil, etc. Learners need to realise that the particles stay the same."
+    },
+    {
+     "name": "NASA Glenn, Air Density",
+     "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/fluden.html",
+     "quote": "we kept the same number of molecules, that density would increase to .52 kg/cubic meter. (Notice that we have the same amount of material; it is just contained in a smaller volume."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "particles-air-1",
+   "type": "pick",
+   "ask": "You draw every particle in a tiny sample of air as a dot. What belongs in the gaps between the dots?",
+   "options": [
+    "Empty space",
+    "A thin layer of air",
+    "A lighter gas",
+    "Tiny drops of water"
+   ],
+   "answer": 0,
+   "why": "It feels natural to fill the gaps with air, but you've already drawn all of it. Any gas you put in a gap would need dots of its own.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Many learners have difficulty with the concept of empty space between particles in a gas, assuming it is occupied by something else with gas particles in it."
+    },
+    {
+     "name": "Royal Society of Chemistry, Beyond appearances, The particulate nature of matter",
+     "url": "https://edu.rsc.org/particle-diagrams/students-ideas-about-the-particulate-nature-of-matter-beyond-appearances/4017763.article",
+     "quote": "Space between particles is “empty”"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The model, called the kinetic theory of gases, assumes that the molecules are very small relative to the distance between molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, States of matter, teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=541447",
+     "quote": "the gap between circles in a particle diagram represents empty space"
+    }
+   ]
+  },
+  {
+   "id": "particles-air-2",
+   "type": "pick",
+   "ask": "You hold an inflated balloon still. What are the air particles inside doing?",
+   "options": [
+    "Moving in all directions and colliding",
+    "Vibrating around spots in a fixed pattern",
+    "Resting until you squeeze the balloon",
+    "Moving together toward the top"
+   ],
+   "answer": 0,
+   "why": "Even when the balloon stays put, its gas particles move randomly and keep bumping into each other.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    }
+   ]
+  },
+  {
+   "id": "particles-air-3",
+   "type": "recall",
+   "say": true,
+   "ask": "You compress air in a sealed syringe. What happens to the number of particles and to the average gap between them?",
+   "answer": "The number stays the same, and the gaps get smaller.",
+   "ideas": [
+    {
+     "text": "Same number of particles",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:(?<!not )(?<!no )fewer (?:of them|particles|molecules)|less (?:particles|molecules)|(?<!no )(?<!not )more (?:particles|molecules)(?! per)|(?:number|count).{0,12}(?:falls|drops|increas|decreas|goes down|goes up)|(?:gaps?|distance|spaces?).{0,13}(?:same|constant|unchanged|widen|larger|bigger|increas|grow)|farther apart|further apart|particles? (?:shrinks?|gets? smaller)))[\\s\\S]*(?:same|unchanged|constant|no change|doesn't change|does not change|don't change|as many|no loss|still the same|none (?:escape|leave)|no (?:air|particles) (?:leave|escape))"
+     ]
+    },
+    {
+     "text": "Less space between them",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:(?<!not )(?<!no )fewer (?:of them|particles|molecules)|less (?:particles|molecules)|(?<!no )(?<!not )more (?:particles|molecules)(?! per)|(?:number|count).{0,12}(?:falls|drops|increas|decreas|goes down|goes up)|(?:gaps?|distance|spaces?).{0,13}(?:same|constant|unchanged|widen|larger|bigger|increas|grow)|farther apart|further apart|particles? (?:shrinks?|gets? smaller)))[\\s\\S]*(?:closer|smaller|narrow|shrink|less (?:space|\\broom|distance)|tighter|closely|packed in|denser|shorter|reduc|decreas|crowd)"
+     ]
+    }
+   ],
+   "why": "Sealing the tip keeps the particles inside. As the plunger goes in, the same number share less room.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, Air Density",
+     "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/fluden.html",
+     "quote": "we kept the same number of molecules, that density would increase to .52 kg/cubic meter. (Notice that we have the same amount of material; it is just contained in a smaller volume."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The model, called the kinetic theory of gases, assumes that the molecules are very small relative to the distance between molecules."
+    }
+   ]
+  },
+  {
+   "id": "particles-air-4",
+   "type": "pick",
+   "ask": "A sliding wall moves back and doubles the space for some trapped air. Once the air spreads out, how much is in the original half?",
+   "options": [
+    "About half the particles on average",
+    "All the particles, with wider gaps",
+    "Twice the original number of particles",
+    "No particles, since they've moved on"
+   ],
+   "answer": 0,
+   "why": "Random motion takes particles into both halves. The two halves are equal, so each gets about half the total on average.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "The particles in a gas move quickly and are far apart from each other. This allows gas to take the shape of the container by filling the space."
+    },
+    {
+     "name": "NASA Glenn, Air Density",
+     "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/fluden.html",
+     "quote": "Because there are so many molecules, and the motion of each molecule is random, the value of the density is the same throughout the container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Diffusion, teacher notes and answers",
+     "url": "https://edu.rsc.org/download?ac=540383",
+     "quote": "Diagrams should show particles moving from high to low concentration and the final diagram being evenly spread."
+    }
+   ]
+  },
+  {
+   "id": "particles-air-5",
+   "type": "recall",
+   "say": false,
+   "ask": "In a model of ordinary air, how big are the gaps compared with the particles, and what's in those gaps?",
+   "answer": "The gaps are much larger than the particles, and they're empty.",
+   "ideas": [
+    {
+     "text": "Gaps much wider than a particle",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:particles (?:are )?(?:bigger|larger|wider)|(?:gaps?|spaces?) (?:are )?(?:tiny|smaller|narrow)|no gaps|not empty|isn't empty|aren't empty|nothing but(?! (?:empty space|a vacuum)\\b)|thin air|(?<!not )(?<!n't )filled with air|(?<!not )(?<!n't )full of air|more air (?:in|between)|no empty|no vacuum))[\\s\\S]*(?:larg|\\bwide|\\bbig|\\bhuge|far apart|spread out|lots of|much more|\\bvast|far away|loads of)"
+     ]
+    },
+    {
+     "text": "No matter in the gaps",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:particles (?:are )?(?:bigger|larger|wider)|(?:gaps?|spaces?) (?:are )?(?:tiny|smaller|narrow)|no gaps|not empty|isn't empty|aren't empty|nothing but(?! (?:empty space|a vacuum)\\b)|thin air|(?<!not )(?<!n't )filled with air|(?<!not )(?<!n't )full of air|more air (?:in|between)|no empty|no vacuum))[\\s\\S]*(?:empty|nothing|vacuum|no (?:air|matter|\\bgas|particles)|unoccupied)"
+     ]
+    }
+   ],
+   "why": "Air is the collection of particles itself, so adding a background of air would count it twice.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Many learners have difficulty with the concept of empty space between particles in a gas, assuming it is occupied by something else with gas particles in it."
+    },
+    {
+     "name": "Royal Society of Chemistry, Beyond appearances, The particulate nature of matter",
+     "url": "https://edu.rsc.org/particle-diagrams/students-ideas-about-the-particulate-nature-of-matter-beyond-appearances/4017763.article",
+     "quote": "Space between particles is “empty”"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The model, called the kinetic theory of gases, assumes that the molecules are very small relative to the distance between molecules."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    }
+   ]
+  },
+  {
+   "id": "particles-air-6",
+   "type": "pick",
+   "ask": "A closed jar of air connects to an identical empty jar. You open the passage between them. Where will the air be after it has spread out?",
+   "options": [
+    "Throughout both jars",
+    "Only in the original jar",
+    "Only in the new jar",
+    "In a layer around the passage"
+   ],
+   "answer": 0,
+   "why": "With the passage open, the two jars form one container. The particles keep moving and spread through all the space they can reach.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "Gases do not have a fixed shape and can flow and completely fill their container. Gases can be compressed because their particles are far apart with space to move into."
+    },
+    {
+     "name": "RMIT University, States and properties of matter",
+     "url": "https://learninglab.rmit.edu.au/chemistry/matter/states-properties-matter/",
+     "quote": "The particles in a gas move quickly and are far apart from each other. This allows gas to take the shape of the container by filling the space."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Phases of Matter",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/energy-and-water-cycle/phases-matter",
+     "quote": "In a gas, however, the molecules are in constant, random motion through largely empty space. A gas has no definite shape or volume; it takes the shape and volume of its container."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

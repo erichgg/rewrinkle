@@ -1,4 +1,5 @@
 # Builds Rewrinkle and puts it on the desktop and in the Start menu. Close Rewrinkle first.
+# The screens come from the last commit, in `installed`, so what's being worked on never shows up in the desktop copy. Progress stays in `data`.
 $ErrorActionPreference = 'Stop'
 # The shortcut code below needs the PowerShell that comes with Windows. In the newer one, this hands itself over.
 if ($PSVersionTable.PSEdition -eq 'Core') { & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath; exit $LASTEXITCODE }
@@ -7,6 +8,18 @@ $exe = Join-Path $root 'Rewrinkle.exe'
 & cargo build --release --quiet --manifest-path (Join-Path $root 'app\Cargo.toml')
 if ($LASTEXITCODE) { throw "The build failed" }
 Copy-Item (Join-Path $root 'app\target\release\rewrinkle.exe') $exe -Force
+$own = Join-Path $root 'installed'; $next = Join-Path $root 'installed.new'; $tar = Join-Path $env:TEMP 'rewrinkle-web.tar'
+if (Test-Path $next) { Remove-Item $next -Recurse -Force }
+New-Item -ItemType Directory $next | Out-Null
+if (Test-Path (Join-Path $root '.git')) {
+    & git -C $root archive --format=tar -o $tar HEAD web
+    if ($LASTEXITCODE) { throw "The screens couldn't be read from the last commit" }
+    & "$env:SystemRoot\System32\tar.exe" -xf $tar -C $next
+    Remove-Item $tar
+} else { Copy-Item (Join-Path $root 'web') $next -Recurse }
+if (-not (Test-Path (Join-Path $next 'web\index.html'))) { throw "The screens didn't copy" }
+if (Test-Path $own) { Remove-Item $own -Recurse -Force }
+Rename-Item $next 'installed'
 
 # The window gives itself this taskbar name (app/src/window.rs). The shortcuts need the same one. Without it, a pinned
 # button and the running one stay two buttons.

@@ -1,0 +1,721 @@
+{
+ "id": "time-units",
+ "name": "Decade, century, millennium",
+ "hook": "People first walked on the Moon in 1969, and that was in the 20th century. Why isn't it called the 19th?",
+ "photo": {
+  "file": "time-moon.jpg",
+  "alt": "An astronaut in a white spacesuit standing on gray lunar ground",
+  "shows": "Buzz Aldrin on the Moon in July 1969, photographed by Neil Armstrong",
+  "by": "Neil Armstrong, NASA",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+ },
+ "guess": "time-units-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "time-units-1"
+  },
+  {
+   "do": "read",
+   "title": "Three sizes of time",
+   "text": [
+    "Ten years make a decade. Ten decades make a century, which is 100 years, and ten centuries make a millennium, which is 1,000.",
+    "Each one is good for a different job. People first walked on the Moon in 1969, and the Berlin Wall opened in 1989, so it's handy to say that two decades separate them. For anything much older, decades pile up, and it's easier to count in centuries."
+   ],
+   "photo": {
+    "file": "time-berlin.jpg",
+    "alt": "A crowd standing on top of a graffiti-covered wall in front of a columned gate",
+    "shows": "People on top of the Berlin Wall by the Brandenburg Gate in November 1989",
+    "by": "Sue Ream",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg"
+   },
+   "sources": [
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten years is called a decade."
+    },
+    {
+     "name": "Stanford University, Rob van Glabbeek on the third millennium",
+     "url": "http://kilby.stanford.edu/~rvg/millennium.html",
+     "quote": "A decade is a period of 10 years"
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten decades (which is one hundred years) is called a century"
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten centuries (which is one hundred decades or one thousand years) is called a millennium."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 1st millennium comprised the years AD 1-1000"
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    },
+    {
+     "name": "US Office of the Historian, Fall of Communism in Eastern Europe",
+     "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+     "quote": "On November 9, 1989, thousands of jubilant Germans brought down the most visible symbol of division at the heart of Europe—the Berlin Wall."
+    },
+    {
+     "name": "US National Park Service, Fall of the Berlin Wall",
+     "url": "https://www.nps.gov/articles/000/b-reactor-history-room-fall-of-the-berlin-wall.htm",
+     "quote": "On November 9, 1989, after months of protests and East German refugees leaving the country, the German Democratic Republic announced that East Germans were free to visit West Germany."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-units-2"
+  },
+  {
+   "do": "bet",
+   "ask": "How many decades fit in a millennium?",
+   "unit": "decades",
+   "low": 1,
+   "high": 10000,
+   "log": true,
+   "answer": 100,
+   "shown": "100 decades",
+   "why": "There are 10 decades in a century and 10 centuries in a millennium, and 10 times 10 is 100.",
+   "sources": [
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten years is called a decade."
+    },
+    {
+     "name": "Stanford University, Rob van Glabbeek on the third millennium",
+     "url": "http://kilby.stanford.edu/~rvg/millennium.html",
+     "quote": "A decade is a period of 10 years"
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten decades (which is one hundred years) is called a century"
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten centuries (which is one hundred decades or one thousand years) is called a millennium."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 1st millennium comprised the years AD 1-1000"
+    }
+   ]
+  },
+  {
+   "do": "order",
+   "ask": "Put these stretches of time in order, from shortest to longest.",
+   "first": "Shortest",
+   "last": "Longest",
+   "items": [
+    {
+     "name": "Nine decades",
+     "value": "90 years"
+    },
+    {
+     "name": "A century",
+     "value": "100 years"
+    },
+    {
+     "name": "Fifteen decades",
+     "value": "150 years"
+    },
+    {
+     "name": "Half a millennium",
+     "value": "500 years"
+    },
+    {
+     "name": "Six centuries",
+     "value": "600 years"
+    }
+   ],
+   "why": "The big word doesn't settle it, because fifteen of a small unit can beat one of a bigger unit. Turn each one into years and then compare.",
+   "sources": [
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten years is called a decade."
+    },
+    {
+     "name": "Stanford University, Rob van Glabbeek on the third millennium",
+     "url": "http://kilby.stanford.edu/~rvg/millennium.html",
+     "quote": "A decade is a period of 10 years"
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten decades (which is one hundred years) is called a century"
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten centuries (which is one hundred decades or one thousand years) is called a millennium."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 1st millennium comprised the years AD 1-1000"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Why the number runs one ahead",
+   "text": [
+    "The 1st century was the years 1 through 100, because that's where the count starts. The 2nd began with the year 101, so the year 150 is in the 2nd century even though it has only one hundred in it.",
+    "The century's number runs one ahead of the hundreds, unless the year ends in 00. In 1054, astronomers in China saw a new star appear, which was really a star blowing up. Ten centuries were already full by then, which puts 1054 in the 11th. This cloud is what's left of that star."
+   ],
+   "photo": {
+    "file": "time-crab.jpg",
+    "alt": "A glowing cloud of orange, green, and blue threads in space",
+    "shows": "The Crab Nebula, what's left of the star seen to explode in 1054. A mosaic from the Hubble Space Telescope, colored to show the different gases",
+    "by": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+   },
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The second century began with AD 101 and continued through AD 200."
+    },
+    {
+     "name": "NASA, Messier 1",
+     "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+     "quote": "In 1054, Chinese astronomers took notice of a “guest star” that was, for nearly a month, visible in the daytime sky. The “guest star” they observed was actually a supernova explosion, which gave rise to the Crab Nebula"
+    },
+    {
+     "name": "ESA/Hubble, Crab Nebula",
+     "url": "https://esahubble.org/news/heic0515/",
+     "quote": "Japanese and Chinese astronomers witnessed this violent event nearly 1,000 years ago in 1054."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-units-4"
+  },
+  {
+   "do": "ask",
+   "q": "time-units-3"
+  },
+  {
+   "do": "read",
+   "title": "Why 2000 wasn't the start",
+   "text": [
+    "It's natural to think a new century starts when the year rolls over to a round number like 2000, since all the digits change at once. But the count began at year 1, and there was no year 0.",
+    "So the 100th year was the year 100, and it belongs to the 1st century as its last year. In the same way, 2000 was the last year of the 20th century, which ran from 1901 through 2000. The 21st began on January 1, 2001."
+   ],
+   "photo": {
+    "file": "time-moon.jpg",
+    "alt": "An astronaut in a white spacesuit standing on gray lunar ground",
+    "shows": "Buzz Aldrin on the Moon in July 1969, photographed by Neil Armstrong",
+    "by": "Neil Armstrong, NASA",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+   },
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "AD 1 is preceded by 1 BC. That is, there is no year 0."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "As historians and others involved in measuring time continue to remind us, there was no year 0."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 20th century comprises the years AD 1901-2000. Therefore, the 21st century began on 1 January 2001"
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "we merely arrived at the last year of the 20th century"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Which century is each year in?",
+   "bins": [
+    "17th century",
+    "18th century"
+   ],
+   "items": [
+    {
+     "name": "1601",
+     "bin": 0,
+     "why": "The first year of the 17th"
+    },
+    {
+     "name": "1650",
+     "bin": 0,
+     "why": "Right in the middle"
+    },
+    {
+     "name": "1700",
+     "bin": 0,
+     "why": "The last year of the 17th"
+    },
+    {
+     "name": "1701",
+     "bin": 1,
+     "why": "The first year of the 18th"
+    },
+    {
+     "name": "1776",
+     "bin": 1,
+     "why": "Seventeen full centuries, and more"
+    },
+    {
+     "name": "1800",
+     "bin": 1,
+     "why": "The last year of the 18th"
+    }
+   ],
+   "why": "The 17th century runs from 1601 through 1700. A year ending in 00 looks like a beginning, but it's the hundredth year, so it finishes the century.",
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 20th century comprises the years AD 1901-2000. Therefore, the 21st century began on 1 January 2001"
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "we merely arrived at the last year of the 20th century"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-units-5"
+  },
+  {
+   "do": "ask",
+   "q": "time-units-6"
+  },
+  {
+   "do": "ask",
+   "q": "time-units-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "The same thing happens with birthdays",
+   "text": [
+    "A baby in her first year of life isn't 1 yet. She turns 1 when that year is finished, and from then on she's in her second year. Her age counts the years she's finished, so it's one behind the year she's in.",
+    "Centuries work the same way. In 1969, nineteen centuries were finished, so people were living in the 20th."
+   ],
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 20th century comprises the years AD 1901-2000. Therefore, the 21st century began on 1 January 2001"
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "we merely arrived at the last year of the 20th century"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "A quick way to do it",
+   "text": [
+    "Cover the last two digits of the year and add 1 to what's left. For 1776, that's 17 plus 1, so it's the 18th century.",
+    "The one exception is a year that ends in 00. Leave the number alone, because that year is the last one of its century, which is why 1700 is in the 17th."
+   ],
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The second century began with AD 101 and continued through AD 200."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 20th century comprises the years AD 1901-2000. Therefore, the 21st century began on 1 January 2001"
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "we merely arrived at the last year of the 20th century"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "time-units-1",
+   "type": "pick",
+   "ask": "People first walked on the Moon in 1969. Which century was that?",
+   "options": [
+    "The 20th century",
+    "The 19th century",
+    "The 18th century",
+    "The 21st century"
+   ],
+   "answer": 0,
+   "why": "The 19 in 1969 makes the 19th tempting. But 19 centuries were already finished by then, so 1969 is in the next one, which ran from 1901 through 2000.",
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 20th century comprises the years AD 1901-2000. Therefore, the 21st century began on 1 January 2001"
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "we merely arrived at the last year of the 20th century"
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    }
+   ]
+  },
+  {
+   "id": "time-units-2",
+   "type": "recall",
+   "say": false,
+   "ask": "How many years are in a decade, in a century, and in a millennium?",
+   "answer": "A decade is 10 years, a century is 100 years, and a millennium is 1,000 years.",
+   "ideas": [
+    {
+     "text": "A decade is 10",
+     "words": [
+      "\\b10\\b|\\bten\\b",
+      "^(?![\\s\\S]*\\b(?:100|\\b1,?000|\\bhundred|\\bthousand)\\b[\\s\\S]*\\b(?:10|\\bten)\\b)|\\bdecade\\s*(?:is |\\bhas |[:=-]\\s*)?(?:a |one )?\\b(?:10|\\bten)\\b|\\b(?:10|\\bten)\\b(?: years?)? (?:in |\\bfor |to )?(?:a |one )?decade",
+      "^(?![\\s\\S]*\\b(?:10|\\bten)(?: years?)? (?:\\bin|\\bis|\\bfor) (?:a |one )?(?:century|millennium))(?!(?:[\\s\\S]*\\b(?:century|millennium)\\s*(?:is |\\bhas |[:=-]\\s*)|(?:a )?(?:century|millennium) )(?:a |one )?\\b(?:10|\\bten)\\b(?!\\s+(?:decades?|centuries|millennia)))"
+     ]
+    },
+    {
+     "text": "A century is 100",
+     "words": [
+      "\\b100\\b|hundred",
+      "^(?![\\s\\S]*\\b(?:100|\\bhundred)\\b[\\s\\S]*\\b(?:10|\\bten)\\b)(?![\\s\\S]*\\b(?:1,?000|\\bthousand)\\b[\\s\\S]*\\b(?:100|\\bhundred)\\b)|\\bcentury\\s*(?:is |\\bhas |[:=-]\\s*)?(?:a |one )?\\b(?:100|\\bhundred)\\b|\\b(?:100|\\bhundred)\\b(?: years?)? (?:in |\\bfor |to )?(?:a |one )?century",
+      "^(?![\\s\\S]*\\b(?:100|\\bhundred)(?: years?)? (?:\\bin|\\bis|\\bfor) (?:a |one )?(?:decade|millennium))(?!(?:[\\s\\S]*\\b(?:decade|millennium)\\s*(?:is |\\bhas |[:=-]\\s*)|(?:a )?(?:decade|millennium) )(?:a |one )?\\b(?:100|\\bhundred)\\b(?!\\s+(?:decades?|centuries|millennia)))"
+     ]
+    },
+    {
+     "text": "A millennium is 1,000",
+     "words": [
+      "\\b1,?000\\b|thousand",
+      "^(?![\\s\\S]*\\b(?:1,?000|\\bthousand)\\b[\\s\\S]*\\b(?:10|\\b100|\\bten|\\bhundred)\\b)|\\bmillennium\\s*(?:is |\\bhas |[:=-]\\s*)?(?:a |one )?\\b(?:1,?000|\\bthousand)\\b|\\b(?:1,?000|\\bthousand)\\b(?: years?)? (?:in |\\bfor |to )?(?:a |one )?millennium",
+      "^(?![\\s\\S]*\\b(?:1,?000|\\bthousand)(?: years?)? (?:\\bin|\\bis|\\bfor) (?:a |one )?(?:decade|century))(?!(?:[\\s\\S]*\\b(?:decade|century)\\s*(?:is |\\bhas |[:=-]\\s*)|(?:a )?(?:decade|century) )(?:a |one )?\\b(?:1,?000|\\bthousand)\\b(?!\\s+(?:decades?|centuries|millennia)))"
+     ]
+    }
+   ],
+   "why": "Each one is ten of the one before it, so if you remember the decade, you can build the other two.",
+   "sources": [
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten years is called a decade."
+    },
+    {
+     "name": "Stanford University, Rob van Glabbeek on the third millennium",
+     "url": "http://kilby.stanford.edu/~rvg/millennium.html",
+     "quote": "A decade is a period of 10 years"
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten decades (which is one hundred years) is called a century"
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten centuries (which is one hundred decades or one thousand years) is called a millennium."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 1st millennium comprised the years AD 1-1000"
+    }
+   ]
+  },
+  {
+   "id": "time-units-3",
+   "type": "pick",
+   "ask": "King John of England sealed Magna Carta in 1215. Which century was that?",
+   "options": [
+    "The 13th century",
+    "The 12th century",
+    "The 14th century",
+    "The 11th century"
+   ],
+   "answer": 0,
+   "why": "Twelve centuries were finished when the year 1200 ended, so 1215 is in the 13th. The 12 at the front of the year counts the finished ones.",
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The second century began with AD 101 and continued through AD 200."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 20th century comprises the years AD 1901-2000. Therefore, the 21st century began on 1 January 2001"
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "we merely arrived at the last year of the 20th century"
+    },
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    }
+   ]
+  },
+  {
+   "id": "time-units-4",
+   "type": "recall",
+   "say": true,
+   "ask": "Why is the year 150 in the 2nd century, when it has only one hundred in it?",
+   "answer": "The first century was the years 1 through 100. By 150 that one was already finished, so people were in the next one, and the number runs one ahead.",
+   "ideas": [
+    {
+     "text": "The first century was the years 1 to 100",
+     "words": [
+      "first|\\b1st|\\b1 ?(-|\\bto\\b|through)|\\bone century|century one",
+      "\\b100|hundred|finish|\\bfull|\\bover\\b|complete|passed|\\bended|\\bdone\\b|already|\\bbefore",
+      "^(?!.*\\b(?:first|\\b1st) century (?:starts?|started|begins?|began) (?:in |at )?(?:year )?100\\b)"
+     ]
+    },
+    {
+     "text": "So 150 falls in the next one",
+     "words": [
+      "ahead|\\bnext|\\b101|already|finish|(second|\\b2nd).{0,25}(start|began|begin|\\bruns?\\b|\\bgoes)|(start|began|begin).{0,25}(second|\\b2nd)|\\b(so|\\bthen|\\band) .{0,30}(second|\\b2nd)",
+      "^(?!.*\\b(?:first|\\b1st) century (?:starts?|started|begins?|began) (?:in |at )?(?:year )?100\\b)"
+     ]
+    }
+   ],
+   "why": "The hundreds in a year tell you how many centuries are finished. The century you're in is the one after that, unless the year ends in 00. The year 200 was the last one of the 2nd century.",
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The second century began with AD 101 and continued through AD 200."
+    }
+   ]
+  },
+  {
+   "id": "time-units-5",
+   "type": "recall",
+   "say": false,
+   "ask": "When did the 21st century begin, and why wasn't it a year earlier?",
+   "answer": "It began on January 1, 2001. The count starts at year 1, with no year 0, so 2000 was the last year of the 20th century.",
+   "ideas": [
+    {
+     "text": "It began in 2001",
+     "words": [
+      "\\b2001"
+     ]
+    },
+    {
+     "text": "There was no year 0, so 2000 ended the 20th century",
+     "words": [
+      "(never|without|\\bno\\b|\\w+n.t\\b|\\bnot\\b|\\black).{0,25}(\\bzero|\\b0\\b)|(\\bstart|\\bbegin|\\bbegan|\\bcount).{0,25}(\\b1\\b|\\bone\\b)|year 1\\b|year one|\\blast year|2000 .{0,20}(\\blast|\\bend|\\b20th)|hundredth|\\b20th|twentieth"
+     ]
+    }
+   ],
+   "why": "A century needs a full 100 years. Counting from year 1, the twentieth set of 100 isn't done until the end of 2000.",
+   "sources": [
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "AD 1 is preceded by 1 BC. That is, there is no year 0."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "As historians and others involved in measuring time continue to remind us, there was no year 0."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "the 20th century comprises the years AD 1901-2000. Therefore, the 21st century began on 1 January 2001"
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "we merely arrived at the last year of the 20th century"
+    }
+   ]
+  },
+  {
+   "id": "time-units-6",
+   "type": "pick",
+   "ask": "A bridge is five decades old, and the church beside it is five centuries old. How much older is the church?",
+   "options": [
+    "450 years",
+    "45 years",
+    "500 years",
+    "4,500 years"
+   ],
+   "answer": 0,
+   "why": "Five decades is 50 years and five centuries is 500, and 500 take away 50 is 450. The answer 500 is the church's age, and it leaves out the bridge's.",
+   "sources": [
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten years is called a decade."
+    },
+    {
+     "name": "Stanford University, Rob van Glabbeek on the third millennium",
+     "url": "http://kilby.stanford.edu/~rvg/millennium.html",
+     "quote": "A decade is a period of 10 years"
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten decades (which is one hundred years) is called a century"
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

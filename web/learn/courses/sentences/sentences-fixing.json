@@ -1,0 +1,918 @@
+{
+ "id": "sentences-fixing",
+ "name": "Give the piece what it's missing",
+ "hook": "You can pile words onto a broken sentence and it stays broken. So which words mend it?",
+ "photo": {
+  "file": "sentences-switch.jpg",
+  "alt": "A railroad worker leaning on a lever beside dozens of parallel tracks",
+  "shows": "A switchman throwing a switch at a rail yard in Chicago in April 1943",
+  "by": "Jack Delano",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Switchman_throwing_a_switch_at_Chicago_and_Northwest_Railway_Company%27s_Proviso_yard._Chicago,_Illinois,_April_1943.jpg"
+ },
+ "guess": "sentences-fixing-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "sentences-fixing-1"
+  },
+  {
+   "do": "read",
+   "title": "Find the gap first",
+   "text": [
+    "Say you're writing about this photo and you put down \"Pulled the heavy lever.\" That tells us what happened and leaves out who did it, so it needs a subject: \"The switchman pulled the heavy lever.\"",
+    "\"The switchman beside the tracks.\" has the opposite trouble. We know who, but nothing says what that person does or is, so it needs a verb: \"The switchman stands beside the tracks.\" The gap tells you what to add, which is why it pays to find it before you start fixing."
+   ],
+   "photo": {
+    "file": "sentences-switch.jpg",
+    "alt": "A railroad worker leaning on a lever beside dozens of parallel tracks",
+    "shows": "A switchman throwing a switch at a rail yard in Chicago in April 1943",
+    "by": "Jack Delano",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Switchman_throwing_a_switch_at_Chicago_and_Northwest_Railway_Company%27s_Proviso_yard._Chicago,_Illinois,_April_1943.jpg"
+   },
+   "sources": [
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "The correction of a sentence fragment will depend on which element is missing."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "Simple sentence fragments can usually be corrected by connecting them to another nearby sentence or by adding the missing subject or verb."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "This fragment, which has a verb but no subject, can be corrected by adding the obvious subject: I."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Include an appropriate subject to form an independent clause."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Include a predicate or complete verb to form an independent clause."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Ran to the park. Well, who ran to the park? (Missing subject/noun)"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "What about the tall one? Did he do something? (Missing verb)"
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "can be made complete sentences by adding a subject, verb, or both"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "What does each piece need before it's a whole sentence?",
+   "bins": [
+    "A subject",
+    "A verb"
+   ],
+   "items": [
+    {
+     "name": "Ran for the last train.",
+     "bin": 0,
+     "why": "Who ran?"
+    },
+    {
+     "name": "The man with the lantern.",
+     "bin": 1,
+     "why": "What about him?"
+    },
+    {
+     "name": "Forgot his ticket again.",
+     "bin": 0,
+     "why": "Who forgot?"
+    },
+    {
+     "name": "My sister's red suitcase.",
+     "bin": 1,
+     "why": "What about it?"
+    },
+    {
+     "name": "Sat by the window.",
+     "bin": 0,
+     "why": "Who sat?"
+    },
+    {
+     "name": "Every seat near the door.",
+     "bin": 1,
+     "why": "What about them?"
+    }
+   ],
+   "why": "If the piece starts with what happened, ask who or what did it. If it names somebody or something and stops, ask what about them.",
+   "sources": [
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Ran to the park. Well, who ran to the park? (Missing subject/noun)"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "What about the tall one? Did he do something? (Missing verb)"
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "The correction of a sentence fragment will depend on which element is missing."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Include an appropriate subject to form an independent clause."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Include a predicate or complete verb to form an independent clause."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "no subject for the verb \"ran\""
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "The tall tree, the one that I loved to climb. no verb for the subject"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This sentence is missing a subject. Who is running late to class?"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This sentence is missing a verb. What did my cat do with her toy, or what did she and her toy do?"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-fixing-2"
+  },
+  {
+   "do": "read",
+   "title": "More words won't do it",
+   "text": [
+    "\"The women eating lunch.\" is a piece, and it's tempting to fix it by saying more. \"The women in blue overalls eating lunch at a long table\" paints a better picture, but it's still a piece, because every word you added only describes the women or their lunch.",
+    "What it lacks is a verb that can run the sentence. You can give \"eating\" a helper, as in \"The women are eating lunch\", or change the word itself, as in \"The women ate lunch.\""
+   ],
+   "photo": {
+    "file": "sentences-wipers.jpg",
+    "alt": "Women in overalls and headscarves eating lunch around a long table",
+    "shows": "Railroad workers having lunch in their rest room in Clinton, Iowa",
+    "by": "Jack Delano",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Roundhouse_wipers.jpg"
+   },
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Add a helping verb to form a predicate or complete verb."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "look like regular verbs, but they cannot function as the main verb of a sentence"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "-Ing verbs can appear as part of a verb phrase (a verb made up of several words)."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "changing the \"ing\" verbs to main verbs and adding a subject before the verb"
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "Such fragments often lack a subject and part of the verb."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "Add a subject and change the -ing verb part to the correct form of the verb."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "You can't tell whether or not a phrase is a sentence by its length"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "Complete Sentence: I am. Fragment: The baby who hit her head, crawling into the room."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "words ending with \"-ing\" cannot function as your verb"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "The piece was \"The kettle whistling on the stove.\" Which of these changes mend it?",
+   "bins": [
+    "Now it's whole",
+    "Still a piece"
+   ],
+   "items": [
+    {
+     "name": "The kettle is whistling on the stove.",
+     "bin": 0,
+     "why": "Added a helper"
+    },
+    {
+     "name": "The old kettle whistling loudly on the stove.",
+     "bin": 1,
+     "why": "Only more detail"
+    },
+    {
+     "name": "The kettle whistled on the stove.",
+     "bin": 0,
+     "why": "Changed the verb"
+    },
+    {
+     "name": "The kettle whistling on the stove in the kitchen.",
+     "bin": 1,
+     "why": "Only more detail"
+    },
+    {
+     "name": "The kettle whistling on the stove woke the baby.",
+     "bin": 0,
+     "why": "Added a new verb"
+    },
+    {
+     "name": "The shiny copper kettle whistling on the stove.",
+     "bin": 1,
+     "why": "Only more detail"
+    }
+   ],
+   "why": "There's more than one good fix, and each one gives the kettle a verb that works. Old, loudly, copper, and in the kitchen tell you more about the scene without ever doing that.",
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "if your fragment already contains a subject, the words you connect it to just need a verb"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Add a helping verb to form a predicate or complete verb."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "look like regular verbs, but they cannot function as the main verb of a sentence"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "-Ing verbs can appear as part of a verb phrase (a verb made up of several words)."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "changing the \"ing\" verbs to main verbs and adding a subject before the verb"
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "Verbs that are not finite, such as participles or infinitives, cannot stand on their own: they are linked to another verb in the sentence."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "Add a subject and change the -ing verb part to the correct form of the verb."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-fixing-6"
+  },
+  {
+   "do": "read",
+   "title": "When a waiting word is the trouble",
+   "text": [
+    "\"Because sparks fly.\" already has its subject and its verb, but it still needs a part that can stand alone. The word \"because\" has left it leaning on nothing. If the sentence next door says \"Use your goggles\", as this poster does, join them: \"Use your goggles because sparks fly.\"",
+    "You could also cut the word and keep \"Sparks fly.\" That's whole, but it no longer says outright why you need goggles. So if the reason matters, join the two or finish the thought."
+   ],
+   "photo": {
+    "file": "sentences-goggles.jpg",
+    "alt": "A poster of a worker in goggles with the words Save your eyes, use your goggles",
+    "shows": "A 1930s poster made for the Illinois Safety Division of the Work Projects Administration",
+    "by": "Work Projects Administration Poster Collection",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Save_your_eyes_-_use_your_goggles_LCCN98517852.jpg"
+   },
+   "sources": [
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Change it into a complete sentence by adding and changing words. Connect it to another sentence that comes before or after it."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "changed into complete sentences by eliminating the linking word"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Each one has a subject and a verb, but they are all fragments because they do not contain a complete idea."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Delete the subordinating conjunction."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a dependent clause can be attached to an independent clause to provide information about the relationship between the two clauses"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "needs to be attached to an independent clause"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "One option is to remove the subordinating conjunction."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Alternatively, you could finish the thought by telling us what happens when she gets home."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "Get rid of the subordinate conjunction."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "Connect the dependent clause to an independent clause and create a complex sentence."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "attach the dependent clause to the independent clause it modifies. The dependent clause can be added either before or after the independent clause."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "These introduce dependent clauses, showing relationships such as time, cause, condition, and contrast."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "these two parts give a statement (Maya feeling well rested) and a reason for it (she went to bed early)"
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "The word \"because\" serves as the introduction of a dependent clause, meaning you need an independent clause to appear with it to make a grammatically correct sentence. Otherwise, you are left with a fragment."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-fixing-3"
+  },
+  {
+   "do": "order",
+   "ask": "Put these pieces in order to make one whole sentence.",
+   "first": "Starts the sentence",
+   "last": "Ends the sentence",
+   "items": [
+    {
+     "name": "Because the fog rolled in,",
+     "value": "The reason"
+    },
+    {
+     "name": "the last ferry",
+     "value": "The subject it leans on"
+    },
+    {
+     "name": "stayed",
+     "value": "The verb it leans on"
+    },
+    {
+     "name": "at the dock.",
+     "value": "Where it stayed"
+    }
+   ],
+   "why": "\"Because the fog rolled in\" can't stand by itself, so it leans on \"the last ferry stayed at the dock\", which can. The sentence is whole because that second part is there.",
+   "sources": [
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "The word \"because\" serves as the introduction of a dependent clause, meaning you need an independent clause to appear with it to make a grammatically correct sentence. Otherwise, you are left with a fragment."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "can stand by itself as a complete sentence"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Because the bus was late, I was late for school."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "attach the dependent clause to the independent clause it modifies. The dependent clause can be added either before or after the independent clause."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A dependent clause can't stand alone; it needs an independent clause to complete the thought."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "An independent clause can stand alone as a sentence."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "needs to be attached to an independent clause"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-fixing-5"
+  },
+  {
+   "do": "ask",
+   "q": "sentences-fixing-4"
+  },
+  {
+   "do": "ask",
+   "q": "sentences-fixing-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Ask, then answer",
+   "text": [
+    "Turn the piece into a question, and the answer is what you add. \"Broke the window\" makes you ask who or what broke it, so you add a subject: \"A branch broke the window.\" \"The branch over the garage\" makes you ask what about it, so you add a verb: \"The branch over the garage snapped.\"",
+    "Adding details to \"the branch\" still leaves the second question open. Even if you call it a big, heavy, rotten branch, you haven't said what it did."
+   ],
+   "sources": [
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Ran to the park. Well, who ran to the park? (Missing subject/noun)"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "What about the tall one? Did he do something? (Missing verb)"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Include an appropriate subject to form an independent clause."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Include a predicate or complete verb to form an independent clause."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "The correction of a sentence fragment will depend on which element is missing."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This sentence is missing a verb. What did my cat do with her toy, or what did she and her toy do?"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This sentence is missing a subject. Who is running late to class?"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Look next door",
+   "text": [
+    "Often a stray piece belongs to the sentence beside it, and somebody has put a period between the two. \"We drove slowly. Because of the ice.\" Drop the first period and use a lowercase \"b\" and you get \"We drove slowly because of the ice.\"",
+    "So before you add anything, read the piece together with its neighbors. If they fit, you may not need a single new word."
+   ],
+   "sources": [
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "Simple sentence fragments can usually be corrected by connecting them to another nearby sentence or by adding the missing subject or verb."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Change it into a complete sentence by adding and changing words. Connect it to another sentence that comes before or after it."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "Sentence fragment: I wrote my paper. At my desk."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "This fragment, which has no subject or verb, can be corrected by connecting the fragment to the previous sentence, which already has a subject, a verb, and expresses a complete thought."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "Revised version: I wrote my paper at my desk."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "Combine an added detail fragment with the complete thought which precedes it."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "If you want to make sure it's grammatically correct, combine the sentences."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "sentences-fixing-1",
+   "type": "pick",
+   "ask": "\"The boat drifting toward the rocks.\" is only a piece. Which change makes it whole?",
+   "options": [
+    "Put \"is\" before \"drifting\"",
+    "Put \"slowly\" before \"drifting\"",
+    "Put \"old\" before \"boat\"",
+    "Put \"sharp\" before \"rocks\""
+   ],
+   "answer": 0,
+   "why": "Three of these make the scene clearer, and none of them says what the boat does. \"The boat is drifting\" does, because the little word \"is\" turns drifting into a verb that works.",
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Add a helping verb to form a predicate or complete verb."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "look like regular verbs, but they cannot function as the main verb of a sentence"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "-Ing verbs can appear as part of a verb phrase (a verb made up of several words)."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "words ending with \"-ing\" cannot function as your verb"
+    }
+   ]
+  },
+  {
+   "id": "sentences-fixing-2",
+   "type": "recall",
+   "say": false,
+   "ask": "\"Slept through the whole storm.\" What's missing, and how would you fix it?",
+   "answer": "The subject is missing. Put someone or something in front, as in \"The dog slept through the whole storm.\"",
+   "ideas": [
+    {
+     "text": "The subject is missing",
+     "words": [
+      "subject|\\bwho\\b"
+     ]
+    },
+    {
+     "text": "Name whoever slept",
+     "words": [
+      "\\b(?!(who|\\bwhat|\\bthat|subject|\\bverb|\\band|itself|\\bjust|\\bis|\\bwas|\\bword|\\bof|before|\\bthe)\\b)\\w+ slept\\b|\\b(add|\\bput|insert|\\bname|supply|\\bgive|include|write|\\bsay) .{0,24}(subject|\\bnoun|someone|somebody|something|person|sleeper|\\bwho)|\\bput .{0,24} in front"
+     ]
+    }
+   ],
+   "why": "The verb is there already, since \"slept\" says what happened. All it needs is somebody to do the sleeping.",
+   "sources": [
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Ran to the park. Well, who ran to the park? (Missing subject/noun)"
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "This fragment, which has a verb but no subject, can be corrected by adding the obvious subject: I."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Include an appropriate subject to form an independent clause."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO subject in your sentence, then you have a fragment."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "no subject for the verb \"ran\""
+    }
+   ]
+  },
+  {
+   "id": "sentences-fixing-3",
+   "type": "pick",
+   "ask": "\"After the show ended.\" is only a piece. Which change makes it whole?",
+   "options": [
+    "Take out \"After\"",
+    "Put \"Long\" before \"After\"",
+    "Put \"finally\" before \"ended\"",
+    "Change \"show\" to \"concert\""
+   ],
+   "answer": 0,
+   "why": "\"The show ended\" can stand by itself. The other changes all keep \"After\", so you'd still be waiting to hear what happened next.",
+   "sources": [
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "One option is to remove the subordinating conjunction."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Delete the subordinating conjunction."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "changed into complete sentences by eliminating the linking word"
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "Get rid of the subordinate conjunction."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "The linking word means that they must be attached to another sentence."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This is a sentence fragment. What happens when she gets home? This sentence doesn't tell us."
+    }
+   ]
+  },
+  {
+   "id": "sentences-fixing-4",
+   "type": "recall",
+   "say": true,
+   "ask": "You could mend \"Because the road flooded.\" by cutting \"because\". What would you lose, and how could you fix it and keep that?",
+   "answer": "You'd lose the sense that the flood was the reason for something. Keep because and finish the thought, as in \"Because the road flooded, we turned back.\"",
+   "ideas": [
+    {
+     "text": "You'd lose the reason",
+     "words": [
+      "reason|\\bcause|\\bwhy\\b|connect|\\blink|relation|explain"
+     ]
+    },
+    {
+     "text": "Finish it or join it to another sentence",
+     "words": [
+      "\\bfinish|attach|\\bjoin|\\badd|\\bcomplete\\b|happened|flooded, \\w+|\\b(?!remove|\\bcut|\\bdrop|delete|\\bkeep)\\w+ because the road|main clause|independent clause"
+     ]
+    }
+   ],
+   "why": "Both fixes give you a whole sentence, but they don't say the same thing. \"The road flooded\" is a fact, and with \"because\" it's a fact that explains another one.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Delete the subordinating conjunction."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a dependent clause can be attached to an independent clause to provide information about the relationship between the two clauses"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "changed into complete sentences by eliminating the linking word"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Change it into a complete sentence by adding and changing words. Connect it to another sentence that comes before or after it."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "One option is to remove the subordinating conjunction."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Alternatively, you could finish the thought by telling us what happens when she gets home."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "These introduce dependent clauses, showing relationships such as time, cause, condition, and contrast."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "these two parts give a statement (Maya feeling well rested) and a reason for it (she went to bed early)"
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "attach the dependent clause to the independent clause it modifies. The dependent clause can be added either before or after the independent clause."
+    }
+   ]
+  },
+  {
+   "id": "sentences-fixing-5",
+   "type": "pick",
+   "ask": "Which version fixes \"We stayed inside. Because of the heat.\"?",
+   "options": [
+    "We stayed inside because of the heat.",
+    "We stayed inside. Because of all the heat.",
+    "We stayed inside. Because the summer heat.",
+    "We stayed. Inside because of the heat."
+   ],
+   "answer": 0,
+   "why": "\"Because of the heat\" has no subject or verb. Join it to the sentence it explains by removing the first period and changing \"Because\" to \"because\".",
+   "sources": [
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "Simple sentence fragments can usually be corrected by connecting them to another nearby sentence or by adding the missing subject or verb."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Change it into a complete sentence by adding and changing words. Connect it to another sentence that comes before or after it."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "This fragment, which has no subject or verb, can be corrected by connecting the fragment to the previous sentence, which already has a subject, a verb, and expresses a complete thought."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "can be made complete sentences by adding a subject, verb, or both"
+    }
+   ]
+  },
+  {
+   "id": "sentences-fixing-6",
+   "type": "pick",
+   "ask": "\"The letter hidden behind the clock.\" is only a piece. Which one mends it?",
+   "options": [
+    "The letter was hidden behind the clock.",
+    "The old letter hidden behind the clock.",
+    "The letter hidden neatly behind the clock.",
+    "The letter hidden behind the tall clock."
+   ],
+   "answer": 0,
+   "why": "Hidden doesn't end in -ing, but it has the same problem. It only describes the letter until a helper such as \"was\" makes it a verb that can run the sentence.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The statue located on the second floor of the museum. How to: Add a helping verb to form a predicate or complete verb. Correction: The statue is located on the second floor of the museum."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Add a helping verb to form a predicate or complete verb."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "Verbs that are not finite, such as participles or infinitives, cannot stand on their own: they are linked to another verb in the sentence."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO verb in your sentence, then you have a fragment."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

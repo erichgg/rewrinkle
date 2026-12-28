@@ -1,0 +1,635 @@
+{
+ "id": "passages-evidence",
+ "name": "How to answer a question using only what the passage says",
+ "hook": "The creature opens its mouth and makes a sound. Can you tell from one line of Frankenstein whether it says a word?",
+ "photo": {
+  "file": "passages-frontispiece.jpg",
+  "alt": "Engraving of a figure on the floor and a man turning away at a door",
+  "shows": "An illustration from the front of the 1831 edition of Frankenstein",
+  "by": "Theodor von Holst",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_Frankenstein_1831.jpg"
+ },
+ "guess": "passages-evidence-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "passages-evidence-1"
+  },
+  {
+   "do": "read",
+   "title": "Find the words you’d point to",
+   "text": [
+    "In Mary Shelley’s Frankenstein, the storyteller has spent nearly two years trying to bring a body to life. On the night it works, he says, “I saw the dull yellow eye of the creature open.”",
+    "If someone asks what color the eye was, you can point to “yellow.” If they ask what the creature saw, try the same test. “I saw” only tells you what the storyteller saw, so there’s no word you could point to."
+   ],
+   "photo": {
+    "file": "passages-shelley.jpg",
+    "alt": "Painted portrait of Mary Shelley in a black dress",
+    "shows": "Richard Rothwell’s portrait of Mary Shelley, the author of Frankenstein",
+    "by": "Richard Rothwell",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Shelley_Rothwell.tif"
+   },
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "I saw the dull yellow eye of the creature open"
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "I saw the dull yellow eye of the creature open"
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "I had worked hard for nearly two years, for the sole purpose of infusing life into an inanimate body."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "I had worked hard for nearly two years, for the sole purpose of infusing life into an inanimate body."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-evidence-2"
+  },
+  {
+   "do": "sort",
+   "ask": "What’s stated in “I took refuge in the courtyard belonging to the house which I inhabited, where I remained during the rest of the night”?",
+   "bins": [
+    "Stated",
+    "Left out"
+   ],
+   "items": [
+    {
+     "name": "The courtyard was at the speaker’s home.",
+     "bin": 0,
+     "why": "The house the speaker lived in"
+    },
+    {
+     "name": "The speaker was alone there.",
+     "bin": 1,
+     "why": "No word about company"
+    },
+    {
+     "name": "The speaker stayed the rest of the night.",
+     "bin": 0,
+     "why": "“I remained” for that time"
+    },
+    {
+     "name": "The courtyard gate was locked.",
+     "bin": 1,
+     "why": "No lock is mentioned"
+    }
+   ],
+   "why": "“The house which I inhabited” tells you the speaker lived there. A locked gate could fit the scene, but you’d have to add it yourself.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "I took refuge in the courtyard belonging to the house which I inhabited, where I remained during the rest of the night"
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "I took refuge in the court-yard belonging to the house which I inhabited; where I remained during the rest of the night"
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "A sound or a word?",
+   "text": [
+    "“His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks.”",
+    "A grin might make you expect a laugh, but the storyteller describes a mutter. “Inarticulate” means the sounds weren’t clear words. The next sentence starts, “He might have spoken, but I did not hear,” so you can’t say the creature spoke a name."
+   ],
+   "photo": {
+    "file": "passages-frontispiece.jpg",
+    "alt": "Engraving of a figure on the floor and a man turning away at a door",
+    "shows": "An illustration from the front of the 1831 edition of Frankenstein",
+    "by": "Theodor von Holst",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_Frankenstein_1831.jpg"
+   },
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "He might have spoken, but I did not hear"
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "He might have spoken, but I did not hear"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-evidence-1"
+  },
+  {
+   "do": "ask",
+   "q": "passages-evidence-3"
+  },
+  {
+   "do": "order",
+   "ask": "“I jumped over the chairs, clapped my hands, and laughed aloud.” Put the actions in the order the writer lists them.",
+   "first": "Mentioned first",
+   "last": "Mentioned last",
+   "items": [
+    {
+     "name": "Jump",
+     "value": "Over the chairs"
+    },
+    {
+     "name": "Clap",
+     "value": "My hands"
+    },
+    {
+     "name": "Laugh",
+     "value": "Aloud"
+    }
+   ],
+   "why": "You can follow the words across the line. It gives you a list, even though it doesn’t tell you how long each action lasted.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "I jumped over the chairs, clapped my hands, and laughed aloud."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "I jumped over the chairs, clapped my hands, and laughed aloud."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Leave the picture out of the answer",
+   "text": [
+    "Look at the hands on this film poster, then read the words from the book. “I jumped over the chairs, clapped my hands, and laughed aloud.”",
+    "If someone asks what the speaker did with his hands, the book gives you “clapped.” The big figure on the poster is reaching out, but the line never mentions reaching, so that can’t be part of your answer."
+   ],
+   "photo": {
+    "file": "passages-film.jpg",
+    "alt": "A film poster shows a large figure reaching out with both hands",
+    "shows": "An illustration advertising the 1931 film Frankenstein",
+    "by": "Employee(s) of Universal Pictures",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Poster_-_Frankenstein_02.jpg"
+   },
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "I jumped over the chairs, clapped my hands, and laughed aloud."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "I jumped over the chairs, clapped my hands, and laughed aloud."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-evidence-4"
+  },
+  {
+   "do": "sort",
+   "ask": "Which questions can you answer from “the apartment was empty, and my bedroom was also freed from its hideous guest”?",
+   "bins": [
+    "It tells you",
+    "It leaves open"
+   ],
+   "items": [
+    {
+     "name": "Was the apartment empty?",
+     "bin": 0,
+     "why": "Yes, it says “empty”"
+    },
+    {
+     "name": "Was the guest still in the bedroom?",
+     "bin": 0,
+     "why": "The guest was gone"
+    },
+    {
+     "name": "Where did the guest go?",
+     "bin": 1,
+     "why": "No destination is given"
+    },
+    {
+     "name": "How did the guest get out?",
+     "bin": 1,
+     "why": "No route is given"
+    }
+   ],
+   "why": "The words settle whether the guest was there. A door or a window might explain the exit, but neither appears in the line.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "the apartment was empty, and my bedroom was also freed from its hideous guest."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "the apartment was empty; and my bed-room was also freed from its hideous guest."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-evidence-5"
+  },
+  {
+   "do": "ask",
+   "q": "passages-evidence-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Try a shorter answer",
+   "text": [
+    "Suppose someone tells you Henry nursed a friend because he was a doctor. Check that against the line “During all that time Henry was my only nurse.” It tells you who gave the care, but it doesn’t give a reason."
+   ],
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "During all that time Henry was my only nurse."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "During all that time Henry was my only nurse."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "What can you keep?",
+   "text": [
+    "You can say Henry cared for the speaker without guessing why. Keep the word “only” if you’re asked whether he shared the job, because that one word settles it."
+   ],
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "During all that time Henry was my only nurse."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "During all that time Henry was my only nurse."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "passages-evidence-1",
+   "type": "pick",
+   "ask": "“His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks.” Which detail can you report from this line?",
+   "options": [
+    "He made a sound.",
+    "He called for help.",
+    "He said a name.",
+    "He laughed at someone."
+   ],
+   "answer": 0,
+   "why": "A grin might suggest laughter, but the sound the writer gives you is a mutter. You don’t get any words to repeat.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "id": "passages-evidence-2",
+   "type": "pick",
+   "ask": "Which question can you answer from the words “I saw the dull yellow eye of the creature open”?",
+   "options": [
+    "What color was the eye?",
+    "What did the creature see?",
+    "How long was the eye open?",
+    "What made the eye open?"
+   ],
+   "answer": 0,
+   "why": "“Yellow” answers the color question. You know the eye opened, but you don’t get a cause or a length of time.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "I saw the dull yellow eye of the creature open"
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "I saw the dull yellow eye of the creature open"
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "id": "passages-evidence-3",
+   "type": "pick",
+   "ask": "What can the storyteller say for certain from “He might have spoken, but I did not hear”?",
+   "options": [
+    "I didn’t hear him speak.",
+    "He chose to stay silent.",
+    "He spoke very softly.",
+    "He tried to call me."
+   ],
+   "answer": 0,
+   "why": "“Might” leaves it open whether he spoke at all. The storyteller can only be sure of what he heard.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "He might have spoken, but I did not hear"
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "He might have spoken, but I did not hear"
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "id": "passages-evidence-4",
+   "type": "pick",
+   "ask": "“During all that time Henry was my only nurse.” Which word would you point to if asked whether anyone else nursed the speaker then?",
+   "options": [
+    "“only”",
+    "“Henry”",
+    "“time”",
+    "“my”"
+   ],
+   "answer": 0,
+   "why": "“Henry” names the person who cared for him, but “only” rules out a second nurse during that stretch.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "During all that time Henry was my only nurse."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "During all that time Henry was my only nurse."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "id": "passages-evidence-5",
+   "type": "recall",
+   "say": true,
+   "ask": "“I jumped over the chairs, clapped my hands, and laughed aloud.” How could you show someone that the speaker made a noise with his voice? Copy the two words.",
+   "answer": "“Laughed aloud” tells you he made a sound with his voice.",
+   "ideas": [
+    {
+     "text": "The action was laughing",
+     "words": [
+      "\\blaugh\\w*|\\bgiggl\\w*|\\bchuckl\\w*"
+     ]
+    },
+    {
+     "text": "You could hear it",
+     "words": [
+      "\\blaugh\\w*\\W+(?:out\\s+)?a?loud\\w*|\\bloud\\w* laugh|\\baudible laugh|\\blaugh\\w*\\s+audibly"
+     ]
+    },
+    {
+     "text": "The passage says “laughed aloud”",
+     "words": [
+      "\\blaughed\\s+aloud\\b",
+      "^(?!.*\\b(?:not\\b|never\\b|isn't\\b|wasn't\\b)\\W+laughed\\s+aloud\\b)"
+     ]
+    }
+   ],
+   "why": "Clapping could also make a sound, so “clapped my hands” is tempting. “Laughed aloud” singles out the sound made with his voice.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "I jumped over the chairs, clapped my hands, and laughed aloud."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "I jumped over the chairs, clapped my hands, and laughed aloud."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "id": "passages-evidence-6",
+   "type": "pick",
+   "ask": "“The porter opened the gates of the court, which had that night been my asylum” is part of a longer sentence. What did the porter do?",
+   "options": [
+    "Opened the gates",
+    "Locked up for the night",
+    "Led the speaker outside",
+    "Spent the night on guard"
+   ],
+   "answer": 0,
+   "why": "The line says the porter opened the gates. “My asylum” means the speaker’s shelter, so the night there was the speaker’s, and you aren’t told where the porter spent it.",
+   "sources": [
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "The porter opened the gates of the court, which had that night been my asylum"
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "The porter opened the gates of the court, which had that night been my asylum"
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, chapter V, Toronto Metropolitan University",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/5/",
+     "quote": "I took refuge in the courtyard belonging to the house which I inhabited, where I remained during the rest of the night"
+    },
+    {
+     "name": "Mary Shelley, Frankenstein, 1831 edition, chapter V, edited by Stuart Curran, Romantic Circles, University of Colorado",
+     "url": "https://romantic-circles.org/editions/frankenstein/editions.2009.frankenstein.1831.html",
+     "quote": "I took refuge in the court-yard belonging to the house which I inhabited; where I remained during the rest of the night"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

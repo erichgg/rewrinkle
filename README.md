@@ -10,7 +10,7 @@ Rewrinkle is a free, open source place to learn, for the browser and for Windows
 
 There's no account, no ads, and no subscription. Your progress stays on your device.
 
-![Rewrinkle's home screen: today's article, a test question, today's five games, and nine subjects along the bottom](docs/home.jpg)
+![Rewrinkle's home screen: a lesson with a photo of the Sun, today's article, a test question, today's five games, and nine subjects down the side](docs/home.jpg)
 
 ## Nine subjects, from the basics up
 
@@ -20,7 +20,7 @@ Math, biology, chemistry, physics, Earth and space, geography, history, reading,
 
 Math is open from counting to calculus, with 128 skills in 34 units. Each skill starts with a worked example, then gives you fresh questions that get harder as you get them right.
 
-The first lessons are in, on stars, atoms, light, waves, cells, and the inside of the Earth. Outside math, most units don't have lessons yet, and they go in as they pass these checks:
+The first lessons are in: stars, atoms, light, waves, cells, the inside of the Earth, tiny particles, maps, dates and timelines, whole sentences, and reading a short passage. Outside math, most units don't have lessons yet, and they go in as they pass these checks:
 
 - Every fact has two trusted sources from different organizations (`web/learn/trusted.json`), and the lesson links to them.
 - Each lesson is checked against those sources twice before it shows. The app hides any lesson with fewer.
@@ -30,7 +30,7 @@ A lesson's questions come back just before you'd likely forget them.
 
 ## Articles
 
-The articles are from Wikipedia's Featured and Good lists, shortened, each with a picture and a link to the version it came from. They're labeled "From Wikipedia" because they're Wikipedia's words. You can highlight them and add notes, and both are kept in your backpack.
+Most articles are from Wikipedia's Featured and Good lists, shortened, each with a picture and a link to the version it came from. They're labeled "From Wikipedia" because they're Wikipedia's words. Three more are rewritten from Wikipedia, checked the way the lessons are, and end with questions. You can highlight any of them and add notes, and both are kept in your backpack.
 
 ## Get the Windows app
 
@@ -90,10 +90,10 @@ Fixes, new questions, and corrections to lessons are welcome. Say where a fact c
 
 ## Credits
 
-Some games are new versions of ideas in [Brain Workshop](https://github.com/brain-workshop/brainworkshop), [Synapse Dojo](https://github.com/sedoglia/Synapse-Dojo), and [Braincup](https://github.com/SimonSchubert/Braincup). No code or art was copied from them. The fonts are Funnel Display and Hanken Grotesk, and the word list is an-array-of-english-words. Their licenses are beside them in `web/`.
+Some games are new versions of ideas in [Brain Workshop](https://github.com/brain-workshop/brainworkshop), [Synapse Dojo](https://github.com/sedoglia/Synapse-Dojo), and [Braincup](https://github.com/SimonSchubert/Braincup). No code or art was copied from them. The fonts are Funnel Display and Hanken Grotesk, the menu icons are from [Lucide](https://lucide.dev), and the word list is an-array-of-english-words. Their licenses are beside them in `web/`.
 
 The subject outlines were checked against England's national curriculum and the Australian Curriculum, and each unit names the curriculum line it follows, or says the order is our own. Every photo names its maker and license in `web/learn/CREDITS.md` and `web/read/CREDITS.md`.
 
 Built with AI tools. There's no chatbot in it, and no AI pictures.
 
-Rewrinkle's code and its own lessons are under the [MIT license](LICENSE). The articles from Wikipedia, and the two articles adapted from it, are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and each photo keeps its own license. SAT is a trademark of the College Board, and ACT is a trademark of ACT. Neither one is connected to this project.
+Rewrinkle's code and its own lessons are under the [MIT license](LICENSE). The articles from Wikipedia, and the three articles adapted from it, are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and each photo keeps its own license. SAT is a trademark of the College Board, and ACT is a trademark of ACT. Neither one is connected to this project.

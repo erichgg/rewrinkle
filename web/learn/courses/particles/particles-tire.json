@@ -1,0 +1,602 @@
+{
+ "id": "particles-tire",
+ "name": "Why a pumped-up tire pushes back",
+ "hook": "The pump's gone and the bike's parked. What's still pushing out on the tire?",
+ "photo": {
+  "file": "particles-tread.jpg",
+  "alt": "A close view of the curved side of a road bike tire",
+  "shows": "A bicycle tire on its rim.",
+  "by": "Petar Milošević",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Vittoria_Zaffiro_tire.jpg"
+ },
+ "guess": "particles-tire-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "particles-tire-1"
+  },
+  {
+   "do": "read",
+   "title": "Inside the tire",
+   "text": [
+    "Follow the black tube pulled out of the tire. When a tube like this is full of air, the particles inside keep moving in every direction, even on a parked bike.",
+    "Each time one hits the wall, it gives the wall a tiny push. So many hit that if you put a thumb against the tube, you feel a steady push back."
+   ],
+   "photo": {
+    "file": "particles-tube.jpg",
+    "alt": "A black inner tube partly pulled out of a bicycle tire",
+    "shows": "Two views of an inner tube being removed for repair.",
+    "by": "Deerwood",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Schlauch_herausziehen.jpg"
+   },
+   "sources": [
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The pressure that a gas exerts to keep a balloon from collapsing is due to the molecules hitting the inside of the balloon."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "As the gas molecules collide with the walls of a container, the molecules impart momentum to the walls, producing a force that can be measured."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-tire-1"
+  },
+  {
+   "do": "ask",
+   "q": "particles-tire-2"
+  },
+  {
+   "do": "sort",
+   "ask": "A wheel stands still. Which events give its inner tube a direct push from the air inside?",
+   "bins": [
+    "Direct push",
+    "No direct push"
+   ],
+   "items": [
+    {
+     "name": "A particle hits the top wall",
+     "bin": 0,
+     "why": "It pushes on the top."
+    },
+    {
+     "name": "Two particles collide in the middle",
+     "bin": 1,
+     "why": "Neither hits the wall."
+    },
+    {
+     "name": "A particle hits the side wall",
+     "bin": 0,
+     "why": "The side gets hit too."
+    },
+    {
+     "name": "A particle travels between collisions",
+     "bin": 1,
+     "why": "It hasn't reached the wall."
+    }
+   ],
+   "why": "Particles travel in all directions, so the wall gets hit all around the tube. The pushes come at the moments of contact.",
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model teacher guidance",
+     "url": "https://edu.rsc.org/download?ac=525838",
+     "quote": "In gases, the particles are far apart and randomly arranged. The particles move quickly in all directions."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "As the gas molecules collide with the walls of a container, the molecules impart momentum to the walls, producing a force that can be measured."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    },
+    {
+     "name": "NASA Glenn, Gas Pressure",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/pressure.html",
+     "quote": "Inside the gas, the pressure acts in all directions. So the pressure pushes on the bottom of the box and on the sides."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Kinetic Theory",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/kinthe.html",
+     "quote": "The average force and pressure on a given wall depends only upon the components of velocity toward that wall."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "A square of rubber",
+   "text": [
+    "The round dial on this pump is a pressure gauge. Pressure tells you how much force there is for each unit of area, so you divide the force by the area it acts on.",
+    "Compare two patches of the same size on the inside of two tires. If the particles hit equally hard on average, the patch that gets more hits each second feels more force. Since the areas match, it also has higher pressure."
+   ],
+   "photo": {
+    "file": "particles-pump.jpg",
+    "alt": "A shoe on the pedal of a blue bicycle pump with a round gauge",
+    "shows": "A foot pump with a pressure gauge beside the pedal.",
+    "by": "Scott Ehardt",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Bicycle_Pump_foot_operated.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Glenn, Gas Pressure",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/pressure.html",
+     "quote": "The sum of the forces of all the molecules striking the wall divided by the area of the wall is defined to be the pressure."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "Pressure is defined as force per unit area."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "As the gas molecules collide with the walls of a container, the molecules impart momentum to the walls, producing a force that can be measured."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "It depends only on the temperature (how fast the molecules are going, and thus how hard they hit) and the density of the gas (how many molecules are present to hit the balloon)"
+    }
+   ]
+  },
+  {
+   "do": "bet",
+   "ask": "The air pushes on a patch of rubber with 12 newtons of force. The patch covers 4 square centimeters. How much force is that per square centimeter?",
+   "unit": "newtons per square centimeter",
+   "low": 0,
+   "high": 12,
+   "answer": 3,
+   "shown": "3 newtons per square centimeter",
+   "log": false,
+   "why": "Pressure is force divided by area. The arithmetic is 12 divided by 4, which gives 3 for each square centimeter.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Gas Pressure",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/pressure.html",
+     "quote": "The sum of the forces of all the molecules striking the wall divided by the area of the wall is defined to be the pressure."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "Pressure is defined as force per unit area."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-tire-3"
+  },
+  {
+   "do": "ask",
+   "q": "particles-tire-6"
+  },
+  {
+   "do": "order",
+   "ask": "Each patch gets the same total push from the air. Put the patches in order of pressure.",
+   "first": "Lowest pressure",
+   "last": "Highest pressure",
+   "items": [
+    {
+     "name": "Area of 6 square centimeters",
+     "value": "Force divided by 6"
+    },
+    {
+     "name": "Area of 3 square centimeters",
+     "value": "Force divided by 3"
+    },
+    {
+     "name": "Area of 1 square centimeter",
+     "value": "Force divided by 1"
+    }
+   ],
+   "why": "With equal forces, a smaller area gets more push per square centimeter. Divide the same force by each area, and the smallest area gives the largest answer.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Gas Pressure",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/pressure.html",
+     "quote": "The sum of the forces of all the molecules striking the wall divided by the area of the wall is defined to be the pressure."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "Pressure is defined as force per unit area."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "One more pump stroke",
+   "text": [
+    "Say you pump more air into a tire that's already round. Compare the pressure before and after, when the temperature is the same and the volume has barely changed.",
+    "There are now more particles in about the same space, so each patch gets hit more often. You might expect harder hits, but at the same temperature the average energy of their motion hasn't changed."
+   ],
+   "photo": {
+    "file": "particles-tread.jpg",
+    "alt": "A close view of the curved side of a road bike tire",
+    "shows": "A bicycle tire on its rim.",
+    "by": "Petar Milošević",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vittoria_Zaffiro_tire.jpg"
+   },
+   "sources": [
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "Pumping air into the balloon increases the number of particles inside"
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "It depends only on the temperature (how fast the molecules are going, and thus how hard they hit) and the density of the gas (how many molecules are present to hit the balloon)"
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "As the gas molecules collide with the walls of a container, the molecules impart momentum to the walls, producing a force that can be measured."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    },
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "The temperature of a gas is a measure of the average translational kinetic energy of the molecules."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Ideal Gas Law",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/idegas.html",
+     "quote": "The temperature is taken to be proportional to this average kinetic energy"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "The particles collide with each other and the walls of the container more frequently which then increases the pressure exerted on the container."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "particles-tire-4"
+  },
+  {
+   "do": "ask",
+   "q": "particles-tire-5"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "A small patch",
+   "text": [
+    "Suppose you could watch a little square inside the tube and count how often it gets hit. Even when the bike stands still, air particles keep hitting that square from inside."
+   ],
+   "sources": [
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The pressure that a gas exerts to keep a balloon from collapsing is due to the molecules hitting the inside of the balloon."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Twice the hits",
+   "text": [
+    "If each hit gives the same push and twice as many land each second, the force doubles. The square hasn't changed size, so the pressure on it doubles too."
+   ],
+   "sources": [
+    {
+     "name": "NASA Glenn, Gas Pressure",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/pressure.html",
+     "quote": "The sum of the forces of all the molecules striking the wall divided by the area of the wall is defined to be the pressure."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "Pressure is defined as force per unit area."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    },
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "It depends only on the temperature (how fast the molecules are going, and thus how hard they hit) and the density of the gas (how many molecules are present to hit the balloon)"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "particles-tire-1",
+   "type": "pick",
+   "ask": "You press on an inflated bicycle tire. Where does the air's outward push come from?",
+   "options": [
+    "Air particles hitting the inside wall",
+    "Air particles hitting only one another",
+    "Air particles swelling against the wall",
+    "The last push still traveling from the pump"
+   ],
+   "answer": 0,
+   "why": "A pump can add air, but the push continues because the particles keep striking the wall long after you disconnect it.",
+   "sources": [
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "The pressure that a gas exerts to keep a balloon from collapsing is due to the molecules hitting the inside of the balloon."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "As the gas molecules collide with the walls of a container, the molecules impart momentum to the walls, producing a force that can be measured."
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Ideal Gas Law",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/idegas.html",
+     "quote": "The ideal gas law can be viewed as arising from the kinetic pressure of gas molecules colliding with the walls of a container"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "Pumping air into the balloon increases the number of particles inside"
+    }
+   ]
+  },
+  {
+   "id": "particles-tire-2",
+   "type": "pick",
+   "ask": "Two air particles collide in the middle of a tire. Why doesn't that collision itself push directly on the wall?",
+   "options": [
+    "Neither particle hit the wall in that collision",
+    "Only particles near the valve can push",
+    "Only a moving tire can feel a push",
+    "Particles lose all their motion when they meet"
+   ],
+   "answer": 0,
+   "why": "Collisions in the middle can change where particles go next. They push directly on the wall when they hit it.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "The molecules are in constant, random motion and frequently collide with each other and with the walls of any container."
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "If the particles collide with other particles or the wall of a container, they will change direction"
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "As the gas molecules collide with the walls of a container, the molecules impart momentum to the walls, producing a force that can be measured."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    }
+   ]
+  },
+  {
+   "id": "particles-tire-3",
+   "type": "recall",
+   "say": false,
+   "ask": "What two measurements would you use to work out air pressure on a patch of wall, and how would you combine them?",
+   "answer": "Divide the force of the air's push by the area of the patch.",
+   "ideas": [
+    {
+     "text": "Force on the wall",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:area.{0,15}(?:divided by|\\bover|\\bper|/).{0,10}(?:force|push)|divide (?:the )?area|multipl|times|\\badd |area\\s*[*x]|force\\s*[*x]|\\ba\\s*/\\s*f\\b))[\\s\\S]*(?:force|\\bpush|newton|\\bf\\s*/|how hard|strength)"
+     ]
+    },
+    {
+     "text": "Divided by the area",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:area.{0,15}(?:divided by|\\bover|\\bper|/).{0,10}(?:force|push)|divide (?:the )?area|multipl|times|\\badd |area\\s*[*x]|force\\s*[*x]|\\ba\\s*/\\s*f\\b))[\\s\\S]*(?:(?:per|\\bover|\\b\\/|\\bby|divide).{0,20}(?:area|square|\\bsize|surface|\\ba\\b)|area.{0,10}(?:divide|denominator))"
+     ]
+    }
+   ],
+   "why": "The same push spread over a bigger patch gives less pressure. That's why area goes on the bottom of the fraction.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Gas Pressure",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/pressure.html",
+     "quote": "The sum of the forces of all the molecules striking the wall divided by the area of the wall is defined to be the pressure."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "Pressure is defined as force per unit area."
+    }
+   ]
+  },
+  {
+   "id": "particles-tire-4",
+   "type": "recall",
+   "say": true,
+   "ask": "You pump more air into a tire at the same temperature and volume. Why does the air pressure rise?",
+   "answer": "There are more particles in the same space, so they hit the wall more often.",
+   "ideas": [
+    {
+     "text": "More particles in the same space",
+     "words": [
+      "^(?![\\s\\S]*\\b(?:fewer (?:particles|molecules|\\bhits|collisions)|less air|less particles|less often|less frequent|same number of (?:particles|molecules|hits)|same rate|no more (?:particles|molecules)|not more (?:particles|molecules)))[\\s\\S]*(?:more (?:air|\\bgas|particles|molecules|of them)|extra|more crowded|denser|packed|higher density|density.{0,10}(?:up|increas|higher)|add.{0,12}(?:air|particles|molecules)|number.{0,12}(?:up|increas|higher))"
+     ]
+    },
+    {
+     "text": "More hits on the wall each second",
+     "words": [
+      "^(?!(?![\\s\\S]*(?:\\bwall|\\btire|\\btube|rubber|\\bside))[\\s\\S]*(?:each other|one another))(?![\\s\\S]*\\b(?:fewer (?:particles|molecules|\\bhits|collisions)|less air|less particles|less often|less frequent|same number of (?:particles|molecules|hits)|same rate|no more (?:particles|molecules)|not more (?:particles|molecules)))[\\s\\S]*(?:more (?:frequent |wall )?(?:hits|collisions|impacts|bumps|strikes)|(?:hit|colli|\\bbump|strik|bounce|impact).{0,32}(?:more|often|frequen|increas)|more often.{0,20}(?:hit|colli|bump)|more particles hit|more bumps|more times|hit rate goes up)"
+     ]
+    }
+   ],
+   "why": "A larger crowd delivers more hits per second. The temperature is unchanged, so there's no need for a harder average hit.",
+   "sources": [
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "It depends only on the temperature (how fast the molecules are going, and thus how hard they hit) and the density of the gas (how many molecules are present to hit the balloon)"
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "As the gas molecules collide with the walls of a container, the molecules impart momentum to the walls, producing a force that can be measured."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    },
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "The temperature of a gas is a measure of the average translational kinetic energy of the molecules."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Ideal Gas Law",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/idegas.html",
+     "quote": "The temperature is taken to be proportional to this average kinetic energy"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "The particles collide with each other and the walls of the container more frequently which then increases the pressure exerted on the container."
+    }
+   ]
+  },
+  {
+   "id": "particles-tire-5",
+   "type": "pick",
+   "ask": "A rigid tank has a small leak. After some air escapes, the air left inside is back at its original temperature. What happens to the pressure inside?",
+   "options": [
+    "It falls because the wall gets fewer hits",
+    "It rises because each particle has more room",
+    "It stays the same because the tank is rigid",
+    "It rises because the particles get bigger"
+   ],
+   "answer": 0,
+   "why": "The tank still has the same space, but fewer particles share it. At the same temperature, that means fewer hits per second on each patch.",
+   "sources": [
+    {
+     "name": "University of Kentucky, Temperature and Heat, Macroscopic description versus microscopic description",
+     "url": "https://www.pa.uky.edu/sciworks/THE/heat/atomz.htm",
+     "quote": "It depends only on the temperature (how fast the molecules are going, and thus how hard they hit) and the density of the gas (how many molecules are present to hit the balloon)"
+    },
+    {
+     "name": "NASA Glenn, Kinetic Theory of Gases",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/kinetic-theory-of-gasses/",
+     "quote": "As the gas molecules collide with the walls of a container, the molecules impart momentum to the walls, producing a force that can be measured."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "when you deal with a gas pressure, it must be approached as an average pressure from molecular collisions with the walls."
+    },
+    {
+     "name": "NASA Glenn, Gas Temperature",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/temptr.html",
+     "quote": "The temperature of a gas is a measure of the average translational kinetic energy of the molecules."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Ideal Gas Law",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/idegas.html",
+     "quote": "The temperature is taken to be proportional to this average kinetic energy"
+    },
+    {
+     "name": "Royal Society of Chemistry, Particle model structured talk, answers",
+     "url": "https://edu.rsc.org/download?ac=540523",
+     "quote": "The particles collide with each other and the walls of the container more frequently which then increases the pressure exerted on the container."
+    }
+   ]
+  },
+  {
+   "id": "particles-tire-6",
+   "type": "pick",
+   "ask": "Two wall patches feel the same pressure from the gas. One has twice the area of the other. How much total force does the larger patch feel?",
+   "options": [
+    "Twice the force",
+    "Half the force",
+    "Exactly the same force",
+    "Four times the force"
+   ],
+   "answer": 0,
+   "why": "Equal pressure means equal force on each square centimeter. Twice as many square centimeters give twice the total force.",
+   "sources": [
+    {
+     "name": "NASA Glenn, Gas Pressure",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/pressure.html",
+     "quote": "The sum of the forces of all the molecules striking the wall divided by the area of the wall is defined to be the pressure."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Pressure",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/press.html",
+     "quote": "Pressure is defined as force per unit area."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "sentences",
+ "name": "A whole sentence",
+ "subject": "Writing",
+ "order": 10,
+ "about": "You'll be able to tell a whole sentence from a piece of one, and fix the piece.",
+ "photo": {
+  "file": "sentences-sabotage.jpg",
+  "alt": "A poster of printed text headed Notice to bears, beware of sabotage",
+  "shows": "A National Park Service poster from 1944, written as if bears could read it",
+  "by": "US National Park Service, NPS History Collection",
+  "license": "Public domain",
+  "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm"
+ },
+ "units": [
+  {
+   "name": "A whole sentence",
+   "lessons": [
+    "sentences-parts",
+    "sentences-pieces",
+    "sentences-fixing",
+    "sentences-length"
+   ]
+  }
+ ]
+}

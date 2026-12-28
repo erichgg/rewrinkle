@@ -1,0 +1,819 @@
+{
+ "id": "time-long-ago",
+ "name": "When \"a long time ago\" isn't enough",
+ "hook": "Stegosaurus and T. rex both lived a long time ago. So did they ever meet?",
+ "photo": {
+  "file": "time-pyramid.jpg",
+  "alt": "A huge stone pyramid with tiny people at its base",
+  "shows": "The Great Pyramid at Giza, in Egypt",
+  "by": "Nina",
+  "license": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg"
+ },
+ "guess": "time-long-ago-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "time-long-ago-1"
+  },
+  {
+   "do": "read",
+   "title": "Two dinosaurs that never met",
+   "text": [
+    "\"A long time ago\" puts Stegosaurus and T. rex side by side, but the numbers pull them apart. The last Stegosaurus lived about 145 million years ago, and T. rex didn't show up until about 68 million years ago.",
+    "That's a gap of around 77 million years. T. rex was gone by 66 million years ago, so there's less time between the last T. rex and you than there was between those two dinosaurs."
+   ],
+   "photo": {
+    "file": "time-trex.jpg",
+    "alt": "The skull, ribs, and small arms of a mounted Tyrannosaurus skeleton",
+    "shows": "A Tyrannosaurus rex skeleton at the Smithsonian's National Museum of Natural History",
+    "by": "John Gibbons, Smithsonian",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_skeleton_is_on_display_in_the_Dinosaurs_hall_at_the_Smithsonian%27s_National_Museum_of_Natural_History_in_Washington,_D.C..jpg"
+   },
+   "sources": [
+    {
+     "name": "Natural History Museum, London, Stegosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+     "quote": "Late Jurassic, 152–145 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "It lived during the Late Jurassic period, roughly 155 to 145 million years ago."
+    },
+    {
+     "name": "Natural History Museum, London, Tyrannosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+     "quote": "Late Cretaceous, 68–66 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "lived in the Late Cretaceous period, around 68 to 66 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "Stegosaurus and Tyrannosaurus lived further apart from each other in time than Tyrannosaurus lived from us"
+    },
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "we are living closer in time to the Tyrannosaurus rex than the T. rex was to the Stegosaurus"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-long-ago-2"
+  },
+  {
+   "do": "place",
+   "ask": "All of these were \"a long time ago.\" How long? Each mark on this line is 100 times as far back as the one before it.",
+   "unit": "Years ago.",
+   "go": "Run back in time",
+   "low": 100,
+   "high": 1000000000,
+   "log": true,
+   "items": [
+    {
+     "name": "King John seals Magna Carta",
+     "value": 800,
+     "shown": "About 800"
+    },
+    {
+     "name": "The Great Pyramid is built",
+     "value": 4500,
+     "shown": "About 4,500"
+    },
+    {
+     "name": "The last T. rex",
+     "value": 66000000,
+     "shown": "66 million"
+    },
+    {
+     "name": "The last Stegosaurus",
+     "value": 145000000,
+     "shown": "145 million"
+    }
+   ],
+   "why": "The same four words covered all of these, and the last Stegosaurus is more than 100,000 times as far back as Magna Carta. The two dinosaurs look close here only because this line squeezes big numbers together.",
+   "sources": [
+    {
+     "name": "Natural History Museum, London, Stegosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+     "quote": "Late Jurassic, 152–145 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "It lived during the Late Jurassic period, roughly 155 to 145 million years ago."
+    },
+    {
+     "name": "Natural History Museum, London, Tyrannosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+     "quote": "Late Cretaceous, 68–66 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "lived in the Late Cretaceous period, around 68 to 66 million years ago"
+    },
+    {
+     "name": "Harvard University, Introduction to Giza",
+     "url": "https://giza.fas.harvard.edu/gizaintro/",
+     "quote": "(around 2550 BCE), the Great Pyramid was the largest ever constructed in Egypt"
+    },
+    {
+     "name": "Ancient Egypt Research Associates, How Old Are the Pyramids?",
+     "url": "https://aeraweb.org/projects/how-old-are-the-pyramids/",
+     "quote": "the Egyptians built the Giza Pyramids in a span of 85 years between 2589 and 2504 BC"
+    },
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-long-ago-6"
+  },
+  {
+   "do": "read",
+   "title": "Dead trees and an old flood",
+   "text": [
+    "On the coast of Washington State, dead cedars stand in a marsh that the tide floods. The land there dropped in an earthquake, and the forest was killed. Testing the carbon in the wood could only say that it happened within a few decades of 1700.",
+    "Native peoples along that coast had also passed down stories of the sea flooding the land. The stories and the trees might have come from one disaster or from several, and without a firm date, nobody could be sure."
+   ],
+   "photo": {
+    "file": "time-ghosts.jpg",
+    "alt": "A person in an orange vest among tall dead trunks in a grassy marsh",
+    "shows": "Cedars killed by the earthquake of 1700, still standing in a marsh on Washington's Copalis River",
+    "by": "Brian Atwater, USGS",
+    "license": "CC BY-NC 4.0",
+    "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/"
+   },
+   "sources": [
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 1",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part1.pdf",
+     "quote": "These signs of subsidence include ghost forests—groves of weather-beaten trunks that stand in tidal marshes of southern Washington."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "The forest was killed during rapid subsidence accompanying the most recent Cascadia Subduction Zone earthquake."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "These dates could not be pinned down closer than a few decades around A.D. 1700 because of limitations in the radiocarbon and tree-ring dating methods"
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "Radiocarbon had already been pushed to its limits in dating the death of earthquake-killed trees as exactly as 1695-1720"
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 1",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part1.pdf",
+     "quote": "The oral traditions of Cascadia’s native peoples, however, tell of flooding from the sea."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "The Makah, Tillamook, and Coos tribes have stories of the inundation of coastal settlements"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-long-ago-4"
+  },
+  {
+   "do": "read",
+   "title": "The date that joined them",
+   "text": [
+    "In January 1700, waves flooded villages in Japan, although there hadn't been an earthquake there to cause them. People wrote it down, with the day. For almost 300 years, nobody knew where the waves had come from.",
+    "Scientists knew how fast the waves crossed the Pacific, so they could work back from the dates in Japan. That put the earthquake on the evening of January 26, 1700, in the Pacific Northwest. Tree rings showed that the cedars died between August 1699 and May 1700, which fits."
+   ],
+   "photo": {
+    "file": "time-sand.jpg",
+    "alt": "A layer of pale sand in a dark riverbank",
+    "shows": "Sand left by the tsunami of 1700, in a bank of Oregon's Salmon River. It covers what's left of a Native American fishing camp",
+    "by": "US Geological Survey",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Cascadia_1700_tsunami_layer_Oregon.jpg"
+   },
+   "sources": [
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "Houses were damaged, and rice paddies and storehouses were flooded."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "On January 27 and 28, A.D. 1700, this tsunami produced waves as high as nine feet that were recorded at six different coastal sites"
+    },
+    {
+     "name": "USGS, Surviving a Tsunami",
+     "url": "https://pubs.usgs.gov/circ/c1187/",
+     "quote": "Their flight is reported in this book of government records from 1700."
+    },
+    {
+     "name": "US National Park Service, POET Newsletter",
+     "url": "https://www.nps.gov/articles/poet-newsletter-march-2015.htm",
+     "quote": "A combination of carbon-14 dating, tree ring analysis, and Japanese records describing an “orphan” tsunami that arrived without local ground shaking"
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "nearly 300 years, the 1700 tsunami in Japan was reunited, on the pages of a scientific journal, with an earthquake and tsunami in North America"
+    },
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "Written records of the damage in Japan pinpoint the earthquake to the evening of January 26, 1700."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "By backtracking the tsunami across the Pacific to the Cascadia coastline, he calculated that if the earthquake generating the tsunami had come from Cascadia, it would have struck about 9 p.m. on January 26, 1700."
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "narrowed the time window for a great Cascadia earthquake to the months between August 1699 and May 1700"
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "trees in four of these estuaries were inundated some time between August 1699 and May 1700"
+    },
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "crossed the Pacific Ocean to Japan, where it damaged coastal villages."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "Satake knew how fast tsunamis travel in the open ocean, about the speed of a commercial jetliner."
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, Kuwagasaki",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_kuwagasaki.pdf",
+     "quote": "crossing the Pacific Ocean at jetliner speed, the tsunami front needed about ten hours to reach northern Honshu"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-long-ago-3"
+  },
+  {
+   "do": "order",
+   "ask": "These are four clues to when that earthquake happened. Put them in order, from the vaguest date to the most exact.",
+   "first": "Vaguest",
+   "last": "Most exact",
+   "items": [
+    {
+     "name": "Stories of a flood in the \"not very remote\" past",
+     "value": "No year given"
+    },
+    {
+     "name": "Carbon in the dead trees",
+     "value": "Within a few decades"
+    },
+    {
+     "name": "Growth rings in the dead trees",
+     "value": "Within ten months"
+    },
+    {
+     "name": "Written records in Japan",
+     "value": "The very evening"
+    }
+   ],
+   "why": "The stories give no year, so by themselves they can't be tied to this earthquake. Each of the other clues narrowed it down, and the last one could be matched to a single evening because someone had written down the day.",
+   "sources": [
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 1",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part1.pdf",
+     "quote": "The oral traditions of Cascadia’s native peoples, however, tell of flooding from the sea."
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 1",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part1.pdf",
+     "quote": "Balch recounts a sea flood in the “not very remote” past."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "The Makah, Tillamook, and Coos tribes have stories of the inundation of coastal settlements"
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "Radiocarbon had already been pushed to its limits in dating the death of earthquake-killed trees as exactly as 1695-1720"
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "These dates could not be pinned down closer than a few decades around A.D. 1700 because of limitations in the radiocarbon and tree-ring dating methods"
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "narrowed the time window for a great Cascadia earthquake to the months between August 1699 and May 1700"
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "trees in four of these estuaries were inundated some time between August 1699 and May 1700"
+    },
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "Written records of the damage in Japan pinpoint the earthquake to the evening of January 26, 1700."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "it would have struck about 9 p.m. on January 26, 1700"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "That earthquake struck in 1700. Which of these came before it, and which came after?",
+   "bins": [
+    "Before 1700",
+    "After 1700"
+   ],
+   "items": [
+    {
+     "name": "King John seals Magna Carta",
+     "bin": 0,
+     "why": "1215"
+    },
+    {
+     "name": "Astronomers in China record a new star",
+     "bin": 0,
+     "why": "1054"
+    },
+    {
+     "name": "Columbus lands in the Bahamas",
+     "bin": 0,
+     "why": "1492"
+    },
+    {
+     "name": "The Declaration of Independence",
+     "bin": 1,
+     "why": "1776"
+    },
+    {
+     "name": "Haiti becomes independent",
+     "bin": 1,
+     "why": "1804"
+    },
+    {
+     "name": "The first airplane flight",
+     "bin": 1,
+     "why": "1903"
+    }
+   ],
+   "why": "One date you're sure of works like a landmark. Once you know where 1700 is, you can place other events on one side of it or the other.",
+   "sources": [
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "Written records of the damage in Japan pinpoint the earthquake to the evening of January 26, 1700."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "it would have struck about 9 p.m. on January 26, 1700"
+    },
+    {
+     "name": "NASA, Messier 1",
+     "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+     "quote": "In 1054, Chinese astronomers took notice of a “guest star” that was, for nearly a month, visible in the daytime sky. The “guest star” they observed was actually a supernova explosion, which gave rise to the Crab Nebula"
+    },
+    {
+     "name": "ESA/Hubble, Crab Nebula",
+     "url": "https://esahubble.org/news/heic0515/",
+     "quote": "Japanese and Chinese astronomers witnessed this violent event nearly 1,000 years ago in 1054."
+    },
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    },
+    {
+     "name": "US National Park Service, Tobacco: The Early History of a New World Crop",
+     "url": "https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm",
+     "quote": "On the morning of October 12, 1492, Christopher Columbus set foot on a small island in the Bahamas."
+    },
+    {
+     "name": "NASA Earth Observatory, Discovering America",
+     "url": "https://science.nasa.gov/earth/earth-observatory/discovering-america-76134/",
+     "quote": "The crew landed that same day on the island in the Bahamas, which Columbus named San Salvador"
+    },
+    {
+     "name": "The National Archives, UK, Native North Americans",
+     "url": "https://www.nationalarchives.gov.uk/education/resources/native-north-americans/",
+     "quote": "In 1492, Christopher Columbus landed in the Caribbean"
+    },
+    {
+     "name": "US National Archives, Declaration of Independence",
+     "url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+     "quote": "The Continental Congress adopted the Declaration of Independence on July 4, 1776."
+    },
+    {
+     "name": "US Office of the Historian, The Declaration of Independence",
+     "url": "https://history.state.gov/milestones/1776-1783/declaration",
+     "quote": "adopted by the Continental Congress on July 4, 1776, the 13 American colonies severed their political connections to Great Britain"
+    },
+    {
+     "name": "US Office of the Historian, Haiti",
+     "url": "https://history.state.gov/countries/haiti",
+     "quote": "it won independence from France in 1804"
+    },
+    {
+     "name": "Duke University, The Document's Origins",
+     "url": "https://today.duke.edu/showcase/haitideclaration/documentorigins.html",
+     "quote": "Haiti declared its independence from France on Jan. 1, 1804."
+    },
+    {
+     "name": "US National Park Service, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Orville takes off with Wilbur running beside, December 17, 1903."
+    },
+    {
+     "name": "Smithsonian, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-long-ago-5"
+  },
+  {
+   "do": "ask",
+   "q": "time-long-ago-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Same words, different distances",
+   "text": [
+    "Your grandmother's childhood was a long time ago, and so was Stegosaurus. The words are true both times, so they can't help you tell the two apart.",
+    "Put in a number and they separate at once. One was several decades ago, and the other was about 145 million years ago."
+   ],
+   "photo": {
+    "file": "time-stego.jpg",
+    "alt": "A mounted Stegosaurus skeleton with plates along its back and spikes on its tail",
+    "shows": "A Stegosaurus skeleton at the Natural History Museum in London",
+    "by": "Susannah Maidment et al. and the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_mounted_skeleton.jpg"
+   },
+   "sources": [
+    {
+     "name": "Natural History Museum, London, Stegosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+     "quote": "Late Jurassic, 152–145 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "It lived during the Late Jurassic period, roughly 155 to 145 million years ago."
+    },
+    {
+     "name": "New Jersey Institute of Technology, astronomy lecture notes",
+     "url": "https://web.njit.edu/~maljian/Ast102/20181SpringUCCAst102051Examination1lecturenotes.htm",
+     "quote": "Ten years is called a decade."
+    },
+    {
+     "name": "Stanford University, Rob van Glabbeek on the third millennium",
+     "url": "http://kilby.stanford.edu/~rvg/millennium.html",
+     "quote": "A decade is a period of 10 years"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "How a date connects two places",
+   "text": [
+    "Two people tell you about a storm. If each one says \"years ago,\" you can't tell whether it was the same storm. If they both say the night of March 3, you'd bet that it was.",
+    "That's what happened with the waves in Japan and the dead trees in Washington. Each was a mystery alone, and the matching dates tied them to one earthquake."
+   ],
+   "sources": [
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "Written records of the damage in Japan pinpoint the earthquake to the evening of January 26, 1700."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "it would have struck about 9 p.m. on January 26, 1700"
+    },
+    {
+     "name": "US National Park Service, POET Newsletter",
+     "url": "https://www.nps.gov/articles/poet-newsletter-march-2015.htm",
+     "quote": "A combination of carbon-14 dating, tree ring analysis, and Japanese records describing an “orphan” tsunami that arrived without local ground shaking"
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "nearly 300 years, the 1700 tsunami in Japan was reunited, on the pages of a scientific journal, with an earthquake and tsunami in North America"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "time-long-ago-1",
+   "type": "pick",
+   "ask": "Which is closer in time to the last T. rex?",
+   "options": [
+    "You are",
+    "The last Stegosaurus",
+    "Both are equally close",
+    "Neither, all three overlap"
+   ],
+   "answer": 0,
+   "why": "They're both dinosaurs, so it's natural to group them. But the last T. rex lived about 66 million years ago, and Stegosaurus had already been gone for more than 70 million years when T. rex appeared.",
+   "sources": [
+    {
+     "name": "Natural History Museum, London, Stegosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+     "quote": "Late Jurassic, 152–145 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "It lived during the Late Jurassic period, roughly 155 to 145 million years ago."
+    },
+    {
+     "name": "Natural History Museum, London, Tyrannosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+     "quote": "Late Cretaceous, 68–66 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "lived in the Late Cretaceous period, around 68 to 66 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "Stegosaurus and Tyrannosaurus lived further apart from each other in time than Tyrannosaurus lived from us"
+    },
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "we are living closer in time to the Tyrannosaurus rex than the T. rex was to the Stegosaurus"
+    }
+   ]
+  },
+  {
+   "id": "time-long-ago-2",
+   "type": "recall",
+   "say": false,
+   "ask": "About how many million years ago did the last Stegosaurus live? And the last T. rex?",
+   "answer": "The last Stegosaurus lived about 145 million years ago, and the last T. rex about 66 million years ago.",
+   "ideas": [
+    {
+     "text": "Stegosaurus: about 145 million",
+     "words": [
+      "^(?!(?=[\\s\\S]*stego\\D{0,40}(?:\\b6[5-8]m?(?:ya)?\\b|\\bsixty[- ](?:\\bfive|\\bsix|seven|eight)))[\\s\\S]*rex\\D{0,40}(?:\\b1[45]\\dm?(?:ya)?\\b|hundred (?:and )?(?:forty|fifty)))(?!(?=[\\s\\S]*(?:\\b6[5-8]m?(?:ya)?\\b|\\bsixty[- ](?:\\bfive|\\bsix|seven|eight))\\D{0,40}stego)[\\s\\S]*(?:\\b1[45]\\dm?(?:ya)?\\b|hundred (?:and )?(?:forty|fifty))\\D{0,40}rex)(?!(?![\\s\\S]*(?:stego|\\brex))\\D*(?:\\b6[5-8]m?(?:ya)?\\b|\\bsixty[- ](?:\\bfive|\\bsix|seven|eight))\\D*(?:\\b1[45]\\dm?(?:ya)?\\b|hundred (?:and )?(?:forty|fifty)))[\\s\\S]*(?:\\b1[45]\\dm?(?:ya)?\\b|hundred (?:and )?(?:forty|fifty))"
+     ]
+    },
+    {
+     "text": "T. rex: about 66 million",
+     "words": [
+      "^(?!(?=[\\s\\S]*stego\\D{0,40}(?:\\b6[5-8]m?(?:ya)?\\b|\\bsixty[- ](?:\\bfive|\\bsix|seven|eight)))[\\s\\S]*rex\\D{0,40}(?:\\b1[45]\\dm?(?:ya)?\\b|hundred (?:and )?(?:forty|fifty)))(?!(?=[\\s\\S]*(?:\\b6[5-8]m?(?:ya)?\\b|\\bsixty[- ](?:\\bfive|\\bsix|seven|eight))\\D{0,40}stego)[\\s\\S]*(?:\\b1[45]\\dm?(?:ya)?\\b|hundred (?:and )?(?:forty|fifty))\\D{0,40}rex)(?!(?![\\s\\S]*(?:stego|\\brex))\\D*(?:\\b6[5-8]m?(?:ya)?\\b|\\bsixty[- ](?:\\bfive|\\bsix|seven|eight))\\D*(?:\\b1[45]\\dm?(?:ya)?\\b|hundred (?:and )?(?:forty|fifty)))[\\s\\S]*(?:\\b6[5-8]m?(?:ya)?\\b|\\bsixty[- ](?:\\bfive|\\bsix|seven|eight))"
+     ]
+    }
+   ],
+   "why": "Take 66 from 145 and you get 79 million years, which is longer than all the time since T. rex.",
+   "sources": [
+    {
+     "name": "Natural History Museum, London, Stegosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+     "quote": "Late Jurassic, 152–145 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "It lived during the Late Jurassic period, roughly 155 to 145 million years ago."
+    },
+    {
+     "name": "Natural History Museum, London, Tyrannosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+     "quote": "Late Cretaceous, 68–66 million years ago"
+    },
+    {
+     "name": "Indiana University, A Moment of Science",
+     "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus",
+     "quote": "lived in the Late Cretaceous period, around 68 to 66 million years ago"
+    }
+   ]
+  },
+  {
+   "id": "time-long-ago-3",
+   "type": "recall",
+   "say": true,
+   "ask": "Waves hit Japan, and a forest died in Washington State. How did dates show that one earthquake caused both?",
+   "answer": "Working back from the dates the waves reached Japan put the earthquake on January 26, 1700. That matched the time when the trees died, so the two events could be traced to the same earthquake.",
+   "ideas": [
+    {
+     "text": "Both were dated to about 1700",
+     "words": [
+      "\\b1700|\\bdate|\\bday\\b|\\byear|same time",
+      "^(?!.*\\b(?:(?:not|\\w+n.t|never) (?:match|agree|coincide|line up|\\bfit|(?:\\bbe )?the same(?! (?:\\bday|place|\\bside)))|no dates? (?:match|agree|\\bfit)))"
+     ]
+    },
+    {
+     "text": "The dates matched, which pointed to one event",
+     "words": [
+      "match|\\bsame|\\bfit|agree|line up|lined up|\\bone earthquake|coincid|correspond|\\bboth .{0,30}(\\b1700|\\bjanuary)",
+      "^(?!.*\\b(?:(?:not|\\w+n.t|never) (?:match|agree|coincide|line up|\\bfit|(?:\\bbe )?the same(?! (?:\\bday|place|\\bside)))|no dates? (?:match|agree|\\bfit)))"
+     ]
+    }
+   ],
+   "why": "Alone, each was just an old disaster on its own side of an ocean. It took dates to show that they belonged together.",
+   "sources": [
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "Written records of the damage in Japan pinpoint the earthquake to the evening of January 26, 1700."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "By backtracking the tsunami across the Pacific to the Cascadia coastline, he calculated that if the earthquake generating the tsunami had come from Cascadia, it would have struck about 9 p.m. on January 26, 1700."
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "narrowed the time window for a great Cascadia earthquake to the months between August 1699 and May 1700"
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "trees in four of these estuaries were inundated some time between August 1699 and May 1700"
+    },
+    {
+     "name": "US National Park Service, POET Newsletter",
+     "url": "https://www.nps.gov/articles/poet-newsletter-march-2015.htm",
+     "quote": "A combination of carbon-14 dating, tree ring analysis, and Japanese records describing an “orphan” tsunami that arrived without local ground shaking"
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "nearly 300 years, the 1700 tsunami in Japan was reunited, on the pages of a scientific journal, with an earthquake and tsunami in North America"
+    },
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "crossed the Pacific Ocean to Japan, where it damaged coastal villages."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "Satake knew how fast tsunamis travel in the open ocean, about the speed of a commercial jetliner."
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, Kuwagasaki",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_kuwagasaki.pdf",
+     "quote": "crossing the Pacific Ocean at jetliner speed, the tsunami front needed about ten hours to reach northern Honshu"
+    }
+   ]
+  },
+  {
+   "id": "time-long-ago-4",
+   "type": "pick",
+   "ask": "Suppose all you know is that the trees died within a few decades of 1700. Which of these can you rule out?",
+   "options": [
+    "They died in the year 1500",
+    "They died in the year 1690",
+    "They died in the year 1700",
+    "They died in the year 1715"
+   ],
+   "answer": 0,
+   "why": "The year 1500 is two centuries off, which is far more than a few decades. The other three all fit, so a rough date narrows things down without settling them.",
+   "sources": [
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "These dates could not be pinned down closer than a few decades around A.D. 1700 because of limitations in the radiocarbon and tree-ring dating methods"
+    },
+    {
+     "name": "USGS, The Orphan Tsunami of 1700, part 3",
+     "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part3.pdf",
+     "quote": "Radiocarbon had already been pushed to its limits in dating the death of earthquake-killed trees as exactly as 1695-1720"
+    }
+   ]
+  },
+  {
+   "id": "time-long-ago-5",
+   "type": "pick",
+   "ask": "Which of these tells you the most about when Magna Carta was sealed?",
+   "options": [
+    "In June 1215",
+    "In the 13th century",
+    "About 800 years ago",
+    "In the days of King John"
+   ],
+   "answer": 0,
+   "why": "All four are true. But the 13th century is a hundred years wide, and \"June 1215\" leaves you only one month to choose from.",
+   "sources": [
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    },
+    {
+     "name": "US Naval Observatory, The 21st Century and the 3rd Millennium",
+     "url": "https://aa.usno.navy.mil/faq/millennium",
+     "quote": "The first century comprises the years AD 1 through AD 100."
+    },
+    {
+     "name": "Library of Congress, When does the century end?",
+     "url": "https://ask.loc.gov/science/faq/399936",
+     "quote": "the first century of our era ran from the beginning of A.D. 1 to the end of A.D. 100; the second century began with the year A.D. 101."
+    }
+   ]
+  },
+  {
+   "id": "time-long-ago-6",
+   "type": "pick",
+   "ask": "The Great Pyramid is about 4,500 years old, and Magna Carta is about 800. About how many times as old is the pyramid?",
+   "options": [
+    "Between 5 and 6 times",
+    "Between 2 and 3 times",
+    "Between 10 and 12 times",
+    "Between 50 and 60 times"
+   ],
+   "answer": 0,
+   "why": "Five times 800 is 4,000, and six times 800 is 4,800, so it's in between. Both were a long time ago, but one is more than five times as far back.",
+   "sources": [
+    {
+     "name": "Harvard University, Introduction to Giza",
+     "url": "https://giza.fas.harvard.edu/gizaintro/",
+     "quote": "(around 2550 BCE), the Great Pyramid was the largest ever constructed in Egypt"
+    },
+    {
+     "name": "Ancient Egypt Research Associates, How Old Are the Pyramids?",
+     "url": "https://aeraweb.org/projects/how-old-are-the-pyramids/",
+     "quote": "the Egyptians built the Giza Pyramids in a span of 85 years between 2589 and 2504 BC"
+    },
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

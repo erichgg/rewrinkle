@@ -1,0 +1,896 @@
+{
+ "id": "passages-when",
+ "name": "Which words tell you when something happened",
+ "hook": "A train whistle sounds while you’re walking. What can you tell about the timing, even without a clock?",
+ "photo": {
+  "file": "passages-wreck.jpg",
+  "alt": "A locomotive hanging through the wall of a station above the street",
+  "shows": "The 1895 train wreck at Montparnasse Station in Paris",
+  "by": "Attributed to Levy & fils or Kuhn",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Train_wreck_at_Montparnasse_1895.jpg"
+ },
+ "guess": "passages-when-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "passages-when-1"
+  },
+  {
+   "do": "read",
+   "title": "Read past “before”",
+   "text": [
+    "Try a made-up account of a train wreck. “Before the train hit the wall, I had heard a shout.”",
+    "The crash gets mentioned first, so you might put it first in time. Move the opening words to the end and listen again. “I had heard a shout before the train hit the wall.” Either way, the shout comes first."
+   ],
+   "photo": {
+    "file": "passages-wreck.jpg",
+    "alt": "A locomotive hanging through the wall of a station above the street",
+    "shows": "The 1895 train wreck at Montparnasse Station in Paris",
+    "by": "Attributed to Levy & fils or Kuhn",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Train_wreck_at_Montparnasse_1895.jpg"
+   },
+   "sources": [
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Before she came to PCC, Laura had taught in Japan for two years."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "I had played 3 games of tennis before my mom picked me up."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-when-2"
+  },
+  {
+   "do": "order",
+   "ask": "Before I boarded, I had bought a ticket. Before I bought the ticket, I had checked the price. Put the actions in time order.",
+   "first": "Earliest",
+   "last": "Latest",
+   "items": [
+    {
+     "name": "Check the price",
+     "value": "Before buying"
+    },
+    {
+     "name": "Buy the ticket",
+     "value": "Before boarding"
+    },
+    {
+     "name": "Board the train",
+     "value": "Last"
+    }
+   ],
+   "why": "Buying the ticket appears in both sentences. The price check comes before it, and boarding comes afterward.",
+   "sources": [
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Before she came to PCC, Laura had taught in Japan for two years."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "I had played 3 games of tennis before my mom picked me up."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Two things at once",
+   "text": [
+    "Say you’re sending a message on the telegraph key in the photo, by tapping its knob. “While I was tapping out a message, the lamp went out.”",
+    "The light failed at some point during the tapping. You know the two actions overlap, which means they share some time. You don’t know exactly when the tapping started."
+   ],
+   "photo": {
+    "file": "passages-morse.jpg",
+    "alt": "A metal lever with a round knob mounted on a wooden base",
+    "shows": "A telegraph key once used on the Gotthard railway",
+    "by": "Hp.Baumeler",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Morsetaste.jpg"
+   },
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "Two actions happening at the same time in the past (“while” is used to connect the two actions)"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-when-1"
+  },
+  {
+   "do": "sort",
+   "ask": "“While I was tapping, a bell rang.” Which lines also put the bell somewhere in the middle of the tapping?",
+   "bins": [
+    "During",
+    "Outside"
+   ],
+   "items": [
+    {
+     "name": "I was tapping when it rang.",
+     "bin": 0,
+     "why": "Tapping was in progress"
+    },
+    {
+     "name": "It rang before I began.",
+     "bin": 1,
+     "why": "Tapping hadn’t started"
+    },
+    {
+     "name": "I had finished before it rang.",
+     "bin": 1,
+     "why": "Tapping was over"
+    },
+    {
+     "name": "It rang while I was tapping.",
+     "bin": 0,
+     "why": "The two overlap"
+    }
+   ],
+   "why": "When a bell rings during an action, that action is still going on. A bell before the start or after the finish falls outside it.",
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "Two actions happening at the same time in the past (“while” is used to connect the two actions)"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Before she came to PCC, Laura had taught in Japan for two years."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "I had played 3 games of tennis before my mom picked me up."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "I was taking a bath when the telephone rang."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "The longer action continues before and after the quick one."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-when-3"
+  },
+  {
+   "do": "read",
+   "title": "What was still going on?",
+   "text": [
+    "Try two lines about a walk up this hill. “I was climbing when the rain started.” “I had finished climbing when the rain started.”",
+    "Keep your eye on the rain, because it starts at one point in each version. In the first, you’re still on the way up at that point. In the second, the climb is over."
+   ],
+   "photo": {
+    "file": "passages-hill.jpg",
+    "alt": "A winding path and a tall monument on a grassy hill",
+    "shows": "Wright Brothers National Memorial",
+    "by": "Yuming Huang",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_National_Memorial_landscape.jpg"
+   },
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "I was taking a bath when the telephone rang."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "The longer action continues before and after the quick one."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous describes the longer action; the past tense describes the shorter action."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "When the bell rang, the students had finished their presentations."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-when-4"
+  },
+  {
+   "do": "sort",
+   "ask": "At the moment a whistle blew, was the walk over or still going on?",
+   "bins": [
+    "Over",
+    "Still walking"
+   ],
+   "items": [
+    {
+     "name": "I had finished walking when it blew.",
+     "bin": 0,
+     "why": "The finish came earlier"
+    },
+    {
+     "name": "It blew while I was walking.",
+     "bin": 1,
+     "why": "The walk was in progress"
+    },
+    {
+     "name": "I was walking when it blew.",
+     "bin": 1,
+     "why": "The whistle came during the walk"
+    },
+    {
+     "name": "I had ended my walk before it blew.",
+     "bin": 0,
+     "why": "The walk ended earlier"
+    }
+   ],
+   "why": "“When” appears on both sides, so read the words around it. “Was walking” and “had finished walking” give different answers.",
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "I was taking a bath when the telephone rang."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "The longer action continues before and after the quick one."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous describes the longer action; the past tense describes the shorter action."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "When the bell rang, the students had finished their presentations."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-when-5"
+  },
+  {
+   "do": "ask",
+   "q": "passages-when-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Put your finger on the stop",
+   "text": [
+    "Read “I had packed before the train stopped.” If you pause at the stop, the packing is already done."
+   ],
+   "sources": [
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Before she came to PCC, Laura had taught in Japan for two years."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "I had played 3 games of tennis before my mom picked me up."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Change one part",
+   "text": [
+    "Try “I was packing when the train stopped.” Pause at the same point and you’ll catch me still packing, because the stop came during the job."
+   ],
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "I was taking a bath when the telephone rang."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "The longer action continues before and after the quick one."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous describes the longer action; the past tense describes the shorter action."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "passages-when-1",
+   "type": "pick",
+   "ask": "“Before the train stopped, I had put on my coat. While I was stepping off, a whistle blew.” What was happening as the whistle blew?",
+   "options": [
+    "I was getting off.",
+    "I was putting on my coat.",
+    "I was waiting for the train to stop.",
+    "I was still in my seat."
+   ],
+   "answer": 0,
+   "why": "“While” puts the whistle inside the time it took to step off. The coat was already on before the train stopped.",
+   "sources": [
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Before she came to PCC, Laura had taught in Japan for two years."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "I had played 3 games of tennis before my mom picked me up."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "Two actions happening at the same time in the past (“while” is used to connect the two actions)"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  },
+  {
+   "id": "passages-when-2",
+   "type": "pick",
+   "ask": "“Before the train stopped, I had closed my book.” Which sentence keeps the timing?",
+   "options": [
+    "I closed my book before the train stopped.",
+    "The train stopped before I closed my book.",
+    "I shut the book as the train stopped.",
+    "I kept reading it until the train stopped."
+   ],
+   "answer": 0,
+   "why": "The book was already closed when the train stopped. Moving “before the train stopped” to the end leaves that timing alone.",
+   "sources": [
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Before she came to PCC, Laura had taught in Japan for two years."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "I had played 3 games of tennis before my mom picked me up."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "id": "passages-when-3",
+   "type": "pick",
+   "ask": "“While I was tapping out the message, Ben was reading.” What can you say for sure?",
+   "options": [
+    "The reading and tapping overlapped.",
+    "We started at exactly the same instant.",
+    "Ben started reading first.",
+    "I finished before Ben started."
+   ],
+   "answer": 0,
+   "why": "The two activities share some time, but “while” doesn’t tell you which one began first.",
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "Two actions happening at the same time in the past (“while” is used to connect the two actions)"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  },
+  {
+   "id": "passages-when-4",
+   "type": "pick",
+   "ask": "“I was climbing when the bell rang.” Which change would put the whole climb before the bell?",
+   "options": [
+    "I had finished climbing when it rang.",
+    "It rang while I was climbing.",
+    "I was halfway up when it rang.",
+    "It rang before I started climbing."
+   ],
+   "answer": 0,
+   "why": "“Had finished” puts the end of the climb before the ring. “Halfway up” would leave you with more climbing to do.",
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "I was taking a bath when the telephone rang."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "The longer action continues before and after the quick one."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous describes the longer action; the past tense describes the shorter action."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  },
+  {
+   "id": "passages-when-5",
+   "type": "recall",
+   "say": true,
+   "ask": "“While I was crossing the bridge, a clock struck.” How do you know the actions overlap? Give the linking word and the place I was crossing.",
+   "answer": "“While” puts the sound during my walk across the bridge.",
+   "ideas": [
+    {
+     "text": "The time word “while”",
+     "words": [
+      "\\bwhile\\b|\\bwhilst\\b"
+     ]
+    },
+    {
+     "text": "The bridge",
+     "words": [
+      "\\bbridge\\b"
+     ]
+    },
+    {
+     "text": "The clock sounded during the crossing",
+     "words": [
+      "\\bwhile\\b|\\bwhilst\\b|\\bduring\\b|\\bas i\\b|\\boverlap|\\bsame time|\\btogether|\\bstill\\b",
+      "\\bbridge\\b",
+      "^(?!.*\\b(?:not\\b|never\\b|didn't\\b|don't\\b)\\s+(?:overlap\\b|at the same time\\b))(?!.*\\b(?:struck\\b|\\brang\\b|sounded)\\s+(?:after\\b|before\\b)\\s+(?:\\w+ )?(?:had )?(?:crossed\\b|reached the bridge\\b|crossing\\b))(?!.*\\bunder (?:the )?bridge\\b)"
+     ]
+    }
+   ],
+   "why": "The clock struck during the crossing, because “while” puts it inside that time. Nothing says I’d reached the other side.",
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "Two actions happening at the same time in the past (“while” is used to connect the two actions)"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  },
+  {
+   "id": "passages-when-6",
+   "type": "pick",
+   "ask": "“The lights had gone out when I arrived. I started looking for a candle. While I was searching, the phone rang.” Which pair overlapped?",
+   "options": [
+    "Searching and the phone ringing",
+    "The lights going out and my arrival",
+    "The lights going out and the phone ringing",
+    "The lights going out and my search starting"
+   ],
+   "answer": 0,
+   "why": "The lights were already out on arrival. “While” puts the ringing inside the search, so those are the two actions you can place together.",
+   "sources": [
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 10 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-continuous/",
+     "quote": "Two actions happening at the same time in the past (“while” is used to connect the two actions)"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "The past continuous tense is used in sentences with the two past actions to show that, while one action was going on, another action occurred."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "While the farmers were planting crops, a windstorm struck."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Progressive conveys ongoing actions in the past."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "I was doing my homework when my friend walked in."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

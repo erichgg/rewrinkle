@@ -1,0 +1,26 @@
+{
+ "id": "passages",
+ "name": "What happened, and in what order",
+ "subject": "Reading",
+ "order": 9,
+ "about": "You’ll be able to read a short passage from a story and say who did what, where, and in what order.",
+ "photo": {
+  "file": "passages-chopin.jpg",
+  "alt": "Kate Chopin in a dark riding outfit and hat",
+  "shows": "Kate Chopin, who wrote “The Story of an Hour”",
+  "by": "Unknown author",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kate_Chopin_in_riding_habit.jpg"
+ },
+ "units": [
+  {
+   "name": "What happened, and in what order",
+   "lessons": [
+    "passages-who",
+    "passages-order",
+    "passages-when",
+    "passages-evidence"
+   ]
+  }
+ ]
+}

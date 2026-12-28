@@ -1,0 +1,977 @@
+{
+ "id": "sentences-pieces",
+ "name": "A sentence or a piece of one",
+ "hook": "Two old posters say almost the same thing. One is a whole sentence, and the other is only a piece.",
+ "photo": {
+  "file": "sentences-because.jpg",
+  "alt": "A poster of a sad spaniel resting its head on an empty chair, with the words because somebody talked",
+  "shows": "A wartime poster about careless talk, now in the National Archives. A sailor's collar lies over the chair.",
+  "by": "Unknown",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:%22Because_somebody_talked%22_-_NARA_-_513669.jpg"
+ },
+ "guess": "sentences-pieces-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "sentences-pieces-1"
+  },
+  {
+   "do": "read",
+   "title": "Three checks",
+   "text": [
+    "The poster in this photo is two words long, and it's a whole sentence. \"Someone\" is the subject, \"talked\" is the verb, and you aren't left hanging.",
+    "A piece written as if it were a whole sentence is called a fragment. Check for a subject, which can be understood in a command, and a verb that goes with it. Then ask whether the words can stand alone. Feeling that you're waiting for the rest is a clue, but it can fool you."
+   ],
+   "photo": {
+    "file": "sentences-someone.jpg",
+    "alt": "A poster of a man sinking in dark water and pointing at the viewer, with the words Someone talked",
+    "shows": "A poster by Fritz Siebel, now in the National Archives, about careless talk in wartime",
+    "by": "Fritz Siebel (1913-1991)",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:SOMEONE_TALKED_-_NARA_-_513672.jpg"
+   },
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A sentence fragment is a word group that is incorrectly punctuated as if it were a complete sentence, beginning with an initial capital letter and ending with a period or other end punctuation."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "To be complete, a sentence must contain a subject, a predicate or complete verb, and function as an independent clause."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "A sentence fragment occurs when a portion (or fragment) of a sentence is treated like a whole, complete sentence."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO subject in your sentence, then you have a fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO verb in your sentence, then you have a fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "If your string of words has a subject and a verb, it's probably a sentence. If not, it's a fragment"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Just because a sentence is short does not mean it is a sentence fragment. Sentences as short as two words can express a complete thought, a subject, and a verb."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Except for a command with an implied or understood subject, a word group punctuated as a sentence without a subject is a sentence fragment."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "This will leave a reader hanging in mid-air, asking who, when, or why."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "It must have both a subject and a verb. 2. It must express a complete thought."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "An independent clause can stand alone as a sentence."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-pieces-2"
+  },
+  {
+   "do": "sort",
+   "ask": "Is each one a whole sentence, or only a piece?",
+   "bins": [
+    "Whole sentence",
+    "Piece"
+   ],
+   "items": [
+    {
+     "name": "The lamp flickered.",
+     "bin": 0,
+     "why": "Subject and verb"
+    },
+    {
+     "name": "The lamp by the window.",
+     "bin": 1,
+     "why": "No verb"
+    },
+    {
+     "name": "Flickered all night.",
+     "bin": 1,
+     "why": "No subject"
+    },
+    {
+     "name": "Turn off the lamp.",
+     "bin": 0,
+     "why": "A command to you"
+    },
+    {
+     "name": "It was cold.",
+     "bin": 0,
+     "why": "Subject and verb"
+    },
+    {
+     "name": "Under the old lamp.",
+     "bin": 1,
+     "why": "No subject or verb"
+    }
+   ],
+   "why": "The pieces feel fine in your head because you fill in what's missing. On the page, \"The lamp by the window\" never says what the lamp did, and \"Flickered all night\" never says what flickered. \"Under the old lamp\" only gives a place, so you don't know who or what was there.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Except for a command with an implied or understood subject, a word group punctuated as a sentence without a subject is a sentence fragment."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Ran to the park. Well, who ran to the park? (Missing subject/noun)"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "What about the tall one? Did he do something? (Missing verb)"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "After the staff meeting. Who did what after the meeting? (Missing both subject/noun and verb)"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO subject in your sentence, then you have a fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO verb in your sentence, then you have a fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Imperative statements imply the subject \"You.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A fragment is an incomplete sentence-missing a subject, verb, or complete thought."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "The verb that isn't ready",
+   "text": [
+    "\"The dog watching the sheep.\" You can see who, and you can see what's going on, so it feels whole. But \"watching\" can't run a sentence by itself. To do that, a verb form like \"watching\" needs a helper in front of it, such as \"is\" or \"was\".",
+    "Put the helper in and you get \"The dog is watching the sheep\", which is whole. Without it, the words only tell you which dog, and you're still waiting to hear about it."
+   ],
+   "photo": {
+    "file": "sentences-collie.jpg",
+    "alt": "Four sheep in a green field with a dog's face showing behind them",
+    "shows": "A Border Collie and four sheep at sheepdog trials in County Cork, Ireland",
+    "by": "mozzercork",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Border_Collie_herding_sheep.jpg"
+   },
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "look like regular verbs, but they cannot function as the main verb of a sentence"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "-Ing verbs can appear as part of a verb phrase (a verb made up of several words)."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "Verbs that are not finite, such as participles or infinitives, cannot stand on their own: they are linked to another verb in the sentence."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Add a helping verb to form a predicate or complete verb."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "words ending with \"-ing\" cannot function as your verb"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-pieces-3"
+  },
+  {
+   "do": "find",
+   "ask": "These signs mix whole sentences with pieces. Tap a whole sentence on either sign.",
+   "photo": {
+    "file": "sentences-bearsigns.jpg",
+    "alt": "Two old wooden park signs about bears, side by side",
+    "shows": "Bear warning signs at Yosemite in 1937, the older one on the left",
+    "by": "E. Lowell Sumner Jr., US National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm"
+   },
+   "x": 0.095,
+   "y": 0.455,
+   "w": 0.325,
+   "h": 0.21,
+   "also": [
+    {
+     "x": 0.6,
+     "y": 0.448,
+     "w": 0.313,
+     "h": 0.1
+    }
+   ],
+   "why": "Both signs give a command with an understood \"you\". The left one says \"Do not feed bears from the hand\", while the right one says \"Do not feed bears\". The big words above them just name the warnings.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Except for a command with an implied or understood subject, a word group punctuated as a sentence without a subject is a sentence fragment."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "With a command, or imperative sentence, the subject (\"you\") is implied and therefore omitted"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "For imperative sentences, where you are directly telling the reader what to do, you can use an implied subject."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Imperative statements imply the subject \"You.\""
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO verb in your sentence, then you have a fragment."
+    },
+    {
+     "name": "US National Park Service, Feeding the Habit",
+     "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm",
+     "quote": "Bear-warning signs at Yosemite, 1937."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "The word that makes you wait",
+   "text": [
+    "\"Because somebody talked!\" has a subject and a verb, but the picture supplies the result. You might blame \"because\" for coming first. It can come first if you finish the thought, as in \"Because somebody talked, the ship was lost.\"",
+    "\"When\" can link two parts in \"When it's ready, call me.\" But \"When is it ready?\" stands alone, because it asks for a time. You're waiting for an answer, not the rest of the sentence."
+   ],
+   "photo": {
+    "file": "sentences-because.jpg",
+    "alt": "A poster of a sad spaniel resting its head on an empty chair, with the words because somebody talked",
+    "shows": "A wartime poster about careless talk, now in the National Archives. A sailor's collar lies over the chair.",
+    "by": "Unknown",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:%22Because_somebody_talked%22_-_NARA_-_513669.jpg"
+   },
+   "sources": [
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "Starting a sentence with the word \"because\" can yield a grammatically perfect sentence."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "The word \"because\" serves as the introduction of a dependent clause, meaning you need an independent clause to appear with it to make a grammatically correct sentence. Otherwise, you are left with a fragment."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "When you read it, you are left thinking about what happened as a result."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Because the bus was late, I was late for school."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "after, although, as, because, before, if, since, unless, until, when, whenever, where"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Each one has a subject and a verb, but they are all fragments because they do not contain a complete idea."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "The linking word means that they must be attached to another sentence."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subordinator or subordinating conjunction is a word that turns a clause into a dependent clause"
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "These introduce dependent clauses, showing relationships such as time, cause, condition, and contrast."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A dependent clause can't stand alone; it needs an independent clause to complete the thought."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "If a word or expression like one of these appears before either the subject or verb in the words in front of you, that word turns them into a fragment"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Note that if the word group begins with when, why, who, whom, whoever, or how and introduces a question, it can stand alone as an independent clause and functions as a complete sentence."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The form of a sentence's main clause shows whether it is being used as a statement, a question, a command or an exclamation."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "When she gets home, she pets her dog."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-pieces-4"
+  },
+  {
+   "do": "sort",
+   "ask": "Can you stop there, or are you left waiting for the rest?",
+   "bins": [
+    "You can stop",
+    "You're left waiting"
+   ],
+   "items": [
+    {
+     "name": "After the rain stopped.",
+     "bin": 1,
+     "why": "What happened then?"
+    },
+    {
+     "name": "The rain stopped early.",
+     "bin": 0,
+     "why": "Nothing is left open"
+    },
+    {
+     "name": "If you see the ferry.",
+     "bin": 1,
+     "why": "What should I do?"
+    },
+    {
+     "name": "We saw the ferry.",
+     "bin": 0,
+     "why": "Nothing is left open"
+    },
+    {
+     "name": "Although he was tired.",
+     "bin": 1,
+     "why": "What did he do anyway?"
+    },
+    {
+     "name": "He was tired.",
+     "bin": 0,
+     "why": "Who he is can wait"
+    }
+   ],
+   "why": "\"He was tired\" might leave you curious about who he is, but the sentence itself is finished. After, if, and although are different, because each one ties its words to something that hasn't been said.",
+   "sources": [
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Dependent clauses are clauses that cannot be complete sentences on their own"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This is a sentence fragment. What happens when she gets home? This sentence doesn't tell us."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "You could add more information to the sentence, but you don't need to for it to stand alone."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Each one has a subject and a verb, but they are all fragments because they do not contain a complete idea."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "The linking word means that they must be attached to another sentence."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "after, although, as, because, before, if, since, unless, until, when, whenever, where"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A dependent clause can't stand alone; it needs an independent clause to complete the thought."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "An independent clause can stand alone as a sentence."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "If a word or expression like one of these appears before either the subject or verb in the words in front of you, that word turns them into a fragment"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-pieces-5"
+  },
+  {
+   "do": "ask",
+   "q": "sentences-pieces-6"
+  },
+  {
+   "do": "ask",
+   "q": "sentences-pieces-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Say it to someone",
+   "text": [
+    "Walk up to someone in your head and say only those words. \"The soup is ready.\" They'd nod, or go and get a bowl. \"When the soup is ready.\" They'd stand there waiting, because you've told them when and left out what.",
+    "Use that feeling as a clue, then check what \"when\" does. In \"When is the soup ready?\" it asks a whole question, so you can stop there."
+   ],
+   "sources": [
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This is a sentence fragment. What happens when she gets home? This sentence doesn't tell us."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "This will leave a reader hanging in mid-air, asking who, when, or why."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "When you read it, you are left thinking about what happened as a result."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "The linking word means that they must be attached to another sentence."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A dependent clause can't stand alone; it needs an independent clause to complete the thought."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "If a word or expression like one of these appears before either the subject or verb in the words in front of you, that word turns them into a fragment"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Note that if the word group begins with when, why, who, whom, whoever, or how and introduces a question, it can stand alone as an independent clause and functions as a complete sentence."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The form of a sentence's main clause shows whether it is being used as a statement, a question, a command or an exclamation."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "When she gets home, she pets her dog."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Starting with if",
+   "text": [
+    "The last line of this poster starts with one of those waiting words, and it's still a whole sentence: \"If you can't read, ask the bear at the next intersection.\"",
+    "It works because \"ask the bear\" is a command that can stand by itself, so the \"if\" part has something to lean on. Cut the line off after \"read\" and you'd have a piece."
+   ],
+   "photo": {
+    "file": "sentences-sabotage.jpg",
+    "alt": "A poster of printed text headed Notice to bears, beware of sabotage",
+    "shows": "A National Park Service poster from 1944, written as if bears could read it",
+    "by": "US National Park Service, NPS History Collection",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm"
+   },
+   "sources": [
+    {
+     "name": "US National Park Service, Feeding the Habit",
+     "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm",
+     "quote": "If you can't read, ask the bear at the next intersection."
+    },
+    {
+     "name": "US National Park Service, Feeding the Habit",
+     "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm",
+     "quote": "NPS poster warning bears about humans feeding them, 1944."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "Starting a sentence with the word \"because\" can yield a grammatically perfect sentence."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "The word \"because\" serves as the introduction of a dependent clause, meaning you need an independent clause to appear with it to make a grammatically correct sentence. Otherwise, you are left with a fragment."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "attach the dependent clause to the independent clause it modifies. The dependent clause can be added either before or after the independent clause."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "The subordinating conjunction \"even though\" creates a dependent clause which cannot stand alone."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Imperative statements imply the subject \"You.\""
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Except for a command with an implied or understood subject, a word group punctuated as a sentence without a subject is a sentence fragment."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A dependent clause can't stand alone; it needs an independent clause to complete the thought."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "sentences-pieces-1",
+   "type": "pick",
+   "ask": "Which of these is only a piece of a sentence?",
+   "options": [
+    "Because somebody talked.",
+    "Someone talked.",
+    "Somebody must have talked.",
+    "Did somebody talk?"
+   ],
+   "answer": 0,
+   "why": "\"Someone talked\" is shorter, so it's the one that looks unfinished. But it can stand by itself, while \"because\" ties its words to something that never gets said.",
+   "sources": [
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "The word \"because\" serves as the introduction of a dependent clause, meaning you need an independent clause to appear with it to make a grammatically correct sentence. Otherwise, you are left with a fragment."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "When you read it, you are left thinking about what happened as a result."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Each one has a subject and a verb, but they are all fragments because they do not contain a complete idea."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A dependent clause can't stand alone; it needs an independent clause to complete the thought."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Just because a sentence is short does not mean it is a sentence fragment. Sentences as short as two words can express a complete thought, a subject, and a verb."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "If a word or expression like one of these appears before either the subject or verb in the words in front of you, that word turns them into a fragment"
+    }
+   ]
+  },
+  {
+   "id": "sentences-pieces-2",
+   "type": "recall",
+   "say": false,
+   "ask": "What three things can you check to tell a whole sentence from a piece?",
+   "answer": "Check for a subject, a verb that goes with it, and a complete thought that can stand alone.",
+   "ideas": [
+    {
+     "text": "A subject",
+     "words": [
+      "subject|\\bwho\\b"
+     ]
+    },
+    {
+     "text": "A verb",
+     "words": [
+      "\\bverb"
+     ]
+    },
+    {
+     "text": "A thought that can stand alone",
+     "words": [
+      "\\bcomplete (thought|\\bidea|meaning|sentence)|\\bstand(s|ing)? (alone|\\bon|\\bby)|independent clause|makes? sense|finished thought|nothing missing|without waiting|no(t)? .{0,16}(wait|hang)|doesn't .{0,15}(wait|hang)|can stop|self.contained|\\bon (its|their) own|\\bby (itself|themselves)|(full|whole) (thought|idea)"
+     ]
+    }
+   ],
+   "why": "A piece can fail any one of the three. A command passes the first check without showing its subject, because the subject is an understood \"you\".",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "To be complete, a sentence must contain a subject, a predicate or complete verb, and function as an independent clause."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO subject in your sentence, then you have a fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If there is NO verb in your sentence, then you have a fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "it must contain a subject, a verb, and form a complete thought"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This means it needs a subject, a verb, and a complete thought."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Except for a command with an implied or understood subject, a word group punctuated as a sentence without a subject is a sentence fragment."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Imperative statements imply the subject \"You.\""
+    }
+   ]
+  },
+  {
+   "id": "sentences-pieces-3",
+   "type": "pick",
+   "ask": "Which one is a whole sentence?",
+   "options": [
+    "The bus is leaving the depot.",
+    "The bus leaving the depot.",
+    "The bus just leaving the depot.",
+    "Leaving the depot at last."
+   ],
+   "answer": 0,
+   "why": "\"The bus is leaving the depot\" gives \"leaving\" a helper, \"is\", so the sentence can stand alone. Without \"is\", \"leaving\" only describes the bus, and \"Leaving the depot at last\" doesn't even say what's leaving.",
+   "sources": [
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "look like regular verbs, but they cannot function as the main verb of a sentence"
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "-Ing verbs can appear as part of a verb phrase (a verb made up of several words)."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "Verbs that are not finite, such as participles or infinitives, cannot stand on their own: they are linked to another verb in the sentence."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "words ending with \"-ing\" cannot function as your verb"
+    }
+   ]
+  },
+  {
+   "id": "sentences-pieces-4",
+   "type": "recall",
+   "say": true,
+   "ask": "\"When the lights went out.\" has a subject and a verb. Why is it still only a piece?",
+   "answer": "The word when ties the rest to something else, so you're left waiting to hear what happened when the lights went out.",
+   "ideas": [
+    {
+     "text": "When ties it to something else",
+     "words": [
+      "\\bwhen\\W+(it |that |just |only |always )?(makes?|means|leaves|turns|needs|links|starts a|introduces|\\bsets|\\bsays|is a)|word .{0,3}when|\\bties|\\bdependent|connect|\\blean|\\bjoin|subordinat"
+     ]
+    },
+    {
+     "text": "You're left waiting for the rest",
+     "words": [
+      "\\bwait|needs? (more|another|something)|what happen|hanging|unfinished|incomplete|missing|\\brest\\b|not (complete|finish)|doesn't (finish|explain|\\btell|\\bsay)|never tells|can('t|not) stand|needs? .{0,12}clause|no .{0,12}clause|without .{0,12}clause"
+     ]
+    }
+   ],
+   "why": "Take away \"when\" and \"The lights went out\" is whole. The one word makes the difference, because it says there's more to come.",
+   "sources": [
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Dependent clauses are clauses that cannot be complete sentences on their own"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This is a sentence fragment. What happens when she gets home? This sentence doesn't tell us."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "One option is to remove the subordinating conjunction."
+    },
+    {
+     "name": "Las Positas College Reading and Writing Center, Fragments",
+     "url": "https://laspositascollege.edu/raw/lpcraw-fragments.php",
+     "quote": "Each one has a subject and a verb, but they are all fragments because they do not contain a complete idea."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "after, although, as, because, before, if, since, unless, until, when, whenever, where"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, Fragments",
+     "url": "https://www.hancockcollege.edu/writing/documents/Fragments.pdf",
+     "quote": "This will leave a reader hanging in mid-air, asking who, when, or why."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Delete the subordinating conjunction."
+    }
+   ]
+  },
+  {
+   "id": "sentences-pieces-5",
+   "type": "pick",
+   "ask": "Which of these is a whole sentence?",
+   "options": [
+    "Because the bus was late, we walked.",
+    "Because the bus was late again today.",
+    "Although the bus was late that day.",
+    "When the bus finally came for us."
+   ],
+   "answer": 0,
+   "why": "Starting with \"because\" isn't the mistake. Here \"we walked\" could stand by itself, so the reason has something to lean on. The other three never get that far.",
+   "sources": [
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "Starting a sentence with the word \"because\" can yield a grammatically perfect sentence."
+    },
+    {
+     "name": "San Jose State University Writing Center, Misconceptions About Grammar and Writing",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Misconceptions%20About%20Grammar%20and%20Writing.pdf",
+     "quote": "The word \"because\" serves as the introduction of a dependent clause, meaning you need an independent clause to appear with it to make a grammatically correct sentence. Otherwise, you are left with a fragment."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Because the bus was late, I was late for school."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "If you have a subordinate clause or phrase that is not attached to an independent clause, you have a fragment."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A dependent clause can't stand alone; it needs an independent clause to complete the thought."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "An independent clause can stand alone as a sentence."
+    },
+    {
+     "name": "California State University, Long Beach, Writer's Resource Lab, Sentence Fragments",
+     "url": "https://www.csulb.edu/sites/default/files/document/fragments_-_wa.pdf",
+     "quote": "attach the dependent clause to the independent clause it modifies. The dependent clause can be added either before or after the independent clause."
+    }
+   ]
+  },
+  {
+   "id": "sentences-pieces-6",
+   "type": "pick",
+   "ask": "A friend texts \"Where are you going?\" and you answer \"To the dentist.\" How would you describe your answer?",
+   "options": [
+    "A piece, and a fine reply",
+    "A whole sentence, as it's clear",
+    "A whole sentence, as it's a command",
+    "A piece, so it needs correcting"
+   ],
+   "answer": 0,
+   "why": "The reply has no subject or verb, but your friend can fill in \"I'm going\" from the question. A fragment works well in a text like this.",
+   "sources": [
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "ellipsis of the expected words I'm going; links the answer back to the question"
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "Listeners can easily fill in the gaps."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "fragments are everywhere outside of formal writing"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "people often use sentence fragments in casual writing, such as in their emails"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "After the staff meeting. Who did what after the meeting? (Missing both subject/noun and verb)"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

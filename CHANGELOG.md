@@ -2,6 +2,16 @@
 
 All notable changes to Rewrinkle, newest first.
 
+## 0.3.0 - 2026-12-28
+
+- The sketch pad is simpler. Pick Type, Pen, Ruler, or Eraser, and it keeps exactly what you drew.
+- A new Home. The lesson is a photo, the article is a page, review is a stack of cards, and the subjects run down the side.
+- A new backpack. Each page holds your highlights, notes, and saved questions, and you can write, draw, rule lines, add photos, keep sums, plot graphs, and tick off a list on it. Save questions to a page, and one button quizzes you on them.
+- Answer one question from the test right on Home.
+- On a phone, each part of the menu has its own icon.
+- New lessons: four each in writing, geography, history, and reading, and five in chemistry.
+- Fixed: in a copy downloaded with Git on Windows, Five letters and two other word games turned down real words.
+
 ## 0.2.1 - 2026-12-28
 
 - Took out one article that wasn't right for a shelf open to every age, and new articles are now checked for the same thing.

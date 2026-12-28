@@ -1,0 +1,626 @@
+{
+ "id": "maps-north",
+ "name": "Finding north, and the rest from it",
+ "hook": "If the top of the map is north, is north whatever's in front of you?",
+ "photo": {
+  "file": "maps-cougar-rock.jpg",
+  "alt": "Campground map with loops of numbered sites and a north arrow that leans to the right",
+  "shows": "The National Park Service's map of Cougar Rock Campground, Mount Rainier",
+  "by": "National Park Service",
+  "license": "Public domain",
+  "url": "https://www.nps.gov/mora/planyourvisit/maps.htm"
+ },
+ "guess": "maps-north-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "maps-north-1"
+  },
+  {
+   "do": "read",
+   "title": "Four directions that stay put",
+   "text": [
+    "Face north and stretch your arms out. Your right hand points east, your left points west, and south is behind you. Turn halfway around and your hands trade places, but north stays where it was.",
+    "Suppose you're facing a sunset that's due west. North is a quarter turn to your right, so your right hand points north."
+   ],
+   "photo": {
+    "file": "maps-compass.jpg",
+    "alt": "A hand holding a clear compass flat on a paper map",
+    "shows": "A compass held against a map with arrows marked N for north",
+    "by": "Yx teine",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Plaadikas.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "Because those directions are fixed"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "the Sun always rises from roughly the same direction, which you name east. It sets in the opposite direction, and that will be west."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "West is the direction in which the sun sets. When facing west, north is to the right, south is to the left, and east is behind."
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "cardinal directions—the directions of north, east, south, and west"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "Are these 4 directions always at right angles? (Yes."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-north-2"
+  },
+  {
+   "do": "place",
+   "ask": "A compass dial runs clockwise from 0° at north to 360° back at north. Where do the other three directions go?",
+   "unit": "degrees",
+   "go": "Turn the dial",
+   "low": 0,
+   "high": 360,
+   "items": [
+    {
+     "name": "East",
+     "value": 90,
+     "shown": "90°"
+    },
+    {
+     "name": "South",
+     "value": 180,
+     "shown": "180°"
+    },
+    {
+     "name": "West",
+     "value": 270,
+     "shown": "270°"
+    }
+   ],
+   "why": "The four directions sit a quarter turn apart, and a quarter of 360 is 90. So you add 90 for each quarter turn to the right, and one more turn brings you back to north.",
+   "sources": [
+    {
+     "name": "National Park Service, compass course",
+     "url": "https://www.nps.gov/buff/learn/education/classrooms/upload/Compass_Course_508.pdf",
+     "quote": "A Direction of Travel Arrow on 90° indicates East."
+    },
+    {
+     "name": "National Park Service, compass course",
+     "url": "https://www.nps.gov/buff/learn/education/classrooms/upload/Compass_Course_508.pdf",
+     "quote": "A Direction of Travel Arrow on 180° indicates South."
+    },
+    {
+     "name": "National Park Service, compass course",
+     "url": "https://www.nps.gov/buff/learn/education/classrooms/upload/Compass_Course_508.pdf",
+     "quote": "A Direction of Travel Arrow on 270° indicates West."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "Are these 4 directions always at right angles? (Yes."
+    },
+    {
+     "name": "National Park Service, compass course",
+     "url": "https://www.nps.gov/buff/learn/education/classrooms/upload/Compass_Course_508.pdf",
+     "quote": "A Direction of Travel Arrow on 0°/ 360° indicates North."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, celestial coordinates",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Scelcoor.htm",
+     "quote": "a similar angle measured clockwise from north. Thus the directions (north, east, south, west) have azimuth (0°, 90°, 180°, 270°)."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-north-6"
+  },
+  {
+   "do": "read",
+   "title": "Finding north on the page",
+   "text": [
+    "On most maps north is at the top, which puts east on the right side, south at the bottom, and west on the left. That's a habit mapmakers share, though, and some maps break it.",
+    "This campground map does. Its north arrow leans to the right, so north is toward the upper right of the page. Look for an arrow like that, or for a compass rose, which is a small star or cross that points out the directions, before you trust the top."
+   ],
+   "photo": {
+    "file": "maps-cougar-rock.jpg",
+    "alt": "Campground map with loops of numbered sites and a north arrow that leans to the right",
+    "shows": "The National Park Service's map of Cougar Rock Campground, Mount Rainier",
+    "by": "National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/mora/planyourvisit/upload/CougarRock2006.pdf"
+   },
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "north is at the top on most maps"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "so cartographers will often omit the north arrow on a map unless the map breaks that convention"
+    },
+    {
+     "name": "Penn State, Cartography and Visualization",
+     "url": "https://courses.ems.psu.edu/geog486/book/export/html/6",
+     "quote": "Most maps do use a north arrow"
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "compass rose—a symbol that shows direction (north, east, south, and west) on a map"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "National Park Service, Cougar Rock Campground",
+     "url": "https://www.nps.gov/mora/planyourvisit/upload/CougarRock2006.pdf",
+     "quote": "Cougar Rock Campground"
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "Many maps have a compass or a small drawing in the legend to help identify the directions north, south, east, and west."
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "North is up. Which loop is farther west? Tap its label.",
+   "photo": {
+    "file": "maps-loop-detail.jpg",
+    "alt": "Two loops of numbered campsites labeled C and D",
+    "shows": "A crop of the National Park Service's map of White River Campground, Mount Rainier",
+    "by": "National Park Service",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/mora/planyourvisit/upload/WhiteRiver2008.pdf"
+   },
+   "x": 0.194,
+   "y": 0.635,
+   "w": 0.105,
+   "h": 0.138,
+   "why": "The full map's north arrow points up, so west is to the left. Loop D is farther left than Loop C.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "north is at the top on most maps"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "National Park Service, White River Campground, map labels",
+     "url": "https://www.nps.gov/mora/planyourvisit/upload/WhiteRiver2008.pdf",
+     "quote": "Picnic Area\nLOOP D\nLOOP C\nLOOP B"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-north-4"
+  },
+  {
+   "do": "read",
+   "title": "Up on the page may be behind you",
+   "text": [
+    "It's tempting to read the top of a map as the way ahead. That only works if you're facing the way the top points. Face south with a north-up map, and a lake to the right of your position on paper is on your left.",
+    "Turn the page until the north arrow points north, and the map lines up with the ground. Here the flower marks north, so you'd turn the right edge toward north."
+   ],
+   "photo": {
+    "file": "maps-smith-rose.jpg",
+    "alt": "An engraved star of lines on an old map, with a pointed flower shape on its right side",
+    "shows": "The compass rose on John Smith's map of Virginia. The flower shape on the right marks north.",
+    "by": "John Smith, engraved by William Hole",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/articles/000/smith-map-of-virginia.htm"
+   },
+   "sources": [
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "West is the direction in which the sun sets. When facing west, north is to the right, south is to the left, and east is behind."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "north is at the top on most maps"
+    },
+    {
+     "name": "National Park Service, Smith Map of Virginia",
+     "url": "https://www.nps.gov/articles/000/smith-map-of-virginia.htm",
+     "quote": "the compass rose indicates that north is to the right side of Smith's map"
+    },
+    {
+     "name": "Frontiers in Virtual Reality, 2022, wayfinding maps",
+     "url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2022.971310/full",
+     "quote": "Wayfinding benefited from visualizations that aligned with current heading"
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "In general, maps work best when north is at the top of the map. However, wayside maps often work better when they are oriented in the same direction as the viewer."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "When you use a map on a hike or a drive, you must always place it so that its directions are the same as those of the land around you."
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "On this old map of Virginia, north is on the right side of the page. Tap the edge of the page that's farthest west.",
+   "photo": {
+    "file": "maps-smith.jpg",
+    "alt": "Old engraved map of a branching bay and rivers, with drawings in the top corners",
+    "shows": "John Smith's map of Virginia, first published in 1612",
+    "by": "John Smith, engraved by William Hole",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/articles/000/smith-map-of-virginia.htm"
+   },
+   "x": 0.0001,
+   "y": 0.0001,
+   "w": 0.9998,
+   "h": 0.07,
+   "why": "Facing north puts west on your left. North points right here, so a quarter turn to the left of it is straight up, and west is along the top.",
+   "sources": [
+    {
+     "name": "National Park Service, Smith Map of Virginia",
+     "url": "https://www.nps.gov/articles/000/smith-map-of-virginia.htm",
+     "quote": "the compass rose indicates that north is to the right side of Smith's map"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "West is the direction in which the sun sets. When facing west, north is to the right, south is to the left, and east is behind."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "maps-north-1"
+  },
+  {
+   "do": "ask",
+   "q": "maps-north-3"
+  },
+  {
+   "do": "ask",
+   "q": "maps-north-5"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Start from north and turn right",
+   "text": [
+    "Stand up and pretend the wall in front of you is north. Face it, then make a quarter turn to the right, and you're facing east. Another quarter turn is south, one more is west, and a fourth brings you back to north. The order never changes, so if you know one direction, you can find the rest."
+   ],
+   "sources": [
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "National Park Service, compass course",
+     "url": "https://www.nps.gov/buff/learn/education/classrooms/upload/Compass_Course_508.pdf",
+     "quote": "A Direction of Travel Arrow on 90° indicates East."
+    },
+    {
+     "name": "National Park Service, compass course",
+     "url": "https://www.nps.gov/buff/learn/education/classrooms/upload/Compass_Course_508.pdf",
+     "quote": "A Direction of Travel Arrow on 180° indicates South."
+    },
+    {
+     "name": "National Park Service, compass course",
+     "url": "https://www.nps.gov/buff/learn/education/classrooms/upload/Compass_Course_508.pdf",
+     "quote": "A Direction of Travel Arrow on 270° indicates West."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Turn the page, not your head",
+   "text": [
+    "Lay a town map on a table and find its north arrow. When you turn the paper until that arrow points north, east on the page points east too. You can walk around the table and the map will still line up with the town."
+   ],
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "north is at the top on most maps"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "Because those directions are fixed"
+    },
+    {
+     "name": "Frontiers in Virtual Reality, 2022, wayfinding maps",
+     "url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2022.971310/full",
+     "quote": "Wayfinding benefited from visualizations that aligned with current heading"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "When you use a map on a hike or a drive, you must always place it so that its directions are the same as those of the land around you."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "maps-north-1",
+   "type": "pick",
+   "ask": "You're facing south, holding a map with north at the top. On the map, a lake is directly to the right of your position. Where's the real lake?",
+   "options": [
+    "On your left",
+    "On your right",
+    "Straight ahead",
+    "Right behind you"
+   ],
+   "answer": 0,
+   "why": "The lake is east of you because it's to the right on a north-up map. When you turn from facing north to facing south, east moves from your right to your left.",
+   "sources": [
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "West is the direction in which the sun sets. When facing west, north is to the right, south is to the left, and east is behind."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "north is at the top on most maps"
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "the direction opposite south will be north"
+    }
+   ]
+  },
+  {
+   "id": "maps-north-2",
+   "type": "recall",
+   "say": true,
+   "ask": "You're facing north. Which direction is on your right, and which is on your left?",
+   "answer": "East is on your right, and west is on your left.",
+   "ideas": [
+    {
+     "text": "East is on the right",
+     "words": [
+      "\\beast\\b\\s*(?:[-:=]\\s*|is\\s+)?(?:on\\s+|to\\s+)?(?:the\\s+|my\\s+|your\\s+)?right\\b|\\bright\\b\\s*(?:hand\\s+)?(?:side\\s+)?(?:[-:=]\\s*|is\\s+|would be\\s+)?(?:to the\\s+)?east\\b|^\\s*east\\W+(?:and\\W+|then\\W+)?west\\W*$|^\\s*e\\W+w\\W*$"
+     ]
+    },
+    {
+     "text": "West is on the left",
+     "words": [
+      "\\bwest\\b\\s*(?:[-:=]\\s*|is\\s+)?(?:on\\s+|to\\s+)?(?:the\\s+|my\\s+|your\\s+)?left\\b|\\bleft\\b\\s*(?:hand\\s+)?(?:side\\s+)?(?:[-:=]\\s*|is\\s+|would be\\s+)?(?:to the\\s+)?west\\b|^\\s*east\\W+(?:and\\W+|then\\W+)?west\\W*$|^\\s*e\\W+w\\W*$"
+     ]
+    }
+   ],
+   "why": "On a map with north at the top, the letters W and E spell \"we\" from left to right, which is an easy way to keep them straight.",
+   "sources": [
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "West is the direction in which the sun sets. When facing west, north is to the right, south is to the left, and east is behind."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "north is at the top on most maps"
+    }
+   ]
+  },
+  {
+   "id": "maps-north-3",
+   "type": "pick",
+   "ask": "On a map, the north arrow points to the left edge of the page. A river is drawn directly above a town. Which direction is the river from the town?",
+   "options": [
+    "East",
+    "North",
+    "West",
+    "South"
+   ],
+   "answer": 0,
+   "why": "East is a quarter turn to the right of north. North points left here, so a quarter turn to the right is straight up. North is the tempting answer, because it's at the top of most maps.",
+   "sources": [
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    },
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "north is at the top on most maps"
+    },
+    {
+     "name": "National Park Service, John Smith: Masterpiece and Copyright Nightmare",
+     "url": "https://www.nps.gov/teachers/classrooms/john-smith-masterpiece-and-copyright-nightmare.htm",
+     "quote": "Point out that the orientation of the map is with north to the right."
+    },
+    {
+     "name": "Penn State, Cartography and Visualization",
+     "url": "https://courses.ems.psu.edu/geog486/book/export/html/6",
+     "quote": "Most maps do use a north arrow"
+    }
+   ]
+  },
+  {
+   "id": "maps-north-4",
+   "type": "recall",
+   "say": true,
+   "ask": "Why look for a north arrow before you use a map?",
+   "answer": "North isn't at the top of every map. If you assume it is, you could go the wrong way.",
+   "ideas": [
+    {
+     "text": "North isn't always at the top",
+     "words": [
+      "\\bnorth|\\btop\\b|\\bup\\b",
+      "\\bnot\\b|\\bisn.t|\\bdoesn.t|\\baren.t|differ|\\bcould|\\bmight|\\bmay\\b|rotat|elsewhere|sideways|varies|\\bvary|\\bcan be"
+     ]
+    },
+    {
+     "text": "You could get directions wrong",
+     "words": [
+      "\\bwrong|\\bget lost|mistake|\\bmix|confus|\\bwhich way|direction|mislead|backward|orient|navigate|go the right way|\\bmisread|\\breverse",
+      "^(?![\\s\\S]*(?:\\bnorth (?:is |points )?always (?:up|at the top)))"
+     ]
+    }
+   ],
+   "why": "Most maps do put north at the top, so skipping the check works until it doesn't. A glance at the arrow tells you which kind you've got.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "north is at the top on most maps"
+    },
+    {
+     "name": "University of Minnesota, Mapping, Society, and Technology, chapter 4",
+     "url": "https://open.lib.umn.edu/mapping/chapter/4-design-and-symbolization/",
+     "quote": "so cartographers will often omit the north arrow on a map unless the map breaks that convention"
+    },
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "In general, maps work best when north is at the top of the map. However, wayside maps often work better when they are oriented in the same direction as the viewer."
+    },
+    {
+     "name": "National Park Service, Wayside Guide",
+     "url": "https://www.nps.gov/subjects/hfc/upload/Wayside-Guide-First-Edition.pdf",
+     "quote": "They often work better when oriented in the direction of view, meaning that north is not always at the top."
+    }
+   ]
+  },
+  {
+   "id": "maps-north-5",
+   "type": "recall",
+   "say": true,
+   "ask": "A map on a trail sign has south at the top. Why might someone have made it that way on purpose?",
+   "answer": "You face south when you read the sign, so what's ahead of you is at the top of the map.",
+   "ideas": [
+    {
+     "text": "The reader is facing south",
+     "words": [
+      "\\bsouth|\\bheading|\\bwhich way|\\bdirection|\\bway you|\\bway the|\\bwhat you",
+      "\\bface|\\bfacing|\\blook|\\bview|\\bstand|\\bahead|\\bin front|\\bsee\\b|\\bheading"
+     ]
+    },
+    {
+     "text": "So the map lines up with what they see",
+     "words": [
+      "\\bmatch|\\blines? up|\\balign|\\bsame|\\bahead|\\bin front|\\borient|\\bforward|\\bcorrespond"
+     ]
+    }
+   ],
+   "why": "It looks like a mistake if you expect north at the top. But a sign can't be turned in your hands, so its maker can turn the map for you.",
+   "sources": [
+    {
+     "name": "National Park Service, map standards",
+     "url": "https://www.nps.gov/subjects/hfc/upload/map-standards.pdf",
+     "quote": "In general, maps work best when north is at the top of the map. However, wayside maps often work better when they are oriented in the same direction as the viewer."
+    },
+    {
+     "name": "National Park Service, Wayside Guide",
+     "url": "https://www.nps.gov/subjects/hfc/upload/Wayside-Guide-First-Edition.pdf",
+     "quote": "They often work better when oriented in the direction of view, meaning that north is not always at the top."
+    },
+    {
+     "name": "Frontiers in Virtual Reality, 2022, wayfinding maps",
+     "url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2022.971310/full",
+     "quote": "Wayfinding benefited from visualizations that aligned with current heading"
+    }
+   ]
+  },
+  {
+   "id": "maps-north-6",
+   "type": "pick",
+   "ask": "Tonight the sun is setting due west. You turn to face it. Which way is north?",
+   "options": [
+    "On your right",
+    "On your left",
+    "Straight ahead",
+    "Behind you"
+   ],
+   "answer": 0,
+   "why": "Facing west puts north on your right and south on your left. East is behind you because it's opposite west.",
+   "sources": [
+    {
+     "name": "USGS, Map Adventures, Lesson 5",
+     "url": "https://pubs.usgs.gov/gip/70043846/lesson-5.pdf",
+     "quote": "West is the direction in which the sun sets. When facing west, north is to the right, south is to the left, and east is behind."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Ssky.htm",
+     "quote": "the Sun always rises from roughly the same direction, which you name east. It sets in the opposite direction, and that will be west."
+    },
+    {
+     "name": "NASA, From Stargazers to Starships, the sky (teaching notes)",
+     "url": "https://pwg.gsfc.nasa.gov/stargaze/Lskywatch.htm",
+     "quote": "If you face north, east is on your right, west on your left, south is behind you."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,937 @@
+{
+ "id": "passages-order",
+ "name": "How to tell what happened first when the story doesn't go in order",
+ "hook": "You read about a flight before you hear about the coin toss. Which one really happened first?",
+ "photo": {
+  "file": "passages-flight.jpg",
+  "alt": "A plane just clear of the sand with a man running beside it",
+  "shows": "Orville Wright at the controls and Wilbur beside the plane on the first flight",
+  "by": "John T. Daniels",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+ },
+ "guess": "passages-order-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "passages-order-1"
+  },
+  {
+   "do": "read",
+   "title": "Two ways to start",
+   "text": [
+    "If you start the story at this photo, you’re already at December 17, 1903, when Orville took off. You could also start three days earlier, when Wilbur won a coin toss for the first try.",
+    "If you’re asked which event you read about first, follow the sentences. If you’re asked which happened first, compare the dates."
+   ],
+   "photo": {
+    "file": "passages-flight.jpg",
+    "alt": "A plane just clear of the sand with a man running beside it",
+    "shows": "Orville Wright at the controls and Wilbur beside the plane on the first flight",
+    "by": "John T. Daniels",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "University of Minnesota, Reading Rhetorical Theory, chapter 11",
+     "url": "https://open.lib.umn.edu/rhetoricaltheory/chapter/rhetoric-and-narrative/",
+     "quote": "Not all stories are told linearly, however. Many stories involve flashbacks or prolepsis (a foreshadowing or flash-forwards)."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "discussing the sequence of events in books and how items of information are related"
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Orville takes off with Wilbur running beside, December 17, 1903."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-order-1"
+  },
+  {
+   "do": "ask",
+   "q": "passages-order-2"
+  },
+  {
+   "do": "order",
+   "ask": "Orville flew on December 17. Wilbur had tried on December 14 after winning a coin toss. Put the events in the order they happened.",
+   "first": "Earliest",
+   "last": "Latest",
+   "items": [
+    {
+     "name": "Wilbur wins the toss",
+     "value": "December 14"
+    },
+    {
+     "name": "Wilbur tries to fly",
+     "value": "Later that day"
+    },
+    {
+     "name": "Orville flies",
+     "value": "December 17"
+    }
+   ],
+   "why": "“After winning” puts the toss ahead of Wilbur’s attempt. Both belong to December 14, even though you read about December 17 first.",
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "University of Minnesota, Reading Rhetorical Theory, chapter 11",
+     "url": "https://open.lib.umn.edu/rhetoricaltheory/chapter/rhetoric-and-narrative/",
+     "quote": "Not all stories are told linearly, however. Many stories involve flashbacks or prolepsis (a foreshadowing or flash-forwards)."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "discussing the sequence of events in books and how items of information are related"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "A step back without a date",
+   "text": [
+    "The Wrights flew a plane with an engine. They had already tested gliders.",
+    "Try reading those lines without “had already.” You might take the glider tests for the next event in the story. Put the words back and you can tell the tests were over by the time the plane flew."
+   ],
+   "photo": {
+    "file": "passages-glider.jpg",
+    "alt": "A man lying on a glider with tracks in the sand behind him",
+    "shows": "Wilbur Wright after landing a glider in 1901",
+    "by": "Possibly Orville Wright",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Wright_1901_glider_landing.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Before they ever attempted powered flight, the Wright brothers were masters of the air."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "With over a thousand glides from atop Big Kill Devil Hill, the Wrights made themselves the first true pilots."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After building and testing three full-sized gliders, the Wrights' first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903, making a 12-second flight, traveling 36 m (120 ft), with Orville piloting."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "University of Minnesota, Reading Rhetorical Theory, chapter 11",
+     "url": "https://open.lib.umn.edu/rhetoricaltheory/chapter/rhetoric-and-narrative/",
+     "quote": "Not all stories are told linearly, however. Many stories involve flashbacks or prolepsis (a foreshadowing or flash-forwards)."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "discussing the sequence of events in books and how items of information are related"
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-order-3"
+  },
+  {
+   "do": "sort",
+   "ask": "Orville flew. The brothers had tested gliders, and Wilbur had tried and failed. Later Wilbur flew, then wind overturned the plane. Place each event around Orville’s first flight.",
+   "bins": [
+    "Before it",
+    "After it"
+   ],
+   "items": [
+    {
+     "name": "Glider tests",
+     "bin": 0,
+     "why": "They had already tested gliders"
+    },
+    {
+     "name": "Wilbur’s failed try",
+     "bin": 0,
+     "why": "He had tried and failed"
+    },
+    {
+     "name": "Wilbur’s successful flight",
+     "bin": 1,
+     "why": "“Later Wilbur flew”"
+    },
+    {
+     "name": "The plane tips over",
+     "bin": 1,
+     "why": "After Wilbur flew"
+    }
+   ],
+   "why": "Wilbur appears on both sides of Orville’s flight, so keep his failed attempt separate from his successful flight.",
+   "sources": [
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Before they ever attempted powered flight, the Wright brothers were masters of the air."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "With over a thousand glides from atop Big Kill Devil Hill, the Wrights made themselves the first true pilots."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After building and testing three full-sized gliders, the Wrights' first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903, making a 12-second flight, traveling 36 m (120 ft), with Orville piloting."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "The brothers took turns flying three more times that day, getting a feel for the controls and increasing their distance with each flight."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Wilbur's second flight - the fourth and last of the day – was an impressive 852 feet in 59 seconds."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "the brothers alternating as pilot."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "With Wilbur at the controls, the fourth and last flight"
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "after the last flight it was caught by a gust of wind, rolled over, and damaged beyond easy repair."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "As the brothers and the others present discussed the long flight, a gust of wind overturned the Wright Flyer and sent it tumbling across the sand."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Where the story picks up again",
+   "text": [
+    "The wind overturned the plane. Wilbur had just finished the fourth flight.",
+    "Start at the gust of wind, then go back one event. “Had just finished” tells you the plane was already down when the wind caught it, even though you read about the wind first."
+   ],
+   "photo": {
+    "file": "passages-fourth.jpg",
+    "alt": "A rail in the sand leads toward a distant aircraft",
+    "shows": "The view from the start after the fourth flight on December 17, 1903",
+    "by": "Wright Brothers",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:WrightFlyer4thFlight.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "The brothers took turns flying three more times that day, getting a feel for the controls and increasing their distance with each flight."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Wilbur's second flight - the fourth and last of the day – was an impressive 852 feet in 59 seconds."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "the brothers alternating as pilot."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "With Wilbur at the controls, the fourth and last flight"
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "after the last flight it was caught by a gust of wind, rolled over, and damaged beyond easy repair."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "As the brothers and the others present discussed the long flight, a gust of wind overturned the Wright Flyer and sent it tumbling across the sand."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-order-4"
+  },
+  {
+   "do": "order",
+   "ask": "The plane rolled over in the wind. Wilbur had just finished flight four. Orville had flown first that day. Put the events in time order.",
+   "first": "Earliest",
+   "last": "Latest",
+   "items": [
+    {
+     "name": "Orville flies",
+     "value": "First flight"
+    },
+    {
+     "name": "Wilbur finishes",
+     "value": "Fourth flight"
+    },
+    {
+     "name": "The plane rolls over",
+     "value": "After the last flight"
+    }
+   ],
+   "why": "Start with the flight marked “first.” The fourth flight had ended by the time the wind overturned the plane.",
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "The brothers took turns flying three more times that day, getting a feel for the controls and increasing their distance with each flight."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Wilbur's second flight - the fourth and last of the day – was an impressive 852 feet in 59 seconds."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "the brothers alternating as pilot."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "With Wilbur at the controls, the fourth and last flight"
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "after the last flight it was caught by a gust of wind, rolled over, and damaged beyond easy repair."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "As the brothers and the others present discussed the long flight, a gust of wind overturned the Wright Flyer and sent it tumbling across the sand."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-order-5"
+  },
+  {
+   "do": "ask",
+   "q": "passages-order-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Start with one event",
+   "text": [
+    "Try the line “I got home at six.” If the next line says “I had left work at five,” put leaving work before getting home."
+   ],
+   "sources": [
+    {
+     "name": "University of Minnesota, Reading Rhetorical Theory, chapter 11",
+     "url": "https://open.lib.umn.edu/rhetoricaltheory/chapter/rhetoric-and-narrative/",
+     "quote": "Not all stories are told linearly, however. Many stories involve flashbacks or prolepsis (a foreshadowing or flash-forwards)."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "discussing the sequence of events in books and how items of information are related"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Cover the times",
+   "text": [
+    "You can still put the two events in order when you read “I got home. I had left work.” The words “had left” take you back to the earlier action."
+   ],
+   "sources": [
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "passages-order-1",
+   "type": "pick",
+   "ask": "Orville flew on December 17. On December 14, Wilbur had won a toss for the first try, then tried to fly. Which event happened first?",
+   "options": [
+    "Wilbur won the toss",
+    "Wilbur tried to fly",
+    "Orville flew",
+    "Both brothers tried at once"
+   ],
+   "answer": 0,
+   "why": "December 14 came before December 17. On the earlier day, Wilbur won the toss before he made his attempt.",
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "University of Minnesota, Reading Rhetorical Theory, chapter 11",
+     "url": "https://open.lib.umn.edu/rhetoricaltheory/chapter/rhetoric-and-narrative/",
+     "quote": "Not all stories are told linearly, however. Many stories involve flashbacks or prolepsis (a foreshadowing or flash-forwards)."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "discussing the sequence of events in books and how items of information are related"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "id": "passages-order-2",
+   "type": "pick",
+   "ask": "On December 17, Orville flew. Three days earlier, Wilbur had tried and failed. Which event does the writer mention first?",
+   "options": [
+    "Orville’s flight",
+    "Wilbur’s attempt",
+    "An earlier coin toss",
+    "A repair to the plane"
+   ],
+   "answer": 0,
+   "why": "Wilbur tried earlier, but you only hear about that after the sentence about Orville.",
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "University of Minnesota, Reading Rhetorical Theory, chapter 11",
+     "url": "https://open.lib.umn.edu/rhetoricaltheory/chapter/rhetoric-and-narrative/",
+     "quote": "Not all stories are told linearly, however. Many stories involve flashbacks or prolepsis (a foreshadowing or flash-forwards)."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "discussing the sequence of events in books and how items of information are related"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "id": "passages-order-3",
+   "type": "pick",
+   "ask": "The plane lifted off. The brothers had already tested gliders. Which words send you back to an earlier event?",
+   "options": [
+    "“had already tested”",
+    "“lifted off”",
+    "“The brothers”",
+    "“tested gliders” alone"
+   ],
+   "answer": 0,
+   "why": "“Tested gliders” names the work, but “had already” places it before the takeoff.",
+   "sources": [
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Before they ever attempted powered flight, the Wright brothers were masters of the air."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "With over a thousand glides from atop Big Kill Devil Hill, the Wrights made themselves the first true pilots."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After building and testing three full-sized gliders, the Wrights' first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903, making a 12-second flight, traveling 36 m (120 ft), with Orville piloting."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "id": "passages-order-4",
+   "type": "pick",
+   "ask": "The wind overturned the plane. Wilbur had just finished the last flight. Which line puts the events in the order they happened?",
+   "options": [
+    "Wilbur finished, then the wind struck.",
+    "The wind struck, then Wilbur finished.",
+    "The wind struck during the flight.",
+    "Wilbur flew through the gust."
+   ],
+   "answer": 0,
+   "why": "When the wind struck, the flight was over. Putting the gust first on the page doesn’t put it first in time.",
+   "sources": [
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "The brothers took turns flying three more times that day, getting a feel for the controls and increasing their distance with each flight."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Wilbur's second flight - the fourth and last of the day – was an impressive 852 feet in 59 seconds."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "the brothers alternating as pilot."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "With Wilbur at the controls, the fourth and last flight"
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "after the last flight it was caught by a gust of wind, rolled over, and damaged beyond easy repair."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "As the brothers and the others present discussed the long flight, a gust of wind overturned the Wright Flyer and sent it tumbling across the sand."
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "id": "passages-order-5",
+   "type": "recall",
+   "say": true,
+   "ask": "“The doors opened. I had already bought my ticket.” How do you know what happened before the doors opened? Name the purchase and quote the two words before “bought.”",
+   "answer": "I bought a ticket. The clue is “had already.”",
+   "ideas": [
+    {
+     "text": "Buying something",
+     "words": [
+      "\\bbuy\\w*|\\bbought\\b|\\bpaid\\b|\\bpurchas\\w*|\\bgot\\b|\\bgetting\\b|\\bpick\\w* up\\b",
+      "^(?!.*\\bdoors?\\b.{0,20}\\b(?:first\\b|earlier\\b|before\\b(?!\\s+(?:that|this))|\\bthen\\b))(?!.*\\b(?:purchase|ticket|buying|bought)\\b.{0,14}\\b(?:later\\b|second\\b|after\\b(?!\\s+(?:that|which))))(?!.*\\bdoors?\\s+(?:had\\s+already|already\\s+had)\\s+opened)",
+      "^(?!.*\\bafter (?:the )?doors? opened,?\\s+(?:\\w+ )?(?:bought\\b|purchased\\b|\\bpaid\\b|got\\b))(?!.*\\bhad already (?:sold\\b|returned)\\s+(?:\\w+ )?tickets?\\b)"
+     ]
+    },
+    {
+     "text": "A ticket",
+     "words": [
+      "\\btickets?\\b|\\bpass\\b",
+      "^(?!.*\\bdoors?\\b.{0,20}\\b(?:first\\b|earlier\\b|before\\b(?!\\s+(?:that|this))|\\bthen\\b))(?!.*\\b(?:purchase|ticket|buying|bought)\\b.{0,14}\\b(?:later\\b|second\\b|after\\b(?!\\s+(?:that|which))))(?!.*\\bdoors?\\s+(?:had\\s+already|already\\s+had)\\s+opened)"
+     ]
+    },
+    {
+     "text": "“Had already”",
+     "words": [
+      "\\bhad\\s+already\\b"
+     ]
+    }
+   ],
+   "why": "“Had already” tells you the purchase was over when the doors opened. The writer tells you about it second.",
+   "sources": [
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  },
+  {
+   "id": "passages-order-6",
+   "type": "pick",
+   "ask": "“At noon I found the note. I’d slipped it into my pocket at breakfast. That evening I answered it.” Which order fits the day?",
+   "options": [
+    "Put it away, found it, answered it",
+    "Found it, put it away, answered it",
+    "Answered it, found it, put it away",
+    "Put it away, answered it, found it"
+   ],
+   "answer": 0,
+   "why": "The note was already in the pocket at noon. The middle sentence looks back to breakfast, and the last one takes you on to evening.",
+   "sources": [
+    {
+     "name": "University of Minnesota, Reading Rhetorical Theory, chapter 11",
+     "url": "https://open.lib.umn.edu/rhetoricaltheory/chapter/rhetoric-and-narrative/",
+     "quote": "Not all stories are told linearly, however. Many stories involve flashbacks or prolepsis (a foreshadowing or flash-forwards)."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "discussing the sequence of events in books and how items of information are related"
+    },
+    {
+     "name": "Timothy Krause, Synthesis, 3.3, Open Oregon (CC BY-NC-SA 4.0)",
+     "url": "https://openoregon.pressbooks.pub/synthesis/chapter/3-3-grammar-verbs-its-all-about-time-attitude-and-relationships/",
+     "quote": "Use the past perfect tense for the first completed action, and use the past tense for the second completed action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "The Past Perfect Tense is used for actions that finished before another past action."
+    },
+    {
+     "name": "Sari Martin and Virginia McHardy, Verb Tenses for English for Academic Purposes, 13 (CC BY-NC-SA 4.0)",
+     "url": "https://ecampusontario.pressbooks.pub/verbtenses/chapter/past-perfect/",
+     "quote": "Before my mom picked me up, I had played 3 games of tennis."
+    },
+    {
+     "name": "San Jose State University Writing Center, Verb Tenses: Telling Time",
+     "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Verb%20Tenses-Telling%20Time.pdf",
+     "quote": "Past Perfect conveys actions completed at a specific time in the past or before another action in the past."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

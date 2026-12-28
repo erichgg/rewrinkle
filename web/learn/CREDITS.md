@@ -41,6 +41,25 @@
 - `light-sunscreen.jpg`: Andrew Steele, CC0, https://commons.wikimedia.org/wiki/File:Sunscreen_on_back_under_normal_and_UV_light.jpg
 - `light-thermal.jpg`: Jagokogo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ParowozIR.jpg
 - `light-xray.jpg`: Wilhelm Röntgen, Public domain, https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg
+- `maps-bridge-detail.jpg`: National Park Service, Public domain, https://www.nps.gov/mora/planyourvisit/upload/Ohanapecosh7-2019_.pdf
+- `maps-cave-detail.jpg`: National Park Service, Public domain, https://www.nps.gov/pinn/planyourvisit/maps.htm
+- `maps-compass.jpg`: Yx teine, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Plaadikas.jpg
+- `maps-cougar-rock.jpg`: National Park Service, Public domain, https://www.nps.gov/mora/planyourvisit/maps.htm
+- `maps-cowles.jpg`: National Park Service, Public domain, https://www.nps.gov/indu/planyourvisit/images/Cowles-Bog-Map-North-2022-web.jpg
+- `maps-fort-air.jpg`: NASA/USGS, Public domain, https://commons.wikimedia.org/wiki/File:Ft._McHenry_1984_D3C1219-300947A001.jpg
+- `maps-fort-map.jpg`: National Park Service, Public domain, https://www.nps.gov/fomc/planyourvisit/maps.htm
+- `maps-fort-painting.jpg`: National Park Service, L. Kenneth Townsend, Public domain, https://commons.wikimedia.org/wiki/File:Fort_McHenry_National_Monument_and_Historic_Shrine,_Maryland_LOC_2010588166.jpg
+- `maps-fort-ravelin.jpg`: Jack Boucher, Public domain, https://commons.wikimedia.org/wiki/File:July_1958_RAVELIN_FROM_NORTHEAST_BASTION_OF_FORT_-_Fort_McHenry_National_Monument_and_Historic_Shrine,_East_Fort_Avenue_at_Whetstone_Point,_Baltimore,_Independent_City,_MD_HABS_MD,4-BALT,5-9.tif
+- `maps-loop-detail.jpg`: National Park Service, Public domain, https://www.nps.gov/mora/planyourvisit/upload/WhiteRiver2008.pdf
+- `maps-paradise.jpg`: National Park Service, Public domain, https://www.nps.gov/mora/planyourvisit/upload/2019-Paradise-Area-Trails_508.pdf
+- `maps-pinnacles.jpg`: National Park Service, Public domain, https://www.nps.gov/pinn/planyourvisit/maps.htm
+- `maps-smith-key.jpg`: John Smith, engraved by William Hole, Public domain, https://www.nps.gov/articles/000/smith-map-of-virginia.htm
+- `maps-smith-rose.jpg`: John Smith, engraved by William Hole, Public domain, https://www.nps.gov/articles/000/smith-map-of-virginia.htm
+- `maps-smith.jpg`: John Smith, engraved by William Hole, Public domain, https://www.nps.gov/articles/000/smith-map-of-virginia.htm
+- `maps-tent-detail.jpg`: National Park Service, Public domain, https://www.nps.gov/pinn/planyourvisit/maps.htm
+- `maps-usgs-key.jpg`: US Geological Survey, Public domain, https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf
+- `maps-usgs-water.jpg`: US Geological Survey, Public domain, https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf
+- `maps-workshop.jpg`: Anne LaBastille, Public domain, https://commons.wikimedia.org/wiki/File:MEMBERS_OF_A_WORKSHOP_IN_OUTDOOR_ORIENTATION_LEARN_TO_READ_MAPS_AND_USE_COMPASSES_AT_WARRENSBURG._THE_NEW_YORK_STATE..._-_NARA_-_554666.jpg
 - `matter-colloid.jpg`: Kumarbarc, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gold_Colloid_of_varying_size.jpg
 - `matter-corral.jpg`: Joseph A. Stroscio, Robert J. Celotta, Steven R. Blankenship, and Frank M. Hess, NIST, Public domain, https://commons.wikimedia.org/wiki/File:Co_ellipse.png
 - `matter-crystals.jpg` and its small copy `subject-chemistry-s.jpg`: Alchemist-hp, www.pse-mendelejew.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg
@@ -48,6 +67,47 @@
 - `matter-nugget.jpg`: James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg
 - `matter-rail.jpg`: Rwendland, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Expansion_joint,_Hayle.jpg
 - `matter-stm.jpg`: J Brew, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:First_STM.jpg
+- `particles-balloons.jpg`: Massimilianogalardi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Units_of_Italy_in_Prato_3.jpg
+- `particles-creek.jpg`: Juliancolton, Public domain, https://commons.wikimedia.org/wiki/File:Frozen_Wappinger_Creek.JPG
+- `particles-diffusion.jpg`: Skoot13, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rainbow_of_food_natural_food_colors.jpg
+- `particles-drop.jpg`: José Manuel Suárez from Spain, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Water_drop_001.jpg
+- `particles-fan.jpg`: Hans Olav Lien, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ceiling_fan_with_lamp.jpg
+- `particles-floor.jpg`: US Consumer Product Safety Commission, uploaded by Ewok Slayer, Public domain, https://commons.wikimedia.org/wiki/File:Bike_pump.jpg
+- `particles-pond.jpg`: Philippe Alès, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Melting_ice,_pond.jpg
+- `particles-pump.jpg`: Scott Ehardt, Public domain, https://commons.wikimedia.org/wiki/File:Bicycle_Pump_foot_operated.jpg
+- `particles-scent.jpg`: Koshy Koshy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Itar_vendor_in_Hyderabad.JPG
+- `particles-syringe.jpg`: Nwbeeson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:SyringeAllGlass.jpg
+- `particles-tray.jpg`: Prácticas Intraescolares, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hielos.jpg
+- `particles-tread.jpg`: Petar Milošević, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Vittoria_Zaffiro_tire.jpg
+- `particles-tube.jpg`: Deerwood, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Schlauch_herausziehen.jpg
+- `particles-web.jpg`: Heggyhomolit, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Frostweb.jpg
+- `passages-chopin.jpg`: Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:Kate_Chopin_in_riding_habit.jpg
+- `passages-film.jpg`: Employee(s) of Universal Pictures, Public domain, https://commons.wikimedia.org/wiki/File:Poster_-_Frankenstein_02.jpg
+- `passages-flight.jpg`: John T. Daniels, Public domain, https://commons.wikimedia.org/wiki/File:First_flight2.jpg
+- `passages-fourth.jpg`: Wright Brothers, Public domain, https://commons.wikimedia.org/wiki/File:WrightFlyer4thFlight.jpg
+- `passages-frontispiece.jpg`: Theodor von Holst, Public domain, https://commons.wikimedia.org/wiki/File:Frontispiece_to_Frankenstein_1831.jpg
+- `passages-glider.jpg`: Possibly Orville Wright, Public domain, https://commons.wikimedia.org/wiki/File:Wright_1901_glider_landing.jpg
+- `passages-hill.jpg`: Yuming Huang, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wright_Brothers_National_Memorial_landscape.jpg
+- `passages-morse.jpg`: Hp.Baumeler, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Morsetaste.jpg
+- `passages-orville.jpg`: Orville Wright and Wilbur Wright (credited as photographers), Public domain, https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg
+- `passages-shelley.jpg`: Richard Rothwell, Public domain, https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Shelley_Rothwell.tif
+- `passages-wilbur.jpg`: Orville Wright and Wilbur Wright (credited as photographers), Public domain, https://commons.wikimedia.org/wiki/File:Wilbur_Wright-crop.jpg
+- `passages-wreck.jpg`: Attributed to Levy & fils or Kuhn, Public domain, https://commons.wikimedia.org/wiki/File:Train_wreck_at_Montparnasse_1895.jpg
+- `sentences-astronaut.jpg`: NASA, Not copyrighted in the US, https://images.nasa.gov/details/s125e008728
+- `sentences-bearsigns.jpg`: E. Lowell Sumner Jr., US National Park Service, Public domain, https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm
+- `sentences-because.jpg`: Unknown, Public domain, https://commons.wikimedia.org/wiki/File:%22Because_somebody_talked%22_-_NARA_-_513669.jpg
+- `sentences-collie.jpg`: mozzercork, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Border_Collie_herding_sheep.jpg
+- `sentences-counter.jpg`: George A. Grant, US National Park Service, Public domain, https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm
+- `sentences-freight.jpg`: Jack Delano, Public domain, https://commons.wikimedia.org/wiki/File:Santa_Fe_RR_freight_train_about_to_leave_for_the_West_Coast_from_Corwith_yard,_Chicago,_Ill.jpg
+- `sentences-goggles.jpg`: Work Projects Administration Poster Collection, Public domain, https://commons.wikimedia.org/wiki/File:Save_your_eyes_-_use_your_goggles_LCCN98517852.jpg
+- `sentences-kelpie.jpg`: Martin Pot (martybugs), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Kelpie_walking_across_the_backs_of_sheep.jpg
+- `sentences-playsafe.jpg`: US National Park Service, NPS History Collection, Public domain, https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm
+- `sentences-sabotage.jpg`: US National Park Service, NPS History Collection, Public domain, https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm
+- `sentences-someone.jpg`: Fritz Siebel (1913-1991), Public domain, https://commons.wikimedia.org/wiki/File:SOMEONE_TALKED_-_NARA_-_513672.jpg
+- `sentences-stop.jpg`: Jack Delano, Public domain, https://commons.wikimedia.org/wiki/File:Indiana_Harbor_Belt_Railroad_switchman_signaling_%22stop%22,_Calumet_City,_Illinois,_1943_(LOC_fsac.1a34695).jpg
+- `sentences-switch.jpg`: Jack Delano, Public domain, https://commons.wikimedia.org/wiki/File:Switchman_throwing_a_switch_at_Chicago_and_Northwest_Railway_Company%27s_Proviso_yard._Chicago,_Illinois,_April_1943.jpg
+- `sentences-teeth.jpg`: Work Projects Administration Poster Collection, Public domain, https://commons.wikimedia.org/wiki/File:Keep_your_teeth_clean_LCCN92517367.jpg
+- `sentences-wipers.jpg`: Jack Delano, Public domain, https://commons.wikimedia.org/wiki/File:Roundhouse_wipers.jpg
 - `stars-flare.jpg`: NASA/GSFC/Solar Dynamics Observatory, Not copyrighted in the US, https://images.nasa.gov/details/PIA21873
 - `stars-ngc3603.jpg`: NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration, CC BY 4.0, https://esahubble.org/images/heic0715a/
 - `stars-pleiades.jpg`: NASA/JPL-Caltech, Not copyrighted in the US, https://images.nasa.gov/details/PIA09263
@@ -60,3 +120,17 @@
 - `subject-math.jpg` and its small copy `subject-math-s.jpg`: Unknown photographer, Public domain, https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg
 - `subject-reading.jpg` and its small copy `subject-reading-s.jpg`: Diliff, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg
 - `subject-writing.jpg` and its small copy `subject-writing-s.jpg`: British Library, Public domain, https://commons.wikimedia.org/wiki/File:Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg
+- `time-berlin.jpg`: Sue Ream, CC BY 3.0, https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg
+- `time-carter.jpg`: Department of Defense, Naval Photographic Center, Public domain, https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait2.jpg
+- `time-chart.jpg`: Joseph Priestley, Public domain, https://commons.wikimedia.org/wiki/File:A_New_Chart_of_History_color.jpg
+- `time-crab.jpg`: NASA, ESA, J. Hester and A. Loll (Arizona State University), Public domain, https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
+- `time-flight.jpg`: John T. Daniels, Public domain, https://commons.wikimedia.org/wiki/File:First_flight2.jpg
+- `time-ghosts.jpg`: Brian Atwater, USGS, CC BY-NC 4.0, https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/
+- `time-haiti.jpg`: Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:Deklarasyon_Endepandans_Ayiti.jpg
+- `time-infants.jpg`: The Evening World, Public domain, https://commons.wikimedia.org/wiki/File:NewsPaperArticleChildMortality-TheWorld-SaturdayEvening-1906-07-14.jpg
+- `time-moon.jpg`: Neil Armstrong, NASA, Public domain, https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg
+- `time-pyramid.jpg`: Nina, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg
+- `time-sand.jpg`: US Geological Survey, Public domain, https://commons.wikimedia.org/wiki/File:Cascadia_1700_tsunami_layer_Oregon.jpg
+- `time-sansalvador.jpg`: Jesse Allen and Robert Simmon, NASA Earth Observatory, using USGS Landsat data, Not copyrighted in the US, https://science.nasa.gov/earth/earth-observatory/discovering-america-76134/
+- `time-stego.jpg`: Susannah Maidment et al. and the Natural History Museum, London, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_mounted_skeleton.jpg
+- `time-trex.jpg`: John Gibbons, Smithsonian, Public domain, https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_skeleton_is_on_display_in_the_Dinosaurs_hall_at_the_Smithsonian%27s_National_Museum_of_Natural_History_in_Washington,_D.C..jpg

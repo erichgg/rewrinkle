@@ -1,0 +1,27 @@
+{
+ "id": "particles",
+ "name": "Everything is particles",
+ "subject": "Chemistry",
+ "order": 11,
+ "about": "You'll be able to explain why ice melts, how a scent spreads, and what makes a tire push back by following the motion of tiny particles.",
+ "photo": {
+  "file": "particles-tray.jpg",
+  "alt": "Ice cubes beside a partly emptied tray",
+  "shows": "The loose cubes still have the shape of the pockets in the tray.",
+  "by": "Prácticas Intraescolares",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hielos.jpg"
+ },
+ "units": [
+  {
+   "name": "Everything is particles",
+   "lessons": [
+    "particles-ice",
+    "particles-air",
+    "particles-smell",
+    "particles-tire",
+    "particles-single"
+   ]
+  }
+ ]
+}

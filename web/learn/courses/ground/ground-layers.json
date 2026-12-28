@@ -43,9 +43,9 @@
      "quote": "Below the crust is the mantle, a dense, hot layer of semi-solid rock approximately 2,900 km thick."
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "extending for about 2900 kilometres from the base of the crust to the top of the core"
+     "name": "Tufts University, Earth's Interior and Plate Tectonics, chapter 9",
+     "url": "https://sites.tufts.edu/fellsgeology/files/2021/08/Chap9-Platetectonics.pdf",
+     "quote": "depth to outer core: 2900 km"
     },
     {
      "name": "ESA Bulletin 151, ESA's magnetic field mission Swarm",
@@ -76,14 +76,14 @@
    },
    "sources": [
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "analyzing seismic signals from large earthquakes at seismic stations around the world"
+     "name": "UC San Diego, Structure of the Earth, lecture 3",
+     "url": "https://topex.ucsd.edu/es10/lectures/lecture03/lecture3.html",
+     "quote": "Large earthquakes can be \"heard\" the world over and these seismic messages have traveled through the Earth."
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "Small differences in arrival time of signals at different locations have been interpreted to show that"
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "we can measure how long it takes for seismic waves to travel from their source to a recording station."
     },
     {
      "name": "USGS, Body waves inside the earth",
@@ -96,9 +96,9 @@
      "quote": "The paths curve because the different rock types found at different depths change the speed at which the waves travel."
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "Waves are also refracted at boundaries within Earth"
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "If the wave travels at a different speed in the new layer, its path will be bent, or refracted, as it crosses into the new layer."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -106,13 +106,13 @@
      "quote": "Our current information comes from studies of the paths and characteristics of earthquake waves travelling through the Earth"
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "The types of waves that are useful for understanding Earth’s interior are called body waves, meaning that, unlike the surface waves on the ocean, they are transmitted through Earth materials."
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
+     "quote": "Seismic waves that travel through Earth's interior are called body waves."
     },
     {
-     "name": "BCcampus, Physical Geology, H5P Edition, section 12.2",
-     "url": "https://opentextbc.ca/physicalgeologyh5p/chapter/seismic-waves-and-measuring-earthquakes/",
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
      "quote": "A seismometer is an instrument that detects seismic waves."
     }
    ]
@@ -148,19 +148,24 @@
      "quote": "In S or shear waves, rock oscillates perpendicular to the direction of wave propagation."
     },
     {
-     "name": "BCcampus, Physical Geology, H5P Edition, section 12.2",
-     "url": "https://opentextbc.ca/physicalgeologyh5p/chapter/seismic-waves-and-measuring-earthquakes/",
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
      "quote": "S-waves are body waves that move with a shearing motion, shaking particles from side to side."
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "This is known as a compression wave"
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
+     "quote": "P-waves are body waves that move by alternately compressing and stretching materials in the direction the wave moves."
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "If the material is completely liquid, P waves are slowed dramatically and S waves are stopped altogether."
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "a sudden drop in P-wave velocities, where seismic waves move from solid mantle to liquid outer core."
+    },
+    {
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "S-waves cannot travel through the liquid outer core."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -209,9 +214,14 @@
    "why": "That's the outer core. It's liquid, so S waves stop there.",
    "sources": [
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "S waves do not travel through liquids"
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
+     "quote": "S-waves cannot travel through liquids."
+    },
+    {
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "S-waves cannot travel through the liquid outer core."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -251,9 +261,9 @@
      "quote": "There are also no permanent pools of melted rock found within the crust or mantle."
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "The bulk of the mantle surrounding the outer core is solid rock"
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "The mantle is almost entirely solid rock"
     },
     {
      "name": "US National Park Service, Volcanic Eruptions",
@@ -286,14 +296,24 @@
      "quote": "its composition is metallic (iron-nickel alloy)"
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "The inner core—although even hotter—is under so much pressure that it is solid."
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "The inner core is solid because the pressure at that depth is so high that it keeps the core from melting."
     },
     {
-     "name": "BCcampus, Physical Geology, H5P Edition, section 3.2",
-     "url": "https://opentextbc.ca/physicalgeologyh5p/chapter/imaging-earths-interior/",
-     "quote": "30 – 50 km beneath most of the continental crust, and 5 – 10 km beneath ocean crust"
+     "name": "UC San Diego, Structure of the Earth, lecture 3",
+     "url": "https://topex.ucsd.edu/es10/lectures/lecture03/lecture3.html",
+     "quote": "the Earth has a very thin outer crust"
+    },
+    {
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "30 – 50 km beneath most of the continental crust, and 5 – 10 km beneath ocean crust."
+    },
+    {
+     "name": "University of Michigan, Whole Earth Structure and Plate Tectonics",
+     "url": "https://psgt.earth.lsa.umich.edu/chapter/11/tectonics.html",
+     "quote": "the outer core consists of liquid (molten) iron alloy, while the inner core consists of solid iron alloy."
     }
    ]
   },
@@ -344,29 +364,34 @@
      "quote": "The crust, the outermost layer, is rigid"
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "beneath the oceans—is also rigid."
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "The Earth's outermost layer, its crust, is rocky and rigid."
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "The bulk of the mantle surrounding the outer core is solid rock, but is plastic enough to be able to flow slowly."
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "The mantle is almost entirely solid rock, but it is in constant motion, flowing very slowly."
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "S waves do not travel through liquids"
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
+     "quote": "S-waves cannot travel through liquids."
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "The outer core is hot enough for the iron to be liquid."
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "S-waves cannot travel through the liquid outer core."
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "The inner core—although even hotter—is under so much pressure that it is solid."
+     "name": "University of Michigan, Whole Earth Structure and Plate Tectonics",
+     "url": "https://psgt.earth.lsa.umich.edu/chapter/11/tectonics.html",
+     "quote": "the outer core consists of liquid (molten) iron alloy, while the inner core consists of solid iron alloy."
+    },
+    {
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "The inner core is solid because the pressure at that depth is so high that it keeps the core from melting."
     },
     {
      "name": "USGS, Living with a Volcano in Your Backyard",
@@ -420,9 +445,9 @@
    },
    "sources": [
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "analyzing seismic signals from large earthquakes at seismic stations around the world"
+     "name": "UC San Diego, Structure of the Earth, lecture 3",
+     "url": "https://topex.ucsd.edu/es10/lectures/lecture03/lecture3.html",
+     "quote": "Large earthquakes can be \"heard\" the world over and these seismic messages have traveled through the Earth."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -447,9 +472,14 @@
    },
    "sources": [
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "S waves do not travel through liquids"
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
+     "quote": "S-waves cannot travel through liquids."
+    },
+    {
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "S-waves cannot travel through the liquid outer core."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -489,9 +519,9 @@
      "quote": "is far too distant and dense to rise to the surface and feed volcanoes"
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "arguably seismic waves provide the most important information that we have concerning Earth’s interior"
+     "name": "UC San Diego, Structure of the Earth, lecture 3",
+     "url": "https://topex.ucsd.edu/es10/lectures/lecture03/lecture3.html",
+     "quote": "Most of what we know about the Earth comes from seismology, or the study of earthquakes."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -529,9 +559,14 @@
    "why": "An S wave shakes the rock from side to side, and that kind of shaking can't travel through a liquid. A P wave squeezes the rock instead, and it can.",
    "sources": [
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "S waves do not travel through liquids"
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
+     "quote": "S-waves cannot travel through liquids."
+    },
+    {
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "S-waves cannot travel through the liquid outer core."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -544,8 +579,8 @@
      "quote": "In S or shear waves, rock oscillates perpendicular to the direction of wave propagation."
     },
     {
-     "name": "BCcampus, Physical Geology, H5P Edition, section 12.2",
-     "url": "https://opentextbc.ca/physicalgeologyh5p/chapter/seismic-waves-and-measuring-earthquakes/",
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
      "quote": "S-waves are body waves that move with a shearing motion, shaking particles from side to side."
     },
     {
@@ -554,9 +589,9 @@
      "quote": "In P or compressional waves, the vibration of the rock is in the direction of propagation."
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "P waves do travel through liquids"
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "P-waves are faster than S-waves, and can pass through fluids."
     }
    ]
   },
@@ -574,9 +609,9 @@
    "why": "It's solid, but over very long times it can bend and flow. The liquid metal is farther down, in the outer core.",
    "sources": [
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "The bulk of the mantle surrounding the outer core is solid rock, but is plastic enough to be able to flow slowly."
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "The mantle is almost entirely solid rock, but it is in constant motion, flowing very slowly."
     },
     {
      "name": "USGS, This Dynamic Earth: Inside the Earth",
@@ -592,6 +627,11 @@
      "name": "USGS, Living with a Volcano in Your Backyard",
      "url": "https://pubs.usgs.gov/gip/19/downloads/Appendixes/I_Volcanism%20in%20a%20Plate%20Tectonics%20Perspective.pdf",
      "quote": "It flows very slowly, at speeds of inches-to-feet each year, in much the same way as solid ice flows in a glacier."
+    },
+    {
+     "name": "University of Michigan, Whole Earth Structure and Plate Tectonics",
+     "url": "https://psgt.earth.lsa.umich.edu/chapter/11/tectonics.html",
+     "quote": "the outer core consists of liquid (molten) iron alloy, while the inner core consists of solid iron alloy."
     }
    ]
   },
@@ -614,14 +654,19 @@
      "quote": "a 2,200 km-thick liquid outer core and a 1,250 km-thick solid inner core"
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "The outer core is hot enough for the iron to be liquid."
+     "name": "University of Michigan, Whole Earth Structure and Plate Tectonics",
+     "url": "https://psgt.earth.lsa.umich.edu/chapter/11/tectonics.html",
+     "quote": "the outer core consists of liquid (molten) iron alloy, while the inner core consists of solid iron alloy."
     },
     {
-     "name": "BCcampus, Physical Geology, section 1.5",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
-     "quote": "The inner core—although even hotter—is under so much pressure that it is solid."
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "The inner core is solid because the pressure at that depth is so high that it keeps the core from melting."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "its composition is metallic (iron-nickel alloy)"
     }
    ]
   },
@@ -657,9 +702,14 @@
    "why": "The clue is a wave that never arrives. S waves can cross solid rock or metal, so if they don't come through, something in the way must be liquid.",
    "sources": [
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "S waves do not travel through liquids"
+     "name": "University of Saskatchewan, Physical Geology, chapter 12, Earthquakes",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2017/07/Chapter-12_JA1019.pdf",
+     "quote": "S-waves cannot travel through liquids."
+    },
+    {
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "S-waves cannot travel through the liquid outer core."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -682,9 +732,9 @@
      "quote": "The inner core is considered to be solid because of the behavior of P and S waves passing through it."
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "S waves can be created by P waves at the surface of the inner core and their inner core velocity is 3.6 km/s"
+     "name": "University of Michigan, Whole Earth Structure and Plate Tectonics",
+     "url": "https://psgt.earth.lsa.umich.edu/chapter/11/tectonics.html",
+     "quote": "seismic S-waves (shear waves) travel through the inner core, but not through the outer core."
     }
    ]
   },
@@ -702,9 +752,9 @@
    "why": "A liquid stops S waves and lets P waves through. If the layer were solid rock, both would make it.",
    "sources": [
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "P waves do travel through liquids"
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "P-waves are faster than S-waves, and can pass through fluids."
     },
     {
      "name": "USGS, The Interior of the Earth",
@@ -712,9 +762,9 @@
      "quote": "The outer core is presumed to be liquid because it does not transmit shear (S) waves and because the velocity of compressional (P) waves that pass through it is sharply reduced."
     },
     {
-     "name": "BCcampus, Physical Geology, section 9.1",
-     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
-     "quote": "and between 1.5 km/s and 3.8 km/s in solid rocks"
+     "name": "University of Saskatchewan, Physical Geology, chapter 3, Earth's Interior",
+     "url": "https://openpress.usask.ca/app/uploads/sites/29/2019/01/Chapter-3_JA1019.pdf",
+     "quote": "some, called P-waves, can travel rapidly though both liquids and solids, but others, called S-waves, can only travel though solids"
     },
     {
      "name": "USGS, Body waves inside the earth",
@@ -727,11 +777,11 @@
  "checked": [
   {
    "by": "first reader",
-   "date": "2026-12-26"
+   "date": "2026-12-28"
   },
   {
    "by": "second reader",
-   "date": "2026-12-26"
+   "date": "2026-12-28"
   }
  ]
 }

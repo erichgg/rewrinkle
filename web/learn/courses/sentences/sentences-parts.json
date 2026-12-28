@@ -1,0 +1,786 @@
+{
+ "id": "sentences-parts",
+ "name": "What every whole sentence has",
+ "hook": "Two words can make a whole sentence. What two jobs do they have to do?",
+ "photo": {
+  "file": "sentences-kelpie.jpg",
+  "alt": "A brown dog walking over the backs of a tightly packed flock of sheep",
+  "shows": "An Australian Kelpie, a kind of sheepdog, walking across the backs of sheep in Yallingup, Western Australia",
+  "by": "Martin Pot (martybugs)",
+  "license": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kelpie_walking_across_the_backs_of_sheep.jpg"
+ },
+ "guess": "sentences-parts-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "sentences-parts-1"
+  },
+  {
+   "do": "read",
+   "title": "Two jobs",
+   "text": [
+    "The dog in this photo is walking across the backs of sheep. In three words, you could write \"The dog walks.\"",
+    "That's a whole sentence, because it does two jobs. \"The dog\" is the subject, which names who or what the sentence is about. \"Walks\" is the verb, which says what the subject does. You could add \"across the backs of the sheep\" and tell us more, but the sentence was already whole without it."
+   ],
+   "photo": {
+    "file": "sentences-kelpie.jpg",
+    "alt": "A brown dog walking over the backs of a tightly packed flock of sheep",
+    "shows": "An Australian Kelpie, a kind of sheepdog, walking across the backs of sheep in Yallingup, Western Australia",
+    "by": "Martin Pot (martybugs)",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kelpie_walking_across_the_backs_of_sheep.jpg"
+   },
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The subject of a sentence is the \"who\" or \"what\" the sentence is about."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the predicate or complete verb says something about the subject"
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "verbs tell us what subjects DO or what subjects ARE or what HAPPENS to subjects"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "A sentence is a complete thought that consists of a subject and a verb."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "\"John\" is the noun and subject. \"Ran\" is the verb."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This means it needs a subject, a verb, and a complete thought."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "You could add more information to the sentence, but you don't need to for it to stand alone."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-parts-2"
+  },
+  {
+   "do": "sort",
+   "ask": "Each of these is one half of a sentence. Which halves hold the subject, and which hold the verb?",
+   "bins": [
+    "Subject",
+    "Verb"
+   ],
+   "items": [
+    {
+     "name": "The night shift",
+     "bin": 0,
+     "why": "Names who"
+    },
+    {
+     "name": "fixed the track",
+     "bin": 1,
+     "why": "Says what someone did"
+    },
+    {
+     "name": "Everyone in the kitchen",
+     "bin": 0,
+     "why": "Names who"
+    },
+    {
+     "name": "laughed",
+     "bin": 1,
+     "why": "Says what someone did"
+    },
+    {
+     "name": "My neighbor's old truck",
+     "bin": 0,
+     "why": "Names what"
+    },
+    {
+     "name": "needs new tires",
+     "bin": 1,
+     "why": "Tells you what the truck needs"
+    }
+   ],
+   "why": "A subject can be one word or a long string of them, as long as it names who or what the sentence is about. The other half has the verb and tells you something about that subject.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The subject of a sentence is the \"who\" or \"what\" the sentence is about."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the predicate or complete verb says something about the subject"
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the 'do-er' or 'be-er'."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "verbs tell us what subjects DO or what subjects ARE or what HAPPENS to subjects"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The subject is the person, place, thing, or idea that is \"doing\" the main verb of the sentence."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "A verb doesn't have to move",
+   "text": [
+    "Many of us learned that a verb is a doing word. That works for walk, shout, and dig, so it's easy to look for action and stop there.",
+    "Then you meet a sentence like \"The light is red.\" Nothing in it is doing anything, but it's whole, because \"is\" tells you how the light is. A verb can say what something does or what it is, so words like is, was, and seems count as much as run and jump."
+   ],
+   "photo": {
+    "file": "sentences-stop.jpg",
+    "alt": "A curve of red light drawn in the dark beside a train",
+    "shows": "A railroad switchman swinging a lit flare to signal \"stop\" in Calumet City, Illinois, in 1943",
+    "by": "Jack Delano",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Indiana_Harbor_Belt_Railroad_switchman_signaling_%22stop%22,_Calumet_City,_Illinois,_1943_(LOC_fsac.1a34695).jpg"
+   },
+   "sources": [
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "Sometimes verbs are described as the ACTION WORDS in the sentence"
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "SEEMS and IS are also verbs. But are they actions? Not exactly."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "Linking verbs link the subject of the sentence to words that describe or identify it."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "verbs tell us what subjects DO or what subjects ARE or what HAPPENS to subjects"
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "many verbs name states or feelings rather than actions"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "A verb is the part of speech that shows state of being, action, or occurrence."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A verb is the action or state of being in the sentence."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "In the middle of this poster is one long sentence, from \"It\" to \"closely\". Tap the verb that goes with \"It\".",
+   "photo": {
+    "file": "sentences-playsafe.jpg",
+    "alt": "A poster in large black letters warning people about bears",
+    "shows": "A National Park Service bear warning poster from 1944",
+    "by": "US National Park Service, NPS History Collection",
+    "license": "Public domain",
+    "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm"
+   },
+   "x": 0.505,
+   "y": 0.244,
+   "w": 0.062,
+   "h": 0.058,
+   "why": "\"Is\" is the verb that goes with the subject, \"it\". Feed, molest, and approach look like better choices because they're actions, but here they follow \"to\", and a verb in that form can't run a sentence by itself.",
+   "sources": [
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "Verbs that are not finite, such as participles or infinitives, cannot stand on their own: they are linked to another verb in the sentence."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Verbals such as \"working\" and \"to work\" do not change to show tense and are not finite verbs."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "a verbal cannot function as the main verb of a clause"
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "Phrases containing to- verbs like to walk and to argue often create the same kinds of problems."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "SEEMS and IS are also verbs. But are they actions? Not exactly."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "many verbs name states or feelings rather than actions"
+    },
+    {
+     "name": "US National Park Service, Feeding the Habit",
+     "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm",
+     "quote": "Warning! It is dangerous to feed, molest, or approach bears closely. Play safe!"
+    },
+    {
+     "name": "US National Park Service, Feeding the Habit",
+     "url": "https://www.nps.gov/articles/000/50-nifty-finds-46-feeding-the-habit.htm",
+     "quote": "NPS bear warning poster, 1944."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-parts-3"
+  },
+  {
+   "do": "read",
+   "title": "The subject you can't see",
+   "text": [
+    "The poster says \"Keep your teeth clean.\" Who should keep them clean? You should. The verb is \"keep\", and because this is a command, the subject \"you\" is understood.",
+    "In formal writing, you usually have to put the subject on the page. A command can leave it out, so even one word can be a whole sentence."
+   ],
+   "photo": {
+    "file": "sentences-teeth.jpg",
+    "alt": "A poster with a simple drawn face, a toothbrush, and the words Keep your teeth clean",
+    "shows": "A poster from the 1930s, from the Library of Congress's Work Projects Administration collection",
+    "by": "Work Projects Administration Poster Collection",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Keep_your_teeth_clean_LCCN92517367.jpg"
+   },
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Except for a command with an implied or understood subject, a word group punctuated as a sentence without a subject is a sentence fragment."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "With a command, or imperative sentence, the subject (\"you\") is implied and therefore omitted"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "For imperative sentences, where you are directly telling the reader what to do, you can use an implied subject."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "In formal or professional writing, imperative sentences are the only time to use an implied subject."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "sentences can be one word if that word is a command. This means the subject is implied."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "The implied subject is \"you,\" or the person being told to stop, wait, or go."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "If a group of words does not have a subject, it's a fragment --unless the sentence is a request or command, in which case the subject you is understood"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Imperative statements imply the subject \"You.\""
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The imperative verb in a command is also finite."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "\"Go\" is the shortest sentence in English."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-parts-4"
+  },
+  {
+   "do": "order",
+   "ask": "Put the pieces in order to say what the crew finished and when.",
+   "first": "Starts the sentence",
+   "last": "Ends the sentence",
+   "items": [
+    {
+     "name": "The tired crew",
+     "value": "The subject"
+    },
+    {
+     "name": "finished",
+     "value": "The verb"
+    },
+    {
+     "name": "the bridge",
+     "value": "What they finished"
+    },
+    {
+     "name": "before winter.",
+     "value": "When they finished it"
+    }
+   ],
+   "why": "The crew did the finishing, so \"The tired crew\" is the subject and \"finished\" is its verb. The other two pieces add detail about what and when.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The subject of a sentence is the \"who\" or \"what\" the sentence is about."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the predicate or complete verb says something about the subject"
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "verbs tell us what subjects DO or what subjects ARE or what HAPPENS to subjects"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "A sentence is a complete thought that consists of a subject and a verb."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the 'do-er' or 'be-er'."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "sentences-parts-6"
+  },
+  {
+   "do": "ask",
+   "q": "sentences-parts-5"
+  },
+  {
+   "do": "ask",
+   "q": "sentences-parts-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Ask two questions",
+   "text": [
+    "Take any group of words and ask who or what it's about. Then ask what it says about them. For \"The baby sneezed\", the answers are the baby, and that it sneezed, so both jobs are done.",
+    "Try it on \"The baby in the next room\". You can answer the first question, but nothing answers the second, because the words only tell you which baby."
+   ],
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The subject of a sentence is the \"who\" or \"what\" the sentence is about."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the predicate or complete verb says something about the subject"
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This sentence is missing a verb. What did my cat do with her toy, or what did she and her toy do?"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "What about the tall one? Did he do something? (Missing verb)"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Telling or reporting",
+   "text": [
+    "If you can't find a subject, ask whether the words tell somebody to do something. \"Close the gate\" does, so it's a command, and it's whole because its subject is an understood \"you\".",
+    "\"Closed the gate\" doesn't tell anyone to do anything, because it reports what somebody already did. That one needs its subject written down, as in \"Ana closed the gate.\""
+   ],
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "With a command, or imperative sentence, the subject (\"you\") is implied and therefore omitted"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "Except for a command with an implied or understood subject, a word group punctuated as a sentence without a subject is a sentence fragment."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "For imperative sentences, where you are directly telling the reader what to do, you can use an implied subject."
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "In formal or professional writing, imperative sentences are the only time to use an implied subject."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Imperative statements imply the subject \"You.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "If a group of words does not have a subject, it's a fragment --unless the sentence is a request or command, in which case the subject you is understood"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "Ran to the park. Well, who ran to the park? (Missing subject/noun)"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "sentences-parts-1",
+   "type": "pick",
+   "ask": "Which of these is a whole sentence?",
+   "options": [
+    "The ferry sank.",
+    "A ferry in thick fog.",
+    "Crossing the bay at night.",
+    "On the deck of the ferry."
+   ],
+   "answer": 0,
+   "why": "It looks too short to count, and the others paint more of a scene. But it's the only one that names something, the ferry, and then says what it did.",
+   "sources": [
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "A sentence is a complete thought that consists of a subject and a verb."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "Just because a sentence is short does not mean it is a sentence fragment. Sentences as short as two words can express a complete thought, a subject, and a verb."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "To be complete, a sentence must contain a subject, a predicate or complete verb, and function as an independent clause."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "to be the main verb of a sentence, -ing verb forms like crawling need to be matched with a \"be\" verb like \"is\" or \"were.\""
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "You can't tell whether or not a phrase is a sentence by its length"
+    }
+   ]
+  },
+  {
+   "id": "sentences-parts-2",
+   "type": "recall",
+   "say": false,
+   "ask": "An ordinary sentence has two working parts. What's each one called, and what does it do?",
+   "answer": "The subject names who or what the sentence is about, and the verb says what the subject does or is.",
+   "ideas": [
+    {
+     "text": "The subject names who or what",
+     "words": [
+      "^(?![\\s\\S]*\\bsubject and (?:a )?verb\\s*[:=-]\\s*(?:the |an? )?(?:action|what happen))(?![\\s\\S]*(?<!subject and )(?<!subject and a )\\bverbs?(?:\\s*[=:-]\\s*|\\s+(?:is|\\bare|names?|says?|tells?(?: you| us)?|means|shows?)\\s+)(?:the |an? )?(?:who\\b|person|\\bdoer|actor|someone|somebody))(?![\\s\\S]*\\bsubjects?(?:\\s*[=:-]\\s*|\\s+(?:is|\\bare|names?|says?|tells?(?: you| us)?|means|shows?)\\s+)(?:the |an? )?(?:action|\\bverb\\b|what (?:they|they.re|\\bhe|\\bshe|\\bit|someone|the \\w+) (?:is |are )?(?:do|\\bdoes|\\bdid|doing)\\b|what they.re doing|what happen))[\\s\\S]*\\bsubjects?\\b",
+      "\\bwho\\b|\\bwhat\\b|\\bname|person|thing|\\bdoer|\\bactor|\\bnoun|topic|about|some(?:one|body)|\\bone (?:doing|\\bthat|\\bwho)|(?:do|\\bdoes|doing|performs?) (?:the |an )?action"
+     ]
+    },
+    {
+     "text": "The verb says what it does or is",
+     "words": [
+      "^(?![\\s\\S]*\\bsubject and (?:a )?verb\\s*[:=-]\\s*(?:the |an? )?(?:action|what happen))(?![\\s\\S]*(?<!subject and )(?<!subject and a )\\bverbs?(?:\\s*[=:-]\\s*|\\s+(?:is|\\bare|names?|says?|tells?(?: you| us)?|means|shows?)\\s+)(?:the |an? )?(?:who\\b|person|\\bdoer|actor|someone|somebody))(?![\\s\\S]*\\bsubjects?(?:\\s*[=:-]\\s*|\\s+(?:is|\\bare|names?|says?|tells?(?: you| us)?|means|shows?)\\s+)(?:the |an? )?(?:action|\\bverb\\b|what (?:they|they.re|\\bhe|\\bshe|\\bit|someone|the \\w+) (?:is |are )?(?:do|\\bdoes|\\bdid|doing)\\b|what they.re doing|what happen))[\\s\\S]*\\bverbs?\\b",
+      "\\bdo\\b|\\bdid\\b|\\bdoes|doing|action|happen|state|being|what (it|someone|something|the subject) is\\b"
+     ]
+    }
+   ],
+   "why": "One names something and the other tells you about it, which is why two words can be enough.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The subject of a sentence is the \"who\" or \"what\" the sentence is about."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "the predicate or complete verb says something about the subject"
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "verbs tell us what subjects DO or what subjects ARE or what HAPPENS to subjects"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "A sentence is a complete thought that consists of a subject and a verb."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "This means it needs a subject, a verb, and a complete thought."
+    }
+   ]
+  },
+  {
+   "id": "sentences-parts-3",
+   "type": "recall",
+   "say": true,
+   "ask": "Nothing happens in \"The kitchen seems quiet.\" So what's the verb, and why does it count as one?",
+   "answer": "The verb is seems. It counts because a verb can tell you how something is, as well as what it does.",
+   "ideas": [
+    {
+     "text": "The verb is seems",
+     "words": [
+      "\\bseems?\\b"
+     ]
+    },
+    {
+     "text": "A verb can say how something is",
+     "words": [
+      "\\bhow .{0,24}\\bis\\b|state|being|linking|connect|links|describ|what (it|something|the kitchen) is"
+     ]
+    }
+   ],
+   "why": "Quiet is tempting, because it carries the meaning. But quiet only describes the kitchen, and it's \"seems\" that ties the description to it.",
+   "sources": [
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "SEEMS and IS are also verbs. But are they actions? Not exactly."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "Linking verbs link the subject of the sentence to words that describe or identify it."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "many verbs name states or feelings rather than actions"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "A verb is the part of speech that shows state of being, action, or occurrence."
+    }
+   ]
+  },
+  {
+   "id": "sentences-parts-4",
+   "type": "recall",
+   "say": true,
+   "ask": "\"Stop!\" is a single word. Why does it count as a whole sentence?",
+   "answer": "It's a command. Stop is the verb, and the subject is you, which everyone understands without seeing it written.",
+   "ideas": [
+    {
+     "text": "It's a command",
+     "words": [
+      "\\bcommand|\\border|imperative|instruct|telling|\\btells?\\b"
+     ]
+    },
+    {
+     "text": "The subject is an understood you",
+     "words": [
+      "\\byou\\b|listener|reader|person being told|addressee",
+      "implied|subject (is|=) .?you\\b|\\byou\\b.{0,5} the subject|n't have to be|understood|implicit|unspoken|left out|omitted|unstated|assumed|without|hidden|silent|don.t need|not written"
+     ]
+    }
+   ],
+   "why": "Both jobs still get done. The verb is on the page, and the person being told to stop is the subject.",
+   "sources": [
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "sentences can be one word if that word is a command. This means the subject is implied."
+    },
+    {
+     "name": "University of Oklahoma Writing Center, Sentence Fragments",
+     "url": "https://www.ou.edu/content/dam/writingcenter/docs/writing-guides/sentence-fragments-handout.pdf",
+     "quote": "The implied subject is \"you,\" or the person being told to stop, wait, or go."
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "With a command, or imperative sentence, the subject (\"you\") is implied and therefore omitted"
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "For imperative sentences, where you are directly telling the reader what to do, you can use an implied subject."
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Imperative statements imply the subject \"You.\""
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The imperative verb in a command is also finite."
+    }
+   ]
+  },
+  {
+   "id": "sentences-parts-5",
+   "type": "pick",
+   "ask": "What's the subject of \"Under the porch, three kittens slept\"?",
+   "options": [
+    "three kittens",
+    "the porch",
+    "under the porch",
+    "slept"
+   ],
+   "answer": 0,
+   "why": "The porch comes first, so it's easy to grab. Ask who slept, though, and it's the kittens. The porch only tells you where.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "The subject of a sentence is the \"who\" or \"what\" the sentence is about."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The subject is the person, place, thing, or idea that is \"doing\" the main verb of the sentence."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "S: dog. V: sat. (Same as \"a yellow dog sat under the tree.\") Not a fragment."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the 'do-er' or 'be-er'."
+    },
+    {
+     "name": "Pratt Institute Writing and Tutorial Center, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    }
+   ]
+  },
+  {
+   "id": "sentences-parts-6",
+   "type": "pick",
+   "ask": "Which of these is missing a verb?",
+   "options": [
+    "The captain of the ferry.",
+    "The captain waved.",
+    "The ferry is late.",
+    "Wave to the captain."
+   ],
+   "answer": 0,
+   "why": "\"The captain of the ferry\" only names the captain, while \"The captain waved\" and \"The ferry is late\" have verbs, \"waved\" and \"is\". In \"Wave to the captain\", \"wave\" is the verb, and the subject is understood because it's a command.",
+   "sources": [
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "A word group punctuated as a sentence without a complete verb is a sentence fragment."
+    },
+    {
+     "name": "Idaho State University, Finding and Fixing Fragments",
+     "url": "https://www.isu.edu/media/libraries/student-success/tutoring/handouts-writing/editing-and-mechanics/fragments.pdf",
+     "quote": "The main verb is the action of doing, or being, or having that is being described. If a group of words does not have a main verb, it's a fragment."
+    },
+    {
+     "name": "Allan Hancock College Writing Center, What Is a Verb?",
+     "url": "https://www.hancockcollege.edu/writing/documents/What%20is%20a%20Verb.pdf",
+     "quote": "SEEMS and IS are also verbs. But are they actions? Not exactly."
+    },
+    {
+     "name": "England's Department for Education, English glossary",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "many verbs name states or feelings rather than actions"
+    },
+    {
+     "name": "Hunter College Writing Center, City University of New York, Sentence Fragments",
+     "url": "https://hunter.cuny.edu/rwc/repository/files/grammar-and-mechanics/sentence-structure/sentence-fragments.pdf/at_download/file",
+     "quote": "With a command, or imperative sentence, the subject (\"you\") is implied and therefore omitted"
+    },
+    {
+     "name": "Mt. San Antonio College Writing Center, Fragments",
+     "url": "https://www.mtsac.edu/writingcenter/handouts/fragments.pdf",
+     "quote": "Imperative statements imply the subject \"You.\""
+    },
+    {
+     "name": "CDC, Clear Writing: Run-ons and Fragments",
+     "url": "https://www.cdc.gov/nceh/clearwriting/writing-tips/pdfs/2026/031126-Run-ons-and-Fragments-H.pdf",
+     "quote": "What about the tall one? Did he do something? (Missing verb)"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

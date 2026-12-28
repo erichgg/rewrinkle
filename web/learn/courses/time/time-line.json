@@ -1,0 +1,707 @@
+{
+ "id": "time-line",
+ "name": "How to read a timeline",
+ "hook": "A list of events in order tells you what came first. How can you see at a glance how much time passed between them?",
+ "photo": {
+  "file": "time-chart.jpg",
+  "alt": "A wide printed chart with dates along the top and colored bands for empires",
+  "shows": "Diagram: Joseph Priestley's A New Chart of History, first published in 1769. Time runs from left to right",
+  "by": "Joseph Priestley",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:A_New_Chart_of_History_color.jpg"
+ },
+ "guess": "time-line-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "time-line-1"
+  },
+  {
+   "do": "read",
+   "title": "What a list leaves out",
+   "text": [
+    "Haiti won its independence in 1804, and India won its in 1947. Put them on a list and you'll see that Haiti comes first, but the list looks the same whether the space between them was a week or a thousand years.",
+    "To know how far apart they are, you have to subtract. 1947 take away 1804 is 143, so nearly a century and a half went by between them."
+   ],
+   "photo": {
+    "file": "time-haiti.jpg",
+    "alt": "A yellowed printed sheet in three columns of French, headed Liberté ou la mort",
+    "shows": "Haiti's Declaration of Independence, printed as a poster",
+    "by": "Unknown author",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Deklarasyon_Endepandans_Ayiti.jpg"
+   },
+   "sources": [
+    {
+     "name": "US Office of the Historian, Haiti",
+     "url": "https://history.state.gov/countries/haiti",
+     "quote": "it won independence from France in 1804"
+    },
+    {
+     "name": "Duke University, The Document's Origins",
+     "url": "https://today.duke.edu/showcase/haitideclaration/documentorigins.html",
+     "quote": "Haiti declared its independence from France on Jan. 1, 1804."
+    },
+    {
+     "name": "US Office of the Historian, India",
+     "url": "https://history.state.gov/countries/india",
+     "quote": "It was on this date that, in accordance with the British Parliament’s India Independence Act of July 18, 1947, the Union of India and Pakistan were created"
+    },
+    {
+     "name": "US Office of the Historian, India",
+     "url": "https://history.state.gov/countries/india",
+     "quote": "The United States recognized the Union of India as an independent state on August 15, 1947"
+    },
+    {
+     "name": "The National Archives, UK, Partition of British India",
+     "url": "https://cdn.nationalarchives.gov.uk/documents/education/partition-of-british-india.pdf",
+     "quote": "Independence was declared on 14th and 15th August 1947"
+    }
+   ]
+  },
+  {
+   "do": "order",
+   "ask": "Put these events in order, from oldest to newest. Guess where you need to.",
+   "first": "Oldest",
+   "last": "Newest",
+   "items": [
+    {
+     "name": "Astronomers in China record a new star",
+     "value": "1054"
+    },
+    {
+     "name": "King John seals Magna Carta in England",
+     "value": "1215"
+    },
+    {
+     "name": "A giant earthquake hits the Pacific Northwest",
+     "value": "1700"
+    },
+    {
+     "name": "Haiti declares independence from France",
+     "value": "1804"
+    },
+    {
+     "name": "India becomes independent of Britain",
+     "value": "1947"
+    }
+   ],
+   "why": "Now you know what came before what. The list still doesn't show that one of these gaps is almost five times as long as another.",
+   "sources": [
+    {
+     "name": "NASA, Messier 1",
+     "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+     "quote": "In 1054, Chinese astronomers took notice of a “guest star” that was, for nearly a month, visible in the daytime sky. The “guest star” they observed was actually a supernova explosion, which gave rise to the Crab Nebula"
+    },
+    {
+     "name": "ESA/Hubble, Crab Nebula",
+     "url": "https://esahubble.org/news/heic0515/",
+     "quote": "Japanese and Chinese astronomers witnessed this violent event nearly 1,000 years ago in 1054."
+    },
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    },
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "Written records of the damage in Japan pinpoint the earthquake to the evening of January 26, 1700."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "it would have struck about 9 p.m. on January 26, 1700"
+    },
+    {
+     "name": "US Office of the Historian, Haiti",
+     "url": "https://history.state.gov/countries/haiti",
+     "quote": "it won independence from France in 1804"
+    },
+    {
+     "name": "Duke University, The Document's Origins",
+     "url": "https://today.duke.edu/showcase/haitideclaration/documentorigins.html",
+     "quote": "Haiti declared its independence from France on Jan. 1, 1804."
+    },
+    {
+     "name": "US Office of the Historian, India",
+     "url": "https://history.state.gov/countries/india",
+     "quote": "The United States recognized the Union of India as an independent state on August 15, 1947"
+    },
+    {
+     "name": "The National Archives, UK, Partition of British India",
+     "url": "https://cdn.nationalarchives.gov.uk/documents/education/partition-of-british-india.pdf",
+     "quote": "Independence was declared on 14th and 15th August 1947"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-line-2"
+  },
+  {
+   "do": "read",
+   "title": "Equal space for equal time",
+   "text": [
+    "This timeline is a scale model of time, the way a map is a scale model of land. You pick a scale, such as one inch for every century, and stick to it, so equal spaces always stand for equal amounts of time.",
+    "Joseph Priestley published this chart in 1769. There's a mark along the edge for every 100 years, with small dots for the decades between. Because the marks are even, you can judge how long an empire lasted by looking at how wide it is."
+   ],
+   "photo": {
+    "file": "time-chart.jpg",
+    "alt": "A wide printed chart with dates along the top and colored bands for empires",
+    "shows": "Diagram: Joseph Priestley's A New Chart of History, first published in 1769. Time runs from left to right",
+    "by": "Joseph Priestley",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:A_New_Chart_of_History_color.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "a timeline is a scaled-down version of a (usually very long) period of time"
+    },
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "For a 2000-year timeline, the evenly spaced marks on the line might represent intervals of 100 years."
+    },
+    {
+     "name": "National Endowment for the Humanities, Joseph Priestley Created Revolutionary Maps of Time",
+     "url": "https://www.neh.gov/article/joseph-priestley-created-revolutionary-maps-time",
+     "quote": "he linked units of time to units of distance on the page, similar to the way a cartographer uses scale when creating a map"
+    },
+    {
+     "name": "University of Oregon, The Time Charts of Joseph Priestley",
+     "url": "https://pages.uoregon.edu/infographics/dev/timeline/pages/ProjectEssay.html",
+     "quote": "Along both their top and bottom edges, the charts are marked at intervals of 100 years. Between these century marks, small dots indicate decades."
+    },
+    {
+     "name": "University of Oregon, The Time Charts of Joseph Priestley",
+     "url": "https://pages.uoregon.edu/infographics/dev/timeline/pages/ProjectEssay.html",
+     "quote": "New Chart of History (1769)"
+    },
+    {
+     "name": "Carleton College, Personal Timeline",
+     "url": "https://serc.carleton.edu/NAGTWorkshops/time/activities/61059.html",
+     "quote": "they decide on a scale, and draw a linear timeline on which they plot their chosen events"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-line-3"
+  },
+  {
+   "do": "place",
+   "ask": "This line starts at the year 1000, and its marks count the years after that. Drag each event to its year.",
+   "unit": "Years after 1000.",
+   "go": "Run the years",
+   "low": 0,
+   "high": 1000,
+   "items": [
+    {
+     "name": "The new star, 1054",
+     "value": 54,
+     "shown": "1054"
+    },
+    {
+     "name": "Magna Carta, 1215",
+     "value": 215,
+     "shown": "1215"
+    },
+    {
+     "name": "The earthquake, 1700",
+     "value": 700,
+     "shown": "1700"
+    },
+    {
+     "name": "Haiti independent, 1804",
+     "value": 804,
+     "shown": "1804"
+    },
+    {
+     "name": "The Moon landing, 1969",
+     "value": 969,
+     "shown": "1969"
+    }
+   ],
+   "why": "Now you can see what the list hid. The gap between 1215 and 1700 is 485 years, which is nearly half the line.",
+   "sources": [
+    {
+     "name": "NASA, Messier 1",
+     "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+     "quote": "In 1054, Chinese astronomers took notice of a “guest star” that was, for nearly a month, visible in the daytime sky. The “guest star” they observed was actually a supernova explosion, which gave rise to the Crab Nebula"
+    },
+    {
+     "name": "ESA/Hubble, Crab Nebula",
+     "url": "https://esahubble.org/news/heic0515/",
+     "quote": "Japanese and Chinese astronomers witnessed this violent event nearly 1,000 years ago in 1054."
+    },
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    },
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "Written records of the damage in Japan pinpoint the earthquake to the evening of January 26, 1700."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "it would have struck about 9 p.m. on January 26, 1700"
+    },
+    {
+     "name": "US Office of the Historian, Haiti",
+     "url": "https://history.state.gov/countries/haiti",
+     "quote": "it won independence from France in 1804"
+    },
+    {
+     "name": "Duke University, The Document's Origins",
+     "url": "https://today.duke.edu/showcase/haitideclaration/documentorigins.html",
+     "quote": "Haiti declared its independence from France on Jan. 1, 1804."
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "What's in a gap?",
+   "text": [
+    "A long empty stretch makes it look as if nothing went on. But a timeline only holds the events somebody chose to put on it, so a gap tells you about the choice as much as it does about the time.",
+    "Yours was empty between 1215 and 1700. Columbus landed in the Bahamas in 1492, right inside that space, and one more mark would have filled it."
+   ],
+   "photo": {
+    "file": "time-sansalvador.jpg",
+    "alt": "A small green island ringed by pale blue water, seen from above",
+    "shows": "San Salvador Island in the Bahamas, one of the islands where Columbus may have landed in 1492. Taken by the Landsat 5 satellite in 2007",
+    "by": "Jesse Allen and Robert Simmon, NASA Earth Observatory, using USGS Landsat data",
+    "license": "Not copyrighted in the US",
+    "url": "https://science.nasa.gov/earth/earth-observatory/discovering-america-76134/"
+   },
+   "sources": [
+    {
+     "name": "Carleton College, Personal Timeline",
+     "url": "https://serc.carleton.edu/NAGTWorkshops/time/activities/61059.html",
+     "quote": "they decide on a scale, and draw a linear timeline on which they plot their chosen events"
+    },
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "a few of the STEM milestones that occurred in many of those centuries"
+    },
+    {
+     "name": "US National Park Service, Tobacco: The Early History of a New World Crop",
+     "url": "https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm",
+     "quote": "On the morning of October 12, 1492, Christopher Columbus set foot on a small island in the Bahamas."
+    },
+    {
+     "name": "NASA Earth Observatory, Discovering America",
+     "url": "https://science.nasa.gov/earth/earth-observatory/discovering-america-76134/",
+     "quote": "The crew landed that same day on the island in the Bahamas, which Columbus named San Salvador"
+    },
+    {
+     "name": "The National Archives, UK, Native North Americans",
+     "url": "https://www.nationalarchives.gov.uk/education/resources/native-north-americans/",
+     "quote": "In 1492, Christopher Columbus landed in the Caribbean"
+    },
+    {
+     "name": "US National Archives, Magna Carta",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+     "quote": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta."
+    },
+    {
+     "name": "The National Archives, UK, Magna Carta",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+     "quote": "at Runnymede on 15 June 1215"
+    },
+    {
+     "name": "USGS, Today in Earthquake History",
+     "url": "https://earthquake.usgs.gov/learn/today/index.php?month=1&day=26",
+     "quote": "Written records of the damage in Japan pinpoint the earthquake to the evening of January 26, 1700."
+    },
+    {
+     "name": "Oregon State University, Living with Earthquakes in the Pacific Northwest",
+     "url": "https://open.oregonstate.education/earthquakes/chapter/cascadia-subduction-zone/",
+     "quote": "it would have struck about 9 p.m. on January 26, 1700"
+    }
+   ]
+  },
+  {
+   "do": "place",
+   "ask": "This line covers only 100 years, starting at 1900. Where do these belong? Guess if you don't know.",
+   "unit": "Years after 1900.",
+   "go": "Run the years",
+   "low": 0,
+   "high": 100,
+   "items": [
+    {
+     "name": "First airplane flight",
+     "value": 3,
+     "shown": "1903"
+    },
+    {
+     "name": "India independent",
+     "value": 47,
+     "shown": "1947"
+    },
+    {
+     "name": "First people on the Moon",
+     "value": 69,
+     "shown": "1969"
+    },
+    {
+     "name": "The Berlin Wall opens",
+     "value": 89,
+     "shown": "1989"
+    }
+   ],
+   "why": "On the last line, all four of these would have been squeezed into the final tenth. This line covers less time in the same space, so there's room to tell them apart.",
+   "sources": [
+    {
+     "name": "US National Park Service, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Orville takes off with Wilbur running beside, December 17, 1903."
+    },
+    {
+     "name": "Smithsonian, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903"
+    },
+    {
+     "name": "US Office of the Historian, India",
+     "url": "https://history.state.gov/countries/india",
+     "quote": "The United States recognized the Union of India as an independent state on August 15, 1947"
+    },
+    {
+     "name": "The National Archives, UK, Partition of British India",
+     "url": "https://cdn.nationalarchives.gov.uk/documents/education/partition-of-british-india.pdf",
+     "quote": "Independence was declared on 14th and 15th August 1947"
+    },
+    {
+     "name": "Smithsonian, Apollo 11: The Moon Landing",
+     "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing",
+     "quote": "On July 20, 1969, humans walked on the Moon for the first time."
+    },
+    {
+     "name": "NASA, Apollo 11 Mission Overview",
+     "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+     "quote": "one giant leap for mankind” on July 20, 1969."
+    },
+    {
+     "name": "US Office of the Historian, Fall of Communism in Eastern Europe",
+     "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+     "quote": "On November 9, 1989, thousands of jubilant Germans brought down the most visible symbol of division at the heart of Europe—the Berlin Wall."
+    },
+    {
+     "name": "US National Park Service, Fall of the Berlin Wall",
+     "url": "https://www.nps.gov/articles/000/b-reactor-history-room-fall-of-the-berlin-wall.htm",
+     "quote": "On November 9, 1989, after months of protests and East German refugees leaving the country, the German Democratic Republic announced that East Germans were free to visit West Germany."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "time-line-5"
+  },
+  {
+   "do": "ask",
+   "q": "time-line-4"
+  },
+  {
+   "do": "ask",
+   "q": "time-line-6"
+  },
+  {
+   "do": "ask",
+   "q": "time-line-1"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "A ruler for years",
+   "text": [
+    "Look at a ruler. Every inch is the same size, and that's why you can measure with it. On a timeline like this one, equal spaces stand for equal numbers of years.",
+    "If the first inch were 10 years and the next were 500, two events could sit an inch apart and you'd have no idea how long that was."
+   ],
+   "sources": [
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "For a 2000-year timeline, the evenly spaced marks on the line might represent intervals of 100 years."
+    },
+    {
+     "name": "University of Oregon, The Time Charts of Joseph Priestley",
+     "url": "https://pages.uoregon.edu/infographics/dev/timeline/pages/ProjectEssay.html",
+     "quote": "Along both their top and bottom edges, the charts are marked at intervals of 100 years. Between these century marks, small dots indicate decades."
+    },
+    {
+     "name": "National Endowment for the Humanities, Joseph Priestley Created Revolutionary Maps of Time",
+     "url": "https://www.neh.gov/article/joseph-priestley-created-revolutionary-maps-time",
+     "quote": "he linked units of time to units of distance on the page, similar to the way a cartographer uses scale when creating a map"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "First read the marks",
+   "text": [
+    "Before you look at the events, check what one space is worth. It might be a day, a year, or a century, because a line can stand for any amount of time.",
+    "Then count the spaces between two events and multiply. Three spaces of 20 years each make 60 years."
+   ],
+   "sources": [
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "a line on a piece of paper can represent any amount of time"
+    },
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "For a 2000-year timeline, the evenly spaced marks on the line might represent intervals of 100 years."
+    },
+    {
+     "name": "University of Oregon, The Time Charts of Joseph Priestley",
+     "url": "https://pages.uoregon.edu/infographics/dev/timeline/pages/ProjectEssay.html",
+     "quote": "Along both their top and bottom edges, the charts are marked at intervals of 100 years. Between these century marks, small dots indicate decades."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "time-line-1",
+   "type": "pick",
+   "ask": "A timeline is drawn to scale, and there's a wide empty space between two events. What does that tell you for sure?",
+   "options": [
+    "A lot of time passed between them",
+    "Nothing important happened then",
+    "The two events have no connection",
+    "The first event went on for years"
+   ],
+   "answer": 0,
+   "why": "Space on the line stands for time, so a wide space is a long time. It can look as if nothing happened, but all it means is that nobody marked anything there.",
+   "sources": [
+    {
+     "name": "National Endowment for the Humanities, Joseph Priestley Created Revolutionary Maps of Time",
+     "url": "https://www.neh.gov/article/joseph-priestley-created-revolutionary-maps-time",
+     "quote": "he linked units of time to units of distance on the page, similar to the way a cartographer uses scale when creating a map"
+    },
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "For a 2000-year timeline, the evenly spaced marks on the line might represent intervals of 100 years."
+    },
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "a timeline is a scaled-down version of a (usually very long) period of time"
+    },
+    {
+     "name": "Carleton College, Personal Timeline",
+     "url": "https://serc.carleton.edu/NAGTWorkshops/time/activities/61059.html",
+     "quote": "they decide on a scale, and draw a linear timeline on which they plot their chosen events"
+    }
+   ]
+  },
+  {
+   "id": "time-line-2",
+   "type": "recall",
+   "say": true,
+   "ask": "You have a list of events in the right order, with no dates. What does it tell you, and what can't it tell you?",
+   "answer": "It tells you which event came first and which came after. It can't tell you how long it was between them.",
+   "ideas": [
+    {
+     "text": "It tells you which came first",
+     "words": [
+      "order|first|before|after|earlier|oldest",
+      "^(?!.*\\b(?:not|\\w+n.t|never) (?:tell (?:you )?|show (?:you )?|\\bsay )?(?:(?:the )?order\\b|(?:which|\\bwhat) (?:\\bone |event )?(?:\\bcame|\\bcomes|happened|\\bwas|\\bis) (?:first|before|earlier)))"
+     ]
+    },
+    {
+     "text": "It doesn't tell you how far apart they are",
+     "words": [
+      "how long|how much|how many|how far|\\bgap|between|distance|apart|length|(\\w+n.t|\\bnot|\\bno) .{0,40}(\\bwhen\\b|\\bdates?\\b|\\byears?\\b|\\btimes?\\b)",
+      "^(?!.*\\b(?:not|\\w+n.t|never) (?:tell (?:you )?|show (?:you )?|\\bsay )?(?:(?:the )?order\\b|(?:which|\\bwhat) (?:\\bone |event )?(?:\\bcame|\\bcomes|happened|\\bwas|\\bis) (?:first|before|earlier)))",
+      "\\bnot?\\b|\\w+n.t\\b|\\bcannot|\\bnever|\\bonly|\\bjust|\\bbut\\b|without|missing|\\black|unknown"
+     ]
+    }
+   ],
+   "why": "Order and distance are two separate facts. Two events next to each other on a list can be a day apart or a thousand years apart.",
+   "sources": [
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "a timeline is a scaled-down version of a (usually very long) period of time"
+    },
+    {
+     "name": "National Endowment for the Humanities, Joseph Priestley Created Revolutionary Maps of Time",
+     "url": "https://www.neh.gov/article/joseph-priestley-created-revolutionary-maps-time",
+     "quote": "he linked units of time to units of distance on the page, similar to the way a cartographer uses scale when creating a map"
+    }
+   ]
+  },
+  {
+   "id": "time-line-3",
+   "type": "recall",
+   "say": false,
+   "ask": "What has to be true of the marks on a timeline before you can trust the distances on it?",
+   "answer": "They have to be evenly spaced, and every space has to stand for the same number of years.",
+   "ideas": [
+    {
+     "text": "The marks are evenly spaced",
+     "words": [
+      "\\beven|equal|\\bsame|regular|consistent|uniform|constant",
+      "^(?!.*\\b(?:unequal|uneven|irregular|different) (?:intervals|spaces|\\bgaps|amounts|numbers|distances|times))"
+     ]
+    },
+    {
+     "text": "Each space is the same amount of time",
+     "words": [
+      "number of years|amount of|\\bsame .{0,15}(\\btime|years)|years each|every (space|\\bmark|\\bgap|\\binch)|each (space|\\bmark|\\bgap|\\binch|\\bone\\b)|equal time|\\bscale|(stands?|represent|\\bworth|means?) .{0,25}\\bsame|interval",
+      "^(?!.*\\b(?:unequal|uneven|irregular|different) (?:intervals|spaces|\\bgaps|amounts|numbers|distances|times))"
+     ]
+    }
+   ],
+   "why": "If the spaces stood for different amounts of time, a short gap could be longer than a wide one, and looking at the line would fool you.",
+   "sources": [
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "For a 2000-year timeline, the evenly spaced marks on the line might represent intervals of 100 years."
+    },
+    {
+     "name": "National Endowment for the Humanities, Joseph Priestley Created Revolutionary Maps of Time",
+     "url": "https://www.neh.gov/article/joseph-priestley-created-revolutionary-maps-time",
+     "quote": "he linked units of time to units of distance on the page, similar to the way a cartographer uses scale when creating a map"
+    },
+    {
+     "name": "University of Oregon, The Time Charts of Joseph Priestley",
+     "url": "https://pages.uoregon.edu/infographics/dev/timeline/pages/ProjectEssay.html",
+     "quote": "Along both their top and bottom edges, the charts are marked at intervals of 100 years. Between these century marks, small dots indicate decades."
+    }
+   ]
+  },
+  {
+   "id": "time-line-4",
+   "type": "pick",
+   "ask": "A timeline has a mark every 25 years, and the first mark is 1900. An event sits exactly on the fourth mark. What year is it?",
+   "options": [
+    "1975",
+    "2000",
+    "1904",
+    "1925"
+   ],
+   "answer": 0,
+   "why": "The first mark is 1900 itself, so the fourth is only three spaces along, and three times 25 is 75. If you got 2000, you counted four spaces.",
+   "sources": [
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "For a 2000-year timeline, the evenly spaced marks on the line might represent intervals of 100 years."
+    },
+    {
+     "name": "University of Oregon, The Time Charts of Joseph Priestley",
+     "url": "https://pages.uoregon.edu/infographics/dev/timeline/pages/ProjectEssay.html",
+     "quote": "Along both their top and bottom edges, the charts are marked at intervals of 100 years. Between these century marks, small dots indicate decades."
+    }
+   ]
+  },
+  {
+   "id": "time-line-5",
+   "type": "pick",
+   "ask": "Two timelines are both a foot long. One covers 100 years, and the other covers 1,000. On which one do 1903 and 1969 sit closer together?",
+   "options": [
+    "The one that covers 1,000 years",
+    "The one that covers 100 years",
+    "They're equally far apart on both",
+    "There's no way to work it out"
+   ],
+   "answer": 0,
+   "why": "The 66 years don't change, but the space they get does. On the longer stretch of time, each year gets a tenth of the room.",
+   "sources": [
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "a line on a piece of paper can represent any amount of time"
+    },
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "For a 2000-year timeline, the evenly spaced marks on the line might represent intervals of 100 years."
+    },
+    {
+     "name": "National Endowment for the Humanities, Joseph Priestley Created Revolutionary Maps of Time",
+     "url": "https://www.neh.gov/article/joseph-priestley-created-revolutionary-maps-time",
+     "quote": "he linked units of time to units of distance on the page, similar to the way a cartographer uses scale when creating a map"
+    },
+    {
+     "name": "Carleton College, Personal Timeline",
+     "url": "https://serc.carleton.edu/NAGTWorkshops/time/activities/61059.html",
+     "quote": "they decide on a scale, and draw a linear timeline on which they plot their chosen events"
+    }
+   ]
+  },
+  {
+   "id": "time-line-6",
+   "type": "pick",
+   "ask": "A family timeline shows a wedding in 1990, a birth in 1992, and a move in 2020, all an inch apart. What's misleading about it?",
+   "options": [
+    "It makes 2 years look as long as 28",
+    "It puts the three events out of order",
+    "It should begin with the newest event",
+    "It leaves out the months and the days"
+   ],
+   "answer": 0,
+   "why": "The order is fine. But one inch stands for 2 years in the first gap and 28 in the second, so the spacing tells you something that isn't so.",
+   "sources": [
+    {
+     "name": "National Science Teaching Association, How can I convey very long times?",
+     "url": "https://www.nsta.org/science-and-children/science-and-children-julyaugust-2023/q-how-can-i-convey-very-long-times",
+     "quote": "For a 2000-year timeline, the evenly spaced marks on the line might represent intervals of 100 years."
+    },
+    {
+     "name": "National Endowment for the Humanities, Joseph Priestley Created Revolutionary Maps of Time",
+     "url": "https://www.neh.gov/article/joseph-priestley-created-revolutionary-maps-time",
+     "quote": "he linked units of time to units of distance on the page, similar to the way a cartographer uses scale when creating a map"
+    },
+    {
+     "name": "University of Oregon, The Time Charts of Joseph Priestley",
+     "url": "https://pages.uoregon.edu/infographics/dev/timeline/pages/ProjectEssay.html",
+     "quote": "Along both their top and bottom edges, the charts are marked at intervals of 100 years. Between these century marks, small dots indicate decades."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

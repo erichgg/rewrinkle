@@ -707,7 +707,7 @@ async function reachIt(c) {
 }
 
 let dictionary;
-const getWords = async () => dictionary ||= new Set((await (await fetch('words.txt')).text()).split('\n'));
+const getWords = async () => dictionary ||= new Set((await (await fetch('words.txt')).text()).split(/\r?\n/));
 const sorted = w => [...w].sort().join('');
 
 async function unscramble(c) {

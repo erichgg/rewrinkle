@@ -176,8 +176,18 @@ export function streak() {
   while (days.has(day(back(i)))) { n++; i++; }
   return n;
 }
-const TABS = [['home', 'Home'], ['learn', 'Learn'], ['games', 'Games'], ['test', 'Test'], ['progress', 'Progress'], ['awards', 'Awards']];
+const TABS = [['home', 'Home', 'What to do next, and today\'s games.'], ['learn', 'Learn', 'Nine subjects, from the basics to college.'], ['games', 'Games', 'All 30 games, by skill.'], ['test', 'Test', 'Ten questions, with the reasons after.'], ['progress', 'Progress', 'How you\'re doing in your subjects and games.'], ['awards', 'Awards', 'What you\'ve earned, and what\'s next.']];
 const symbol = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${d}"/></svg>`;
+// The menu's pictures and the turning arrows are Lucide's (icons-LICENSE.txt).
+const ICONS = Object.fromEntries(Object.entries({
+  home: 'M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z',
+  learn: 'M12 5v16M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z',
+  games: 'M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z',
+  test: 'M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zM16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4',
+  progress: 'M5 21v-6M12 21V3M19 21V9',
+  awards: 'M7.21 15L2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15M11 12L5.12 2.2M13 12l5.88-9.8M8 7h8M7 17a5 5 0 1 0 10 0a5 5 0 1 0-10 0M12 18v-2h-.5',
+}).map(([k, d]) => [k, symbol(d)]));
+export const AGAIN = symbol('M3 12a9 9 0 0 1 9-9 9.750 9.750 0 0 1 6.740 2.740L21 8M21 3v5h-5M21 12a9 9 0 0 1-9 9 9.750 9.750 0 0 1-6.740-2.740L3 16M8 16H3v5');
 const PACK = symbol('M8 7V5.500a4 4 0 0 1 8 0V7M5 20.500V12a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v8.500zM8.500 20.500V15h7v5.500M9.500 11h5');
 const GEAR = symbol(`M${Array.from({ length: 8 }, (_, k) => [[-13, 6.9], [-8, 9.6], [8, 9.6], [13, 6.9]].map(([d, r]) => { const a = (k * 45 + d) * Math.PI / 180; return `${(12 + r * Math.cos(a)).toFixed(2)} ${(12 + r * Math.sin(a)).toFixed(2)}`; }).join('L')).join('L')}zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z`);
 // Everything the find box can open. Each screen's file adds its own: { name, kind, open }.
@@ -186,8 +196,8 @@ export function frame(tab, body) {
   hideTip();
   document.body.className = '';
   const was = app.querySelector('main')?.className;
-  const nav = TABS.map(([k, name]) => `<button data-go="${k}" ${tab === k ? 'aria-current="page"' : ''}>${name}</button>`).join('');
-  app.innerHTML = `<header class="top"><button class="logo" data-go="home" aria-label="Rewrinkle, home"><img src="logo.png" alt="">Rewrinkle</button><nav>${nav}</nav><div class="find"><input type="search" placeholder="Find a lesson or game" aria-label="Find a lesson or game" autocomplete="off" spellcheck="false"><div class="hits" hidden></div></div><button class="sym" data-pack aria-label="Backpack" ${hint('Backpack', 'What you\'ve kept: highlights, notes, saved articles and questions, and sketch pads.')}>${PACK}</button><button class="sym" data-go="settings" aria-label="Settings" ${hint('Settings', 'Sound, colors, time limits, and backups of your progress.')}>${GEAR}</button></header>${body}<nav class="thumb">${nav}</nav>`;
+  const nav = icons => TABS.map(([k, name, does]) => `<button data-go="${k}" ${icons ? hint(name, does) : ''} ${tab === k ? 'aria-current="page"' : ''}>${icons ? ICONS[k] : ''}${name}</button>`).join('');
+  app.innerHTML = `<header class="top"><button class="logo" data-go="home" aria-label="Rewrinkle, home"><img src="logo.png" alt="">Rewrinkle</button><nav>${nav()}</nav><div class="find"><input type="search" placeholder="Find a lesson or game" aria-label="Find a lesson or game" autocomplete="off" spellcheck="false"><div class="hits" hidden></div></div><button class="sym" data-pack aria-label="Backpack" ${hint('Backpack', 'Your pages, highlights, notes, calculations, and drawings.')}>${PACK}</button><button class="sym" data-go="settings" aria-label="Settings" ${hint('Settings', 'Sound, colors, time limits, and backups of your progress.')}>${GEAR}</button></header>${body}<nav class="thumb">${nav(true)}</nav>`;
   // A different screen starts at its top. The same screen drawn again stays where you were.
   if (app.querySelector('main')?.className !== was) scrollTo(0, 0);
   // On a phone each table row becomes a small list, so every cell carries its column's name.

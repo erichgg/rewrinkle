@@ -1,0 +1,700 @@
+{
+ "id": "passages-who",
+ "name": "How to find who did what in a short passage",
+ "hook": "People come down the stairs, and someone else is already standing at the bottom. Which words tell you who’s who?",
+ "photo": {
+  "file": "passages-chopin.jpg",
+  "alt": "Kate Chopin in a dark riding outfit and hat",
+  "shows": "Kate Chopin, who wrote “The Story of an Hour”",
+  "by": "Unknown author",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kate_Chopin_in_riding_habit.jpg"
+ },
+ "guess": "passages-who-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "passages-who-1"
+  },
+  {
+   "do": "read",
+   "title": "Who’s on the stairs?",
+   "text": [
+    "Read these lines from Kate Chopin’s “The Story of an Hour.” “She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom.”",
+    "Find the action you care about. “Descended” means went down, so ask who went down together. You might pick Richards because he’s the only one named, but he’s waiting for the two sisters."
+   ],
+   "photo": {
+    "file": "passages-chopin.jpg",
+    "alt": "Kate Chopin in a dark riding outfit and hat",
+    "shows": "Kate Chopin, who wrote “The Story of an Hour”",
+    "by": "Unknown author",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Kate_Chopin_in_riding_habit.jpg"
+   },
+   "sources": [
+    {
+     "name": "Kate Chopin, The Story of an Hour (1894), Washington State University",
+     "url": "https://brians.wsu.edu/2016/11/07/kate-chopin-the-story-of-an-hour-1894/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Kate Chopin International Society, “The Story of an Hour” text",
+     "url": "https://www.katechopin.org/story-hour/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-who-1"
+  },
+  {
+   "do": "ask",
+   "q": "passages-who-2"
+  },
+  {
+   "do": "sort",
+   "ask": "“She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom.” Who fits each description?",
+   "bins": [
+    "The sisters",
+    "Richards"
+   ],
+   "items": [
+    {
+     "name": "Went down together",
+     "bin": 0,
+     "why": "“They descended”"
+    },
+    {
+     "name": "Waited for the others",
+     "bin": 1,
+     "why": "“Richards stood waiting”"
+    },
+    {
+     "name": "Referred to as “them”",
+     "bin": 0,
+     "why": "Richards waited for both sisters"
+    },
+    {
+     "name": "Was standing at the bottom",
+     "bin": 1,
+     "why": "That’s where he waited"
+    }
+   ],
+   "why": "If you keep the action with the person who does it, you can follow both parts of the scene.",
+   "sources": [
+    {
+     "name": "Kate Chopin, The Story of an Hour (1894), Washington State University",
+     "url": "https://brians.wsu.edu/2016/11/07/kate-chopin-the-story-of-an-hour-1894/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Kate Chopin International Society, “The Story of an Hour” text",
+     "url": "https://www.katechopin.org/story-hour/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Who got the first try?",
+   "text": [
+    "In December 1903, brothers Wilbur and Orville Wright tossed a coin for the first try at flying their plane. Wilbur won, but his try failed. Orville made the first successful flight three days later.",
+    "If you’re asked which brother flew the plane successfully first, it’s tempting to stop at Wilbur, because he went first. But his try failed, so “successfully” points you to Orville."
+   ],
+   "photo": {
+    "file": "passages-wilbur.jpg",
+    "alt": "Wilbur Wright in a dark jacket and tie",
+    "shows": "Wilbur Wright",
+    "by": "Orville Wright and Wilbur Wright (credited as photographers)",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright-crop.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-who-3"
+  },
+  {
+   "do": "order",
+   "ask": "Wilbur won the toss, then tried to fly and failed. After repairs, Orville flew. Put the actions in the order you read them.",
+   "first": "Mentioned first",
+   "last": "Mentioned last",
+   "items": [
+    {
+     "name": "Wilbur wins",
+     "value": "the toss"
+    },
+    {
+     "name": "Wilbur tries",
+     "value": "without success"
+    },
+    {
+     "name": "Orville flies",
+     "value": "after repairs"
+    }
+   ],
+   "why": "Wilbur gets two actions before the account switches to Orville. Winning the toss only earned Wilbur a try.",
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Both brothers flew",
+   "text": [
+    "Orville flew first on December 17, and Wilbur flew last that day. Finding “flew” won’t settle who flew last, because the word goes with both brothers.",
+    "Read back with “last” in mind. That takes you to Wilbur even though Orville’s name comes first."
+   ],
+   "photo": {
+    "file": "passages-orville.jpg",
+    "alt": "Orville Wright with a mustache and a striped tie",
+    "shows": "Orville Wright",
+    "by": "Orville Wright and Wilbur Wright (credited as photographers)",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "The brothers took turns flying three more times that day, getting a feel for the controls and increasing their distance with each flight."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Wilbur's second flight - the fourth and last of the day – was an impressive 852 feet in 59 seconds."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "the brothers alternating as pilot."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "With Wilbur at the controls, the fourth and last flight"
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-who-4"
+  },
+  {
+   "do": "sort",
+   "ask": "Orville flew first. The brothers took turns for four flights, and Wilbur flew last. Match each flight to its pilot.",
+   "bins": [
+    "Orville",
+    "Wilbur"
+   ],
+   "items": [
+    {
+     "name": "Flight one",
+     "bin": 0,
+     "why": "Orville started"
+    },
+    {
+     "name": "Flight two",
+     "bin": 1,
+     "why": "Wilbur took over"
+    },
+    {
+     "name": "Flight three",
+     "bin": 0,
+     "why": "Orville’s turn again"
+    },
+    {
+     "name": "Flight four",
+     "bin": 1,
+     "why": "Wilbur finished"
+    }
+   ],
+   "why": "“Took turns” lets you fill in the middle, even though the passage only names the pilots at the ends.",
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "The brothers took turns flying three more times that day, getting a feel for the controls and increasing their distance with each flight."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Wilbur's second flight - the fourth and last of the day – was an impressive 852 feet in 59 seconds."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "the brothers alternating as pilot."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "With Wilbur at the controls, the fourth and last flight"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "passages-who-5"
+  },
+  {
+   "do": "ask",
+   "q": "passages-who-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Keep the name beside the action",
+   "text": [
+    "Cover the sentence about Richards, so you’re left with “She clasped her sister’s waist, and together they descended the stairs.” That line only has a woman and her sister in it, so “they” has to mean the two of them."
+   ],
+   "sources": [
+    {
+     "name": "Kate Chopin, The Story of an Hour (1894), Washington State University",
+     "url": "https://brians.wsu.edu/2016/11/07/kate-chopin-the-story-of-an-hour-1894/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Kate Chopin International Society, “The Story of an Hour” text",
+     "url": "https://www.katechopin.org/story-hour/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Check the other person",
+   "text": [
+    "Read “Richards stood waiting for them at the bottom” on its own. If you picked Richards as one of the people coming down, ask who he’s waiting for. He’s already at the bottom, so he can’t be one of “them.”"
+   ],
+   "sources": [
+    {
+     "name": "Kate Chopin, The Story of an Hour (1894), Washington State University",
+     "url": "https://brians.wsu.edu/2016/11/07/kate-chopin-the-story-of-an-hour-1894/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Kate Chopin International Society, “The Story of an Hour” text",
+     "url": "https://www.katechopin.org/story-hour/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "passages-who-1",
+   "type": "pick",
+   "ask": "“She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom.” Who went down the stairs?",
+   "options": [
+    "The two sisters",
+    "Richards and one sister",
+    "Richards and both sisters",
+    "One sister on her own"
+   ],
+   "answer": 0,
+   "why": "“Together” keeps the sisters side by side. Richards gets his own action in the next sentence, where he stands waiting.",
+   "sources": [
+    {
+     "name": "Kate Chopin, The Story of an Hour (1894), Washington State University",
+     "url": "https://brians.wsu.edu/2016/11/07/kate-chopin-the-story-of-an-hour-1894/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Kate Chopin International Society, “The Story of an Hour” text",
+     "url": "https://www.katechopin.org/story-hour/",
+     "quote": "She clasped her sister’s waist, and together they descended the stairs. Richards stood waiting for them at the bottom."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "id": "passages-who-2",
+   "type": "pick",
+   "ask": "“Josephine was kneeling before the closed door with her lips to the keyhole, imploring for admission.” Where was Josephine as she begged to come in?",
+   "options": [
+    "By the closed door",
+    "At the foot of the stairs",
+    "Beside an open window",
+    "Inside the doorway"
+   ],
+   "answer": 0,
+   "why": "Here “before” means in front of, so she’s kneeling right at the door with her lips to the keyhole. She can’t be inside yet, because the door’s still shut and she’s begging to be let in.",
+   "sources": [
+    {
+     "name": "Kate Chopin, The Story of an Hour (1894), Washington State University",
+     "url": "https://brians.wsu.edu/2016/11/07/kate-chopin-the-story-of-an-hour-1894/",
+     "quote": "Josephine was kneeling before the closed door with her lips to the keyhole, imploring for admission."
+    },
+    {
+     "name": "Kate Chopin International Society, “The Story of an Hour” text",
+     "url": "https://www.katechopin.org/story-hour/",
+     "quote": "Josephine was kneeling before the closed door with her lips to the keyhole, imploring for admission."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  },
+  {
+   "id": "passages-who-3",
+   "type": "pick",
+   "ask": "Wilbur won the toss and tried to fly, but his attempt failed. Orville flew successfully after repairs. Which question has Orville as its answer?",
+   "options": [
+    "Who flew after repairs?",
+    "Who won the toss?",
+    "Whose attempt failed?",
+    "Who tried before repairs?"
+   ],
+   "answer": 0,
+   "why": "The toss and the failed attempt both belong to Wilbur. Orville takes over once the plane is ready again.",
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "id": "passages-who-4",
+   "type": "pick",
+   "ask": "On December 17, Orville made the first flight. Wilbur made the fourth and final flight. Who flew twice if the brothers took turns on all four flights?",
+   "options": [
+    "Both brothers",
+    "Only Orville",
+    "Only Wilbur",
+    "Neither brother"
+   ],
+   "answer": 0,
+   "why": "Start with Orville and switch names each time. Orville took flights one and three, so Wilbur took two and four.",
+   "sources": [
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "Though Orville made the first successful flight on December 17, 1903, Wilbur had actually won the coin toss on December 14 for who would get to make the first attempt to fly."
+    },
+    {
+     "name": "National Park Service, Wright Brothers National Memorial, Frequently Asked Questions",
+     "url": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+     "quote": "However, Wilbur's attempt to fly on the 14th was unsuccessful, so when they were ready to try again on December 17, it was Orville's turn."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "After winning the toss of a coin to determine which brother would make the first try, Wilbur took the pilot's position and made an unsuccessful attempt on December 14th, damaging the Flyer slightly."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "Repairs were completed for a second attempt on December 17. It was now Orville's turn."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "The brothers took turns flying three more times that day, getting a feel for the controls and increasing their distance with each flight."
+    },
+    {
+     "name": "National Park Service, 1903, The First Flight",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+     "quote": "Wilbur's second flight - the fourth and last of the day – was an impressive 852 feet in 59 seconds."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "the brothers alternating as pilot."
+    },
+    {
+     "name": "Smithsonian National Air and Space Museum, 1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+     "quote": "With Wilbur at the controls, the fourth and last flight"
+    }
+   ]
+  },
+  {
+   "id": "passages-who-5",
+   "type": "recall",
+   "say": true,
+   "ask": "“It was Brently Mallard who entered, a little travel-stained, composedly carrying his grip-sack and umbrella.” What two things did he bring in? Say them in your own words.",
+   "answer": "He brought in a bag, which the story calls a grip-sack, and an umbrella.",
+   "ideas": [
+    {
+     "text": "A grip-sack, or bag",
+     "words": [
+      "\\bgrip(?!\\s+(?:on\\b|\\bof\\b))(?:[\\s-]?sack)?\\b|\\bbag\\b|\\bsack\\b|\\bsuitcase\\b|(?<!umbrella )(?<!brolly )\\bcase\\b|\\bluggage\\b|\\bbaggage\\b",
+      "^(?!.*\\b(?:not\\b|\\bno\\b|without)\\s+(?:(?:\\ba\\b|\\bhis\\b|\\bthe\\b)\\s+)?(?:bag\\b|\\bgrip\\b|\\bsack\\b|suitcase\\b|luggage\\b|baggage\\b|case\\b))"
+     ]
+    },
+    {
+     "text": "An umbrella",
+     "words": [
+      "\\bumbrella\\b|\\bbrolly\\b",
+      "^(?!.*\\b(?:not\\b|\\bno\\b|without)\\s+(?:(?:\\ban\\b|\\ba\\b|\\bhis\\b|\\bthe\\b)\\s+)?(?:umbrella\\b|brolly\\b))"
+     ]
+    }
+   ],
+   "why": "“Carrying” connects Brently to both things, and “sack” tells you the first one’s a kind of bag. “Travel-stained” describes him, so it doesn’t add another item.",
+   "sources": [
+    {
+     "name": "Kate Chopin, The Story of an Hour (1894), Washington State University",
+     "url": "https://brians.wsu.edu/2016/11/07/kate-chopin-the-story-of-an-hour-1894/",
+     "quote": "It was Brently Mallard who entered, a little travel-stained, composedly carrying his grip-sack and umbrella."
+    },
+    {
+     "name": "Kate Chopin International Society, “The Story of an Hour” text",
+     "url": "https://www.katechopin.org/story-hour/",
+     "quote": "It was Brently Mallard who entered, a little travel-stained, composedly carrying his grip-sack and umbrella."
+    },
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    }
+   ]
+  },
+  {
+   "id": "passages-who-6",
+   "type": "pick",
+   "ask": "“The clerk handed Jo a ticket. Jo passed it to Vic, who showed it to the guard.” Who showed the ticket, and to whom?",
+   "options": [
+    "Vic showed the guard",
+    "Jo showed Vic",
+    "The guard showed Vic",
+    "The clerk showed Jo"
+   ],
+   "answer": 0,
+   "why": "Jo passed the ticket on to Vic. The words “who showed it” give Vic the next action.",
+   "sources": [
+    {
+     "name": "Pratt Institute, What Makes a Sentence?",
+     "url": "https://www.pratt.edu/wp-content/uploads/2025/10/13-WhatMakesaSentence.pdf",
+     "quote": "A subject is the person, place, or thing doing the action in a sentence."
+    },
+    {
+     "name": "Department for Education, England, English glossary (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+     "quote": "The subject of a verb is normally the noun, noun phrase or pronoun that names the ‘do-er’ or ‘be-er’."
+    },
+    {
+     "name": "Department for Education, England, English programmes of study (Open Government Licence v3.0)",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+     "quote": "distinguishing between statements that are supported by evidence and those that are not"
+    },
+    {
+     "name": "National Center for Education Statistics, What Does the NAEP Reading Assessment Measure?",
+     "url": "https://nces.ed.gov/nationsreportcard/reading/whatmeasure.aspx",
+     "quote": "When locating or recalling information from what they have read, students may identify explicitly stated main ideas or may focus on specific elements of a story."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}
