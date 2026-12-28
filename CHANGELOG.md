@@ -2,6 +2,10 @@
 
 All notable changes to Rewrinkle, newest first.
 
+## 0.2.1 - 2026-12-28
+
+- Took out one article that wasn't right for a shelf open to every age, and new articles are now checked for the same thing.
+
 ## 0.2.0 - 2026-12-28
 
 - Math is open, from counting to calculus: 34 units and 128 skills. Each one starts with a worked example, then gives you fresh questions that get harder as you get them right, with the working a tap away.
