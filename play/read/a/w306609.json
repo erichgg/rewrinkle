@@ -6,7 +6,7 @@
  "hook": "Group 3 is the first group of transition metals in the periodic table.",
  "hook_from": "first sentence",
  "words": 1495,
- "intro_words": 262,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "306609.jpg",
   "small": "306609-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "abec219f2b01e5fa9ea1f531309163512d563b60488996158421572d1ac7693d",
   "small_sha256": "d7da047fd0f346bb69c2a2dc210926ddf810feffb68723b90d0e3e4d95277490"
  },
+ "intro_words": 262,
  "ideas": [
   "Group 3 is the first group of transition metals in the periodic table.",
   "The chemistry of the group 3 elements is typical for early transition metals: they all essentially have only the group oxidation state of +3 as a major one, and like the preceding main-group metals are quite electropositive and have a less rich coordination chemistry.",
@@ -39,7 +40,6 @@
   "quality": "Good",
   "topic": "chemistry"
  },
- "pulled": "2026-12-26",
  "fingerprint": "59e553eac22a484adf2d101263d6479e47c4ce2292cdb0c4ced49451c3732c2c",
  "described": "Group of chemical elements",
  "intro": [

@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1267,
- "intro_words": 427,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "18959138.jpg",
   "small": "18959138-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "bdbdc899bd56736b1450e620457e07881284771d5da1d17b1eb0e142502e0420",
   "small_sha256": "d7899f6a60e8265249eb70f6fc7298ad7b2354d05d9758ceb68f2ca98f00c59e"
  },
+ "intro_words": 427,
  "ideas": [
   "Antarctica is Earth's southernmost and least-populated continent.",
   "Antarctica is the coldest, driest, and windiest continent on average, and has the highest average elevation.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "earth-and-environment"
  },
- "pulled": "2026-12-26",
  "fingerprint": "94219fc8b0fe0215886ced500ecb209e98dcfb42990b1cde23e960c70ff2617c",
  "described": "Earth's southernmost continent",
  "intro": [

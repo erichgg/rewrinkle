@@ -1,0 +1,4482 @@
+{
+ "rules": [
+  {
+   "id": "count-last",
+   "says": "Touch each thing once as you count. The last number you say is how many there are.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Counting and place value",
+     "url": "https://amsi.org.au/teacher_modules/Counting_and_place_valueK-4.html",
+     "quote": "when you set up a 1-1 correspondence between the number names in their correct order and the set of objects you are trying to count, then the last number name you say is the cardinality (or size) of the set."
+    },
+    {
+     "name": "US Department of Education, Teaching Math to Young Children: teacher learning journal, module 2",
+     "url": "https://ies.ed.gov/ncee/rel/math-young-children/pdf/TMYC_Mod2_Teacher_Learning_Journal.pdf",
+     "quote": "One number word is assigned to only one object. 3. Cardinality: The last number said when counting a set tells how many there are in the set."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "place-value",
+   "says": "What a digit is worth depends on its place. Each place is worth ten times the place just to its right, so ten tens make a hundred.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Using place value",
+     "url": "https://amsi.org.au/teacher_modules/Using_place_value4-7.html",
+     "quote": "Each digit in a number has a place value depending on its position. These positions can be thought of as columns labelled by powers of ten, with the powers increasing from right to left"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Using place value",
+     "url": "https://amsi.org.au/teacher_modules/Using_place_value4-7.html",
+     "quote": "For example 7352 = 7 × 1000 + 3 × 100 + 5 × 10 + 2"
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "Know that 10 tens are equivalent to 1 hundred, and that 100 is 10 times the size of 10"
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "Know that 10 hundreds are equivalent to 1 thousand, and that 1,000 is 10 times the size of 100"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "less-greater-signs",
+   "says": "The sign < means \"is less than\", and the sign > means \"is greater than\".",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, The integers",
+     "url": "https://amsi.org.au/teacher_modules/Integer.html",
+     "quote": "The symbol < is used for ‘less than’. For example, −3 < 1, −5 < 2 and −6 < 0."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, The integers",
+     "url": "https://amsi.org.au/teacher_modules/Integer.html",
+     "quote": "The symbol > is used for ‘greater than’. For example, 1 > −5."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 17: Linear inequalities",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-17-Handout.pdf",
+     "quote": "a < b a is less than b a ≤ b a is less than or equal to b a > b a is greater than b a ≥ b a is greater than or equal to b"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "compare-from-left",
+   "says": "To compare two numbers that aren't negative, line up their decimal points and compare digit by digit from the left, counting an empty place as zero. The first place where they differ decides it, because places further left are worth more.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Decimals and percentages",
+     "url": "https://amsi.org.au/teacher_modules/decimals_and_percentages.html",
+     "quote": "Next, we compare the whole-number parts. Both are the same, so we proceed to the next digit. We compare the tenths: 7 tenths is larger than 6 tenths. So 3.78 is larger than 3.612."
+    },
+    {
+     "name": "Ohio State University, Math for Elementary Teachers: Comparing decimals",
+     "url": "https://ximera.osu.edu/m4t/elementaryTeachersOne/elementaryReading/Numbers/ComparingDecimals",
+     "quote": "Then move from left to right, comparing the digits as you go. The first number that has a larger digit is the bigger number."
+    },
+    {
+     "name": "Ohio State University, Math for Elementary Teachers: Comparing decimals",
+     "url": "https://ximera.osu.edu/m4t/elementaryTeachersOne/elementaryReading/Numbers/ComparingDecimals",
+     "quote": "No matter what comes after the unequal place value, those sticks and bundles will not be enough to make up a full extra bundle. So the number with a higher value in that place is the larger number"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "add-either-order",
+   "says": "You can add two numbers in either order and get the same total.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Addition and subtraction",
+     "url": "https://amsi.org.au/teacher_modules/Addition_and_subtraction.html",
+     "quote": "Addition is commutative, in the sense that a + b = b + a for all numbers a and b."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "the addends can be written in either order and the sum remains the same (commutativity)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "subtract-undoes-add",
+   "says": "Subtracting undoes adding, and adding undoes subtracting. If you put back what you took away, you get the number you started with.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Addition and subtraction",
+     "url": "https://amsi.org.au/teacher_modules/Addition_and_subtraction.html",
+     "quote": "To “undo” an addition we perform the corresponding subtraction and vice-versa."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "addition and subtraction are inverse operations"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "clock-hands",
+   "says": "The short hand shows the hour, and the long hand shows the minutes. When the long hand points to the 12, it's exactly on the hour. The long hand takes 5 minutes to go from one number to the next, and each small mark is 1 minute. The short hand takes the whole hour to reach its next number, so the hour is the last number it reached.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Time",
+     "url": "https://amsi.org.au/teacher_modules/time.html",
+     "quote": "A short thick hand is used to measure the hours. One full revolution of the hour hand on an analogue clock measures 12 hours of a day. Minute hand A longer and slightly thinner hand is used to measure minutes. The minute hand takes one hour to make a full revolution and each marking on the circle measures one minute."
+    },
+    {
+     "name": "New Zealand Tertiary Education Commission, Teaching Adults to Measure and Interpret Shape and Space",
+     "url": "https://www.tec.govt.nz/assets/Literacy-and-numeracy-resources/Learning-progressions/teaching-adults-to-measure-and-interpret-shape-and-space.pdf",
+     "quote": "On an analogue clock, there is a hand to indicate the hours and another to indicate the minutes. One circuit of the minute hand is 60 minutes or one hour. Each division is 5 minutes."
+    },
+    {
+     "name": "Illustrative Mathematics, Grade 1, unit 7, lesson 15",
+     "url": "https://curriculum.illustrativemathematics.org/k5/teachers/grade-1/unit-7/lesson-15/lesson.html",
+     "quote": "If the hour hand points to a number, then the minute hand points to 12."
+    },
+    {
+     "name": "Illustrative Mathematics, Grade 2, unit 6, lesson 11",
+     "url": "https://curriculum.illustrativemathematics.org/k5/teachers/grade-2/unit-6/lesson-11/lesson.html",
+     "quote": "While the minute hand moves around the whole clock, the hour hand moves from one number to the next. At quarter past, the hour hand has moved a little past one number and toward the next number."
+    },
+    {
+     "name": "Illustrative Mathematics, Grade 1, unit 7, lesson 13",
+     "url": "https://curriculum.illustrativemathematics.org/k5/teachers/grade-1/unit-7/lesson-13/lesson.html",
+     "quote": "They both have an hour hand that points to 8, but the first clock has another longer arrow that points to 12."
+    },
+    {
+     "name": "Illustrative Mathematics, Grade 1, unit 7, lesson 13",
+     "url": "https://curriculum.illustrativemathematics.org/k5/teachers/grade-1/unit-7/lesson-13/lesson.html",
+     "quote": "The long hand is the minute hand. When it points to 12, we say it is"
+    },
+    {
+     "name": "Illustrative Mathematics, Grade 3, unit 6, lesson 9",
+     "url": "https://curriculum.illustrativemathematics.org/k5/teachers/grade-3/unit-6/lesson-9/lesson.html",
+     "quote": "There are 60 small tick marks around the clock to show each of the 60 minutes in 1 hour."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "polygon-names",
+   "says": "A flat shape with straight sides is named by how many sides it has. A triangle has 3, a pentagon 5, a hexagon 6, and an octagon 8. Squares and rectangles both have 4.",
+   "sources": [
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: Polygons",
+     "url": "https://pressbooks-dev.oer.hawaii.edu/math111/chapter/polygons/",
+     "quote": "Polygons are named based on the number of sides they have. name # of sides examples triangle 3 quadrilateral 4 pentagon 5 hexagon 6 heptagon 7 octagon 8"
+    },
+    {
+     "name": "University of Wisconsin-Whitewater, Geometry concepts",
+     "url": "https://www.uww.edu/documents/rock/academics/geometry_concepts.pdf",
+     "quote": "3-sided: triangle  4-sided: quadrilateral  5-sided: pentagon  6-sided: hexagon  7-sided: heptagon  8-sided: octagon"
+    },
+    {
+     "name": "University of Wisconsin-Whitewater, Geometry concepts",
+     "url": "https://www.uww.edu/documents/rock/academics/geometry_concepts.pdf",
+     "quote": "Squares are rectangles with four congruent sides"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "coin-values",
+   "says": "In US money, a penny is worth 1 cent, a nickel 5 cents, a dime 10 cents, and a quarter 25 cents. 100 cents make a dollar.",
+   "sources": [
+    {
+     "name": "US Consumer Financial Protection Bureau, Learning about coins: teacher guide",
+     "url": "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_learning-about-coins_guide.pdf",
+     "quote": "A penny is worth one cent. § A nickel is worth five cents. § A dime is worth 10 cents. § A quarter is worth 25 cents."
+    },
+    {
+     "name": "Yale-New Haven Teachers Institute, unit 23.03.03",
+     "url": "https://teachers.yale.edu/download/units/23_03_03.pdf",
+     "quote": "# of coins to make $1.00 100 pennies 20 nickels 10 dimes 4 quarters"
+    },
+    {
+     "name": "Yale-New Haven Teachers Institute, unit 23.03.03",
+     "url": "https://teachers.yale.edu/download/units/23_03_03.pdf",
+     "quote": "One dollar ($1.00) is normally divided into subsidiary currency of 100 cents, so a quarter dollar is equal to 25 cents."
+    },
+    {
+     "name": "Illustrative Mathematics, Grade 2, unit 6, lesson 19",
+     "url": "https://curriculum.illustrativemathematics.org/k5/teachers/grade-2/unit-6/lesson-19/lesson.html",
+     "quote": "We learned that a dollar has the same value as 100 cents"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "multiply-groups",
+   "says": "4 × 3 means 4 groups with 3 in each group.",
+   "sources": [
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: Area model for multiplication",
+     "url": "https://pressbooks-dev.oer.hawaii.edu/math111/chapter/area-model-for-multiplication/",
+     "quote": "We can picture 4 × 3 as 4 groups, with 3 squares in each group, all lined up"
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "“There are 3 equal groups of eggs.” “There are 5 eggs in each group.” “There are 3 groups of 5.”"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "multiply-either-order",
+   "says": "You can multiply two numbers in either order and get the same answer.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Whole number arithmetic",
+     "url": "https://amsi.org.au/teacher_modules/Whole_number_arithmetic.html",
+     "quote": "Addition and multiplication are both commutative. This mean that a + b = b + a and a × b = b × a for every pair of whole numbers a and b."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "the factors can be written in either order and the product remains the same"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "divide-undoes-multiply",
+   "says": "Dividing undoes multiplying. If 5 × 6 = 30, then 30 ÷ 6 = 5. You can't divide by zero.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Whole number arithmetic",
+     "url": "https://amsi.org.au/teacher_modules/Whole_number_arithmetic.html",
+     "quote": "This type of division happens when the dividend is a whole-number multiple of the divisor, and is the inverse of multiplication of two whole numbers. The statement 30 ÷ 6 = 5 has the complementary multiplication 30 = 5 × 6."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "because division is the inverse of multiplication, any multiplication equation can be rearranged to give division equations"
+    },
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: Properties of operations",
+     "url": "https://pressbooks-dev.oer.hawaii.edu/math111/chapter/properties-of-operations/",
+     "quote": "division by 0 is undefined"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 5: Subtraction and division",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-05-Handout.pdf",
+     "quote": "Never divide by zero! It doesn’t make sense."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "round-half-up",
+   "says": "To round, look at the digit just right of the place you're rounding to. If it's 5 or more, add 1 to the place, carrying if you need to. If it's less than 5, leave the place as it is. Every digit after it turns to zero, and zeros at the end of a decimal can go.",
+   "sources": [
+    {
+     "name": "US Department of Education, National Center for Education Statistics, Statistical standards 5-3: rounding",
+     "url": "https://nces.ed.gov/statprog/2002/std5_3.asp",
+     "quote": "If the first digit to be dropped is less than 5, the last retained digit is not changed. 6.1273 is rounded to 6.127 If the first digit to be dropped is greater than or equal to 5, the last digit retained is increased by 1."
+    },
+    {
+     "name": "Metropolitan Community College, Kansas City, Decimals and decimal operations",
+     "url": "https://mcckc.edu/tutoring/docs/blue-river/math/basic/Decimals_and_Decimal_Operations.pdf",
+     "quote": "If the digit to the right of the given place value is less than 5, drop the digit and all digits to the right. If the digit to the right of the given place value is greater than or equal to 5, increase the number in the given place value by 1 and drop all digits to its right."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "hour-60",
+   "says": "An hour is 60 minutes.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Time",
+     "url": "https://amsi.org.au/teacher_modules/time.html",
+     "quote": "1 hour = 60 minutes 1 minute = 60 seconds"
+    },
+    {
+     "name": "NIST, Special Publication 330, section 4",
+     "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-4",
+     "quote": "1 min = 60 s hour h 1 h = 60 min = 3600 s"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "rectangle-area",
+   "says": "The area of a rectangle is its length times its width.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to measurement",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_measurement.html",
+     "quote": "The area of a rectangle is the size of the region inside it and is obtained by multiplying the lengths of its sides."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "To find the area of a rectangle, multiply the length by the width."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "perimeter-meaning",
+   "says": "The perimeter is the distance all the way around a shape. For a rectangle, that's two lengths and two widths.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to measurement",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_measurement.html",
+     "quote": "The perimeter of a polygon is the length of its boundary and is found by finding the sum of the lengths of its sides."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "Pupils need to understand perimeter as the total distance around the outside of a shape"
+    },
+    {
+     "name": "Department for Education, England, National curriculum: mathematics programmes of study",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+     "quote": "Perimeter can be expressed algebraically as 2(a + b) where a and b are the dimensions in the same unit."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "fraction-meaning",
+   "says": "The bottom of a fraction says how many equal parts make one whole. The top says how many of those parts you have.",
+   "sources": [
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: What is a fraction? Revisited",
+     "url": "http://pressbooks-dev.oer.hawaii.edu/math111/chapter/what-is-a-fraction-revisited/",
+     "quote": "the denominator represents how many pieces in one whole (one unit). The numerator represents how many pieces in your portion."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "The whole is divided into 8 equal parts and 5 of those parts are shaded."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "when a whole is divided into equal parts, fraction notation can be used to describe the size of each equal part relative to the whole"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "equal-fractions",
+   "says": "If you multiply or divide the top and bottom of a fraction by the same number (not zero), its value doesn't change.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions",
+     "url": "https://amsi.org.au/teacher_modules/fractions.html",
+     "quote": "Starting with a fraction, the fractions obtained by multiplying its numerator and denominator by the same whole number are equivalent."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions",
+     "url": "https://amsi.org.au/teacher_modules/fractions.html",
+     "quote": "Starting with a fraction, the fractions obtained by dividing its numerator and denominator by the same whole number are equivalent."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "a fraction can be simplified by dividing both the numerator and denominator by a common factor. They must realise that simplifying a fraction does not change its value"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "the ratio a : b is equivalent to the ratio c : d if c/d = ap/bp where denominators are nonzero. Note that the notion of equivalence of ratios is the same as the equivalence of fractions"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "multiply-in-parts",
+   "says": "To multiply by a bigger number, you can split it into parts, multiply each part, and add the answers.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions",
+     "url": "https://amsi.org.au/teacher_modules/fractions.html",
+     "quote": "37 × 6 = (30 + 7) × 6 = 30 × 6 + 7 × 6 = 180 + 42 = 222"
+    },
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: Properties of operations",
+     "url": "https://pressbooks-dev.oer.hawaii.edu/math111/chapter/properties-of-operations/",
+     "quote": "8 · (23) = 8 · (20 + 3) = 8 · 20 + 8 · 3 = 160 + 24 = 184"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "remainder-smaller",
+   "says": "In whole-number division, what's left over is always less than the number you divide by.",
+   "sources": [
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "The remainder is always less than the divisor."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Whole number arithmetic",
+     "url": "https://amsi.org.au/teacher_modules/Whole_number_arithmetic.html",
+     "quote": "the convention that the remainder always be a positive number less than the divisor"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "factor-meaning",
+   "says": "A factor of a number divides it with nothing left over. Factors come in pairs that multiply to make the number.",
+   "sources": [
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "A factor of a given number is a whole number that the given number can be divided by without giving a remainder."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Multiples, factors and powers",
+     "url": "https://amsi.org.au/teacher_modules/Multiples_factors_and_powers.html",
+     "quote": "The long way to find all the factors of 12 is to test systematically all the whole numbers less than 12 to see whether or not they go into 12 without remainder."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Multiples, factors and powers",
+     "url": "https://amsi.org.au/teacher_modules/Multiples_factors_and_powers.html",
+     "quote": "A far more efficient way, is to look for pairs of factors whose product is 12."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "unit-facts",
+   "says": "12 inches make a foot, and 3 feet make a yard. 100 centimeters make a meter, 1,000 meters make a kilometer, and 1,000 grams make a kilogram. 60 seconds make a minute, 60 minutes make an hour, and 7 days make a week.",
+   "sources": [
+    {
+     "name": "NIST, Handbook 44 (2023), Appendix C: General tables of units of measurement",
+     "url": "https://www.nist.gov/system/files/documents/2023/01/30/appc-23-HB44.pdf",
+     "quote": "12 inches (in) = 1 foot (ft) 3 feet = 1 yard (yd)"
+    },
+    {
+     "name": "NIST, Handbook 44 (2023), Appendix C: General tables of units of measurement",
+     "url": "https://www.nist.gov/system/files/documents/2023/01/30/appc-23-HB44.pdf",
+     "quote": "10 millimeters (mm) = 1 centimeter (cm) 10 centimeters = 1 decimeter (dm) = 100 millimeters 10 decimeters = 1 meter (m) = 1000 millimeters 10 meters = 1 dekameter (dam) 10 dekameters = 1 hectometer (hm) = 100 meters 10 hectometers = 1 kilometer (km) = 1000 meters"
+    },
+    {
+     "name": "NIST, Handbook 44 (2023), Appendix C: General tables of units of measurement",
+     "url": "https://www.nist.gov/system/files/documents/2023/01/30/appc-23-HB44.pdf",
+     "quote": "10 hectograms = 1 kilogram (kg) = 1000 grams"
+    },
+    {
+     "name": "City University of New York, Hunter College, Converting units of measurement",
+     "url": "https://www2.hunter.cuny.edu/pending-migration/dolciani/brushup-materials/converting-units-of-measurement.pdf",
+     "quote": "12 inches = 1 foot 8 ounces = 1 cup 60 seconds = 1 minute 3 feet = 1 yard 2 cups = 1 pint 60 minutes = 1 hour"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to measurement",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_measurement.html",
+     "quote": "100 centimetres (cm) = 1 metre (m) 1000 millimetres (mm) = 1 metre (m) 1000 metres (m) = 1 kilometre (km)"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to measurement",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_measurement.html",
+     "quote": "1000 grams (g) = 1 kilogram (kg) 1000 kilograms (kg) = 1 tonne (t) Units of time 60 seconds (s) = 1 minute (min) 60 minutes (min) = 1 hour (h) 24 hours (h) = 1 day (d) 7 days = 1 week"
+    },
+    {
+     "name": "New Zealand Tertiary Education Commission, Teaching Adults to Measure and Interpret Shape and Space",
+     "url": "https://www.tec.govt.nz/assets/Literacy-and-numeracy-resources/Learning-progressions/teaching-adults-to-measure-and-interpret-shape-and-space.pdf",
+     "quote": "60 minutes in one hour, 24 hours in one day and seven days in a week."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "convert-units",
+   "says": "For units like feet and inches, find how many of the smaller unit make one of the bigger. To change to the smaller unit, multiply by that number, because it takes more of them. To change to the bigger unit, divide by it, because it takes fewer.",
+   "sources": [
+    {
+     "name": "Department for Education, England, National curriculum: mathematics programmes of study",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+     "quote": "They use multiplication to convert from larger to smaller units."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Time",
+     "url": "https://amsi.org.au/teacher_modules/time.html",
+     "quote": "First divide by 60 to get the number of minutes"
+    },
+    {
+     "name": "New Zealand Tertiary Education Commission, Teaching Adults to Measure and Interpret Shape and Space",
+     "url": "https://www.tec.govt.nz/assets/Literacy-and-numeracy-resources/Learning-progressions/teaching-adults-to-measure-and-interpret-shape-and-space.pdf",
+     "quote": "If you are converting from a smaller unit of time to a bigger unit of time, you expect less of the bigger unit and therefore divide by the conversion factor."
+    },
+    {
+     "name": "New Zealand Tertiary Education Commission, Teaching Adults to Measure and Interpret Shape and Space",
+     "url": "https://www.tec.govt.nz/assets/Literacy-and-numeracy-resources/Learning-progressions/teaching-adults-to-measure-and-interpret-shape-and-space.pdf",
+     "quote": "If you are converting from a bigger unit of time to a smaller unit of time, you expect more of the smaller unit and therefore multiply by the conversion factor."
+    },
+    {
+     "name": "New Zealand Tertiary Education Commission, Teaching Adults to Measure and Interpret Shape and Space",
+     "url": "https://www.tec.govt.nz/assets/Literacy-and-numeracy-resources/Learning-progressions/teaching-adults-to-measure-and-interpret-shape-and-space.pdf",
+     "quote": "These last three principles apply whenever you want to change a quantity given in one unit of measurement into another unit of measurement"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "compare-same-bottom",
+   "says": "If two fractions have the same bottom number, the pieces are the same size, so the one with the bigger top is bigger.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions",
+     "url": "https://amsi.org.au/teacher_modules/fractions.html",
+     "quote": "If two fractions have the same denominator then it is easy to decide which is the larger. It is the one with the larger numerator."
+    },
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: What is a fraction? Revisited",
+     "url": "http://pressbooks-dev.oer.hawaii.edu/math111/chapter/what-is-a-fraction-revisited/",
+     "quote": "the pieces are the same size since the denominators are the same. If you have more pieces of the same size, you have a bigger number."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "compare-same-top",
+   "says": "If two fractions made of counting numbers have the same top number, the one with the bigger bottom is smaller, because more pieces in a whole means smaller pieces.",
+   "sources": [
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: What is a fraction? Revisited",
+     "url": "http://pressbooks-dev.oer.hawaii.edu/math111/chapter/what-is-a-fraction-revisited/",
+     "quote": "If there are more pieces in a whole (if the denominator is bigger), then the pieces must be smaller. And if you take the same number of pieces (same numerator), then the bigger piece wins."
+    },
+    {
+     "name": "University of Michigan, Developing Teaching Expertise: Comparing fractions",
+     "url": "https://crdg.hawaii.edu/developing-teacher-expertise-mathematics/modules/facilitator-resources/facilitator-fractions-resources/Session9/resources/s09_p3_mathnotes_comparing-fractions.pdf",
+     "quote": "When two fractions have the same numerator, the greater fraction is the one with the lesser denominator."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "understand that the greater the denominator, the more parts there are"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "mixed-numbers",
+   "says": "To turn a top-heavy fraction into a mixed number, divide the top by the bottom. The answer is the whole part, and the remainder goes over the same bottom. To go back, multiply the whole number by the bottom, add the top, and keep the bottom.",
+   "sources": [
+    {
+     "name": "Germanna Community College, Introduction to fractions",
+     "url": "https://germanna.edu/sites/default/files/2022-03/Introduction%20to%20Fractions.pdf",
+     "quote": "Multiply the whole number by the denominator. Then add that result to the numerator. The answer is the new numerator of the improper fraction. 2) The denominator of the improper fraction is the same as the mixed number’s denominator."
+    },
+    {
+     "name": "Germanna Community College, Introduction to fractions",
+     "url": "https://germanna.edu/sites/default/files/2022-03/Introduction%20to%20Fractions.pdf",
+     "quote": "The remainder of the division becomes the numerator of the answer. 3) The denominator of the improper fraction will be the denominator of the mixed number."
+    },
+    {
+     "name": "Mt. San Jacinto College, Fraction review",
+     "url": "https://msjc.edu/learningresourcecenter/documents/math-handouts/math-facts/Fraction-Review-Page.pdf",
+     "quote": "To change a mixed number to an improper fraction: 1) Multiply the whole number by the denominator. 2) Add the numerator to your answer. 3) Place this sum as the new numerator over your original denominator. To change an improper fraction to a mixed number, divide the numerator by the denominator. The fractional part is the remainder over the original divisor."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "add-same-bottom",
+   "says": "To add or subtract fractions with the same bottom number, add or subtract the tops and keep the bottom.",
+   "sources": [
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "“When adding fractions with the same denominators, just add the numerators.” “When subtracting fractions with the same denominators, just subtract the numerators.”"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions",
+     "url": "https://amsi.org.au/teacher_modules/fractions.html",
+     "quote": "when the denominators of the fractions to be added are the same, we add the numerators"
+    },
+    {
+     "name": "Germanna Community College, Introduction to fractions",
+     "url": "https://germanna.edu/sites/default/files/2022-03/Introduction%20to%20Fractions.pdf",
+     "quote": "Add the numerators of the fractions, keeping the same denominator."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "decimal-places",
+   "says": "After the decimal point, the first place is tenths, the second is hundredths, and the third is thousandths. Ten tenths make 1, and so do a hundred hundredths.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Decimals and percentages",
+     "url": "https://amsi.org.au/teacher_modules/decimals_and_percentages.html",
+     "quote": "Decimal notation uses tenths, hundredths, thousandths, and so on"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Decimals and percentages",
+     "url": "https://amsi.org.au/teacher_modules/decimals_and_percentages.html",
+     "quote": "The decimal point separates the units column from the tenths column."
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "Know that 10 tenths are equivalent to 1 one, and that 1 is 10 times the size of 0.1. Know that 100 hundredths are equivalent to 1 one, and that 1 is 100 times the size of 0.01."
+    },
+    {
+     "name": "Metropolitan Community College, Kansas City, Decimals and decimal operations",
+     "url": "https://mcckc.edu/tutoring/docs/blue-river/math/basic/Decimals_and_Decimal_Operations.pdf",
+     "quote": "Five and thirty-eight hundredths 5.38 (8 is in the hundredths’ place.) Nineteen and four thousandths 19.004 (Insert two zeros so that the 4 is in the thousandths’ place.)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "decimal-end-zeros",
+   "says": "Zeros added at the very end of a decimal, after the point, don't change its value.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Decimals and percentages",
+     "url": "https://amsi.org.au/teacher_modules/decimals_and_percentages.html",
+     "quote": "place additional zeroes at the end of the top number (in this case 23.84). This does not change the number"
+    },
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "0.5 is the same as 0.50 and 3 is the same as 3.0 or 3.00"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "gcf-meaning",
+   "says": "The greatest common factor of two whole numbers is the biggest whole number that divides both with nothing left over. Two zeros don't have one.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Multiples, factors and powers",
+     "url": "https://amsi.org.au/teacher_modules/Multiples_factors_and_powers.html",
+     "quote": "The highest common factor or HCF of two or more whole numbers is the largest of these common factors. The HCF is also known as the ‘greatest common divisor’"
+    },
+    {
+     "name": "Whitman College, An Introduction to Higher Mathematics: The Euclidean algorithm",
+     "url": "https://www.whitman.edu/mathematics/higher_math_online/section03.03.html",
+     "quote": "The greatest common divisor (gcd, for short) of $a$ and $b$, written $(a,b)$ or $\\gcd(a,b)$, is the largest positive integer that divides both $a$ and $b$."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "lcm-meaning",
+   "says": "The least common multiple of two whole numbers above zero is the smallest number above zero that's a multiple of both.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Multiples, factors and powers",
+     "url": "https://amsi.org.au/teacher_modules/Multiples_factors_and_powers.html",
+     "quote": "The lowest common multiple or LCM of two or more whole numbers is the smallest of their common multiples, apart from zero."
+    },
+    {
+     "name": "Germanna Community College, Introduction to fractions",
+     "url": "https://germanna.edu/sites/default/files/2022-03/Introduction%20to%20Fractions.pdf",
+     "quote": "The least common multiple of two numbers is the smallest number that is a multiple of both numbers."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "order-of-operations",
+   "says": "Work out what's in brackets first, from the inside out. Then do powers. Then multiply and divide from left to right. Then add and subtract from left to right.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions and the index laws in algebra",
+     "url": "https://amsi.org.au/teacher_modules/fractions_and_index_law_in_algebra.html",
+     "quote": "In the absence of brackets, the order of operations is: 1 Powers, 2 Multiplication and division from left to right, 3 Addition and subtraction from left to right."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Whole number arithmetic",
+     "url": "https://amsi.org.au/teacher_modules/Whole_number_arithmetic.html",
+     "quote": "parentheses override all conventions and are always performed first, from the inside out"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 2: Numerical expressions",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-02-Handout.pdf",
+     "quote": "Multiplication and division have to be done before addition and subtraction, if the formula does not contain parentheses."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 2: Numerical expressions",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-02-Handout.pdf",
+     "quote": "the multiplications and divisions are performed in order from left to right."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 2: Numerical expressions",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-02-Handout.pdf",
+     "quote": "Additions and subtractions are done after all multiplications and divisions, also from left to right"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 2: Numerical expressions",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-02-Handout.pdf",
+     "quote": "find the innermost parentheses of this kind, 2. evaluate the formula within the parentheses, 3. and continue if needed."
+    },
+    {
+     "name": "University of Nebraska-Lincoln, PreCalculus: Numbers and operations",
+     "url": "https://mathbooks.unl.edu/PreCalculus/Section-Numbers-and-Operations.html",
+     "quote": "Evaluate all exponents and roots. Perform multiplications and divisions in order from left to right. Perform additions and subtractions in order from left to right."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "box-volume",
+   "says": "The volume of a rectangular box is its length times its width times its height, all in the same unit.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Area, volume and surface area",
+     "url": "https://amsi.org.au/teacher_modules/area_volume_surface_area.html",
+     "quote": "the volume of a rectangular prism is given by the area of the base times the height, or Volume = lwh, where l and w are the length and width of the prism and h is the height."
+    },
+    {
+     "name": "NASA, Glenn Research Center, Volume",
+     "url": "https://www.grc.nasa.gov/www/k-12/airplane/volume.html",
+     "quote": "For a rectangular prism with dimensions a, b, and h the volume is the product of the three lengths"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "common-bottom",
+   "says": "To add or subtract fractions with different bottom numbers, first rewrite them as equal fractions with the same bottom.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions",
+     "url": "https://amsi.org.au/teacher_modules/fractions.html",
+     "quote": "When the denominators are different, we use equivalent fractions to express the fractions using a common denominator and then proceed exactly as before"
+    },
+    {
+     "name": "Germanna Community College, Introduction to fractions",
+     "url": "https://germanna.edu/sites/default/files/2022-03/Introduction%20to%20Fractions.pdf",
+     "quote": "The denominators of both fractions must be the same. If they are not, you must change them so that they are equal."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "multiply-fractions",
+   "says": "To multiply fractions, multiply the tops together and multiply the bottoms together.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions",
+     "url": "https://amsi.org.au/teacher_modules/fractions.html",
+     "quote": "To multiply two fractions together, multiply the two numerators together and the two denominators together"
+    },
+    {
+     "name": "Germanna Community College, Introduction to fractions",
+     "url": "https://germanna.edu/sites/default/files/2022-03/Introduction%20to%20Fractions.pdf",
+     "quote": "1) Multiply the two numerators together. The result of the multiplication is the numerator of the answer. 2) Multiply the two denominators together. The result of the multiplication is the denominator of the answer."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "divide-fractions",
+   "says": "To divide by a fraction, turn it upside down and multiply. The fraction you divide by can't be zero.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions and the index laws in algebra",
+     "url": "https://amsi.org.au/teacher_modules/fractions_and_index_law_in_algebra.html",
+     "quote": "When dividing by a fraction, multiply by its reciprocal."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions",
+     "url": "https://amsi.org.au/teacher_modules/fractions.html",
+     "quote": "The reciprocal of a fraction is the fraction obtained by swapping the numerator and denominator."
+    },
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: Properties of operations",
+     "url": "https://pressbooks-dev.oer.hawaii.edu/math111/chapter/properties-of-operations/",
+     "quote": "division by 0 is undefined"
+    },
+    {
+     "name": "Germanna Community College, Introduction to fractions",
+     "url": "https://germanna.edu/sites/default/files/2022-03/Introduction%20to%20Fractions.pdf",
+     "quote": "Copy the first fraction, change to multiplication, and flip the second fraction."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 5: Subtraction and division",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-05-Handout.pdf",
+     "quote": "In general: a ÷ b = a · 1/b for any a and non-zero b ."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "line-up-points",
+   "says": "To add or subtract decimals, line up the decimal points, so you add tenths to tenths and hundredths to hundredths.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Decimals and percentages",
+     "url": "https://amsi.org.au/teacher_modules/decimals_and_percentages.html",
+     "quote": "The decimal point in each number should be lined up one under the other. The vertical addition algorithm is shorthand for adding hundreds to hundreds, tens to tens, ones to ones, tenths to tenths, and so on."
+    },
+    {
+     "name": "Metropolitan Community College, Kansas City, Decimals and decimal operations",
+     "url": "https://mcckc.edu/tutoring/docs/blue-river/math/basic/Decimals_and_Decimal_Operations.pdf",
+     "quote": "To add or subtract decimals, write the numbers so that the decimal points are on a vertical line, placing zeros as place holders if necessary."
+    },
+    {
+     "name": "Metropolitan Community College, Kansas City, Decimals and decimal operations",
+     "url": "https://mcckc.edu/tutoring/docs/blue-river/math/basic/Decimals_and_Decimal_Operations.pdf",
+     "quote": "By placing the decimal points on a vertical line, we make sure that digits of the same place value are added or subtracted."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "times-ten-shift",
+   "says": "Multiplying by 10, 100, or 1,000 moves every digit 1, 2, or 3 places to the left of where it was. Dividing moves them to the right. It looks as if the decimal point has moved the other way.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Counting and place value",
+     "url": "https://amsi.org.au/teacher_modules/Counting_and_place_valueK-4.html",
+     "quote": "Multiplying a number by ten shifts each digit one place to the left."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Counting and place value",
+     "url": "https://amsi.org.au/teacher_modules/Counting_and_place_valueK-4.html",
+     "quote": "Dividing by ten shifts the digits one step to the right"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Decimals and percentages",
+     "url": "https://amsi.org.au/teacher_modules/decimals_and_percentages.html",
+     "quote": "Multiplying by 1000 = 10³ corresponds to moving the decimal point three places to the right and inserting zeros where necessary."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Decimals and percentages",
+     "url": "https://amsi.org.au/teacher_modules/decimals_and_percentages.html",
+     "quote": "Dividing by 1000 = 10³ corresponds to moving the decimal point three places to the left and inserting zeros if necessary."
+    },
+    {
+     "name": "Metropolitan Community College, Kansas City, Decimals and decimal operations",
+     "url": "https://mcckc.edu/tutoring/docs/blue-river/math/basic/Decimals_and_Decimal_Operations.pdf",
+     "quote": "To multiply a decimal by a power of 10 (10, 100, 1000, …), move the decimal point to the right the same number of places as there are zeros in the power of 10."
+    },
+    {
+     "name": "Metropolitan Community College, Kansas City, Decimals and decimal operations",
+     "url": "https://mcckc.edu/tutoring/docs/blue-river/math/basic/Decimals_and_Decimal_Operations.pdf",
+     "quote": "To divide by powers of 10 (10, 100, 1000, …), move the decimal point to the left the same number of places as there are zeros in the power of 10."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "multiply-decimal-places",
+   "says": "To multiply decimals, multiply them as if they were whole numbers. The answer has as many digits after the point as the two numbers have together, counting any zeros at the end.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Decimals and percentages",
+     "url": "https://amsi.org.au/teacher_modules/decimals_and_percentages.html",
+     "quote": "Ignore the decimal points and multiply the factors as if they were whole numbers. Insert a decimal point in the product so that the total number of decimal places is the same on both sides of the equation."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions and the index laws in algebra",
+     "url": "https://amsi.org.au/teacher_modules/fractions_and_index_law_in_algebra.html",
+     "quote": "Before discarding trailing zeroes, the number of decimal places in the answer equals the total number decimals places in the question."
+    },
+    {
+     "name": "Metropolitan Community College, Kansas City, Decimals and decimal operations",
+     "url": "https://mcckc.edu/tutoring/docs/blue-river/math/basic/Decimals_and_Decimal_Operations.pdf",
+     "quote": "multiply the numbers as in whole numbers. Write the decimal point in the product so that the number of decimal places in the product is the sum of the decimal places in the factors."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "divide-decimal-shift",
+   "says": "To divide by a decimal that isn't zero, multiply both numbers by 10, as many times as it takes to turn the one you're dividing by into a whole number. The answer stays the same.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions and the index laws in algebra",
+     "url": "https://amsi.org.au/teacher_modules/fractions_and_index_law_in_algebra.html",
+     "quote": "To divide by a decimal, write the calculation as a fraction, then multiply top and bottom by a power of 10 large enough to make the divisor a whole number."
+    },
+    {
+     "name": "Metropolitan Community College, Kansas City, Decimals and decimal operations",
+     "url": "https://mcckc.edu/tutoring/docs/blue-river/math/basic/Decimals_and_Decimal_Operations.pdf",
+     "quote": "Moving the decimal point the same number of decimal places in the divisor and dividend does not change the value of the quotient, because this process is the same as multiplying the numerator and denominator of a fraction by the same number."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "coordinates-order",
+   "says": "In a pair like (3, 5), the first number says how far to go across, and the second says how far to go up.",
+   "sources": [
+    {
+     "name": "Department for Education, England, Mathematics guidance: key stages 1 and 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6140b7008fa8f503ba3dc8d1/Maths_guidance_KS_1_and_2.pdf",
+     "quote": "they should still start at the origin, moving along and then up as specified by the coordinates"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 19: Lines on a plane, part 1",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-19-Handout.pdf",
+     "quote": "The horizontal line is called x-axis, the vertical line is called the y-axis."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 19: Lines on a plane, part 1",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-19-Handout.pdf",
+     "quote": "The first number is called x-coordinate, the second number is called the y-coordinate. For example, the coordinates of point A are (3, 2) , where 3 is the x-coordinate and 2 is the y-coordinate."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "equal-ratios",
+   "says": "If you multiply or divide every number in a ratio by the same number (not zero), you get an equal ratio.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Rates and ratios",
+     "url": "https://amsi.org.au/teacher_modules/rates_and_ratio.html",
+     "quote": "Two ratios are equivalent (equal ratios) if one is obtained from the other by multiplying or dividing all of the quantities by the same non-zero number."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "Two ratios a : b and c : d are equivalent if there is a number p such that c = ap and d = bp."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "unit-rate",
+   "says": "When every one is the same amount, divide the total by how many there are to find the amount for one. Then multiply to get the amount for any number.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, The unitary method",
+     "url": "https://amsi.org.au/teacher_modules/Unitary_Method.html",
+     "quote": "4 mangoes cost $12 1 mango costs $3 9 mangoes cost $27."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "The quotient a/b is the unit rate of A with respect to B, meaning for every unit of B there are a/b units of A."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "if we have equivalent ratios, we can use the unit rate to solve for desired quantities"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "percent-meaning",
+   "says": "Percent means \"out of 100\". To write a part as a percent of a whole that isn't zero, divide the part by the whole and multiply by 100.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Percentages",
+     "url": "https://amsi.org.au/teacher_modules/Percentages.html",
+     "quote": "percent means ‘out of one hundred’"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Consumer arithmetic",
+     "url": "https://amsi.org.au/teacher_modules/consumer_arithmetic.html",
+     "quote": "This is done by expressing 37 as a fraction of 50 and converting it to a percentage."
+    },
+    {
+     "name": "Department for Education, England, National curriculum: mathematics programmes of study",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+     "quote": "understand that per cent relates to ‘number of parts per 100’"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "Percent is a fraction with a denominator of 100."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "number-line-order",
+   "says": "On a number line, numbers get smaller as you go left. Negative numbers are left of zero, so the further a negative number is from zero, the smaller it is.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, The integers",
+     "url": "https://amsi.org.au/teacher_modules/Integer.html",
+     "quote": "An integer a is defined to be less than another integer b if a lies to the left of b on the number line. The symbol < is used for ‘less than’. For example, −3 < 1, −5 < 2 and −6 < 0."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "we say a is less than b, and write a < b, whenever b is to the right of a on the number line"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "Those numbers to the right of 0 are the positive numbers, and those on the left are the negative numbers."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "absolute-value",
+   "says": "The absolute value of a number is its distance from zero, so it's never negative.",
+   "sources": [
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "is the distance from the point on the line to 0. A number and its opposite have the same absolute value."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 18: Absolute value",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-18-Handout.pdf",
+     "quote": "The absolute value of a number is the distance between this number and 0 on the number line."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 18: Absolute value",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-18-Handout.pdf",
+     "quote": "The absolute value of a number is non-negative (positive or zero)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "substitute",
+   "says": "To find the value of an expression, put the number in place of the letter. A number written right next to a letter means multiply.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Algebraic expressions",
+     "url": "https://amsi.org.au/teacher_modules/Algebraic_expressions.html",
+     "quote": "the multiplication sign is omitted between letters and between a number and a letter. Thus substituting x = 2 gives 3x + 1 = 3 × 2 + 1 = 7"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 3: Variables and algebraic expressions",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-03-Handout.pdf",
+     "quote": "An algebraic expression becomes a numerical expression if we substitute (plug in) a numerical value for each variable."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 3: Variables and algebraic expressions",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-03-Handout.pdf",
+     "quote": "It is customary not to write the multiplication dot in front of a variable or parenthesis: a · b is written as ab , 2 · x is written as 2x"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "like-terms",
+   "says": "Terms are alike when they have exactly the same letters with the same powers. You can add or subtract the numbers in front of like terms. Plain numbers go together too.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Algebraic expressions",
+     "url": "https://amsi.org.au/teacher_modules/Algebraic_expressions.html",
+     "quote": "Two terms are called like terms if they involve exactly the same pronumerals and each pronumeral has the same index."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Algebraic expressions",
+     "url": "https://amsi.org.au/teacher_modules/Algebraic_expressions.html",
+     "quote": "The distributive law explains the addition and subtraction of like terms. For example: 2xy + xy = 2 × xy + 1 × xy =(2 + 1)xy = 3xy"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 10: Operations with polynomials",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-10-Handout.pdf",
+     "quote": "combine similar terms (2x³ + x³)+ (−4x² + 3x²)+ (x − 4x)+ (−1 + 2) = 3x³ − x² − 3x + 1"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 1",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch1Textbook.pdf",
+     "quote": "we can combine similar terms: “three u’s plus two u’s” is the same as “5u.”"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "distribute",
+   "says": "To multiply out a bracket, multiply every term inside by what's in front. A minus sign in front changes the sign of every term inside.",
+   "sources": [
+    {
+     "name": "Stony Brook University, MAP 103, lecture 6: Distributivity",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-06-Handout.pdf",
+     "quote": "Clear parentheses in the expression −(x − y) . Solution. −(x − y) = (−1)(x − y) = (−1)x − (−1)y = −x + y"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Algebraic expressions",
+     "url": "https://amsi.org.au/teacher_modules/Algebraic_expressions.html",
+     "quote": "Numbers obey the distributive laws for multiplication over addition and subtraction. For example: 3 × (4 + 5) = 3 × 4 + 3 × 5 7 × (6 − 3) = 7 × 6 − 7 × 3"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 6: Distributivity",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-06-Handout.pdf",
+     "quote": "Be careful in application of the formula a(b + c) = ab + ac , when a is negative! Example 1. Clear parentheses in the expression −2(x + y) . Solution. −2(x + y) = (−2)x + (−2)y = −2x − 2y ."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "same-both-sides",
+   "says": "An equation keeps the same solutions if you add or subtract the same number on both sides, or multiply or divide both sides by the same number, as long as it isn't zero.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Linear equations",
+     "url": "https://amsi.org.au/teacher_modules/Linear_equations.html",
+     "quote": "if we add a number to, or subtract a number from, the left-hand side, we do the same to the right-hand side. This maintains the equality of the two sides"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Linear equations",
+     "url": "https://amsi.org.au/teacher_modules/Linear_equations.html",
+     "quote": "we can multiply or divide both sides of an equation by the same non-zero number without changing the solutions to the equation."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "Add the same amount, 5, to both sides. This is legitimate since the values of n that make the above equation true are precisely the same values of n making the next statement true."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "triangle-area",
+   "says": "The area of a triangle is half its base times its height. The height is measured at a right angle to the base.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to measurement",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_measurement.html",
+     "quote": "so the area is half the base times the perpendicular height"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "We know that the area of a triangle is one half the product of the base times the height."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "mean",
+   "says": "To find the mean, add up all the values and divide by how many there are.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Data investigation and interpretation, year 7",
+     "url": "https://amsi.org.au/teacher_modules/Data_Investigation_and_interpretation7.html",
+     "quote": "The average or mean of the data is obtained by adding all the values of the observations and dividing by the number of observations."
+    },
+    {
+     "name": "NIST, Engineering Statistics Handbook: Measures of location",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+     "quote": "the mean is the sum of the data points divided by the number of data points"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "median",
+   "says": "The median is the middle value once the values are in order. If there's an even number of values, it's halfway between the two in the middle.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Data investigation and interpretation, year 7",
+     "url": "https://amsi.org.au/teacher_modules/Data_Investigation_and_interpretation7.html",
+     "quote": "If the number of observations is an odd number, then the median of the data is one of the values observed − the middle value with equal numbers of observation less than it and greater than it. If the number of observations is an even number, then the median of the data is taken as halfway between the two middle values"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "the median is the middle number: there are as many values below the median as there are above."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "If there is no single number in the middle of the list, the median is halfway between the two middle numbers."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "mode",
+   "says": "The mode is the value that turns up most often. There can be more than one.",
+   "sources": [
+    {
+     "name": "NIST, Engineering Statistics Handbook: Measures of location",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+     "quote": "the mode is the value of the random sample that occurs with the greatest frequency. It is not necessarily unique."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Data investigation and interpretation, year 7",
+     "url": "https://amsi.org.au/teacher_modules/Data_Investigation_and_interpretation7.html",
+     "quote": "'Modes' of data are often described as most frequently occurring values."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "says": "The range is the biggest value minus the smallest value.",
+   "sources": [
+    {
+     "name": "NIST, Engineering Statistics Handbook: Measures of scale",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+     "quote": "the range is the largest value minus the smallest value in a data set"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Data investigation and interpretation, year 7",
+     "url": "https://amsi.org.au/teacher_modules/Data_Investigation_and_interpretation7.html",
+     "quote": "But as a noun it is used to give the distance between the smallest and the largest observations. In this example, the range of the data is 1.34-0.84 = 0.5 secs."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "percent-change",
+   "says": "Percent change is the size of the change divided by the starting amount, times 100, for a starting amount above zero. After a rise of 20%, you have 120% of what you started with. After a drop of 20%, you have 80% of it.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Consumer arithmetic",
+     "url": "https://amsi.org.au/teacher_modules/consumer_arithmetic.html",
+     "quote": "Find the actual increase by subtraction, and then express the increase as a percentage of the original rainfall."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Consumer arithmetic",
+     "url": "https://amsi.org.au/teacher_modules/consumer_arithmetic.html",
+     "quote": "to increase a quantity by a% we multiply by (100 + a)%."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Consumer arithmetic",
+     "url": "https://amsi.org.au/teacher_modules/consumer_arithmetic.html",
+     "quote": "to decrease a quantity by a% we multiply by (100 − a)%."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "If a quantity grows, then the increase in the quantity, determined as a percent of the original, is the percent increase."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "If a quantity shrinks, then the decrease in the quantity, determined as a percent of the original, is the percent decrease."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "subtract-negative",
+   "says": "Subtracting a number is the same as adding its opposite. So subtracting a negative number is the same as adding the positive one.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, The integers",
+     "url": "https://amsi.org.au/teacher_modules/Integer.html",
+     "quote": "To subtract a negative number, add its opposite. For example, 7 −(−2) = 7 + 2"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "Subtraction can be viewed as adding the opposite: a − b = a + (−b)."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "sign-rules",
+   "says": "When you multiply or divide two numbers and neither is zero, the same sign gives a positive answer, and different signs give a negative one.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions and the index laws in algebra",
+     "url": "https://amsi.org.au/teacher_modules/fractions_and_index_law_in_algebra.html",
+     "quote": "The product of two positives or two negatives is positive. The product of a positive and a negative is negative."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Fractions and the index laws in algebra",
+     "url": "https://amsi.org.au/teacher_modules/fractions_and_index_law_in_algebra.html",
+     "quote": "The quotient of two positives or two negatives is positive. The quotient of a positive and a negative is negative."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "the product of two numbers with the same sign is positive, and if the numbers have opposite signs, it s negative."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 5: Subtraction and division",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-05-Handout.pdf",
+     "quote": "For example, −a/−b = a/b, because −a/−b = (−1)a/(−1)b = a/b."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 5: Subtraction and division",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-05-Handout.pdf",
+     "quote": "Another example: a/−b = a/(−1)b = 1/−1 a/b = (−1) a/b = − a/b"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "cross-multiply",
+   "says": "If two fractions are equal, a/b = c/d, then a × d = b × c. The bottom numbers can't be zero.",
+   "sources": [
+    {
+     "name": "University of Chicago, Math 162, sheet 7: The rational numbers",
+     "url": "http://www.math.uchicago.edu/~boller/IBL/M162script7.pdf",
+     "quote": "Let X = {(a, b) | a, b ∈ Z, b ≠ 0}. We define a relation ∼ on X as: (a, b) ∼ (c, d) if and only if ad = bc"
+    },
+    {
+     "name": "University of Chicago, Math 162, sheet 7: The rational numbers",
+     "url": "http://www.math.uchicago.edu/~boller/IBL/M162script7.pdf",
+     "quote": "If we think of the set X as representing the collection of all fractions whose denominators are not zero, then the relation ∼ may be thought of as representing the equivalence of two fractions."
+    },
+    {
+     "name": "University of Utah, Math 4030, The rational numbers",
+     "url": "https://www.math.utah.edu/~bertram/4030/7-Rationals.pdf",
+     "quote": "it follows that a/b ∼ c/d if and only if ad = bc. This is the cross-ratio test for equivalence of fractions."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "flip-inequality",
+   "says": "You can add or subtract the same number on both sides of an inequality, or multiply or divide both sides by the same positive number, and the sign stays the same. If you multiply or divide by a negative number, the sign turns round.",
+   "sources": [
+    {
+     "name": "Stony Brook University, MAP 103, lecture 17: Linear inequalities",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-17-Handout.pdf",
+     "quote": "Any inequality is equivalent to the inequality obtained from it by adding the same expression to both sides."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 17: Linear inequalities",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-17-Handout.pdf",
+     "quote": "subtracting the same expression from both sides of an inequality gives rise to an equivalent inequality"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 17: Linear inequalities",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-17-Handout.pdf",
+     "quote": "Any inequality is equivalent to the inequality obtained from it by multiplying both sides by the same positive number."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 17: Linear inequalities",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-17-Handout.pdf",
+     "quote": "In general, if we multiply both sides of an inequality by a negative number, we have to reverse the sign"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "if we multiply both sides of an inequality by a negative number, the direction of the inequality reverses."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "triangle-180",
+   "says": "The three angles inside a flat triangle add up to 180 degrees.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to plane geometry",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_plane_geometry.html",
+     "quote": "The sum of the angles in a triangle is 180°."
+    },
+    {
+     "name": "University of Hawaii, Mathematics for Elementary Teachers: Polygons",
+     "url": "https://pressbooks-dev.oer.hawaii.edu/math111/chapter/polygons/",
+     "quote": "the sum of the interior angles in any triangle is 180°"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "straight-line-180",
+   "says": "Angles that fit together along a straight line add up to 180 degrees.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to plane geometry",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_plane_geometry.html",
+     "quote": "Angles in a straight line add to 180°."
+    },
+    {
+     "name": "Department for Education, England, National curriculum: mathematics programmes of study",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+     "quote": "angles at a point on a straight line and half a turn (total 180°)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "right-angle-90",
+   "says": "A right angle is 90 degrees, a quarter of a full turn. If two angles make up a right angle together, they add up to 90 degrees.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to plane geometry",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_plane_geometry.html",
+     "quote": "the size of a straight-angle is 180° and the size of a right-angle is 90°."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to plane geometry",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_plane_geometry.html",
+     "quote": "Two angles that add to 90° are called complementary"
+    },
+    {
+     "name": "Department for Education, England, National curriculum: mathematics programmes of study",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+     "quote": "recognise that 2 right angles make a half-turn, 3 make three-quarters of a turn and 4 a complete turn"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "they all have measure of 90° is known as a right angle"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "vertical-angles",
+   "says": "When two straight lines cross, the angles opposite each other are equal.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to plane geometry",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_plane_geometry.html",
+     "quote": "Vertically opposite angles are equal."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "Vertical angles are equal, since they are both supplementary to the same angle."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "full-turn-360",
+   "says": "A full turn around a point is 360 degrees, so the angles around a point add up to 360.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to plane geometry",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_plane_geometry.html",
+     "quote": "Angles in a revolution add to 360°."
+    },
+    {
+     "name": "Department for Education, England, National curriculum: mathematics programmes of study",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+     "quote": "angles at a point and 1 whole turn (total 360°)"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "A full circle rotation around a point is assigned the measure of 360°."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "corresponding-angles",
+   "says": "When a line crosses two parallel lines, the angles in matching spots at each crossing are equal.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to plane geometry",
+     "url": "https://amsi.org.au/teacher_modules/introduction_to_plane_geometry.html",
+     "quote": "Corresponding angles formed from parallel lines are equal."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 10",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch10Textbook.pdf",
+     "quote": "If two lines are parallel, and a third line L cuts across both, then corresponding angles at the points of intersection have the same measure."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "circle-circumference",
+   "says": "The distance around a circle is 2 × pi × the radius. The radius is half the diameter.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, The circle",
+     "url": "https://amsi.org.au/teacher_modules/the_circle.html",
+     "quote": "Since the diameter is twice the radius, we can also write C = 2πr, where r is the radius of the circle."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "In fact, we have A = πr² and C = 2πr, where π is the area (in square units) of a circle of radius 1 unit."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "circle-area",
+   "says": "The area of a circle is pi × the radius × the radius.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, The circle",
+     "url": "https://amsi.org.au/teacher_modules/the_circle.html",
+     "quote": "the well-known formula for the area of a circle A =πr², given that C = 2πr"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "Thus we get this formula for the area A of a circle in terms of its radius r: A = πr²."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "probability",
+   "says": "When every outcome is equally likely, the probability of something is the number of ways it can happen divided by the number of possible outcomes.",
+   "sources": [
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "the probability of an event, in an experiment where all outcomes are equally likely, can be expressed as follows: Number of Outcomes in the Event Number of Possible Outcomes"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Chance, year 9",
+     "url": "https://amsi.org.au/teacher_modules/Chance_year_9.html",
+     "quote": "for a list of equally-likely disjoint events, the probability of one of a number of them occurring is given by (number of possibilities of interest)/(total number of equally-likely events)."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "power-meaning",
+   "says": "A power is repeated multiplying. The small raised number says how many times the big number is used, so 3⁴ = 3 × 3 × 3 × 3. That's for a whole-number power of 1 or more.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Multiples, factors and powers",
+     "url": "https://amsi.org.au/teacher_modules/Multiples_factors_and_powers.html",
+     "quote": "3 × 3 × 3 × 3 = 3⁴ (read as ‘3 to the power 4’ or as ‘3 to the 4th’)"
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 7: Powers",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-07-Handout.pdf",
+     "quote": "Here x is any number and n is a positive integer. Examples. x⁴ = x · x · x · x 10² = 10 · 10 = 100"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "square-root-meaning",
+   "says": "The square root of a number that's zero or above is the number, also zero or above, that gives it when multiplied by itself. So the square root of 25 is 5.",
+   "sources": [
+    {
+     "name": "Stony Brook University, MAP 103, lecture 24: Radicals",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-24-Handout.pdf",
+     "quote": "The principal square root of a is a non-negative number b such that b² = a ."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Surds",
+     "url": "https://amsi.org.au/teacher_modules/Surds.html",
+     "quote": "we always mean the positive square root, 3 and not the negative square root −3"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Parent manual, grade 8, chapter 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch7Parent_Manual.pdf",
+     "quote": "To find the square root of a number, find a number that when multiplied by itself equals the given number."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "power-product",
+   "says": "To multiply powers of the same number, add the powers. This works for negative powers too, as long as the number isn't zero.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Multiples, factors and powers",
+     "url": "https://amsi.org.au/teacher_modules/Multiples_factors_and_powers.html",
+     "quote": "To multiply powers of the same base, add the indices."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Indices and logarithms",
+     "url": "https://amsi.org.au/teacher_modules/Indices_and_logarithms.html",
+     "quote": "Note that all the earlier index laws also hold for negative indices."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 8: Power rules",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-08-Handout.pdf",
+     "quote": "We see that in all cases, xⁿ · xᵐ = xⁿ⁺ᵐ"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "power-quotient",
+   "says": "To divide powers of the same number, subtract the powers. This works for negative powers too. The number can't be zero.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Multiples, factors and powers",
+     "url": "https://amsi.org.au/teacher_modules/Multiples_factors_and_powers.html",
+     "quote": "To divide powers of the same base, subtract the indices."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Indices and logarithms",
+     "url": "https://amsi.org.au/teacher_modules/Indices_and_logarithms.html",
+     "quote": "Note that all the earlier index laws also hold for negative indices."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 8: Power rules",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-08-Handout.pdf",
+     "quote": "xⁿ/xᵐ = xⁿ⁻ᵐ This formula is valid for any integers n, m ."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "power-of-power",
+   "says": "To raise a power to another power, keep the number and multiply the powers. This works for every whole-number power, negative ones too, as long as the number isn't zero.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Multiples, factors and powers",
+     "url": "https://amsi.org.au/teacher_modules/Multiples_factors_and_powers.html",
+     "quote": "To raise a power to a power, multiply the indices."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Indices and logarithms",
+     "url": "https://amsi.org.au/teacher_modules/Indices_and_logarithms.html",
+     "quote": "Note that all the earlier index laws also hold for negative indices."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 8: Power rules",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-08-Handout.pdf",
+     "quote": "(xⁿ)ᵐ = xⁿᵐ This formula is valid for any integers n, m ."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "negative-power",
+   "says": "A negative power means 1 divided by the same number to the positive power, so 2⁻³ = 1/2³. The number can't be zero.",
+   "sources": [
+    {
+     "name": "Stony Brook University, MAP 103, lecture 7: Powers",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-07-Handout.pdf",
+     "quote": "We define x⁰ = 1 for any non-zero x and x⁻ⁿ = 1/xⁿ for any non-zero x and any positive integer n ."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 8",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch8Textbook.pdf",
+     "quote": "We can’t divide by zero, so 0 to a negative exponent doesn’t make sense."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 8",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch8Textbook.pdf",
+     "quote": "So, we take this as the definition of negative exponents: x⁻ᵖ = 1/xᵖ"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "scientific-notation",
+   "says": "In scientific notation, a number that isn't zero is written as a number from 1 up to, but not including, 10, times 10 to a whole-number power, which can be negative. A negative number keeps its minus sign in front.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Indices and logarithms",
+     "url": "https://amsi.org.au/teacher_modules/Indices_and_logarithms.html",
+     "quote": "moving the decimal point to just after the first non-zero digit and multiplying by an appropriate power of 10 to recover the original number"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 8",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch8Textbook.pdf",
+     "quote": "A number is said to be written in normalized scientific notation if it is given in the form a × 10ⁿ, where a is a number whose absolute value is greater than or equal to 1 and strictly less than 10 and n is an integer."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "root-product",
+   "says": "For numbers that aren't negative, the square root of a times the square root of b is the square root of a × b.",
+   "sources": [
+    {
+     "name": "Stony Brook University, MAP 103, lecture 24: Radicals",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-24-Handout.pdf",
+     "quote": "Let a, b be non-negative numbers. Then √a √b = √(ab)"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Parent manual, grade 8, chapter 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch7Parent_Manual.pdf",
+     "quote": "Examples: √8 = √(4 ∙ 2) = √4 ∙ √2 = 2√2 √40 = √(4 ∙ 10) = √4 ∙ √10 = 2√10"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "slope-rise-run",
+   "says": "Slope is the rise divided by the run: the change in y divided by the change in x. Take the points in the same order for both. The change in x can't be zero.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to coordinate geometry",
+     "url": "https://amsi.org.au/teacher_modules/Introduction_to_coordinate_geometry.html",
+     "quote": "rise is the change in the y-values as you move from A to B and run is the change in the x-values as you move from A to B."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 2",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch2Textbook.pdf",
+     "quote": "the slope is the signed quotient of the length of the vertical leg by the length of the horizontal leg."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 2",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch2Textbook.pdf",
+     "quote": "have to be taken in the same order: if we subtract the y value of P from that of Q, we must subtract the x value of P from that of Q."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 2",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch2Textbook.pdf",
+     "quote": "For a vertical line, the denominator in the quotient is zero, so the slope is not defined."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "slope-intercept",
+   "says": "A straight line that isn't vertical can be written y = mx + b. Here m is the slope, and b is where the line crosses the y-axis.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to coordinate geometry",
+     "url": "https://amsi.org.au/teacher_modules/Introduction_to_coordinate_geometry.html",
+     "quote": "the line in the cartesian plane with gradient m and y-intercept c has equation y = mx + c"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to coordinate geometry",
+     "url": "https://amsi.org.au/teacher_modules/Introduction_to_coordinate_geometry.html",
+     "quote": "The y-intercept of a line is the point at which it crosses the y-axis."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 20: Lines on a plane, part 2",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-20-Handout.pdf",
+     "quote": "Any non-vertical line can be described by the equation y = mx + b ."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 20: Lines on a plane, part 2",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-20-Handout.pdf",
+     "quote": "The coefficient b in the equation y = mx+b shows where the line meets the y-axis."
+    },
+    {
+     "name": "Stony Brook University, MAP 103, lecture 20: Lines on a plane, part 2",
+     "url": "https://www.math.stonybrook.edu/Videos/MAP103Online/Handouts/Lecture-20-Handout.pdf",
+     "quote": "The coefficient m in the equation y =mx + b is called the slope of the line."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "cylinder-volume",
+   "says": "The volume of a cylinder is the area of its circular base times its height.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Area, volume and surface area",
+     "url": "https://amsi.org.au/teacher_modules/area_volume_surface_area.html",
+     "quote": "we will take the formula for the volume of a cylinder to be the area of the circular base times the height"
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 8",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch8Textbook.pdf",
+     "quote": "the product of the area of the base with the height"
+    },
+    {
+     "name": "Brown University, Thomas Banchoff, Beyond the Third Dimension, chapter 2",
+     "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter2/section02.html",
+     "quote": "the volume of a cylinder or prism is the area of the base multiplied by the height"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "cone-volume",
+   "says": "The volume of a cone is a third of the volume of the cylinder with the same base and height.",
+   "sources": [
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 8",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch8Textbook.pdf",
+     "quote": "The volume of a right circular cone is one-third the product of the area of the base and the height."
+    },
+    {
+     "name": "Brown University, Thomas Banchoff, Beyond the Third Dimension, chapter 2",
+     "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter2/section02.html",
+     "quote": "the volume of a cylinder or prism is the area of the base multiplied by the height, and the volume of a cone or pyramid is one-third the volume of the corresponding cylinder or prism."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "pythagoras",
+   "says": "In a triangle with a right angle, the square of the longest side equals the squares of the other two sides added together.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Pythagoras' theorem",
+     "url": "https://amsi.org.au/teacher_modules/pythagoras_theorem.html",
+     "quote": "The square of the hypotenuse of a right-angled triangle is equal to the sum of the squares of the lengths of the other two sides."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 8, chapter 10",
+     "url": "https://www.uen.org/emedia/resources/MSM/8Ch10Textbook.pdf",
+     "quote": "a² + b² = c² for a right triangle whose leg lengths are a and b and whose hypotenuse is of length c"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "multiply-chances",
+   "says": "To find the chance that two things both happen, multiply the chance of the first by the chance of the second once the first has happened. If the first can't happen, the chance of both is zero.",
+   "sources": [
+    {
+     "name": "MIT, Jeremy Orloff and Jonathan Bloom, Introduction to Probability and Statistics, class 3",
+     "url": "https://math.mit.edu/~dav/05.dir/class3-prep.pdf",
+     "quote": "The following formula is called the multiplication rule. P (A ∩ B) = P (A|B) · P (B)."
+    },
+    {
+     "name": "Dartmouth College, Charles Grinstead and J. Laurie Snell, Introduction to Probability",
+     "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+     "quote": "If 8/10 of the customers choose soup and then 1/2 of these choose meat, a proportion 8/10 · 1/2 = 4/10 of the customers choose soup and then meat. This suggests choosing our probability distribution for each path through the tree to be the product of the probabilities at each of the stages along the path."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "add-chances",
+   "says": "If two things can't both happen at once, the chance that one or the other happens is their chances added together.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Chance, year 8",
+     "url": "https://amsi.org.au/teacher_modules/Chance_year_8.html",
+     "quote": "As the two regions do not overlap, the chance of winning the holiday in either Queensland or Victoria is the sum of these two"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Chance, year 8",
+     "url": "https://amsi.org.au/teacher_modules/Chance_year_8.html",
+     "quote": "The above examples are all of events where, if one happens, the other(s) cannot happen. They have no overlap. Such events are called disjoint or mutually exclusive events."
+    },
+    {
+     "name": "MIT, Jeremy Orloff and Jonathan Bloom, Introduction to Probability and Statistics, class 2",
+     "url": "https://math.mit.edu/~dav/05.dir/class2-prep.pdf",
+     "quote": "Rule 2. If L and R are disjoint then P (L∪R) = P (L) + P (R)."
+    },
+    {
+     "name": "University of Utah Middle School Math Project, Mathematical Foundations, grade 7",
+     "url": "https://www.uen.org/emedia/resources/MSM/7-Mathematical-Foundations-Complete.pdf",
+     "quote": "Two events are mutually exclusive if they have no outcomes in common."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "factor-pair",
+   "says": "To factor x² plus a number of x plus a last number, find two numbers that multiply to the last number and add to the middle one. If there's a number in front of x², multiply it by the last number first, find two numbers with that product and the middle sum, split the middle term with them, and take out the shared bracket.",
+   "sources": [
+    {
+     "name": "University of Houston, Math 1300 notes, section 4.3",
+     "url": "https://www.math.uh.edu/~irina/MATH1300/Notes1300/1300S43.pdf",
+     "quote": "Find two numbers that multiply together to give ac but add up to give b. Keep the signs of a, b, and c with the numbers."
+    },
+    {
+     "name": "University of Nebraska-Lincoln, PreCalculus, Factoring Trinomials",
+     "url": "https://mathbooks.unl.edu/PreCalculus/Factoring-Trinomials.html",
+     "quote": "can be replaced with two terms with coefficients whose sum is b and whose product is ac"
+    },
+    {
+     "name": "University of Nebraska-Lincoln, PreCalculus, Factoring Trinomials",
+     "url": "https://mathbooks.unl.edu/PreCalculus/Factoring-Trinomials.html",
+     "quote": "This substitution results in an equivalent expression with four terms that can be factored by grouping."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Factorisation",
+     "url": "https://amsi.org.au/teacher_modules/Factorisation.html",
+     "quote": "two numbers that add to give 5 and multiply to give 6. The numbers 3 and 2 work. Step 3 Use these numbers to split the middle term and factor in pairs."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "difference-of-squares",
+   "says": "One square minus another always factors into two brackets: the difference of the two things being squared, times their sum. So a² − b² = (a − b)(a + b).",
+   "sources": [
+    {
+     "name": "West Texas A&M University, Virtual Math Lab, Factoring Polynomials",
+     "url": "https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/col_alg_tut7_factor.htm",
+     "quote": "When you have the difference of two bases being squared, it factors as the product of the sum and difference of the bases that are being squared."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Factorisation",
+     "url": "https://amsi.org.au/teacher_modules/Factorisation.html",
+     "quote": "Hence the difference between the squares of two numbers equals their sum times their difference."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "zero-product",
+   "says": "A product is zero only when at least one of the things being multiplied is zero.",
+   "sources": [
+    {
+     "name": "West Texas A&M University, Virtual Math Lab, Quadratic Equations",
+     "url": "https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/col_alg_tut17_quad.htm",
+     "quote": "0 is our magic number because the only way a product can become 0 is if at least one of its factors is 0."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Algebra review",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Algebrareview1a.pdf",
+     "quote": "if the product of two numbers is zero, then at least one of these numbers must be zero. That is, if AB = 0, then A = 0 or B = 0."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "quadratic-formula",
+   "says": "The solutions of ax² + bx + c = 0, when a isn't 0, are x = (−b ± √(b² − 4ac)) / (2a). Everything on top is divided by 2a.",
+   "sources": [
+    {
+     "name": "University of Minnesota, Quadratic Formula activity (on the page, everything from −b to 4ac sits over 2a)",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/230/2019/07/5e-Quadratic-Formula.pdf",
+     "quote": "The solutions to the equation ax² + bx + c = 0 are given by the quadratic formula x = −b ± √ b² − 4ac 2a"
+    },
+    {
+     "name": "University of Illinois, Office for Mathematics, Science, and Technology Education, Quadratic Formula",
+     "url": "https://mste.illinois.edu/exner/ncsa/quad",
+     "quote": "Formula 1: x= -b ± √ b²-4ac Over 2a"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Algebra review",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Algebrareview1a.pdf",
+     "quote": "The general form of a quadratic equation is ax² + bx + c = 0, where a,b,c are given numbers with a ≠ 0."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "composition",
+   "says": "f(g(x)) means you work out g(x) first, then put that answer into f.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "given two functions f (x) and g(x) we form a new function f (g(x)) by evaluating y = g(x) and then evaluating f (y) = f (g(x))"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Functions II",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Functions22c.pdf",
+     "quote": "applying one function h to a real number and then applying another function g to the image. The result of this is called the composite or the composition of the two functions h and g"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "inverse-function",
+   "says": "A function has an inverse on its range if different inputs give different outputs. The inverse gets you back to the original input. Write y for the output, swap x and y, and solve for y.",
+   "sources": [
+    {
+     "name": "West Texas A&M University, Virtual Math Lab, Inverse Functions",
+     "url": "https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/col_alg_tut32b_inverfun.htm",
+     "quote": "Replace f(x) with y. Step 2: Interchange x with y. Step 3: Solve for y. If this y is a function, it is the inverse of the original function."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Functions II",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Functions22c.pdf",
+     "quote": "the function g is the inverse of f if f (g (x)) = x, for all x, and g ( f (x)) = x, for all x"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "arithmetic-sequence",
+   "says": "In an arithmetic sequence you add the same number every time. Term n is the first term plus n − 1 of those steps.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Sequences and series",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Sequences1d.pdf",
+     "quote": "each term is obtained from the preceding one by adding a constant, called the common difference"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Sequences and series",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Sequences1d.pdf",
+     "quote": "the formula for the nth term of an arithmetic sequence is an = a + (n − 1)d"
+    },
+    {
+     "name": "University of Kentucky, Ma 162, Understanding Annuities (its algebra review)",
+     "url": "https://www.ms.uky.edu/~sohum/ma162/fa_10/lectures/lec11alt.pdf",
+     "quote": "This is a sequence which has a starting number a and successive numbers are obtained by adding a number d (called the common difference.) Thus, its n-th term is a + (n − 1)d."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "geometric-sequence",
+   "says": "In a geometric sequence you multiply by the same number every time. Term n is the first term times that number to the power n − 1.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Sequences and series",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Sequences1d.pdf",
+     "quote": "each term is obtained from the preceding one by multiplying by a constant, called the common ratio"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Sequences and series",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Sequences1d.pdf",
+     "quote": "the formula for the nth term of a geometric sequence is an = arⁿ⁻¹"
+    },
+    {
+     "name": "University of Kentucky, Ma 162, Understanding Annuities (its algebra review)",
+     "url": "https://www.ms.uky.edu/~sohum/ma162/fa_10/lectures/lec11alt.pdf",
+     "quote": "The geometric progression has a starting number a and successive terms are obtained by multiplying by a common ratio r. Thus, its n-th term is ar⁽ⁿ⁻¹⁾."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "exponential-growth",
+   "says": "Growing by the same percent each year means multiplying by the same number each year: 1 plus the percent written as a decimal. Each year's percent is taken on the new amount. Doubling n times multiplies by 2 to the power n, and halving n times divides by 2 to the power n.",
+   "sources": [
+    {
+     "name": "University of Nebraska-Lincoln, PreCalculus, Compound Growth",
+     "url": "https://mathbooks.unl.edu/PreCalculus/Compound-Growth.html",
+     "quote": "At the end of each year, we multiply the old balance by another factor of 1.05 to get the new amount."
+    },
+    {
+     "name": "University of Houston, Math 1311 notes, section 4.1",
+     "url": "https://www.math.uh.edu/~irina/MATH1311/Notes1311/1311S41_notes.pdf",
+     "quote": "For an exponential function that has a constant percent change r (in decimal form), the corresponding growth/decay factor for the function is: a = 1 + r (for growth) or a = 1 – r (for decay)"
+    },
+    {
+     "name": "University of Houston, Math 1311 notes, section 4.1",
+     "url": "https://www.math.uh.edu/~irina/MATH1311/Notes1311/1311S41_notes.pdf",
+     "quote": "If the growth or decay factor for 1 period of time is a, then the growth or decay factor for k periods is aᵏ"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Indices and logarithms",
+     "url": "https://amsi.org.au/teacher_modules/Indices_and_logarithms.html",
+     "quote": "Suppose that a culture initially contains 1000 bacteria and that this number doubles each hour. Thus, after one hour there are 1000 × 2 bacteria two hours there are 1000 × 2 × 2"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "log-meaning",
+   "says": "For a positive number and a positive base other than 1, the log is the power you raise the base to, to get that number.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "logq(Y) is the power to which you have to raise q to get Y"
+    },
+    {
+     "name": "University of Connecticut, Math 115 slides",
+     "url": "https://www2.math.uconn.edu/~stein/math115/Slides/math115-190notes.pdf",
+     "quote": "logb x is the power which b must be raised to in order to obtain x"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "half-power",
+   "says": "Raising a number to the power 1/2 means taking its square root. The number can't be negative, and the answer isn't negative either.",
+   "sources": [
+    {
+     "name": "University of Minnesota, Algebra, Topic 1.8, Rational Exponents",
+     "url": "https://open.lib.umn.edu/algebra/chapter/topic-1-8-rational-exponents/",
+     "quote": "the exponent 1/2 denotes the positive square root"
+    },
+    {
+     "name": "University of Minnesota, Rational Exponents",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/230/2020/06/Rational-Exponents-script.pdf",
+     "quote": "Since two copies of 9¹⁄² multiply to make 9, then 9¹⁄² = 3. In other words, 9¹⁄² = √ 9."
+    },
+    {
+     "name": "West Texas A&M University, Virtual Math Lab, Rational Exponents",
+     "url": "https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/col_alg_tut5_ratexp.htm",
+     "quote": "Rewrite exponent 1/2 as a square root"
+    },
+    {
+     "name": "University of Minnesota, Rational Exponents",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/230/2020/06/Rational-Exponents-script.pdf",
+     "quote": "We will not try to take roots of negative numbers, and we will not use negative numbers as answers."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "log-product",
+   "says": "When the bases match, adding the logs of two numbers above zero gives the log of their product.",
+   "sources": [
+    {
+     "name": "West Texas A&M University, Virtual Math Lab, Logarithmic Properties",
+     "url": "https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/col_alg_tut44_logprop.htm",
+     "quote": "another way to write the log of a product is to take the log of the first base and add it to the log of the second base"
+    },
+    {
+     "name": "University of Connecticut, Math 115 slides",
+     "url": "https://www2.math.uconn.edu/~stein/math115/Slides/math115-190notes.pdf",
+     "quote": "logb(xy) = logb x + logb y (The log of a product equals the sum of the logs.)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "log-quotient",
+   "says": "When the bases match, subtracting one log from another gives the log of the first number divided by the second. Both numbers have to be above zero.",
+   "sources": [
+    {
+     "name": "West Texas A&M University, Virtual Math Lab, Logarithmic Properties",
+     "url": "https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/col_alg_tut44_logprop.htm",
+     "quote": "another way to write the log of a quotient is to take the log of the numerator and subtract the log of the denominator"
+    },
+    {
+     "name": "University of Connecticut, Math 115 slides",
+     "url": "https://www2.math.uconn.edu/~stein/math115/Slides/math115-190notes.pdf",
+     "quote": "(The log of a quotient equals the difference of the logs.)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "log-power",
+   "says": "A number multiplying a log can move inside as a power, and a power inside can come out in front, as long as the number being raised is above zero.",
+   "sources": [
+    {
+     "name": "West Texas A&M University, Virtual Math Lab, Logarithmic Properties",
+     "url": "https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/col_alg_tut44_logprop.htm",
+     "quote": "whenever you have a 2nd exponent inside the log - remember the log itself is an exponent - then you can pull it out front and multiply it times the log"
+    },
+    {
+     "name": "University of Connecticut, Math 115 slides",
+     "url": "https://www2.math.uconn.edu/~stein/math115/Slides/math115-190notes.pdf",
+     "quote": "(The log of something to a power is the power times the log.)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "trig-ratios",
+   "says": "For either acute angle in a right triangle, sine is opposite leg over hypotenuse, cosine is adjacent leg over hypotenuse, and tangent is opposite leg over adjacent leg.",
+   "sources": [
+    {
+     "name": "NASA, Glenn Research Center, Sine, Cosine, and Tangent",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/sine-cosine-tangent/",
+     "quote": "the ratio of the opposite side of a right triangle to the hypotenuse the sine"
+    },
+    {
+     "name": "NASA, Glenn Research Center, Sine, Cosine, and Tangent",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/sine-cosine-tangent/",
+     "quote": "The ratio of the adjacent side of a right triangle to the hypotenuse is called the cosine"
+    },
+    {
+     "name": "NASA, Glenn Research Center, Sine, Cosine, and Tangent",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/sine-cosine-tangent/",
+     "quote": "the ratio of the opposite side to the adjacent side is called the tangent"
+    },
+    {
+     "name": "University of Minnesota, The Geometry of Right Triangles",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2018/08/Geometry-of-Right-Triangles-script.pdf",
+     "quote": "The sine of angle A is the length of the leg opposite angle A divided by the length of the hypotenuse."
+    },
+    {
+     "name": "University of Minnesota, The Geometry of Right Triangles",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2018/08/Geometry-of-Right-Triangles-script.pdf",
+     "quote": "The cosine of angle A is the length of the leg adjacent to the angle divided by the length of the hypotenuse."
+    },
+    {
+     "name": "University of Minnesota, The Geometry of Right Triangles",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2018/08/Geometry-of-Right-Triangles-script.pdf",
+     "quote": "The tangent of angle A is the length of the leg opposite angle A divided by the length of the leg adjacent to angle A."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "radians",
+   "says": "Half a turn is 180 degrees, and it's also pi radians. So 180 degrees equals pi radians.",
+   "sources": [
+    {
+     "name": "University of Minnesota, Radian Measure",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2018/09/Radian-Measure-script.pdf",
+     "quote": "It may be simpler to use the half-circle conversion, that π radians is 180◦."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Trigonometric functions and circular measure",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Trigonometryfunctions2d.pdf",
+     "quote": "we have the conversion formula 360◦ = 2π radians or, equivalently, 180◦ = π radians"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "arc-length",
+   "says": "When the angle is in radians, the length of an arc is the radius times the angle.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "For a circle of radius r and angle of θ radians: • Arc length L(θ) = rθ."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, The calculus of trigonometric functions",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/CalculusTrigonometric3g.pdf",
+     "quote": "the arc length 𝓁 of a sector of a circle of radius r , containing an angle θ (in radians), is given by 𝓁 = r θ"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "special-angle-values",
+   "says": "Sin 30° and cos 60° are both 1/2, and tan 45° is 1. On the unit circle, cosine is the first coordinate and sine is the second, so 0°, 90°, 180°, and 270° can be read off the points (1, 0), (0, 1), (−1, 0), and (0, −1).",
+   "sources": [
+    {
+     "name": "University of Minnesota, The Unit Circle, Part II (slides)",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2018/09/Trim-Unit-Circle-Part-II.pdf",
+     "quote": "sin 5π/6 = 1/2 sin 30◦ = 1/2 sin 11π/6 = − 1/2"
+    },
+    {
+     "name": "University of Minnesota, The Unit Circle, Part II (slides)",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2018/09/Trim-Unit-Circle-Part-II.pdf",
+     "quote": "cos 60◦ = 1/2 cos 2π/3 = − 1/2 sin 300◦ = − √3/2 cos 120◦ = − 1/2"
+    },
+    {
+     "name": "University of Minnesota, The Unit Circle, Part II (script)",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2018/09/Unit-Circle-Pt-II-script.pdf",
+     "quote": "The cosine of an angle is the x-coordinate of the corresponding point, shown here in blue, and the sine of an angle is the y-coordinate of the corresponding point"
+    },
+    {
+     "name": "University of Minnesota, The Unit Circle, Part II (script)",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2018/09/Unit-Circle-Pt-II-script.pdf",
+     "quote": "The 45 − 45 − 90 triangle has two legs, each with length √2/2."
+    },
+    {
+     "name": "University of Houston, Unit Circle Trigonometry",
+     "url": "https://online.math.uh.edu/MiddleSchool/Modules/Module_4_Geometry_Spatial/Content/UnitCircleTrigonometry-TEXT.pdf",
+     "quote": "Angle Coordinates 0º (1, 0) 90º (0, 1) 180º (-1, 0) 270º (0, -1)"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Trigonometric functions and circular measure",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Trigonometryfunctions2d.pdf",
+     "quote": "and sin210◦ = −sin30◦ = − 1/2 . Hence tan210◦ = tan30◦"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Trigonometric functions and circular measure",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Trigonometryfunctions2d.pdf",
+     "quote": "Since cos60◦ = 1/2, the related angle is 60◦"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Trigonometric functions and circular measure",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Trigonometryfunctions2d.pdf",
+     "quote": "the cosine of θ is defined to be the x-coordinate of the point P on the unit circle • the sine of θ is defined to be the y-coordinate of the point P on the unit circle"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Introductory trigonometry",
+     "url": "https://amsi.org.au/teacher_modules/Introductory_trigonometry.html",
+     "quote": "The equal angles are each 45°. Therefore tan 45° = 1."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "reference-angle",
+   "says": "For an angle whose terminal side is off the axes, use the acute angle it makes with the x-axis. Sine, cosine, and tangent have the same magnitudes as for that reference angle. The quadrant gives their signs.",
+   "sources": [
+    {
+     "name": "University of Utah, Math 1060 lecture notes",
+     "url": "https://www.math.utah.edu/lectures/math1060New/4PreNotes.pdf",
+     "quote": "The values of the trigonometric functions of an angle, if they exist, are the same, up to a sign, as the corresponding trigonometric functions of the reference angle."
+    },
+    {
+     "name": "University of Utah, Math 1060 lecture notes",
+     "url": "https://www.math.utah.edu/lectures/math1060New/4PreNotes.pdf",
+     "quote": "The sign, + or –, is determined by the quadrant in which the terminal side of θ lies."
+    },
+    {
+     "name": "Cornell University, Math 1110, Trigonometry Review",
+     "url": "https://pi.math.cornell.edu/~goldberg/Math1110/TrigReview.pdf",
+     "quote": "The reference angle of a non-square angle θ is the acute angle formed between the x-axis and the ray from the origin"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Trigonometric functions and circular measure",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Trigonometryfunctions2d.pdf",
+     "quote": "find the related angle • obtain the sign of the ratio by noting the quadrant • evaluate the trigonometric ratio of the related angle and attach the appropriate sign"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "law-of-cosines",
+   "says": "In any triangle, c² = a² + b² − 2ab cos C, where C is the angle between sides a and b, and c is the side across from it.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "if a triangle has sides of length a, b and c and the angle opposite the side of length c is γ, then c² = a² + b² − 2ab cos γ"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Trigonometric functions and circular measure",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Trigonometryfunctions2d.pdf",
+     "quote": "c² = a² + b² − 2ab cosC , where C is the angle opposite the side c"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "counting-principle",
+   "says": "When you make one choice after another, and the number of options at each step doesn't depend on what you picked before, multiply the numbers of options.",
+   "sources": [
+    {
+     "name": "UC Berkeley, Philip Stark, SticiGui, Counting",
+     "url": "https://www.stat.berkeley.edu/~stark/SticiGui/Text/counting.htm",
+     "quote": "the entire set of k choices or trials has n1 × n2 × n3 × … × nk possible outcomes. (The numbers n1, n2, n3, …, nk cannot depend on which outcomes actually occur.)"
+    },
+    {
+     "name": "West Texas A&M University, Virtual Math Lab, Fundamental Counting Principle",
+     "url": "https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/col_alg_tut55_count.htm",
+     "quote": "Basically you multiply the number of possibilities each event of the task can occur."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "combinations",
+   "says": "To count groups of k things from n when order doesn't matter, count the ordered picks (n, then one fewer each time), and divide by the number of ways to order k things.",
+   "sources": [
+    {
+     "name": "UC Berkeley, Philip Stark, SticiGui, Counting",
+     "url": "https://www.stat.berkeley.edu/~stark/SticiGui/Text/counting.htm",
+     "quote": "the number of combinations of n things taken k at a time is the number of permutations of n things taken k at a time, divided by the number of permutations of k things (which is k!)"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, The binomial theorem",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Thebinomialtheorem1c.pdf",
+     "quote": "Similarly, any group of three letters can be arranged in six ways. The number of permutations of three letters chosen from five letters is ⁵P₃ = 5×4×3 = 60."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "standard-deviation",
+   "says": "For the standard deviation of a whole group, find the mean, square each value's distance from it, average those squares by dividing by how many values there are, and take the square root.",
+   "sources": [
+    {
+     "name": "UC Berkeley, Philip Stark, SticiGui, Measures of Location and Spread",
+     "url": "https://www.stat.berkeley.edu/~stark/SticiGui/Text/location.htm",
+     "quote": "and finally, find the rms of the list of deviations from the mean (the square-root of the average of the squares of the deviations)."
+    },
+    {
+     "name": "National Center for Education Statistics, Standard Deviation",
+     "url": "https://nces.ed.gov/nationsreportcard/NDEHelp/WebHelp/standard_deviation.htm",
+     "quote": "it is the square root of the average squared deviation of scores about their arithmetic mean"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "sample-deviation",
+   "says": "For a sample of at least two values, add the squared distances from the sample mean, divide by one less than the number of values, then take the square root.",
+   "sources": [
+    {
+     "name": "Yale University, Statistics 101 course notes, Numerical Summaries",
+     "url": "http://www.stat.yale.edu/Courses/1997-98/101/numsum.htm",
+     "quote": "The variance s² is calculated by summing the squared distances from each value to the mean of the values, then dividing by one fewer than the number of observations. The standard deviation s is the square root of the variance."
+    },
+    {
+     "name": "Duke University, Robert Nau, Most of what you need to remember about basic statistics",
+     "url": "https://people.duke.edu/~rnau/Review_of_basic_statistics_and_the_mean_model_for_forecasting--Robert_Nau.pdf",
+     "quote": "The sample variance s² is the average squared deviation from the sample mean, except with a factor of n−1 rather than n in the denominator: The sample standard deviation is the square root of the sample variance"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "polygon-angle-sum",
+   "says": "The inside angles of a polygon with n sides add up to (n − 2) × 180 degrees. If no corner points inward, you can see why: lines from one corner cut it into n − 2 triangles.",
+   "sources": [
+    {
+     "name": "Cornell University, Polygons in the Plane",
+     "url": "https://pi.math.cornell.edu/%7Emec/Summer2009/Amarshall/page3f.html",
+     "quote": "Thus (n-2) triangles cover the n-gon, so the n-gon will have a sum of interior angles equal to 180(n-2) degrees."
+    },
+    {
+     "name": "Cornell University, Polygons in the Plane",
+     "url": "https://pi.math.cornell.edu/%7Emec/Summer2009/Amarshall/page3f.html",
+     "quote": "We can do this by picking one specific corner and drawing lines from the corner to each of the other corners."
+    },
+    {
+     "name": "MIT, 6.042 lecture notes, lecture 3",
+     "url": "https://courses.csail.mit.edu/6.042/past-devel/archive/spring00/archive/lectures/L03.pdf",
+     "quote": "The sum of the interior angles in any n-sided convex polygon is exactly (n − 2)180 degrees"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "similar-triangles",
+   "says": "Similar triangles have the same shape, so one is a scaled copy of the other. Every side is the same number of times as long as the matching side.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Scale drawings and similarity",
+     "url": "https://amsi.org.au/teacher_modules/Scale_drawings_and_similarity.html",
+     "quote": "Any two figures that have the same shape are similar. Matching angles in similar figures are equal, but matching lengths in two similar figures are all in the same ratio."
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "(AAA — angle angle angle) The angles of T1 are the same as the angles of T2. • (SSS — side side side) The ratios of the side lengths are the same."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "limit-meaning",
+   "says": "A limit is the value an expression closes in on as x closes in on a number. It's about what happens near that number, and what happens at the number itself doesn't matter.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "if the value of the function f (x) is sure to be arbitrarily close to L whenever the value of x is close enough to a"
+    },
+    {
+     "name": "Grand Valley State University, Active Calculus, The notion of limit",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-1-2-lim.html",
+     "quote": "But limits describe the behavior of a function arbitrarily close to a fixed input, and the value of the function at the fixed input does not matter."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "limit-substitute",
+   "says": "For a polynomial, the limit as x goes to a number is just the polynomial's value there, so you can put the number in.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "let P(x) be a polynomial and let R(x) be a rational function. Then lim x→a P(x) = P(a)"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Limits and continuity",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Limits3a.pdf",
+     "quote": "We can say that f (x) is continuous at x = a if • f (a) is defined, and • lim x→a f (x) = f (a)"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Limits and continuity",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Limits3a.pdf",
+     "quote": "Here are more examples of functions that are continuous everywhere they are defined: • polynomials"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "limit-cancel",
+   "says": "If substitution gives 0/0, look for a common factor. Cancel it where it is nonzero. If the expressions agree at all nearby points except the limit point, they have the same limit.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "We know that 0/0 does not make sense, but it is an indication that there might be a common factor between numerator and denominator that can be cancelled."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Limits and continuity",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Limits3a.pdf",
+     "quote": "We cannot substitute x = 2, as this produces 0 in the denominator. We therefore factorise and cancel the factor x − 2"
+    },
+    {
+     "name": "Grand Valley State University, Active Calculus, The notion of limit",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-1-2-lim.html",
+     "quote": "the value of the function at the fixed input does not matter"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "limit-infinity",
+   "says": "For one polynomial over another as x grows without end, divide the top and bottom by the highest power of x in the bottom. Any plain number over x, or over a higher power of x, shrinks to 0.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Limits and continuity",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Limits3a.pdf",
+     "quote": "The best method of writing this algebraically is to divide by the highest power of n in the denominator"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Limits and continuity",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Limits3a.pdf",
+     "quote": "The value of the function f (x) becomes very small as x becomes very large"
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "As x becomes very large, it is the x² term that will dominate in both the numerator and denominator and the other bits become irrelevant."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "derivative-meaning",
+   "says": "The derivative tells you how steep a curve is at each x. Its value at a point is the slope of the curve there, which means the slope of the tangent line.",
+   "sources": [
+    {
+     "name": "Grand Valley State University, Active Calculus, The derivative of a function at a point",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-1-3-derivative-pt.html",
+     "quote": "The slope of the tangent line (in green) to f at (a,f(a)) is given by f'(a)"
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "When we talk of the “slope of the curve” at a point, what we really mean is the slope of the tangent line to the curve at that point."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "power-rule",
+   "says": "To take the derivative of x to a power, multiply by the power, then take one off the power. It works for negative powers too.",
+   "sources": [
+    {
+     "name": "MIT, Gilbert Strang, Calculus, sections 2.5 to 2.7",
+     "url": "https://ocw.mit.edu/ans7870/textbooks/Strang/Edited/Calculus/2.5-2.7.pdf",
+     "quote": "Multiply by the exponent and reduce it by one. For negative and positive exponents the derivative of xⁿ is"
+    },
+    {
+     "name": "University of Maryland, Math 120, section 6.1 notes",
+     "url": "https://math.umd.edu/~tjp/120%2006.1%20lecture%20notes.pdf",
+     "quote": "The power rule for derivatives says “multiply times the exponent and subtract 1 to get the new exponent”."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "derivative-sum",
+   "says": "Take the derivative of a sum or difference one term at a time. A number multiplying a term stays in front, and a plain number on its own has derivative 0.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to differential calculus",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/IntroDiffCall3b.pdf",
+     "quote": "the derivative of a constant multiple is the constant multiple of the derivative • the derivative of a sum is the sum of the derivatives • the derivative of a difference is the difference of the derivatives"
+    },
+    {
+     "name": "Grand Valley State University, Active Calculus, Elementary derivative rules",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-2-1-elem-rules.html",
+     "quote": "the derivative of a constant times a function is the constant times the derivative of the function."
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "the derivative of the sum is the sum of the derivatives, and so forth"
+    },
+    {
+     "name": "RMIT University, Learning Lab, Antidifferentiation",
+     "url": "https://learninglab.rmit.edu.au/sites/default/files/01_Antidifferentiation.pdf",
+     "quote": "the derivative of a constant is zero"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "derivative-sine-cosine",
+   "says": "With x in radians, the derivative of sin x is cos x, and the derivative of cos x is −sin x.",
+   "sources": [
+    {
+     "name": "University of Connecticut, Calculus notes, Differentiation",
+     "url": "https://www2.math.uconn.edu/~stein/virtual/Notes/Calculus/diff.pdf",
+     "quote": "d/dt (sin t) = cos t (5) d/dt (cos t) = − sin t"
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "These formulae are pretty easy to remember — applying d/dx to sin x and cos x just exchanges sin x and cos x, except for the minus sign"
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "We have now found the derivatives of both sin x and cos x, provided x is measured in radians."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "derivative-exp",
+   "says": "The derivative of eˣ is eˣ, so it's its own derivative.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Exponential and logarithmic functions",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Exponential3h.pdf",
+     "quote": "The function eˣ is its own derivative."
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "Since the derivative of eˣ is eˣ which is positive everywhere, the function is increasing everywhere."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "derivative-ln",
+   "says": "The derivative of ln x is 1/x, for x above 0.",
+   "sources": [
+    {
+     "name": "MIT, Gilbert Strang, Highlights of Calculus, Derivatives of ln y and sin⁻¹(y)",
+     "url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/resources/derivatives-of-ln-y-and-sin-1-y/",
+     "quote": "Changing letters is OK : The derivative of ln x is 1/x."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Exponential and logarithmic functions",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Exponential3h.pdf",
+     "quote": "Therefore, we conclude that the derivative of f (x) = logₑ x is f ′(x) = 1/x"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Exponential and logarithmic functions",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Exponential3h.pdf",
+     "quote": "Any logarithm function logₐ x, with base a > 1, is defined only for x > 0"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "product-rule",
+   "says": "The derivative of two things multiplied is the first times the derivative of the second, plus the second times the derivative of the first.",
+   "sources": [
+    {
+     "name": "Grand Valley State University, Active Calculus, The product and quotient rules",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-2-3-prod-quot.html",
+     "quote": "the derivative of P is the first times the derivative of the second, plus the second times the derivative of the first."
+    },
+    {
+     "name": "Coastal Carolina University, Product and Quotient Rules",
+     "url": "https://ww2.coastal.edu/aincogni/ProductQuotient.pdf",
+     "quote": "In words, the derivative of a product is the first times the derivative of the second plus the second times the derivative of the first."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "quotient-rule",
+   "says": "The derivative of a fraction is the bottom times the derivative of the top, minus the top times the derivative of the bottom, all over the bottom squared, wherever the bottom isn't 0.",
+   "sources": [
+    {
+     "name": "Grand Valley State University, Active Calculus, The product and quotient rules",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-2-3-prod-quot.html",
+     "quote": "the bottom times the derivative of the top, minus the top times the derivative of the bottom, all over the bottom squared."
+    },
+    {
+     "name": "Coastal Carolina University, Product and Quotient Rules",
+     "url": "https://ww2.coastal.edu/aincogni/ProductQuotient.pdf",
+     "quote": "In words, the derivative of a quotient is the bottom times the derivative of the top minus the top times the derivative of the bottom, all over the bottom squared."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "chain-rule",
+   "says": "For a function inside another, take the derivative of the outer one with the inside left alone, then multiply by the derivative of the inside.",
+   "sources": [
+    {
+     "name": "Grand Valley State University, Active Calculus, The chain rule",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-2-5-chain.html",
+     "quote": "is given by the derivative of the outer function evaluated at the inner function, times the derivative of the inner function."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to differential calculus",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/IntroDiffCall3b.pdf",
+     "quote": "Then the derivative of their composition is d/dx [ f (g (x)) ] = f ′(g (x)) g ′(x)."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "tangent-line",
+   "says": "The tangent line at a point goes through that point with the same slope as the curve there, and that slope is the derivative at that x.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Introduction to differential calculus",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/IntroDiffCall3b.pdf",
+     "quote": "Consider the tangent line to the graph y = f (x) at x = a. This line has gradient f ′(a) and passes through the point (a, f (a))."
+    },
+    {
+     "name": "Grand Valley State University, Active Calculus, The tangent line approximation",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-1-8-tan-line-approx.html",
+     "quote": "provides the slope of the tangent line to y = f(x) at the point"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "flat-at-turning-point",
+   "says": "At a peak or a valley of a smooth curve, the derivative is 0. The reverse isn't always true: a flat spot can be neither one.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Applications of differentiation",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/AppsDiff3c.pdf",
+     "quote": "at a local maximum or minimum point c, we have f ′(c) = 0, and hence each local maximum or minimum point is a stationary point"
+    },
+    {
+     "name": "Grand Valley State University, Active Calculus, Using derivatives to identify extreme values",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-3-1-tests.html",
+     "quote": "Critical numbers are the only possible locations where the function f may have relative extremes. Note that not every critical number produces a maximum or minimum"
+    },
+    {
+     "name": "Grand Valley State University, Active Calculus, Using derivatives to identify extreme values",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-3-1-tests.html",
+     "quote": "There are only two possible ways for these changes in behavior to occur: either f'(c) = 0 or f'(c) is undefined."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "second-derivative-test",
+   "says": "Where the first derivative is 0, look at the second derivative. If it's positive, the point is a low point, and if it's negative, the point is a high point. If it's 0, this test doesn't tell you.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Applications of differentiation",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/AppsDiff3c.pdf",
+     "quote": "If f ′′(c) < 0, then f has a local maximum at c"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Applications of differentiation",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/AppsDiff3c.pdf",
+     "quote": "If f ′′(c) > 0, then f has a local minimum at c"
+    },
+    {
+     "name": "UC Davis, Duane Kouba, Graphing of Functions",
+     "url": "https://www.math.ucdavis.edu/~kouba/CalcOneDIRECTORY/graphingdirectory/Graphing.html",
+     "quote": "Assume that y=f(x) is a twice-differentiable function with f'(c)=0 . a.) If f''(c)<0 then f has a relative maximum value at x=c . b.) If f''(c)>0 then f has a relative minimum value at x=c ."
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Applications of differentiation",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/AppsDiff3c.pdf",
+     "quote": "If c is a stationary point with f ′′(c) = 0, then we cannot use the second derivative test to determine if it is a local maximum, a local minimum or neither of these."
+    },
+    {
+     "name": "Grand Valley State University, Active Calculus, Using derivatives to identify extreme values",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-3-1-tests.html",
+     "quote": "the second derivative test is inconclusive. That is, the test doesn't provide us any information."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "velocity-derivative",
+   "says": "Velocity is the derivative of position with respect to time.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Motion in a straight line",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Motion3i.pdf",
+     "quote": "The instantaneous velocity v(t) of a particle is the derivative of the position with respect to time."
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "instantaneous rate of change (per unit time) of your x–coordinate at time t = a, which is your velocity at time a"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "acceleration-derivative",
+   "says": "Acceleration is the derivative of velocity with respect to time.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Motion in a straight line",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Motion3i.pdf",
+     "quote": "the acceleration a(t) is the derivative of the velocity with respect to time"
+    },
+    {
+     "name": "Grand Valley State University, Active Calculus, The second derivative",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-1-6-second-d.html",
+     "quote": "Acceleration is defined to be the instantaneous rate of change of velocity"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "antiderivative-meaning",
+   "says": "An antiderivative of a function is another function whose derivative is the one you started with. Finding it undoes taking a derivative.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Integration",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Integration3f.pdf",
+     "quote": "An antiderivative of a function f (x) is a function whose derivative is equal to f (x)."
+    },
+    {
+     "name": "University of Maryland, Math 120, section 6.1 notes",
+     "url": "https://math.umd.edu/~tjp/120%2006.1%20lecture%20notes.pdf",
+     "quote": "An integral, or antiderivative, is the “backwards” of finding the first derivative."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "antiderivative-power",
+   "says": "To find the antiderivative of x to a power, add one to the power, then divide by the new power. It works for every power except −1, because that would mean dividing by 0.",
+   "sources": [
+    {
+     "name": "University of Maryland, Math 120, section 6.1 notes",
+     "url": "https://math.umd.edu/~tjp/120%2006.1%20lecture%20notes.pdf",
+     "quote": "We will “add 1 to the exponent and divide by the new exponent”."
+    },
+    {
+     "name": "University of Maryland, Math 120, section 6.1 notes",
+     "url": "https://math.umd.edu/~tjp/120%2006.1%20lecture%20notes.pdf",
+     "quote": "We have to avoid a 0 in the denominator since division by 0 is undefined."
+    },
+    {
+     "name": "RMIT University, Learning Lab, Antidifferentiation",
+     "url": "https://learninglab.rmit.edu.au/sites/default/files/01_Antidifferentiation.pdf",
+     "quote": "add one to the power of x, divide by the new power and add a constant"
+    },
+    {
+     "name": "RMIT University, Learning Lab, Antidifferentiation",
+     "url": "https://learninglab.rmit.edu.au/sites/default/files/01_Antidifferentiation.pdf",
+     "quote": "Apart from this restriction, n can be any number."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "antiderivative-constant",
+   "says": "If a function has an antiderivative F on an interval, all its antiderivatives there are F + C, where C is any constant.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Integration",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Integration3f.pdf",
+     "quote": "any two antiderivatives of a given function differ by a constant"
+    },
+    {
+     "name": "RMIT University, Learning Lab, Antidifferentiation",
+     "url": "https://learninglab.rmit.edu.au/sites/default/files/01_Antidifferentiation.pdf",
+     "quote": "does not change the fact it is an antiderivative of x². This is because the derivative of a constant is zero. In general an antiderivative of f ′ (x) is given by f (x) + c where c is a constant"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "antiderivative-sine-cosine",
+   "says": "With x in radians, an antiderivative of cos x is sin x, and an antiderivative of sin x is −cos x.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, The calculus of trigonometric functions",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/CalculusTrigonometric3g.pdf",
+     "quote": "Since integration is the reverse of differentiation, we have immediately that ∫ cos x dx = sin x +C and ∫ sin x dx = −cos x +C"
+    },
+    {
+     "name": "University of British Columbia, CLP-2 Integral Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_text.pdf",
+     "quote": "This tells us that − cos x is an antiderivative of sin x."
+    },
+    {
+     "name": "University of Connecticut, Calculus notes, Differentiation",
+     "url": "https://www2.math.uconn.edu/~stein/virtual/Notes/Calculus/diff.pdf",
+     "quote": "d/dt (sin t) = cos t (5) d/dt (cos t) = − sin t"
+    },
+    {
+     "name": "University of British Columbia, CLP-1 Differential Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc_text.pdf",
+     "quote": "We have now found the derivatives of both sin x and cos x, provided x is measured in radians."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "fundamental-theorem",
+   "says": "To work out the integral of a continuous function from one number to another, find an antiderivative, then take its value at the top number minus its value at the bottom number.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-2 Integral Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_text.pdf",
+     "quote": "Part 2 of the fundamental theorem of calculus tells us how to evaluate the definite integral of f (x) in terms of any of its antiderivatives"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Integration",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/Integration3f.pdf",
+     "quote": "shorthand to substitute x = a and x = b into F (x) and subtract; it is synonymous with F (b) − F (a)"
+    },
+    {
+     "name": "NIST Digital Library of Mathematical Functions, section 1.4",
+     "url": "https://dlmf.nist.gov/1.4",
+     "quote": "For F′(x)=f(x) with f(x) continuous, 1.4.26 ∫ₐᵇf(x)dx=F(b)−F(a)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "area-between-curves",
+   "says": "The area between two curves is the integral of the upper curve minus the lower curve, taken between the places where they cross.",
+   "sources": [
+    {
+     "name": "Grand Valley State University, Active Calculus, Using definite integrals to find area and length",
+     "url": "https://faculty.gvsu.edu/boelkinm/Home/ACS/sec-6-1-area.html",
+     "quote": "it is the area beneath the upper curve minus the area below the lower curve"
+    },
+    {
+     "name": "University of British Columbia, CLP-2 Integral Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_text.pdf",
+     "quote": "provided we are careful to check where curves intersect and which curve lies above which, we can just jump straight to the integral Area = ∫ᵇₐ [ T(x) − B(x) ] dx"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "substitution",
+   "says": "Substitution is the chain rule run backward: when the integral has an inside function and that inside function's derivative as a factor, you can swap in a new letter for the inside.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-2 Integral Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_text.pdf",
+     "quote": "The substitution rule is obtained by antidifferentiating the chain rule. In some sense it is the chain rule in reverse."
+    },
+    {
+     "name": "UC Davis, Duane Kouba, U-Substitution",
+     "url": "https://www.math.ucdavis.edu/~kouba/CalcTwoDIRECTORY/usubdirectory/USubstitution.html",
+     "quote": "the method of u-substitution is a way to recognize the antiderivative of a chain rule derivative"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "expected-value",
+   "says": "To find an expected value, multiply each amount by its chance, then add. It's the average you'd get over many, many tries.",
+   "sources": [
+    {
+     "name": "UC Berkeley, Philip Stark, SticiGui, The Long Run and the Expected Value",
+     "url": "https://www.stat.berkeley.edu/~stark/SticiGui/Text/expectation.htm",
+     "quote": "The expected value of X is a weighted average of the values X can take. The weight of each possible value of X is the probability that X equals that value."
+    },
+    {
+     "name": "Yale University, Statistics 101 course notes, Mean and Variance of Random Variables",
+     "url": "http://www.stat.yale.edu/Courses/1997-98/101/rvmnvar.htm",
+     "quote": "the mean of a random variable weights each outcome xi according to its probability"
+    },
+    {
+     "name": "Yale University, Statistics 101 course notes, Mean and Variance of Random Variables",
+     "url": "http://www.stat.yale.edu/Courses/1997-98/101/rvmnvar.htm",
+     "quote": "The mean of a random variable provides the long-run average of the variable, or the expected average outcome over many observations."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "binomial-probability",
+   "says": "When you try something n times, each try is independent, and each has the same chance p, the chance of exactly k successes is the number of ways to choose which k tries succeed, times p to the power k, times (1 − p) to the power n − k.",
+   "sources": [
+    {
+     "name": "Australian Mathematical Sciences Institute, Binomial distribution",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/BinomialDistribution4d.pdf",
+     "quote": "Each outcome with x successes and n − x failures has individual probability pˣ(1 − p)ⁿ⁻ˣ"
+    },
+    {
+     "name": "Australian Mathematical Sciences Institute, Binomial distribution",
+     "url": "https://amsi.org.au/ESA_Senior_Years/PDF/BinomialDistribution4d.pdf",
+     "quote": "The number of ways of arranging x successes in n trials is equal to the number of ways of choosing x objects from n objects"
+    },
+    {
+     "name": "Yale University, Statistics 101 course notes, The Binomial Distribution",
+     "url": "http://www.stat.yale.edu/Courses/1997-98/101/binom.htm",
+     "quote": "The binomial coefficient multiplies the probability of one of these possibilities (which is (1/2)²(1/2)² = 1/16 for a fair coin) by the number of ways the outcome may be achieved"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "z-score",
+   "says": "When the standard deviation is positive, subtract the mean from the value and divide by the standard deviation. The z-score tells how many standard deviations above or below the mean the value is.",
+   "sources": [
+    {
+     "name": "Yale University, Statistics 101 course notes, The Normal Distribution",
+     "url": "http://www.stat.yale.edu/Courses/1997-98/101/normal.htm",
+     "quote": "by subtracting the mean and dividing by the standard deviation"
+    },
+    {
+     "name": "NIST/SEMATECH e-Handbook of Statistical Methods, section 1.3.5.17",
+     "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35h.htm",
+     "quote": "In other words, data is given in units of how many standard deviations it is from the mean."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "vector-add",
+   "says": "To add vectors, add the numbers in matching positions. To subtract them, subtract the numbers in matching positions.",
+   "sources": [
+    {
+     "name": "University of Minnesota, Adding and Subtracting Vectors",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2019/02/Adding-and-Subtracting-Vectors-script.pdf",
+     "quote": "To add vectors, add the coordinates. To subtract vectors, subtract the coordinates."
+    },
+    {
+     "name": "MIT, 18.013A online textbook, section 3.1",
+     "url": "https://ocw.mit.edu/ans7870/18/18.013a/textbook/chapter03/section01.html",
+     "quote": "We define addition and subtraction among vectors of the same length to be termwise addition and subtraction"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "vector-scale",
+   "says": "To multiply a vector by a number, multiply every number in the vector by it.",
+   "sources": [
+    {
+     "name": "University of Minnesota, Adding and Subtracting Vectors",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2019/02/Adding-and-Subtracting-Vectors-script.pdf",
+     "quote": "to scale a vector by a factor of k, multiply each coordinate by k."
+    },
+    {
+     "name": "University of British Columbia, CLP-3 Multivariable Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP3/clp_3_mc_text.pdf",
+     "quote": "define the product of the number 2 and the vector ⟨a1, a2⟩, denoted by 2 ⟨a1, a2⟩, to be ⟨2a1, 2a2⟩"
+    },
+    {
+     "name": "MIT, 18.02SC notes, Matrices (a vector is a matrix with one row or one column)",
+     "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/b50a14cc26e0e5ef6661e190ed2d5271_MIT18_02SC_MNotes_m1.pdf",
+     "quote": "Scalar multiplication: Multiply each entry by c"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "vector-length",
+   "says": "The length of a vector is the square root of the sum of the squares of its numbers.",
+   "sources": [
+    {
+     "name": "Georgia Tech, Interactive Linear Algebra, Dot Products and Orthogonality",
+     "url": "https://textbooks.math.gatech.edu/ila/dot-product.html",
+     "quote": "It is easy to see why this is true for vectors in R², by the Pythagorean theorem."
+    },
+    {
+     "name": "Georgia Tech, Interactive Linear Algebra, Dot Products and Orthogonality",
+     "url": "https://textbooks.math.gatech.edu/ila/dot-product.html",
+     "quote": "Fact The length of a vector x in Rⁿ is the number"
+    },
+    {
+     "name": "University of Minnesota, Common Notation for Vectors",
+     "url": "https://open.lib.umn.edu/app/uploads/sites/220/2019/02/Common-Notation-for-Vectors-script.pdf",
+     "quote": "find the length by the Pythagorean Theorem"
+    },
+    {
+     "name": "MIT, 18.013A online textbook, section 3.3",
+     "url": "https://ocw.mit.edu/ans7870/18/18.013a/textbook/chapter03/section03.html",
+     "quote": "as the sum of the products of corresponding components"
+    },
+    {
+     "name": "MIT, 18.013A online textbook, section 3.3",
+     "url": "https://ocw.mit.edu/ans7870/18/18.013a/textbook/chapter03/section03.html",
+     "quote": "We define the length of v to be the positive square root of (v, v)"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "dot-product",
+   "says": "To find the dot product of two vectors, multiply the numbers in matching positions, then add the results. The answer is one number, not a vector.",
+   "sources": [
+    {
+     "name": "MIT, 18.013A online textbook, section 3.3",
+     "url": "https://ocw.mit.edu/ans7870/18/18.013a/textbook/chapter03/section03.html",
+     "quote": "as the sum of the products of corresponding components"
+    },
+    {
+     "name": "Georgia Tech, Interactive Linear Algebra, Dot Products and Orthogonality",
+     "url": "https://textbooks.math.gatech.edu/ila/dot-product.html",
+     "quote": "= 1 · 4 + 2 · 5 + 3 · 6 = 32. Notice that the dot product of two vectors is a scalar."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "perpendicular-dot-zero",
+   "says": "Two vectors that aren't zero are perpendicular exactly when their dot product is 0.",
+   "sources": [
+    {
+     "name": "Georgia Tech, Interactive Linear Algebra, Dot Products and Orthogonality",
+     "url": "https://textbooks.math.gatech.edu/ila/dot-product.html",
+     "quote": "Two vectors x , y in Rⁿ are orthogonal or perpendicular if x · y = 0."
+    },
+    {
+     "name": "University of British Columbia, CLP-3 Multivariable Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP3/clp_3_mc_text.pdf",
+     "quote": "First note that the dot product a · b = |a||b| cos θ is zero if and only if at least one of the three factors |a|, |b|, cos θ is zero."
+    },
+    {
+     "name": "University of British Columbia, CLP-3 Multivariable Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP3/clp_3_mc_text.pdf",
+     "quote": "The third factor is zero if and only if θ = ± π/2 + 2kπ, for some integer k, which in turn is true if and only if a and b are mutually perpendicular."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "determinant-2x2",
+   "says": "The determinant of a 2 by 2 matrix is the top left times the bottom right, minus the top right times the bottom left.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-3 Multivariable Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP3/clp_3_mc_text.pdf",
+     "quote": "The determinant of a 2 × 2 matrix is the product of the diagonal entries minus the product of the off-diagonal entries."
+    },
+    {
+     "name": "MIT, 18.02SC notes on determinants",
+     "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/f8f90e68ad5ec1db6be2a179b3f9bc7b_MIT18_02SC_MNotes_d1.pdf",
+     "quote": "the product of the elements on one diagonal (the “main diagonal”), minus the product of the elements on the other (the “antidiagonal”)."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "determinant-3x3",
+   "says": "For a 3 by 3 matrix, go along the top row. Multiply each entry by the determinant of the 2 by 2 matrix left when you cross out that entry's row and column. Then combine the three with the signs plus, minus, plus.",
+   "sources": [
+    {
+     "name": "University of British Columbia, CLP-3 Multivariable Calculus",
+     "url": "https://personal.math.ubc.ca/~CLP/CLP3/clp_3_mc_text.pdf",
+     "quote": "The term is a sign times the entry itself times the determinant of the 2 × 2 matrix gotten by deleting the row and column that contains the entry. The sign alternates, starting with a +."
+    },
+    {
+     "name": "MIT, 18.02SC notes on determinants",
+     "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/f8f90e68ad5ec1db6be2a179b3f9bc7b_MIT18_02SC_MNotes_d1.pdf",
+     "quote": "Multiply each entry aij in that row (or column) by its cofactor Aij , and add the three resulting numbers; you get the value of the determinant."
+    },
+    {
+     "name": "MIT, 18.02SC notes on determinants",
+     "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/f8f90e68ad5ec1db6be2a179b3f9bc7b_MIT18_02SC_MNotes_d1.pdf",
+     "quote": "we put + or − in front of the ij-minor, according to whether + or − occurs in the ij-position in the checkerboard pattern"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "matrix-multiply",
+   "says": "Each entry of a matrix product is the dot product of a row of the first matrix with a column of the second: row i with column j gives the entry in row i, column j.",
+   "sources": [
+    {
+     "name": "MIT, 18.013A online textbook, section 3.4",
+     "url": "https://ocw.mit.edu/ans7870/18/18.013a/textbook/chapter03/section04.html",
+     "quote": "the matrix whose elements are dot products between the rows of A and the columns of B"
+    },
+    {
+     "name": "Georgia Tech, Interactive Linear Algebra, Matrix Multiplication",
+     "url": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+     "quote": "Then the ij entry of C is the i th row of A times the j th column of B"
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "matrix-times-vector",
+   "says": "To multiply a matrix by a vector, take the dot product of each row of the matrix with the vector. Each row gives one number of the answer.",
+   "sources": [
+    {
+     "name": "Cornell University, James Belk, Linear ODEs notes",
+     "url": "https://e.math.cornell.edu/people/belk/writing/LinearODEs12.pdf",
+     "quote": "To multiply a matrix and a vector, we take the dot product of each row of the matrix with the vector."
+    },
+    {
+     "name": "David Roe, Linear Methods (Math 211) lecture 5, on MIT's mathematics department site",
+     "url": "https://math.mit.edu/~roed/courses/211/lectures/Sep-18.pdf",
+     "quote": "Then the ith entry of Ax is the dot product of the ith row of A with x."
+    }
+   ],
+   "checked": [
+    {
+     "by": "first reader",
+     "date": "2026-12-28"
+    },
+    {
+     "by": "second reader",
+     "date": "2026-12-28"
+    }
+   ]
+  }
+ ],
+ "unsourced": []
+}

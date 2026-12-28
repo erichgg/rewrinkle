@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1015,
- "intro_words": 451,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "5319068.jpg",
   "small": "5319068-s.jpg",
@@ -22,6 +22,7 @@
   "sha256": "dcf6a0743de4da7a4b74327cba09db66a84110f2037b303f68f7b62acde119a3",
   "small_sha256": "561f9bb543d632e7717115065f503da3d0f9b8ead44c821bdf24dd759d26f0e2"
  },
+ "intro_words": 451,
  "ideas": [
   "In June 1972, a scandal involving the crew of NASA's Apollo 15 became publicly known.",
   "The three astronauts and an acquaintance, Horst Eiermann, had agreed to have the covers made and taken into space.",
@@ -42,7 +43,6 @@
   "quality": "Featured",
   "topic": "space"
  },
- "pulled": "2026-12-26",
  "fingerprint": "336cf3cf8d0b39ee649303a9c62f79c31df761b7fd7dde7fbd4583e2b4093570",
  "described": "1972 NASA scandal",
  "intro": [

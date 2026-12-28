@@ -6,7 +6,7 @@
  "hook": "Zyklon B (translated Cyclone B) was the trade name of a cyanide-based pesticide invented in Germany in the early 1920s.",
  "hook_from": "first sentence",
  "words": 1030,
- "intro_words": 286,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "71305.jpg",
   "small": "71305-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "4c19176ce2b58e9fb8b4d52d4b60559921050654e61c8df445c16159788e67e4",
   "small_sha256": "4cf47a5a5f4d69d162639c2ebc688c1690a42aca987b0b5a50d45ea6e5e27f49"
  },
+ "intro_words": 286,
  "ideas": [
   "Zyklon B (translated Cyclone B) was the trade name of a cyanide-based pesticide invented in Germany in the early 1920s.",
   "Hydrogen cyanide, a poisonous gas that interferes with cellular respiration, was first used as a pesticide in California in the 1880s.",
@@ -39,7 +40,6 @@
   "quality": "Good",
   "topic": "chemistry"
  },
- "pulled": "2026-12-26",
  "fingerprint": "b66f9a25933126d14071da4950c0b80addb8c34154ffba1a438b27aaf441d1df",
  "described": "Pesticide notorious for its use during the Holocaust",
  "intro": [

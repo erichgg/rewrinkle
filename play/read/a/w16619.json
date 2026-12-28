@@ -5,8 +5,8 @@
  "kind": "unit",
  "hook": "The kilogram (also spelled kilogramme) is the base unit of mass in the International System of Units (SI), equal to one thousand grams.",
  "hook_from": "first sentence",
- "words": 1269,
- "intro_words": 226,
+ "words": 1267,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "16619.jpg",
   "small": "16619-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "dfc4405d9f63e62e644189d680cf973bca6bfd17dc1fc5141ea5f9a77046509e",
   "small_sha256": "8e6813ecd14d7ed1ad269d04842b908b904038d572a761f49713f21bf69c542b"
  },
+ "intro_words": 226,
  "ideas": [
   "The kilogram (also spelled kilogramme) is the base unit of mass in the International System of Units (SI), equal to one thousand grams.",
   "It has the unit symbol kg.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "physics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "b0941186cb816e30d3282efe76654936146c4dfae59b8467872b240ab3a55d5a",
  "described": "Metric unit of mass",
  "intro": [

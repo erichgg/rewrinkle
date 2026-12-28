@@ -5,10 +5,9 @@
  "kind": "book",
  "hook": "Did you know that the plot of the 1994 comic book Archie Meets the Punisher was modeled after the 1948 film Abbott and Costello Meet Frankenstein?",
  "hook_from": "Did you know",
- "hook_date": "13 August 2018",
  "odd": true,
  "words": 1205,
- "intro_words": 323,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "726873.jpg",
   "small": "726873-s.jpg",
@@ -22,6 +21,8 @@
   "sha256": "a1b2b7504ce676e03634960d18fbf3a8509a167c898eb2adddbda90f08f0c0f0",
   "small_sha256": "048c7ae2008a9a8068d7f28567a98e269c46b271e11f3815d57ac328b14c3fc8"
  },
+ "hook_date": "13 August 2018",
+ "intro_words": 323,
  "ideas": [
   "Archie Meets the Punisher or The Punisher Meets Archie is a one-shot comic book and intercompany crossover written by Batton Lash with art by Stan Goldberg, John Buscema, and Tom Palmer.",
   "Lash developed the plot based on a suggestion from Archie editor Victor Gorelick.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "literature"
  },
- "pulled": "2026-12-26",
  "fingerprint": "c156d91461220a187ea2592d0b7fdca21b86766f545e525256621a3fa18552ed",
  "described": "1994 one-shot crossover comic book",
  "intro": [

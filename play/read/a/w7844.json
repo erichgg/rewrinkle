@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1221,
- "intro_words": 353,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "7844-s.jpg",
   "small": "7844-s.jpg",
@@ -22,6 +22,7 @@
   "sha256": "d2cbe17533b54356c67864740be1c8f0cc9f5bf1f989ba4f4d29921cd18e9b54",
   "small_sha256": "d2cbe17533b54356c67864740be1c8f0cc9f5bf1f989ba4f4d29921cd18e9b54"
  },
+ "intro_words": 353,
  "ideas": [
   "The chimpanzee (Pan troglodytes), commonly abbreviated to chimp, is a medium-sized great ape species found in the forests and savannas of equatorial Africa.",
   "Chimpanzees primarily eat fruit, but will also consume other plant material, as well as insects and will even hunt smaller monkeys.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "fa730854142043488d1b9d137c745498801a4b9f2a6f915e5354ccae2a9b1319",
  "described": "Species of great ape",
  "intro": [

@@ -6,7 +6,7 @@
  "hook": "Nuclear power is the use of nuclear reactions to produce electricity.",
  "hook_from": "first sentence",
  "words": 1538,
- "intro_words": 425,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "22153.jpg",
   "small": "22153-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "c9044bee4518f8a9a997cef92b9763c82515d5aee9a6129a4188ce17adca3a2d",
   "small_sha256": "5385b1bf7f1f0388e965192b16059b95475a639b48ed169c25cb34a81d3770b8"
  },
+ "intro_words": 425,
  "ideas": [
   "Nuclear power is the use of nuclear reactions to produce electricity.",
   "The first nuclear power plant was built in the 1950s.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "technology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "5095e8b75ddd9a1c5ac5e94bfbd9a90f64cc026a0b715a2db90f559705851382",
  "described": "Power generated from nuclear reactions",
  "intro": [

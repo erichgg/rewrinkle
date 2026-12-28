@@ -1,10 +1,15 @@
 // The Learn screens: the page itself, a course, an article, the lesson player, reviews, and the starting check.
+import { settle } from './marks.js';
 import { state, save, app, esc, frame, modal, closeModal, inModal, sound, showing, go as to, openLink, testing, call, hideTip, term, findable } from './core.js';
 import { mind } from './mind.js';
+import { asRecall, drill } from './path.js';
+import { pad } from './pad.js';
+import { math, rules, say, seed, open, openTouched, way, standing, subject, nextUp, table, withMath } from './levels.js';
 import { touch, W } from './touch.js';
 
 export let content = null, pulled = [], nine = []; let player = null, spots = {};
-const list = url => fetch(url).then(r => r.ok ? r.json() : null).catch(() => null);
+export const playing = p => { player = p; };
+export const list = url => fetch(url).then(r => r.ok ? r.json() : null).catch(() => null);
 // Lessons and our own articles, the articles pulled from Wikipedia, the nine subjects, and where each photo's subject sits in its frame.
 export async function load() {
   if (content) return content;
@@ -12,23 +17,25 @@ export async function load() {
   // An article from Wikipedia is its words, not ours, and the page says so. It has no questions of ours.
   pulled = (read?.articles || []).map(a => ({ ...a, pulled: true, questions: [], photo: a.photo && { ...a.photo, dir: 'read/img/' } }));
   nine = subjects || []; spots = focus || {};
-  return content = ours;
+  content = ours;
+  await openTouched();
+  return content;
 }
 // A crop keeps the photo's subject in view: each photo's focus point is how far across and down it sits, from 0 to 1.
 // A photo pulled from Wikipedia with no point saved leans to its upper third, where a face or a peak usually is.
 export const focus = p => { const f = p?.focus || spots[(p?.dir ? 'read/' : '') + p?.file] || (p?.dir ? [.5, .3] : null); return f ? `object-position:${f[0] * 100}% ${f[1] * 100}%` : ''; };
 // Which of the nine subjects a course or article belongs to.
-const NINE = { Space: 'space', Earth: 'space', Life: 'biology', Mind: 'biology', Light: 'physics', Matter: 'chemistry', Math: 'math', Physics: 'physics', Chemistry: 'chemistry', Biology: 'biology', History: 'history', Geography: 'geography', Reading: 'reading', Writing: 'writing' };
-export const picture = () => mind(content, state.learn, state.settings.learn);
+export const NINE = { Space: 'space', Earth: 'space', Life: 'biology', Mind: 'biology', Light: 'physics', Matter: 'chemistry', Math: 'math', Physics: 'physics', Chemistry: 'chemistry', Biology: 'biology', History: 'history', Geography: 'geography', Reading: 'reading', Writing: 'writing' };
+export const picture = () => mind(withMath(content), state.learn, state.settings.learn);
 export const learning = () => player;
 export const HUE = Object.fromEntries(['Space', 'Life', 'Earth', 'Light', 'Matter', 'Mind'].map(s => [s, `var(--${s})`]));
 const hue = s => HUE[s] ? `--c:var(--${s});--on:var(--${s}-on)` : `--c:var(--${NINE[s] || (nine.some(x => x.id === s) ? s : 'space')});--on:var(--on-c)`;
 const $ = s => app.querySelector(s), $$ = s => [...app.querySelectorAll(s)];
-const add = (...events) => save({ learn: events.map((e, i) => ({ t: Date.now() + i, ...e })) });
+export const add = (...events) => save({ learn: events.map((e, i) => ({ t: Date.now() + i, ...e })) });
 const set = change => save({ settings: { learn: { ...state.settings.learn, ...change } } });
-const shuffled = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
-const when = days => days <= 0 ? 'today' : days === 1 ? 'tomorrow' : days < 7 ? new Date(Date.now() + days * 864e5).toLocaleDateString('en-US', { weekday: 'long' }) : new Date(Date.now() + days * 864e5).toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
+export const shuffled = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+export const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+export const when = days => days <= 0 ? 'today' : days === 1 ? 'tomorrow' : days < 7 ? new Date(Date.now() + days * 864e5).toLocaleDateString('en-US', { weekday: 'long' }) : new Date(Date.now() + days * 864e5).toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
 
 export const photo = (p, credit = true) => p ? `<figure class="photo"><img src="${p.dir || 'learn/img/'}${esc(p.file)}" alt="${esc(p.alt)}" style="${focus(p)}">${credit ? `<figcaption>${esc(p.caption || p.shows || '')}${p.drawn ? ' Drawn, not a photo.' : ''} <button class="src-link" data-open="${esc(p.url)}">${esc(p.by)}, ${esc(p.license)}</button></figcaption>` : ''}</figure>` : '';
 // Decision: sources stay folded behind one small link, so they're there without getting in the way.
@@ -51,7 +58,7 @@ app.addEventListener('click', async e => {
 
 /* The Learn page */
 // The next lesson is the one you left halfway, then the next in the course you were last in, then the first course you've started or could.
-export function nextLesson(m) {
+function nextLesson(m) {
   const at = state.settings.learn?.at, open = c => c.lessons.find(l => { const s = m.lessonState(l); return s.again || (!s.done && !s.knew); });
   const half = at && content.courses.flatMap(c => c.lessons.map(l => [c, l])).find(([, l]) => l.id === at.lesson);
   if (half) return half;
@@ -59,12 +66,8 @@ export function nextLesson(m) {
   const c = [state.settings.learn?.course && content.courses.find(x => x.id === state.settings.learn.course), ...last, ...content.courses].find(c => c && m.want(c.subject) && open(c));
   return c ? [c, open(c)] : null;
 }
-// Where you stand in a subject. Until you've found your level, it says so. Finding your level fills this in.
-export const LEVELS = [['k-2', 'K to 2'], ['3-5', '3 to 5'], ['6-8', '6 to 8'], ['9-12', '9 to 12'], ['college', 'College']];
 // Said wherever a review starts, because recalling an answer does more than reading it again.
 export const RECALL = 'Answer from memory before you look. That\'s what makes it stick.';
-// Decision: until find my level is built (PLAN.md, step 3), a subject says how far it runs. It never names a feature that isn't there.
-export const standing = () => ({ at: 'K to college', level: null, bands: [0, 0, 0, 0, 0] });
 const bands = id => `<span class="bands">${standing(id).bands.map(v => `<u><i style="width:${v * 100}%"></i></u>`).join('')}</span>`;
 // A photo with a small copy lets a phone take the small one. Ours are 360 and 1280 wide. A pulled one is 500, and its full copy says its own width.
 export const img = (p, sizes) => { const d = p.dir || 'learn/img/'; return `<img src="${d}${esc(p.small || p.file)}" ${p.small ? `srcset="${d}${esc(p.small)} ${p.dir ? 500 : 360}w, ${d}${esc(p.file)} ${p.w || 1280}w" sizes="${sizes}"` : ''} alt="${esc(p.alt || '')}" style="${focus(p)}">`; };
@@ -74,16 +77,23 @@ export const reading = m => {
   const old = new Set(state.learn.filter(e => e.k === 'read' && on(e.t) !== today).map(e => e.id));
   return [m?.today, ...pulled.map((a, i) => [a, (i - turn % n + n) % n]).sort((x, y) => old.has(x[0].id) - old.has(y[0].id) || x[1] - y[1]).map(x => x[0])].filter(Boolean);
 };
+// What comes next, as Home and Learn show it: a lesson you left halfway, then the next thing in the subject you were last in, then any lesson.
+export const upNext = m => state.settings.learn?.at?.lesson ? lessonUp(m) : nextUp(m) || lessonUp(m);
+function lessonUp(m) {
+  const up = nextLesson(m); if (!up) return null;
+  const [c, l] = up, s = m.lessonState(l), name = nine.find(x => x.id === NINE[c.subject])?.name || c.name;
+  return { id: l.id, where: name, unit: c.name, n: c.lessons.indexOf(l), all: c.lessons.length, photo: l.photo, title: l.name, text: l.hook, go: state.settings.learn?.at?.lesson === l.id ? 'Carry on' : s.again && s.done ? 'Go over it again' : 'Start the lesson', act: () => lesson(l.id) };
+}
 export async function learn() {
   await load();
   player = null;
-  const m = picture(), up = nextLesson(m), a = reading(m)[0], due = m.reviewsLeft;
+  const m = picture(), up = upNext(m), a = reading(m)[0], due = m.reviewsLeft;
   screenIs(learn);
   frame('learn', `<main class="learning shelf9"><div class="upnext">
-      ${up ? `<button id="go"><small>${state.settings.learn?.at?.lesson === up[1].id ? 'Carry on' : 'Next lesson'}</small><b>${esc(up[1].name)}</b></button>` : ''}${a ? `<button id="art"><small>${m.readToday ? 'Today\'s article, read' : 'Today\'s article'}</small><b>${esc(a.title)}</b></button>${a === m.today && !m.readToday ? '<button class="plain" id="pass">Another one</button>' : ''}` : ''}
+      ${up ? `<button id="go"><small>${up.go === 'Carry on' ? 'Carry on' : `Next in ${esc(up.where)}`}</small><b>${esc(up.title)}</b></button>` : ''}${a ? `<button id="art"><small>${m.readToday ? 'Today\'s article, read' : 'Today\'s article'}</small><b>${esc(a.title)}</b></button>${a === m.today && !m.readToday ? '<button class="plain" id="pass">Another one</button>' : ''}` : ''}
       ${due ? `<button id="rev"><small>${term('review', 'Review', true)}</small><b>${plural(due, 'question')} due</b><span>${RECALL}</span></button>` : m.memory.length ? `<button id="rev"><small>${term('review', 'Review', true)}</small><b>Nothing due. Next ${nextDue(m)}</b></button>` : ''}<span class="gap"></span><button class="plain" id="topics">Choose what you learn</button></div>
     <div class="talls">${nine.map(s => `<button class="tall" data-subject="${s.id}" style="--c:var(--${s.id})">${img(s.photo, '(max-width: 800px) 110px, 45vw')}<span class="n"><b>${esc(s.name)}</b><i>${standing(s.id).at}</i>${bands(s.id)}</span></button>`).join('')}</div></main>`);
-  if (up) $('#go').onclick = () => lesson(up[1].id);
+  if (up) $('#go').onclick = up.act;
   if (a) $('#art').onclick = () => article(a.id);
   if ($('#rev')) $('#rev').onclick = due ? review : () => views('learning');
   $('#topics').onclick = topics;
@@ -93,29 +103,7 @@ export const nextDue = m => when(Math.max(1, Math.min(...m.memory.filter(c => !c
 const screenIs = showing;
 addEventListener('keydown', e => { if (player && !inModal() && e.key !== 'Escape') player.key(e); });
 
-/* A subject: its photo, the five levels, the units in the one you're looking at, and one button to carry on. */
-// Finding your level isn't built yet. The step that builds it sets go.level in core.js (called to here), and the button appears.
-const units = {}; let levelOn = {};
-export async function subject(id, level) {
-  await load(); player = null;
-  const s = nine.find(x => x.id === id); if (!s) return learn();
-  units[id] ??= await fetch(`learn/subjects/${id}.json`).then(r => r.ok ? r.json() : null, () => null);
-  const u = units[id], at = level || levelOn[id] || standing(id).level || 'k-2', m = picture(), mine = content.courses.filter(c => NINE[c.subject] === id), has = i => mine.find(c => c.lessons.some(l => l.id === i));
-  const next = mine.map(c => [c, c.lessons.find(l => { const st = m.lessonState(l); return st.again || (!st.done && !st.knew); })]).find(x => x[1]);
-  levelOn[id] = at; screenIs(() => subject(id));
-  const now = u?.levels.find(l => l.id === at);
-  frame('learn', `<main class="learning course subj" style="--c:var(--${id})"><section class="list"><h1>${esc(s.name)}</h1><p>${standing(id).level ? standing(id).at : u ? 'It runs from kindergarten to college. Pick a level to see what\'s in it.' : 'Its levels aren\'t ready yet. For now, the number games and the test have the math.'}</p>
-    ${!u ? '' : `<div class="levels" role="tablist" aria-label="Levels">${LEVELS.map(([k, n]) => `<button role="tab" data-level="${k}" aria-selected="${k === at}">${n}</button>`).join('')}</div>`}
-    ${now ? now.units.map(x => { const c = x.lessons?.map(has).find(Boolean); return `<${c ? `button data-course="${c.id}"` : 'div'} class="unit-row"><b>${esc(x.name)}</b><span>${esc(x.about)}</span></${c ? 'button' : 'div'}>`; }).join('') : ''}
-    ${mine.length ? `<h2>Lessons you can take now</h2>${mine.map(c => `<button class="unit-row" data-course="${c.id}"><b>${esc(c.name)}</b><span>${esc(c.about)}</span></button>`).join('')}` : ''}
-    <div class="row">${next ? `<button class="go" id="go">${state.settings.learn?.at?.lesson === next[1].id ? 'Carry on' : 'Start'}: ${esc(next[1].name)}</button>` : to.level ? '<button class="go" id="go">Find your level</button>' : ''}<button class="plain" id="back">All subjects</button></div></section>
-    <section class="about">${photo(s.photo)}</section></main>`);
-  $$('[data-level]').forEach(b => b.onclick = () => subject(id, b.dataset.level));
-  $$('[data-course]').forEach(b => b.onclick = () => course(b.dataset.course));
-  if ($('#go')) $('#go').onclick = () => next ? lesson(next[1].id) : to.level(id);
-  $('#back').onclick = learn;
-}
-findable.push(() => [...nine.map(s => ({ name: s.name, kind: 'Subject', open: () => subject(s.id) })), ...(content?.courses || []).flatMap(c => c.lessons.map(l => ({ name: l.name, kind: `Lesson in ${c.name}`, open: () => course(c.id, l.id) }))), ...[...(content?.articles || []), ...pulled].map(a => ({ name: a.title, kind: 'Article', open: () => article(a.id) }))]);
+findable.push(() => [...nine.map(s => ({ name: s.name, kind: 'Subject', open: () => subject(s.id) })), ...(content?.courses || []).flatMap(c => c.lessons.map(l => ({ name: l.name, kind: `Lesson in ${nine.find(x => x.id === NINE[c.subject])?.name || c.name}`, open: () => unitOf(l.id) }))), ...(math && to.practice ? way().subjects.find(x => x.id === 'math')?.units.flatMap(u => u.parts.map(p => ({ name: math.skills.find(k => k.id === p.skill).name, kind: 'Math practice', open: () => to.practice(p.skill) }))) || [] : []), ...[...(content?.articles || []), ...pulled].map(a => ({ name: a.title, kind: 'Article', open: () => article(a.id) }))]);
 
 /* What you want more or less of, and what's missing */
 export function topics() {
@@ -128,21 +116,11 @@ export function topics() {
   }, () => { closeModal(); learn(); });
 }
 
-/* A course */
-let looking = null;
-export function course(id, open) {
-  player = null;
-  const c = content.courses.find(x => x.id === id), m = picture(), order = c.units.flatMap(u => u.lessons), have = i => c.lessons.find(l => l.id === i);
-  const next = c.lessons.find(l => !m.lessonState(l).done && !m.lessonState(l).knew) || c.lessons[0];
-  looking = have(open || (order.includes(looking) ? looking : next.id)) ? open || (order.includes(looking) ? looking : next.id) : next.id;
-  const l = have(looking), s = m.lessonState(l), last = m.checks[c.id]?.at(-1), started = c.lessons.some(x => m.lessonState(x).done);
-  const word = l => { const s = m.lessonState(l); return s.mastered ? 'Mastered' : s.again && s.done ? 'Go over it again' : s.done ? `${s.right} of ${s.tries} right` : s.knew ? 'You know this' : ''; };
-  screenIs(() => course(id, looking));
-  frame('learn', `<main class="learning course" style="${hue(c.subject)}"><section class="list"><h1>${esc(c.name)}</h1><p>${esc(c.about)}</p>${c.units.map(u => `<h2>${esc(u.name)}</h2>${u.lessons.map(i => { const x = have(i), st = x && m.lessonState(x); return x ? `<button class="lesson ${i === looking ? 'on' : ''}" data-lesson="${i}"><i class="ring ${st.mastered ? 'full' : st.done || st.knew ? 'half' : ''}"></i><b>${esc(x.name)}</b><span>${word(x)}</span></button>` : ''; }).join('')}`).join('')}
-    <div class="row"><button class="plain" id="check">${last ? 'Take the check again' : 'See what you already know'}</button><span class="mute">${last ? `${last.right} of ${last.n} right, ${new Date(last.t).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}` : 'About 4 minutes, and you can skip what you know'}</span></div></section>
-    <section class="about">${photo(l.photo)}<div class="words"><h2>${esc(l.name)}</h2><p>${esc(l.hook)}</p><p class="mute">About 8 minutes, ${plural(l.questions.length, 'question')}. They come back just before you'd likely forget them.</p><div class="row"><button class="go" id="go">${state.settings.learn?.at?.lesson === l.id ? 'Carry on' : s.again && s.done ? 'Go over it again' : s.done ? 'Do it again' : 'Start'}</button><button class="plain" id="back">Back</button></div></div></section></main>`);
-  $$('[data-lesson]').forEach(b => b.onclick = () => course(id, b.dataset.lesson));
-  $('#go').onclick = () => lesson(l.id); $('#back').onclick = learn; $('#check').onclick = () => check(id);
+/* The unit a lesson belongs to, open on its subject's page. */
+export async function unitOf(id) {
+  const c = content.courses.find(x => x.lessons.some(l => l.id === id)), at = NINE[c.subject];
+  await open(at); const u = way().subjects.find(x => x.id === at)?.units.find(u => u.unit.lessons.includes(id));
+  return subject(at, null, u?.unit.id);
 }
 
 /* An article. Select any words to highlight them, then add a note if you like. Both are kept in the backpack. */
@@ -166,12 +144,12 @@ export async function article(id, at, back = learn) {
     $('#keep').onclick = async e => { const on = !state.kept[box]; if (await save({ kept: { [box]: on ? { type: 'article', in: id, t: Date.now() } : null } })) e.target.textContent = on ? 'Saved' : 'Save it'; };
     marks(); scrollTo(0, 0); if (at) { $(`mark[data-mark="${at}"]`)?.scrollIntoView({ block: 'center' }); at = null; }
   };
-  const mine = () => Object.entries(state.kept).filter(([, i]) => i.type === 'mark' && i.in === id).sort((x, y) => x[1].at[0] - y[1].at[0] || x[1].at[1] - y[1].at[1]);
+  const mine = () => Object.entries(state.kept).filter(([, i]) => i.type === 'mark' && i.in === id).map(([k, i]) => [k, { ...i, at: settle(paras, i) }]).sort((x, y) => x[1].at[0] - y[1].at[0] || x[1].at[1] - y[1].at[1]);
   const marks = () => {
     n = 0; $$('[data-p]').forEach((p, i) => p.innerHTML = gloss(paras[i]));
     for (const [k, i] of mine()) paint($(`[data-p="${i.at[0]}"]`), i.at[1], i.at[2], k, i.note);
     $('.margin').innerHTML = mine().filter(([, i]) => i.note).map(([k, i]) => `<button data-note="${k}"><i>${esc(i.text.length > 60 ? i.text.slice(0, 58).trim() + '…' : i.text)}</i>${esc(i.note)}</button>`).join('') || '<p class="mute">Select any words to highlight them or write a note.</p>';
-    $$('.margin [data-note]').forEach(b => b.onclick = () => { $(`mark[data-mark="${b.dataset.note}"]`).scrollIntoView({ block: 'center', behavior: 'smooth' }); note(b.dataset.note); });
+    $$('.margin [data-note]').forEach(b => b.onclick = () => { $(`mark[data-mark="${b.dataset.note}"]`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }); note(b.dataset.note); });
     $$('mark[data-mark]').forEach(x => x.onclick = e => { if (getSelection().isCollapsed) { e.stopPropagation(); bubble(x, x.dataset.mark); } });
   };
   // Wraps a stretch of a paragraph, even where it crosses a word that has an explanation.
@@ -189,7 +167,7 @@ export async function article(id, at, back = learn) {
     const text = full.slice(from, to);
     const lead = text.length - text.trimStart().length; return text.trim() ? { at: [+a1.dataset.p, from + lead, from + text.trimEnd().length], text: text.trim(), rect: r.getBoundingClientRect() } : null;
   };
-  const place = (b, r) => { b.hidden = false; b.style.left = Math.max(8, Math.min(innerWidth - b.offsetWidth - 8, r.left + r.width / 2 - b.offsetWidth / 2)) + 'px'; b.style.top = (r.top > 60 ? r.top - b.offsetHeight - 8 : r.bottom + 8) + 'px'; };
+  const place = (b, r) => { b.hidden = false; b.style.left = Math.max(8, Math.min(innerWidth - b.offsetWidth - 8, r.left + r.width / 2 - b.offsetWidth / 2)) + 'px'; b.style.top = Math.max(8, Math.min(innerHeight - b.offsetHeight - 80, r.top > 60 ? r.top - b.offsetHeight - 8 : r.bottom + 8)) + 'px'; };
   const bubble = (el, k) => { const b = $('.bubble'), i = state.kept[k]; b.innerHTML = `<button data-b="note">${i.note ? 'Change the note' : 'Add a note'}</button><button data-b="off">Remove</button>`; place(b, el.getBoundingClientRect()); b.onclick = async e => { const w = e.target.dataset.b; b.hidden = true; if (w === 'note') note(k); if (w === 'off' && await save({ kept: { [k]: null } })) marks(); }; };
   const pickUp = async withNote => {
     const c = chosen(); if (!c) return; let { at: [p, from, to2] } = c;
@@ -216,11 +194,11 @@ export function lesson(id) {
   run({
     title: l.name, subject: c.subject, steps, questions: l.questions, as: 'lesson', photo: l.photo, from: !again && at?.lesson === id && at.n === steps.length ? at.step : 0,
     moved: step => set({ at: again ? null : { lesson: id, step, n: steps.length }, course: c.id }),
-    leave: () => course(c.id, id),
+    leave: () => unitOf(id),
     end: async r => {
       await set({ at: null, course: c.id }); await add(again ? { k: 'again', id } : { k: 'lesson', id, right: r.right, n: r.n });
-      const up = nextLesson(picture());
-      finish({ title: l.name, subject: c.subject, r, photo: l.photo, next: up && up[1].id !== id ? () => lesson(up[1].id) : learn, nextName: up && up[1].id !== id ? `Next: ${up[1].name}` : 'Back to Learn', also: () => course(c.id, id) });
+      const up = upNext(picture());
+      finish({ title: l.name, subject: c.subject, r, photo: l.photo, next: up && up.id !== id ? up.act : learn, nextName: up && up.id !== id ? `Next: ${up.title}` : 'Back to Learn', also: () => unitOf(id) });
     },
   });
 }
@@ -229,28 +207,7 @@ export function lesson(id) {
 export function review() {
   const m = picture(), list = m.queue.slice(0, m.reviewsLeft);
   if (!list.length) return learn();
-  run({ title: 'Review', subject: list[0].subject, steps: list.map(c => ({ do: 'ask', q: c.id, from: c.name, subject: c.subject, photo: (c.lesson || c.article).photo })), questions: list.map(c => c.q), as: 'review', leave: learn, end: r => finish({ title: 'Review', subject: list[0].subject, r, photo: (list[0].lesson || list[0].article).photo, next: learn }) });
-}
-
-/* The starting check: up to two questions a lesson, no answers shown, so the lessons still get to teach them. */
-export function check(id) {
-  const c = content.courses.find(x => x.id === id), by = {}, steps = [];
-  for (const l of c.lessons) for (const q of shuffled(l.questions.filter(q => q.type === 'pick')).slice(0, 2)) steps.push({ do: 'check', q: q.id, lesson: l.id });
-  run({
-    title: `What do you know about ${c.name.replace(/^(The|How|What|Inside) ?/, x => x.toLowerCase())}?`, subject: c.subject, steps, questions: c.lessons.flatMap(l => l.questions), as: 'check', photo: c.photo, leave: () => course(id),
-    // Missing a lesson's first question settles it, so the second is skipped.
-    skip: s => by[s.lesson]?.[1] && by[s.lesson][0] < by[s.lesson][1],
-    scored: (s, ok) => { by[s.lesson] ||= [0, 0]; by[s.lesson][1]++; if (ok) by[s.lesson][0]++; },
-    end: async r => { await add({ k: 'check', course: id, right: r.right, n: r.n, by }); checked(c, r, by); },
-  });
-}
-function checked(c, r, by) {
-  player = null;
-  const m = picture(), tries = m.checks[c.id], before = tries.at(-2), next = c.lessons.find(l => !m.lessonState(l).knew && !m.lessonState(l).done);
-  screenIs(() => checked(c, r, by));
-  frame('learn', `<main class="learning course" style="${hue(c.subject)}"><section class="list"><h1>${r.right} of ${r.n} right</h1><p>${before ? `Last time, on ${new Date(before.t).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}, it was ${before.right} of ${before.n}.` : 'This is where you\'re starting from. Take it again after the course to see the difference.'}</p><div class="knows">${c.lessons.map(l => { const [a, b] = by[l.id] || [0, 0], all = b > 1 && a === b; return `<div><b>${esc(l.name)}</b><span>${all ? 'You know this' : a ? 'Partly' : 'New to you'}</span><i style="--w:${all ? 100 : a ? 50 : 6}%"></i></div>`; }).join('')}</div></section>
-    <section class="about">${photo((next || c.lessons[0]).photo)}<div class="words"><h2>${next ? `Start with ${esc(next.name.replace(/^(Why|How|What|When|Do|Turning|From|The|Light)\b/, x => x.toLowerCase()))}` : 'You know this course'}</h2><p>${next ? 'Lessons you already know are marked, and you can skip them. Their questions still come up in review.' : 'Every question was right. They\'ll come back in review so it stays that way.'}</p><div class="row"><button class="go" id="go">${next ? 'Start' : 'Back to Learn'}</button><button class="plain" id="back">See the course</button></div></div></section></main>`);
-  $('#go').onclick = () => next ? lesson(next.id) : learn(); $('#back').onclick = () => course(c.id);
+  run({ title: 'Review', subject: list[0].subject, steps: list.map(c => ({ do: 'ask', q: c.id, from: c.name, subject: c.subject, history: c.history, photo: (c.lesson || c.article).photo })), questions: list.map(c => c.q), as: 'review', leave: learn, end: r => finish({ title: 'Review', subject: list[0].subject, r, photo: (list[0].lesson || list[0].article).photo, next: learn }) });
 }
 
 function finish({ title, subject, r, photo: p, next, nextName = 'Back to Learn', also }) {
@@ -258,32 +215,44 @@ function finish({ title, subject, r, photo: p, next, nextName = 'Back to Learn',
   const m = picture(), mine = r.seen.map(id => m.memory.find(c => c.id === id)).filter(Boolean), groups = {};
   for (const c of mine) (groups[Math.max(1, c.due)] ||= []).push(c);
   screenIs(() => finish({ title, subject, r, photo: p, next, nextName, also }));
-  frame('learn', `<main class="learning done" style="${hue(subject)}">${photo(p)}<section class="words"><h1>${r.n ? r.right === r.n ? 'All right' : `${r.right} of ${r.n} right` : 'Done'}</h1><p>${esc(title)}</p><dl>${Object.entries(groups).sort((a, b) => a[0] - b[0]).map(([d, list]) => `<div><dt>Back ${when(+d)}</dt><dd>${list.map(c => esc(c.q.ask)).join('<br>')}</dd></div>`).join('')}</dl><div class="row"><button class="go" id="go">${esc(nextName)}</button>${also ? '<button class="plain" id="also">See the course</button>' : ''}</div></section></main>`);
+  frame('learn', `<main class="learning done" style="${hue(subject)}">${photo(p)}<section class="words"><h1>${r.n ? r.right === r.n ? 'All right' : `${r.right} of ${r.n} right` : 'Done'}</h1><p>${esc(title)}</p><dl>${Object.entries(groups).sort((a, b) => a[0] - b[0]).map(([d, list]) => `<div><dt>Back ${when(+d)}</dt><dd>${list.map(c => esc(c.q.ask)).join('<br>')}</dd></div>`).join('')}</dl><div class="row"><button class="go" id="go">${esc(nextName)}</button>${also ? '<button class="plain" id="also">See the unit</button>' : ''}</div></section></main>`);
   sound('done'); $('#go').onclick = next; if (also) $('#also').onclick = also; $('#go').focus();
 }
 
 /* The player. One step on screen at a time: something to look at, and a deck to answer in. */
-function run({ title, subject, steps, questions, as, photo: cover, from = 0, moved, leave, end, skip, scored }) {
-  const find = id => questions.find(q => q.id === id), r = { right: 0, n: 0, seen: [] };
+// `more` makes the next step from the answers so far, and `of` is about how many there'll be. `event` replaces what's saved for a math answer.
+export function run({ title, note = '', under = '', subject, steps, questions, as, photo: cover, from = 0, of = 0, more, moved, leave, end, scored, event, ticks }) {
+  const find = id => questions.find(q => q.id === id), r = { right: 0, n: 0, seen: [], all: [] };
+  // Finding your level and skipping a unit are tests, so nothing says right or wrong until the end.
+  const silent = as === 'check' || as === 'skip', test = silent || as === 'mixed';
   let i = from, keys = {}, lastPhoto = cover;
-  player = { leave: () => { player = null; leave(); }, key: e => keys[e.key]?.(e) };
+  // A lesson keeps your place. A test doesn't, so leaving one partway asks first.
+  const go = () => { player = null; leave(); };
+  player = { leave: () => !test || !r.n ? go() : modal('<h2>Leave this test?</h2><p>Leaving now won\'t save it, and you can start again any time.</p><div class="actions"><button class="go" data-do="stay">Keep going</button><button data-do="off">Leave</button></div>', { stay: closeModal, off: () => { closeModal(); go(); } }), key: e => keys[e.key]?.(e) };
   let over = false; // The last step saves before the next screen shows, so a second press of Finish mustn't count.
-  const next = async () => { if (over) return; i++; while (i < steps.length && skip?.(steps[i])) i++; if (i >= steps.length) { over = true; player = null; return end(r); } moved?.(i); show(); };
-  const go = (name = 'Next') => `<button class="go" id="next">${name}</button>`;
+  const next = async () => { if (over) return; i++; if (more && i >= steps.length) { const s = more(r); if (s) steps.push(s); } if (i >= steps.length) { over = true; player = null; return end(r); } moved?.(i); show(); };
+  const onward = (name = 'Next') => `<button class="go" id="next">${name}</button>`;
   const ready = () => { const b = $('#next'); b.onclick = next; b.focus({ preventScroll: true }); keys = { Enter: e => { if (document.activeElement?.tagName !== 'BUTTON') { e.preventDefault(); next(); } } }; };
   const wire = () => { $('#leave').onclick = player.leave; };
-  const shell = (view, deck, cls = '') => { hideTip(); document.body.className = ''; app.innerHTML = `<main class="learning player ${cls}" style="${hue(steps[i].subject || subject)}"><header><button class="plain" id="leave">Leave</button><h1>${esc(steps[i].from || title)}</h1><div class="ticks">${steps.map((_, n) => `<i class="${n < i ? 'past' : n === i ? 'now' : ''}"></i>`).join('')}</div></header><section class="view">${view}</section><footer class="deck">${deck}</footer></main>`; wire(); };
-  const count = (ok, s) => { r.n++; if (ok) r.right++; scored?.(s, ok); };
-  const told = (ok, headline, body, src, id) => `<div class="told ${ok ? 'yes' : ok === false ? 'no' : ''}"><h2>${headline}</h2>${body ? `<p>${esc(body)}</p>` : ''}</div><div class="row">${go(i === steps.length - 1 ? 'Finish' : 'Next')}</div>${sources(src, id)}`;
+  const shell = (view, deck, cls = '') => { hideTip(); document.body.className = ''; app.innerHTML = `<main class="learning player ${cls}" style="${hue(steps[i].subject || subject)}"><header><button class="plain" id="leave">Leave</button><h1>${esc(steps[i].from || title)}</h1>${note ? `<p class="mute">${esc(note)}</p>` : ''}${ticks ? ticks() : `<div class="ticks">${Array.from({ length: Math.max(of, steps.length) }, (_, n) => `<i class="${n < i ? 'past' : n === i ? 'now' : ''}"></i>`).join('')}</div>`}</header><section class="view">${view}</section><footer class="deck">${deck}</footer></main>`; wire(); };
+  const count = (ok, s, ask, answer, why = '') => { r.n++; if (ok) r.right++; r.all.push({ ok, ask, answer, why }); scored?.(s, ok); };
+  const told = (ok, headline, body, src, id) => `<div class="told ${ok ? 'yes' : ok === false ? 'no' : ''}"><h2>${headline}</h2>${body ? `<p>${esc(body)}</p>` : ''}</div><div class="row">${onward(!more && i === steps.length - 1 ? 'Finish' : 'Next')}</div>${sources(src, id)}`;
 
   const kinds = {
     read(s) {
       if (s.photo) lastPhoto = s.photo;
-      const paper = `<div class="paper"><h1>${esc(s.title)}</h1>${s.text.map(t => `<p>${esc(t)}</p>`).join('')}<div class="row">${go()}</div>${backing(s.sources)}</div>`;
+      const paper = `<div class="paper"><h1>${esc(s.title)}</h1>${s.text.map(t => `<p>${esc(t)}</p>`).join('')}<div class="row">${onward()}</div>${backing(s.sources)}</div>`;
       shell(`${s.figure ? curve(s.figure) : photo(s.photo || lastPhoto)}${paper}`, '', 'reading'); if (s.figure) liveCurve(s.figure); ready();
     },
-    guess: s => pick(s, find(s.q), 'guess'), check: s => pick(s, find(s.q), 'check'),
-    ask: s => find(s.q).type === 'pick' ? pick(s, find(s.q), as) : recall(s, find(s.q)),
+    guess: s => pick(s, find(s.q), 'guess'), check: s => pick(s, find(s.q), 'check'), sum, example,
+    ask(s) {
+      const q = find(s.q); if (q.type === 'math') return sum({ ...s, skill: q.skill, size: drill(state.learn, q.skill).size, seed: seed() });
+      if (q.type !== 'pick') return recall(s, q);
+      // Take the choices away once they've made it easy: right on two days running, and it comes back to be said or typed (Rowland 2014).
+      // A question that points at its own choices can't be asked without them.
+      const easy = as === 'review' && asRecall(s.history || []) && !/\b(which|these|following)\b/i.test(q.ask);
+      return easy ? recall(s, { ...q, ideas: [{ text: q.options[q.answer], words: ['$^'] }], answer: q.options[q.answer] }) : pick(s, q, as);
+    },
     order(s) {
       const items = shuffled(s.items.map((x, n) => ({ ...x, n }))), taken = [];
       const draw = () => {
@@ -344,23 +313,54 @@ function run({ title, subject, steps, questions, as, photo: cover, from = 0, mov
     },
   };
 
+  // A math question: the sum, a box to type in, and paper beside it. The working opens by itself after a miss, and it's one press away after a right answer.
+  function sum(s) {
+    const q = math.make(s.skill, s.seed, s.size), began = performance.now(), doc = [], id = `math:${s.skill}`, name = math.skills.find(k => k.id === s.skill).name; let side = 'pad', told = null, sent = false;
+    const from = q.rules.flatMap(x => rules[x]?.sources || []), long = q.ask.length > 90;
+    const shown = /^[\d:,.$% ]+$/.test(q.answer) ? esc(q.answer) : say(`{${q.answer}}`), working = `<ol class="steps-in">${q.steps.map(t => `<li>${say(t)}</li>`).join('')}</ol>`;
+    const beside = () => {
+      const tabs = [['pad', 'Sketch pad'], ...(told ? [['how', 'Working']] : [])];
+      $('.side').innerHTML = `<div class="swap" ${tabs.length > 1 ? 'role="tablist"' : ''}>${tabs.length > 1 ? tabs.map(([k, n]) => `<button role="tab" data-side="${k}" aria-selected="${side === k}">${n}</button>`).join('') : '<p>Sketch pad</p>'}</div><div class="tool">${side === 'how' ? `<div class="stuff">${working}</div>` : ''}</div>`;
+      if (side === 'pad') pad($('.tool'), doc); $$('[data-side]').forEach(b => b.onclick = () => { side = b.dataset.side; beside(); });
+    };
+    const page = under => shell(`<section class="paper quiz sum"><small>${s.kick ? esc(s.kick) : ''}</small><h1 class="${long ? 'long' : ''}">${say(q.ask)}</h1>${q.picture ? `<div class="drawn">${math.draw(q.picture)}</div>` : ''}${under}</section><aside class="side"></aside>`, '', 'reading summing');
+    const answer = async ok => {
+      if (sent) return; sent = true; const said = $('#typed').value.trim(), ms = Math.round(performance.now() - began);
+      if (!await add(event ? event(s, ok, ms) : { k: 'answer', q: id, as, how: 'type', ok, ms })) { sent = false; return; }
+      count(ok, s, say(q.ask), shown, working); if (!event && !silent) r.seen.push(id); if (silent) return next();
+      sound(ok ? 'right' : 'wrong'); told = true; if (!ok) side = 'how';
+      page(`<div class="told ${ok ? 'yes' : said ? 'no' : ''}"><h2>${ok ? 'Right' : said ? 'Not quite' : 'Here\'s how'}</h2><p>${ok ? `${shown}` : `The answer is ${shown}.${said ? ` You had ${esc(said)}.` : ''}`}</p></div><div class="row">${onward(!more && i === steps.length - 1 ? 'Finish' : 'Next')}</div><div class="sources">${backing(from)}<button class="src-link flag" data-flag="${id}">This looks wrong</button></div>`); beside(); ready();
+    };
+    page(`<input id="typed" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Your answer"><p class="mute takes">${esc(q.takes)}</p><div class="row"><button class="go" id="sure">That's my answer</button><button class="plain" id="dunno">${silent ? 'I haven\'t learned this' : 'Show me how'}</button></div>${under ? `<p class="mute">${esc(under)}</p>` : ''}`); beside();
+    const box = $('#typed'), send = () => box.value.trim() ? answer(q.accept(box.value)) : (box.classList.add('empty'), box.focus()); box.dataset.for = name;
+    if (testing) box.dataset.answer = q.answer;
+    box.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); send(); } }; box.oninput = () => box.classList.remove('empty'); $('#sure').onclick = send; $('#dunno').onclick = () => answer(false); keys = {}; box.focus({ preventScroll: true });
+  }
+
+  // A worked example, before you do one yourself (Barbieri 2023). It doesn't ask you to explain it, because that didn't help in math.
+  function example(s) {
+    const q = math.example(s.skill, s.size), doc = [];
+    shell(`<section class="paper quiz sum worked"><small>${i ? 'Another worked example' : 'Worked example'}</small><h1 class="${q.ask.length > 90 ? 'long' : ''}">${say(q.ask)}</h1>${q.picture ? `<div class="drawn">${math.draw(q.picture)}</div>` : ''}<ol class="steps-in">${q.steps.map(t => `<li>${say(t)}</li>`).join('')}</ol><div class="row">${onward('Try one')}</div><div class="sources">${backing(q.rules.flatMap(x => rules[x]?.sources || []))}</div></section><aside class="side"><div class="swap"><p>Sketch pad</p></div><div class="tool"></div></aside>`, '', 'reading summing');
+    pad($('.tool'), doc); ready();
+  }
+
   const wants = () => state.settings.learn?.say;
   function pick(s, q, kind) {
     const order = shuffled(q.options.map((o, n) => n)); let on = null; const began = performance.now();
     const look = s.photo || lastPhoto;
-    const draw = given => { shell(`${photo(look)}<div class="paper quiz"><small>${kind === 'guess' ? 'Take a guess before you know' : ''}</small><h1>${esc(q.ask)}</h1><div class="options">${order.map((n, k) => `<button data-n="${n}" class="${given === undefined ? n === on ? 'on' : '' : kind === 'check' ? n === given ? 'on' : '' : n === q.answer ? 'yes' : n === given ? 'no' : 'dim'}" ${given === undefined ? '' : 'disabled'}><kbd>${k + 1}</kbd>${esc(q.options[n])}</button>`).join('')}</div>${given === undefined ? `<div class="row"><button class="go" id="sure" ${on === null ? 'disabled' : ''}>${kind === 'guess' ? 'That\'s my guess' : 'I\'m sure'}</button>${kind === 'guess' ? '' : `<button class="plain" id="unsure" ${on === null ? 'disabled' : ''}>Not sure</button><button class="plain" id="dunno">I don't know</button>`}</div>` : ''}</div>`, '', 'reading'); };
+    const draw = given => { shell(`${photo(look)}<div class="paper quiz"><small>${kind === 'guess' ? 'Take a guess before you know' : ''}</small><h1>${esc(q.ask)}</h1><div class="options">${order.map((n, k) => `<button data-n="${n}" class="${given === undefined ? n === on ? 'on' : '' : silent ? n === given ? 'on' : '' : n === q.answer ? 'yes' : n === given ? 'no' : 'dim'}" ${given === undefined ? '' : 'disabled'}><kbd>${k + 1}</kbd>${esc(q.options[n])}</button>`).join('')}</div>${given === undefined ? `<div class="row"><button class="go" id="sure" ${on === null ? 'disabled' : ''}>${kind === 'guess' ? 'That\'s my guess' : silent ? 'That\'s my answer' : 'I\'m sure'}</button>${kind === 'guess' ? '' : silent ? '<button class="plain" id="dunno">I haven\'t learned this</button>' : `<button class="plain" id="unsure" ${on === null ? 'disabled' : ''}>Not sure</button><button class="plain" id="dunno">I don't know</button>`}</div>${under ? `<p class="mute">${esc(under)}</p>` : ''}` : ''}</div>`, '', 'reading'); };
     let sent = false;
     const answer = async (given, sure) => {
       if (sent) return; sent = true;
       const ok = given === q.answer, e = { k: 'answer', q: q.id, as: kind, how: 'pick', ok, ms: Math.round(performance.now() - began) }; if (sure !== undefined) e.sure = sure; keys = {};
       if (!await add(e)) { sent = false; return; }
-      if (kind === 'check') { count(ok, s); return next(); }
-      if (kind === 'guess') { $$('.options button').forEach(b => { b.disabled = true; }); $('.paper .row').innerHTML = `<p>${as === 'article' ? 'Read it and see.' : 'Hold on to that. You\'ll see if it holds up.'}</p>${go(as === 'article' ? 'Start reading' : 'Next')}`; return ready(); }
-      count(ok, s); r.seen.push(q.id); sound(ok ? 'right' : 'wrong'); draw(given ?? -1);
+      if (silent) { count(ok, s, esc(q.ask), esc(q.options[q.answer]), `<p>${esc(q.why)}</p>`); return next(); }
+      if (kind === 'guess') { $$('.options button').forEach(b => { b.disabled = true; }); $('.paper .row').innerHTML = `<p>${as === 'article' ? 'Read it and see.' : 'Hold on to that. You\'ll see if it holds up.'}</p>${onward(as === 'article' ? 'Start reading' : 'Next')}`; return ready(); }
+      count(ok, s, esc(q.ask), esc(q.options[q.answer]), `<p>${esc(q.why)}</p>`); r.seen.push(q.id); sound(ok ? 'right' : 'wrong'); draw(given ?? -1);
       $('.paper').insertAdjacentHTML('beforeend', told(ok, ok ? 'Right' : given === null ? 'Here\'s the answer' : sure ? 'You were sure, and it\'s not that' : 'Not quite', q.why, q.sources, q.id)); ready();
     };
     const choose = n => { on = n; draw(); bind(); };
-    const bind = () => { $$('[data-n]').forEach(b => b.onclick = () => choose(+b.dataset.n)); $('#sure').onclick = () => answer(on, kind === 'guess' ? undefined : true); if ($('#unsure')) { $('#unsure').onclick = () => answer(on, false); $('#dunno').onclick = () => answer(null, false); } keys = { ...Object.fromEntries(order.map((n, k) => [String(k + 1), () => choose(n)])), Enter: e => { if (on !== null && !['unsure', 'dunno', 'leave'].includes(document.activeElement?.id)) { e.preventDefault(); answer(on, kind === 'guess' ? undefined : true); } } }; };
+    const bind = () => { $$('[data-n]').forEach(b => b.onclick = () => choose(+b.dataset.n)); $('#sure').onclick = () => answer(on, kind === 'guess' || silent ? undefined : true); if ($('#unsure')) $('#unsure').onclick = () => answer(on, false); if ($('#dunno')) $('#dunno').onclick = () => answer(null, silent ? undefined : false); keys = { ...Object.fromEntries(order.map((n, k) => [String(k + 1), () => choose(n)])), Enter: e => { if (on !== null && !['unsure', 'dunno', 'leave'].includes(document.activeElement?.id)) { e.preventDefault(); answer(on, kind === 'guess' || silent ? undefined : true); } } }; };
     draw(); bind();
   }
 
@@ -380,7 +380,7 @@ function run({ title, subject, steps, questions, as, photo: cover, from = 0, mov
         $$('[data-idea]').forEach(b => b.onclick = () => { had[b.dataset.idea] = !had[b.dataset.idea]; b.setAttribute('aria-pressed', had[b.dataset.idea]); });
         // Every idea is right. Some of them is right but shaky, so it comes back sooner. None is a miss.
         let sent = false;
-        const done = async () => { if (sent) return; sent = true; const n = had.filter(Boolean).length, ok = n >= q.ideas.length / 2 && n > 0; if (!await add({ k: 'answer', q: q.id, as, how, ok, sure: ok && n < q.ideas.length ? false : !!sure, ideas: n, ms })) { sent = false; return; } count(ok, s); r.seen.push(q.id); sound(ok ? 'right' : 'wrong'); next(); };
+        const done = async () => { if (sent) return; sent = true; const n = had.filter(Boolean).length, ok = n >= q.ideas.length / 2 && n > 0; if (!await add({ k: 'answer', q: q.id, as, how, ok, sure: ok && n < q.ideas.length ? false : !!sure, ideas: n, ms })) { sent = false; return; } count(ok, s, esc(q.ask), esc(q.answer), q.why ? `<p>${esc(q.why)}</p>` : ''); r.seen.push(q.id); sound(ok ? 'right' : 'wrong'); next(); };
         $('#mark').onclick = done; $('#mark').focus({ preventScroll: true }); keys = Object.fromEntries(q.ideas.map((_, n) => [String(n + 1), () => $(`[data-idea="${n}"]`)?.click()]));
       };
       marks();
@@ -422,13 +422,13 @@ function liveCurve(f) {
 /* Progress: what's stuck, and how you learn */
 export async function views(which) {
   await load(); player = null;
-  const m = picture(); screenIs(() => views(which));
-  frame('progress', `<main class="learning stats">${views.tabs(which)}${!content.courses.length && !content.articles.length ? '<section class="panel lone"><h2>Nothing learned yet</h2><p>This fills in once you\'ve done a lesson, and the first ones are on the way.</p></section>' : which === 'you' ? you(m) : stuck(m)}</main>`);
-  views.wire();
+  const m = picture(), by = which === 'learning' ? await table() : ''; screenIs(() => views(which));
+  frame('progress', `<main class="learning stats">${views.tabs(which)}${!content.courses.length && !content.articles.length ? '<section class="panel lone"><h2>Nothing learned yet</h2><p>This fills in once you\'ve done a lesson, and the first ones are on the way.</p></section>' : which === 'you' ? you(m) : which === 'kept' ? `<div class="row back-row"><button class="plain" id="tables">Back to your subjects</button></div>${stuck(m)}` : by}</main>`);
+  views.wire(); table.wire(); if ($('#kept')) $('#kept').onclick = () => views('kept'); if ($('#tables')) $('#tables').onclick = () => views('learning');
   $$('[data-switch]').forEach(b => b.onclick = async () => { const k = b.dataset.switch; if (await set({ tailor: { ...state.settings.learn?.tailor, [k]: !m.on[k] } })) views('you'); });
-  $$('[data-unflag]').forEach(b => b.onclick = async () => { if (await add({ k: 'flag', q: b.dataset.unflag, off: true })) views('learning'); });
+  $$('[data-unflag]').forEach(b => b.onclick = async () => { if (await add({ k: 'flag', q: b.dataset.unflag, off: true })) views('kept'); });
 }
-views.tabs = which => `<div class="views">${[['learning', 'Learning'], ['games', 'Games'], ['you', 'How you learn']].map(([k, n]) => `<button data-view="${k}" ${k === which ? 'aria-current="page"' : ''}>${n}</button>`).join('')}</div>`;
+views.tabs = which => `<div class="views">${[['learning', 'Learning'], ['games', 'Games'], ['you', 'How you learn']].map(([k, n]) => `<button data-view="${k}" ${k === (which === 'kept' ? 'learning' : which) ? 'aria-current="page"' : ''}>${n}</button>`).join('')}</div>`;
 views.wire = () => $$('[data-view]').forEach(b => b.onclick = () => b.dataset.view === 'games' ? to.scores() : views(b.dataset.view));
 function stuck(m) {
   const n = m.memory.length, got = m.memory.filter(c => c.mastered).length, missed = m.memory.filter(c => !c.ok).length, days = Array.from({ length: 7 }, (_, d) => m.memory.filter(c => !c.flagged && (d ? c.due === d : c.due <= 0)).length), top = Math.max(1, ...days);

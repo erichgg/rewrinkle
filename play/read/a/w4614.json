@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 605,
- "intro_words": 605,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "4614.jpg",
   "small": "4614-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "3b2e82f9f448fe522453b2df4be183e0a284529832a1d3ab24e8dc35ef0bfcbd",
   "small_sha256": "b7e4ddfaacc827786fac6b58815ad078bf28252f34cb90e1f73f414ff91d76d6"
  },
+ "intro_words": 605,
  "ideas": [
   "The Boeing 747 is a long-range wide-body airliner designed and manufactured by Boeing Commercial Airplanes in the United States between 1968 and 2023.",
   "The 747 is a four-engined jet aircraft, initially powered by Pratt & Whitney JT9D turbofan engines, then General Electric CF6 and Rolls-Royce RB211 engines for the original variants.",
@@ -40,7 +41,6 @@
   "quality": "Featured",
   "topic": "engineering"
  },
- "pulled": "2026-12-26",
  "fingerprint": "a4e1c9177abbc73235f6dfccde6d4bbb9023a0fdea3767771a71483dae009bfb",
  "described": "American wide-body four-engined jet long-range aircraft",
  "intro": [

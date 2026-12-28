@@ -6,7 +6,7 @@
  "hook": "The universe comprises all of existence: all forms of matter and energy in space and time, and the structures they form, from subatomic particles to entire galactic filaments.",
  "hook_from": "first sentence",
  "words": 1250,
- "intro_words": 387,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "31880.jpg",
   "small": "31880-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "d06a0597d5716b98ba8474d7a854243d9d2abf17cc0857cc94b26a6cb513ab6e",
   "small_sha256": "a77de9546810c40bdd7d4801de61aad739c3dc83aa5e6f650dc74d58f1467fdd"
  },
+ "intro_words": 387,
  "ideas": [
   "The universe comprises all of existence: all forms of matter and energy in space and time, and the structures they form, from subatomic particles to entire galactic filaments.",
   "Some of the earliest cosmological models of the universe were geocentric, placing Earth at the center.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "physics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "877acfada0962a99f4fc3a921f02b071f1d9d4b041c7afd5ee168d7d702972fe",
  "described": "Everything in space and time",
  "intro": [

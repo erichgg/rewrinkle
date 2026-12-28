@@ -5,9 +5,8 @@
  "kind": "stream",
  "hook": "Did you know that rivers form up to 23% of international borders?",
  "hook_from": "Did you know",
- "hook_date": "4 September 2024",
  "words": 1578,
- "intro_words": 407,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "18842395.jpg",
   "small": "18842395-s.jpg",
@@ -22,6 +21,8 @@
   "sha256": "deb433559ec3b72bc6635195d18985510145bacdc47e3f2cafc12a2260ec229b",
   "small_sha256": "6800cd27ed6b938f16f17f412ee4cefcaf8c1223528e14c2aef936788a52cf5c"
  },
+ "hook_date": "4 September 2024",
+ "intro_words": 407,
  "ideas": [
   "A river is a natural stream of fresh water that flows on land or inside caves towards another body of water at a lower elevation, such as an ocean, lake, or another river.",
   "Rivers flow in channeled watercourses and merge in confluences to form drainage basins, areas where surface water eventually flows to a common outlet.",
@@ -42,7 +43,6 @@
   "quality": "Good",
   "topic": "earth-and-environment"
  },
- "pulled": "2026-12-26",
  "fingerprint": "239a2d0b0e42b63911cb613ed014150db45dff77f7fecedab91e7b3a21f92551",
  "described": "Natural flowing freshwater stream",
  "intro": [

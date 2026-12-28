@@ -5,10 +5,9 @@
  "kind": "spider",
  "hook": "Did you know that a species of spider is named after Barack Obama?",
  "hook_from": "Did you know",
- "hook_date": "26 January 2024",
  "odd": true,
  "words": 885,
- "intro_words": 131,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "39861739.jpg",
   "small": "39861739-s.jpg",
@@ -23,6 +22,8 @@
   "sha256": "faa1d6ace91f24b5180991c2b8a8cfe34950e3ec9debff5da679365632ec7b59",
   "small_sha256": "a1d027b2e5107b2e4c90a9b48265e22e4cf0b0c7579399241957ecb3b2583469"
  },
+ "hook_date": "26 January 2024",
+ "intro_words": 131,
  "ideas": [
   "Aptostichus barackobamai (also known as the Barack Obama trapdoor spider) is a large species of trapdoor spider in the family Euctenizidae named after the 44th President of the United States, Barack Obama.",
   "The species was first reported by Jason Bond of Auburn University in December 2012 as one of 33 new species of the genus Aptostichus.",
@@ -42,7 +43,6 @@
   "quality": "Good",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "8a34d25a5a9d16db321a95d357c9d605904ebe4c75d5b4eee769af39f1e26477",
  "described": "Trapdoor spider from California named after Barack Obama",
  "intro": [

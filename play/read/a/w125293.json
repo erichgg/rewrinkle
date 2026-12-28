@@ -6,7 +6,7 @@
  "hook": "Copper is a chemical element; it has symbol Cu (from Latin cuprum) and atomic number 29.",
  "hook_from": "first sentence",
  "words": 946,
- "intro_words": 302,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "125293.jpg",
   "small": "125293-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "38a33716afbf758dca7170feb56d7686d7af3805ccb5a5a8926107d43e9045cb",
   "small_sha256": "a3305ee18b0ad376cb1d6e09e4fea35192e1e2b803393d80e0287ea42408a11e"
  },
+ "intro_words": 302,
  "ideas": [
   "Copper is a chemical element; it has symbol Cu (from Latin cuprum) and atomic number 29.",
   "Copper is one of the few native metals, meaning metals that occur naturally in a directly usable, unalloyed metallic form.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "chemistry"
  },
- "pulled": "2026-12-26",
  "fingerprint": "7f6fdf4383b1f849fa12b7c86357551d3258ef408eab35eacf386d9b3684a609",
  "described": "Chemical element with atomic number 29 (Cu)",
  "intro": [

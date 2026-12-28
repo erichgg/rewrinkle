@@ -6,7 +6,7 @@
  "hook": "A Penrose tiling is an example of an aperiodic tiling.",
  "hook_from": "first sentence",
  "words": 1110,
- "intro_words": 322,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "26611936.jpg",
   "small": "26611936-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "0a793a885fa152555af8be9aeed4172bee7306448ff7e63716d34524772b2603",
   "small_sha256": "28b8a02ae3723e9b57b5aef782f57092615c814ec05de87973690727c3ea03cb"
  },
+ "intro_words": 322,
  "ideas": [
   "A Penrose tiling is an example of an aperiodic tiling.",
   "There are several variants of Penrose tilings with different tile shapes.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "mathematics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "900ac9e4f1c7db63e35f1edac2ea4854aa604c9100581e216dc226bda6a63a98",
  "described": "Non-periodic tiling of the plane",
  "intro": [

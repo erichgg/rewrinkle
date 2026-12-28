@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 604,
- "intro_words": 604,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "27936.jpg",
   "small": "27936-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "6a0830c825cfcc486ff26c400a924af690902e41108f1dd03d1cc2607d14b750",
   "small_sha256": "bbe25445bf2f4a0f22b87a057dc19697285fa5dba90db33266d11c6e6b981170"
  },
+ "intro_words": 604,
  "ideas": [
   "Spider-Man is a superhero in American comic books published by Marvel Comics.",
   "Spider-Man's secret identity is Peter Benjamin Parker, who was raised by his Aunt May and Uncle Ben in Queens, New York City, after the death of his parents.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "visual-arts"
  },
- "pulled": "2026-12-26",
  "fingerprint": "9a209bf39add73c969afee30e38a07cc4e3ee9d323712d8549a9d8383ccde359",
  "described": "Marvel Comics superhero",
  "intro": [

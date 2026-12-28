@@ -6,7 +6,7 @@
  "hook": "Silicon carbide (SiC), also known as carborundum, is a hard chemical compound of silicon and carbon.",
  "hook_from": "first sentence",
  "words": 1062,
- "intro_words": 139,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "225256.jpg",
   "small": "225256-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "9cf0ab1b1bcf0b93e555e94f4c1c8afb167df800125c2771f91e9d79323ec682",
   "small_sha256": "31e1062cd418d3f2af9fadb3f16f1465f04e5726df486a7b89bfa5c5bc9453dc"
  },
+ "intro_words": 139,
  "ideas": [
   "Silicon carbide (SiC), also known as carborundum, is a hard chemical compound of silicon and carbon.",
   "A wide bandgap semiconductor, it occurs in nature as the extremely rare mineral moissanite, but has been mass-produced as powder and crystals since 1893 for use as an abrasive.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "chemistry"
  },
- "pulled": "2026-12-26",
  "fingerprint": "1d73754aa07918ab85227a1e2b68c9ec269a5e88c8d78540f205d83845c98f8f",
  "described": "Wide-bandgap semiconductor and abrasion-resistant ceramic",
  "intro": [

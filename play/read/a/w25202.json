@@ -5,9 +5,8 @@
  "kind": "description",
  "hook": "Did you know that the principles of quantum mechanics have been demonstrated to hold for complex molecules with thousands of atoms?",
  "hook_from": "Did you know",
- "hook_date": "13 April 2021",
  "words": 1371,
- "intro_words": 346,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "25202.jpg",
   "small": "25202-s.jpg",
@@ -21,6 +20,8 @@
   "sha256": "5e85d357c518593347ba9e28b12480c70d19fb366aac341edb43f7bf88b9dbd6",
   "small_sha256": "4a5f2ccfd730a3da3c08cd69c8a7e30e1873e98d2b5a5a0354174666391c3c7f"
  },
+ "hook_date": "13 April 2021",
+ "intro_words": 346,
  "ideas": [
   "Quantum mechanics, also known as quantum physics, is the fundamental physical theory that describes the behavior of matter and of light; the behaviors it models typically occur at and below the scale of atoms, and have often been described as counterintuitive.",
   "Quantum mechanics can describe many systems that classical physics cannot.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "physics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "c93450cf89cb7f24bfac1ab5e253e98e11686871c5e31b832f2e46feda67f19d",
  "described": "Description of physical properties at the atomic and subatomic scale",
  "intro": [

@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 683,
- "intro_words": 525,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "265965.jpg",
   "small": "265965-s.jpg",
@@ -22,6 +22,7 @@
   "sha256": "c4d0014c13beb39cce8c007a76d885668b1ff230d526b50e401fec93d3a62ef2",
   "small_sha256": "bd77c46fd48637d4560bd65e492b9001ea137066bee56e79f69fe885f3fc2e86"
  },
+ "intro_words": 525,
  "ideas": [
   "Chariot racing (Ancient Greek: ἁρματοδρομία, harmatodromía; Latin: ludi circenses) was one of the most popular ancient Greek, Roman, and Byzantine sports.",
   "In standard Greek racing practise, each chariot held a single driver and was pulled by four horses, or sometimes two.",
@@ -42,7 +43,6 @@
   "quality": "Featured",
   "topic": "history"
  },
- "pulled": "2026-12-26",
  "fingerprint": "9e893e3a2b40c0aa517b71f75d3e6855e001fde6e3d5cd8ef6da3355a4ca979b",
  "described": "Ancient Greek, Roman, and Byzantine sport",
  "intro": [

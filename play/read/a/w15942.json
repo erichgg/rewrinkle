@@ -5,9 +5,8 @@
  "kind": "mathematician",
  "hook": "Did you know that John von Neumann once wrote that \"anyone who considers arithmetical methods of producing random digits is, of course, in a state of sin\"?",
  "hook_from": "Did you know",
- "hook_date": "9 June 2016",
  "words": 1006,
- "intro_words": 303,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "15942.jpg",
   "small": "15942-s.jpg",
@@ -21,6 +20,8 @@
   "sha256": "7d4a7071397a08c74443e6c7a221f53ea1b45f8a875e139ffee4d947d4ebb4eb",
   "small_sha256": "bd5c02a46206286ab6b8758a7c10199fc83c5af4d63c5471ae7043987bb0a2e2"
  },
+ "hook_date": "9 June 2016",
+ "intro_words": 303,
  "ideas": [
   "John von Neumann (Hungarian: Neumann János Lajos; December 28, 1903 – February 8, 1957) was a Hungarian and American mathematician, physicist, computer scientist and engineer.",
   "During World War II, von Neumann worked on the Manhattan Project.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "mathematics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "0b0325089c31cd748bb1ddb5533f5f636db3add29e7bd4bc1cf30e39d7b86090",
  "described": "Hungarian and American mathematician and physicist (1903–1957)",
  "intro": [

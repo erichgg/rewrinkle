@@ -6,7 +6,7 @@
  "hook": "Arthropods are invertebrates in the phylum Arthropoda.",
  "hook_from": "first sentence",
  "words": 626,
- "intro_words": 479,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "19827221-s.jpg",
   "small": "19827221-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "ae3cca2ed4d8a6f19fdf09b04da3bb87a32509344c1bff5e6477f8bec35ed158",
   "small_sha256": "ae3cca2ed4d8a6f19fdf09b04da3bb87a32509344c1bff5e6477f8bec35ed158"
  },
+ "intro_words": 479,
  "ideas": [
   "Arthropods are invertebrates in the phylum Arthropoda.",
   "Haemolymph is the analogue of blood for most arthropods.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "92f8f35a4343b752225f08c6e52a1b96e3d05110130f5077076d4564edc8430d",
  "described": "Phylum of invertebrates with jointed exoskeletons",
  "intro": [

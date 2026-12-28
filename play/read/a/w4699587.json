@@ -6,7 +6,7 @@
  "hook": "A fish is an aquatic, anamniotic, gill-bearing vertebrate with a tough cranium to protect the brain.",
  "hook_from": "first sentence",
  "words": 1101,
- "intro_words": 490,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "4699587.jpg",
   "small": "4699587-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "369731e42ba6240f71458101196c8be44fd56f4d6b4aadba8cc900300fa4fe01",
   "small_sha256": "4c10ca6b558035882c41ecf19864be4417105868ab2c66e96f6f9475d2fbdd77"
  },
+ "intro_words": 490,
  "ideas": [
   "A fish is an aquatic, anamniotic, gill-bearing vertebrate with a tough cranium to protect the brain.",
   "Most fish are cold-blooded, their body temperature varying with the surrounding water, though some large, active swimmers like the white shark and tuna can maintain a higher core temperature.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "ae5b0f76ae42b013a728bf00245af39c6aac389841e76852c21d27796a41f1b7",
  "described": "Gill-bearing non-tetrapod aquatic vertebrates",
  "intro": [

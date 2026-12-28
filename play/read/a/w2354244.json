@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 637,
- "intro_words": 139,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "2354244.jpg",
   "small": "2354244-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "a1607aca3e7a68fcc0124e99899ba4023625e2516a713fd768921b62b5a803ae",
   "small_sha256": "9dbe9c48e0cb881bc1d210c861a32ff1dea5f3b99fcacfe5ef4b8a16535a18c2"
  },
+ "intro_words": 139,
  "ideas": [
   "The Droste effect is the effect of a picture recursively appearing within itself, in a place where a similar picture would realistically be expected to appear.",
   "In art history, the technique is known as mise en abyme.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "visual-arts"
  },
- "pulled": "2026-12-26",
  "fingerprint": "357fb53b9f0be92e6fb8d8b76d2486125d3680f8c206e8cf41076d605cfa5e85",
  "described": "Recursive visual effect",
  "intro": [

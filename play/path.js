@@ -28,6 +28,24 @@ export function drill(log, skill, start = 0) {
   return { size, name: SIZES[size], run, left: UP - run, done, tries };
 }
 
+/* The older skills mixed into practice on `id`, from the subject `s` that path() makes. They're there so you have to work out which kind
+   of question you're looking at, and only a skill close to this one makes you think about that. A dot count beside vectors doesn't.
+   So it looks at the nearest skills you know, going back in unit order, and takes the ones you've shown you can do before the ones a
+   check only placed you past. When fewer than a set's worth come before it, the nearest ones after it fill in.
+   Decision: these numbers are ours, with no study behind them.
+   - MIX, 6: a set of practice asks 3 older questions, so two sets in a row needn't repeat one. A unit has about 4 skills, so 6 reaches back a unit or two.
+   - NEAR, 12: about three units. A skill you finished comes first only inside that, so one from years ago never pushes out a close one.
+   - Never more than two levels away. Someone who jumps ahead still gets a mix, and college never gets kindergarten. */
+export const MIX = 6, NEAR = 12, ASKED = 3;
+export function mix(s, id, flagged = new Set()) {
+  const passed = u => u.state === 'done' || u.state === 'mastered', from = s.placed?.by === 'check' ? s.units.findIndex(u => u.unit.id === s.placed.unit) : 0, levels = Object.keys(LEVELS);
+  const all = s.units.flatMap((u, n) => u.parts.filter(p => p.skill).map(p => ({ id: p.skill, level: levels.indexOf(u.level), shown: p.done || passed(u), known: p.done || passed(u) || n < from })));
+  const here = all.findIndex(p => p.id === id), fits = p => p.known && !flagged.has(`math:${p.id}`) && Math.abs(p.level - all[here].level) <= 2;
+  const before = all.slice(0, here).reverse().filter(fits).slice(0, NEAR), after = all.slice(here + 1).filter(fits);
+  const near = [...before.filter(p => p.shown), ...before.filter(p => !p.shown)].slice(0, MIX);
+  return [...near, ...after.slice(0, Math.max(0, ASKED - near.length))].map(p => p.id);
+}
+
 /* Once a pick-one question is easy, it comes back as "say it or type it" (Rowland 2014: recalling beats recognizing).
    Decision: "easy" is right on two different days in a row. That number is ours. */
 export const asRecall = history => { const last = history.slice(-2); return last.length === 2 && last.every(e => e.ok && e.how === 'pick'); };
@@ -65,6 +83,7 @@ export function finder(rungs, { asks = 15, lucky = .03, start = null } = {}) {
 }
 
 /* The whole path. `subjects` is the list of subject files, `content` is what the app's lessons call returns, and `log` is state.learn.
+   `content.skills` is the math skills ready to show. Left out, every one counts.
    Events it reads: { k: 'lesson', id }, { k: 'drill', skill, ok }, { k: 'placed', subject, unit, by: 'check' | 'hand', sure },
    and { k: 'unit', id, how: 'skip' | 'mixed', right, n }. */
 export function path(subjects, content, log, now = Date.now()) {
@@ -77,7 +96,7 @@ export function path(subjects, content, log, now = Date.now()) {
 
   const out = subjects.map(s => {
     const units = s.levels.flatMap(level => level.units.map(u => {
-      const lessons = u.lessons.filter(id => ready.has(id)), skills = u.skills || [];
+      const lessons = u.lessons.filter(id => ready.has(id)), skills = (u.skills || []).filter(id => !content.skills || content.skills.has(id));
       const parts = [...lessons.map(id => ({ lesson: id, done: id in finished, t: finished[id] })), ...skills.map(id => { const d = drill(log, id); return { skill: id, done: d.done, t: lastDrill[id], size: d.size }; })];
       const made = parts.filter(p => p.done).length, tests = checks[u.id] || [];
       const skipped = tests.find(e => e.how === 'skip' && passes(e.right, e.n));
@@ -92,10 +111,13 @@ export function path(subjects, content, log, now = Date.now()) {
       };
     }));
     const from = Math.max(0, units.findIndex(u => u.unit.id === placed[s.id]?.unit));
+    // Finding your level says you likely know what comes before your start. Picking a start by hand says nothing about it.
+    if (placed[s.id]?.by === 'check') units.slice(0, from).forEach(u => { u.likely = u.doneAt === undefined && u.state !== 'coming'; });
     // Where to carry on: the first unit, from where you were placed, that has something to do and isn't done.
     const open = u => u.state === 'new' || u.state === 'started';
     const at = units.slice(from).find(open) || units.find(open) || null;
-    const level = (at || units[from]).level, inLevel = units.filter(u => u.level === level && u.state !== 'coming');
+    // With everything here done, you're at the last unit you finished, not back at the start.
+    const level = (at || units.findLast(u => u.doneAt !== undefined) || units[from]).level, inLevel = units.filter(u => u.level === level && u.state !== 'coming');
     return {
       id: s.id, name: s.name, units, placed: placed[s.id] || null, started: !!placed[s.id] || units.some(u => u.state !== 'new' && u.state !== 'coming'),
       at, level, around: around(level),
@@ -107,6 +129,6 @@ export function path(subjects, content, log, now = Date.now()) {
     };
   });
   // Nothing is locked. A unit only says what helps to know first, and leaves out what you've already done.
-  const helps = id => (byId[id]?.unit.needs || []).map(n => byId[n]).filter(u => u && u.state !== 'done' && u.state !== 'mastered');
+  const helps = id => (byId[id]?.unit.needs || []).map(n => byId[n]).filter(u => u && u.state !== 'done' && u.state !== 'mastered' && !u.likely);
   return { subjects: out, unit: id => byId[id], helps };
 }

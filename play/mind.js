@@ -1,6 +1,5 @@
 // What Rewrinkle works out about how you learn. Everything here is computed from the list of learning events,
 // so nothing is stored twice and nothing can drift from what you actually did. Nothing leaves this PC.
-// The studies behind each rule are in mockups/learn/personal-research.md and lesson-research.md.
 import { day } from './stats.js';
 
 const DAY = 864e5;

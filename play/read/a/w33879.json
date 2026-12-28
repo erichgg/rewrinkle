@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1480,
- "intro_words": 286,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "33879.jpg",
   "small": "33879-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "83c7fc98aa3a41b06c35fa6647ba7d85e5c05f5ad33a4e251739504344110096",
   "small_sha256": "7748c40f49476ce6ae89e4fd577882a3190271971672bb4b2e02ba80ac19c0ae"
  },
+ "intro_words": 286,
  "ideas": [
   "Windows XP (stylized as Windowsˣᵖ) is a major release of Microsoft's Windows NT operating system.",
   "Development of Windows XP began in the late 1990s under the codename \"Neptune\", built on the Windows NT kernel, and explicitly intended for mainstream consumer use.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "computing"
  },
- "pulled": "2026-12-26",
  "fingerprint": "faf19528fd5bc3cf8e419beb77e16f8f5551d35ff651cfbff84cf4ca6e87f83b",
  "described": "2001 Microsoft operating system version",
  "intro": [

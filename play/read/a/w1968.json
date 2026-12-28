@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1074,
- "intro_words": 344,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "1968.jpg",
   "small": "1968-s.jpg",
@@ -22,6 +22,7 @@
   "sha256": "379c4e26cad8ff7977ebfe5665706618bcda688bb206853a619f75ae3fdd4397",
   "small_sha256": "d349f2d937b4577b8d2850467e29d7d13165a2dece6bcb040b8cdb909a9aaf66"
  },
+ "intro_words": 344,
  "ideas": [
   "Apollo 14 (January 31 – February 9, 1971) was the eighth crewed mission in the United States Apollo program operated by NASA, the third to land on the Moon, and the first to land in the lunar highlands.",
   "The mission was originally scheduled for 1970, but was postponed because of the investigation following the failure of Apollo 13 to reach the Moon's surface, and the need for modifications to the spacecraft as a result.",
@@ -42,7 +43,6 @@
   "quality": "Featured",
   "topic": "technology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "8620c21ffeb3c2ff6c3864f9ea4d802fa87a643f449b3a4038a99e4f0e8efcfd",
  "described": "Third crewed Moon landing",
  "intro": [

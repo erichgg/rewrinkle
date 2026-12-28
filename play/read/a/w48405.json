@@ -5,8 +5,8 @@
  "kind": "technique",
  "hook": "A Caesar cipher is one of the simplest and most widely known encryption techniques used in cryptography.",
  "hook_from": "first sentence",
- "words": 1102,
- "intro_words": 131,
+ "words": 1096,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "48405-s.jpg",
   "small": "48405-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "f1aa112c77930e66a27f614674fa084fc850d4a9fa9016cb462387a91e19bd70",
   "small_sha256": "f1aa112c77930e66a27f614674fa084fc850d4a9fa9016cb462387a91e19bd70"
  },
+ "intro_words": 131,
  "ideas": [
   "A Caesar cipher is one of the simplest and most widely known encryption techniques used in cryptography.",
   "It is a type of substitution cipher in which each letter in the plaintext is replaced by a letter some fixed number of positions along the alphabet.",
@@ -39,7 +40,6 @@
   "quality": "Featured",
   "topic": "mathematics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "01ee45479b85a1cdfead57a89618c73d62db27f539205ed5f460d8e2545e95ab",
  "described": "Simple and widely known encryption technique",
  "intro": [

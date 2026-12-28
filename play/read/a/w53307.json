@@ -6,7 +6,7 @@
  "hook": "Lepidoptera or lepidopterans are an order of winged insects which include butterflies and moths.",
  "hook_from": "first sentence",
  "words": 1357,
- "intro_words": 300,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "53307.jpg",
   "small": "53307-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "ade9d663b9779249ef3d4aa94ab74b883202002a7861ce5ce1d82d50059d43a6",
   "small_sha256": "e2c22d72e0d07db1672a68a090b4c231de1ab60cb354270f262156c213069da4"
  },
+ "intro_words": 300,
  "ideas": [
   "Lepidoptera or lepidopterans are an order of winged insects which include butterflies and moths.",
   "Lepidopterans have several distinctive features, especially colored scales that cover their bodies, large triangular wings, and a proboscis for drinking nectar.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "3ee67ece05de42b4757449dedb1ba1431d9f6508197522a2a1f39378bae5d78e",
  "described": "Order of insects including moths and butterflies",
  "intro": [

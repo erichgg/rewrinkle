@@ -6,7 +6,7 @@
  "hook": "General relativity, also known as the general theory of relativity, and as Einstein's theory of gravity, is the geometric theory of gravitation published by Albert Einstein in May 1916 and is the accepted description of the gravitation of macroscopic objects in modern physics.",
  "hook_from": "first sentence",
  "words": 1339,
- "intro_words": 477,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "12024.jpg",
   "small": "12024-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "c0de01b00dc18797551b4c813a78df305b66f00aeddb3beccd11184e7aa86c07",
   "small_sha256": "9bb36a08db2034a865ca63c61c57a386e653794231cadec9f54a7c9cfd39d482"
  },
+ "intro_words": 477,
  "ideas": [
   "General relativity, also known as the general theory of relativity, and as Einstein's theory of gravity, is the geometric theory of gravitation published by Albert Einstein in May 1916 and is the accepted description of the gravitation of macroscopic objects in modern physics.",
   "Newton's law of universal gravitation, which describes gravity in classical mechanics, can be seen as a prediction of general relativity for the almost flat spacetime geometry around stationary mass distributions.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "physics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "f04503f7458a78f006e0623ecb91e959cf7cd5e1b773cb514b00b5370f9949bb",
  "described": "Theory of gravitation as curved spacetime",
  "intro": [

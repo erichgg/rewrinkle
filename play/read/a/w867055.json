@@ -6,7 +6,7 @@
  "hook": "A crest is a component of a heraldic display, consisting of the device borne on top of the helm.",
  "hook_from": "first sentence",
  "words": 1289,
- "intro_words": 138,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "867055.jpg",
   "small": "867055-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "5135aaef1749281d18dc90fe05266000389c3209e2c85ba06374266655bd3755",
   "small_sha256": "43696c48631eb237fd6a93ccf1456e99485ef66e5cfdaca529326ae962d34b1b"
  },
+ "intro_words": 138,
  "ideas": [
   "A crest is a component of a heraldic display, consisting of the device borne on top of the helm.",
   "Originating in the decorative sculptures worn by knights in tournaments and, to a lesser extent, battles, crests became solely pictorial after the 16th century (the era referred to by heraldists as that of \"paper heraldry\").",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "history"
  },
- "pulled": "2026-12-26",
  "fingerprint": "cf0390e3126515d053db06efd16079d060a0de20e487b48a9ecaa44d76d9f1a8",
  "described": "Top component of a heraldic display",
  "intro": [

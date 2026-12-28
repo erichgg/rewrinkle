@@ -6,7 +6,7 @@
  "hook": "Bisphenol A (BPA) is a chemical compound primarily used in the manufacturing of various plastics.",
  "hook_from": "first sentence",
  "words": 1254,
- "intro_words": 318,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "1001430.jpg",
   "small": "1001430-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "7875c0afc061be73b6a7952bb49d821ccb41977a58a0eb2d49a48d0a5afd9d9b",
   "small_sha256": "c6d232f6390cf98ec0831b6bd4b0b8744e5a85110172762a32d68a7af98ccf9d"
  },
+ "intro_words": 318,
  "ideas": [
   "Bisphenol A (BPA) is a chemical compound primarily used in the manufacturing of various plastics.",
   "BPA's largest single application is as a co-monomer in the production of polycarbonates, which accounts for 65–70% of all BPA production.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "chemistry"
  },
- "pulled": "2026-12-26",
  "fingerprint": "891978fd8b8ccf372bdb5e43673ea57c8757396b3c59719038ff859a72769918",
  "described": "Chemical used in plastics, xenoestrogen",
  "intro": [

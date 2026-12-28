@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1377,
- "intro_words": 223,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "982251.jpg",
   "small": "982251-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "1f336b678c8bd54bf4fbf6a70622cc95873a3e2aa57e1bb34e71a141babe0d27",
   "small_sha256": "6ddafe48567afe457afe489efd3e18fd6d82f588875da182731b7cb2eedcf367"
  },
+ "intro_words": 223,
  "ideas": [
   "\"Bart to the Future\" is the seventeenth episode of the eleventh season of the American animated television series The Simpsons.",
   "The episode was directed by Michael Marcantel and written by Dan Greaney, who wanted to explore what Bart's life would end up like.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "visual-arts"
  },
- "pulled": "2026-12-26",
  "fingerprint": "c2876bc8cd8a31a36543ba57b66476dbcdbd8710d3c0e5f56ea1a5db3e326f7b",
  "described": "17th episode of the 11th season of The Simpsons",
  "intro": [
