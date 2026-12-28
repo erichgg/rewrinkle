@@ -2,6 +2,18 @@
 
 All notable changes to Rewrinkle, newest first.
 
+## 0.2.0 - 2026-12-28
+
+- Math is open, from counting to calculus: 34 units and 128 skills. Each one starts with a worked example, then gives you fresh questions that get harder as you get them right, with the working a tap away.
+- Every subject opens to its five levels, with the units in each one and how far along you are.
+- Find your level in math with a short check. In the other subjects, pick your own start.
+- Know a unit already? Skip it with a test. 80% passes, and anything you miss comes back in review.
+- A mixed check, two days or more after a unit's last lesson, shows what stuck.
+- Progress now goes subject by subject.
+- Four more lessons: two on cells, one on light, and one on the plates under the ground.
+- A highlight now follows its words if an article is tidied up later.
+- Fixed: sentences that ran together in a few articles, selected text you couldn't read in light mode, a marking button that slid off the screen on a phone, and small photos with no credit.
+
 ## 0.1.0 - 2026-12-26
 
 The first version. It runs in your browser and as a Windows app.

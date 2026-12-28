@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1181,
- "intro_words": 279,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "59385-s.jpg",
   "small": "59385-s.jpg",
@@ -22,6 +22,7 @@
   "sha256": "56d6c2fa7ebdb2700bb721d68e959bebcc36422eb4233ea52ab1663da5854107",
   "small_sha256": "56d6c2fa7ebdb2700bb721d68e959bebcc36422eb4233ea52ab1663da5854107"
  },
+ "intro_words": 279,
  "ideas": [
   "Amanita muscaria, commonly known as the fly agaric or fly amanita or simply red toadstool, is a basidiomycete fungus of the genus Amanita.",
   "Ingestion of the mushroom can cause poisoning, especially in children and those seeking its hallucinogenic effects, due to psychoactive compounds like muscimol and ibotenic acid; however, fatal poisonings are extremely rare.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "8e4726ed9beee3831a252dfc0acbb7a891272b6a3132b693cc28566ba8a2fdda",
  "described": "Species of mushroom",
  "intro": [

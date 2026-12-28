@@ -1,7 +1,9 @@
 import { GAMES, SKILLS, picture, shuffle, example, rulesAt, rangeAt, stepsFor } from './games.js';
 import { day, overall, rank, nextRank, awards, recap } from './stats.js';
 import { app, layer, esc, testing, whole, back, go, state, screen, showing, load, save, theme, sound, modal, closeModal, inModal, hideTip, hint, term, WORDS, findable, frame, streak, online, backup, restore } from './core.js';
-import { learn, views, learning, content, pulled, nine, load as loadLearn, picture as mindNow, nextLesson, reading, lesson, article, review, subject, standing, img as pic, nextDue, RECALL } from './learn.js';
+import { learn, views, learning, content, pulled, nine, load as loadLearn, picture as mindNow, upNext, reading, article, review, img as pic, nextDue, RECALL } from './learn.js';
+import { subject, standing } from './levels.js';
+import './drill.js';
 import { exam, examining } from './exam.js';
 import { backpack } from './pack.js';
 import { controls } from './touch.js';
@@ -69,10 +71,10 @@ function home() {
   if (!shelves) { frame('home', '<main class="home"></main>'); gather().then(() => { if (screen === home) home(); }); return; }
   const plan = workout(), left = plan.filter(id => !doneToday(id)), m = content && mindNow(), turn = Math.floor(back(0) / 864e5);
   const reads = reading(m);
-  const up = m && nextLesson(m), from = a => a.pulled ? 'From Wikipedia' : esc(a.subject);
+  const up = m && upNext(m), from = a => a.pulled ? 'From Wikipedia' : esc(a.subject);
   // The big panel: the next lesson if there is one, else today's article, else the next game.
   let lead, tall = reads[0];
-  if (up) { const [c, l] = up, all = c.units.flatMap(u => u.lessons), at = all.indexOf(l.id), s = m.lessonState(l); lead = { photo: l.photo, kick: `${esc(c.name)}<span class="steps">${all.map((_, i) => `<u class="${i < at ? 'y' : ''}"></u>`).join('')}</span>Lesson ${at + 1} of ${all.length}`, title: l.name, text: l.hook, go: state.settings.learn?.at?.lesson === l.id ? 'Carry on' : s.again && s.done ? 'Go over it again' : 'Start the lesson', act: () => lesson(l.id) }; }
+  if (up) lead = { ...up, kick: `${esc(up.where)}${up.all > 1 ? `<span class="steps">${Array.from({ length: up.all }, (_, i) => `<u class="${i < up.n ? 'y' : ''}"></u>`).join('')}</span>${up.n + 1} of ${up.all}` : ''}<i>${esc(up.unit)}</i>` };
   else if (tall) { lead = { photo: tall.photo, kick: `Today's article<i>${from(tall)}</i>`, title: tall.title, text: tall.hook, go: 'Read it', act: (a => () => article(a.id, null, home))(tall) }; tall = reads[1]; }
   else if (plan.length) { const id = left[0] || plan[0]; lead = { game: id, kick: `${SKILLS[GAMES[id].skill].name}<i>${levelText(id)}</i>`, title: GAMES[id].name, text: SAY[id], go: left.length ? 'Play' : 'Play again', act: () => begin(id, left.length > 0) }; }
   const due = m?.reviewsLeft, first = m?.queue[0], asks = shelves.bank.filter(q => q.ask.length < 80 && !q.table && !q.chart && !q.passage && !/^Which/.test(q.ask));

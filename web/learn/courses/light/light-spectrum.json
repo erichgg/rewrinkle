@@ -1,0 +1,1013 @@
+{
+ "id": "light-spectrum",
+ "name": "The light you can't see",
+ "hook": "The colors you see are a small slice of all the light there is. What's in the rest?",
+ "photo": {
+  "file": "light-prism.jpg",
+  "alt": "A glass prism splitting sunlight into a band of colors",
+  "shows": "Sunlight split into its colors by a glass prism",
+  "by": "Kelvinsong",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dispersive_prism.png"
+ },
+ "guess": "light-spectrum-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "light-spectrum-1"
+  },
+  {
+   "do": "read",
+   "title": "Your eyes see a sliver",
+   "text": [
+    "A prism spreads sunlight out from red to violet, but that band of visible light is a narrow slice of a much bigger family, the electromagnetic spectrum. In empty space it all travels at one speed, and what sets each kind apart is its wavelength, the distance from one crest to the next.",
+    "Radio waves are in that family too. You hear a radio, so it's natural to think they're sound, but they're light with very long waves. Your radio picks up the signal and makes the sound itself."
+   ],
+   "photo": {
+    "file": "light-prism.jpg",
+    "alt": "A glass prism splitting sunlight into a band of colors",
+    "shows": "Sunlight split into its colors by a glass prism",
+    "by": "Kelvinsong",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dispersive_prism.png"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/",
+     "quote": "As the full spectrum of visible light travels through a prism, the wavelengths separate into the colors of the rainbow"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "White light may be separated into its spectral colors by dispersion in a prism."
+    },
+    {
+     "name": "NASA Science, Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/",
+     "quote": "Violet has the shortest wavelength, at around 380 nanometers, and red has the longest wavelength"
+    },
+    {
+     "name": "NASA Science, Introduction to the Electromagnetic Spectrum",
+     "url": "https://science.nasa.gov/ems/01_intro/",
+     "quote": "The human eye can only detect only a small portion of this spectrum called visible light."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Propagation of Light",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/cspeed.html",
+     "quote": "Visible light is a narrow part of the electromagnetic spectrum and in a vacuum all electromagnetic radiation travels at the speed of light"
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "In a vacuum, all EM waves travel at the same speed"
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "Like all waves, an EM wave is characterised by its wavelength"
+    },
+    {
+     "name": "NASA Science, Introduction to the Electromagnetic Spectrum",
+     "url": "https://science.nasa.gov/ems/01_intro/",
+     "quote": "Electromagnetic energy travels in waves and spans a broad spectrum from very long radio waves to very short gamma rays."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "The distance between crests is the wavelength."
+    },
+    {
+     "name": "ESA, Energy=light=radiation=temperature?",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Energy_light_radiation_temperature",
+     "quote": "The wavelength is the separation between consecutive crests, and the frequency is the number of crests hitting the beach each second."
+    },
+    {
+     "name": "NASA Science, Radio Waves",
+     "url": "https://science.nasa.gov/ems/05_radiowaves/",
+     "quote": "Radio waves have the longest wavelengths in the electromagnetic spectrum."
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "radio waves, which have the longest wavelengths"
+    },
+    {
+     "name": "NASA Science, Radio Waves",
+     "url": "https://science.nasa.gov/ems/05_radiowaves/",
+     "quote": "converts them to mechanical vibrations in the speaker to create the sound waves you can hear."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Broadcast Signals",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Audio/bcast.html",
+     "quote": "At the receiver end in the detection process, that image is stripped back off the carrier and turned back into sound by a loudspeaker."
+    },
+    {
+     "name": "ESA, Caroline and William Herschel: Revealing the invisible",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Herschel/Caroline_and_William_Herschel_Revealing_the_invisible",
+     "quote": "he split the sunlight with a glass prism into its different constituent colours"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "light-spectrum-1"
+  },
+  {
+   "do": "find",
+   "ask": "Tap the part of this chart your eyes can see.",
+   "photo": {
+    "file": "light-chart.jpg",
+    "alt": "A chart running from radio waves on the left to gamma rays on the right",
+    "shows": "Diagram: longest waves on the left, shortest on the right. The visible band is enlarged. Use the chart for order, not exact boundaries.",
+    "by": "NASA",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Electromagnetic_spectrum,_NASA_illustration.jpg"
+   },
+   "x": 0.565,
+   "y": 0.11,
+   "w": 0.048,
+   "h": 0.5,
+   "also": [
+    {
+     "x": 0.645,
+     "y": 0.868,
+     "r": 0.035
+    },
+    {
+     "x": 0.582,
+     "y": 0.6,
+     "w": 0.012,
+     "h": 0.16
+    },
+    {
+     "x": 0.613,
+     "y": 0.93,
+     "w": 0.066,
+     "h": 0.025
+    }
+   ],
+   "why": "It's that narrow band between infrared and ultraviolet. Everything else on the chart is light you can't see.",
+   "sources": [
+    {
+     "name": "NASA Science, Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/",
+     "quote": "The visible light spectrum is the segment of the electromagnetic spectrum that the human eye can view."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "The narrow visible part of the electromagnetic spectrum corresponds to the wavelengths near the maximum of the Sun's radiation curve."
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "From long to short wavelength, the EM spectrum includes radio waves, microwaves, infrared, visible light, ultraviolet, x-rays and gamma rays."
+    },
+    {
+     "name": "NASA Science, Introduction to the Electromagnetic Spectrum",
+     "url": "https://science.nasa.gov/ems/01_intro/",
+     "quote": "The human eye can only detect only a small portion of this spectrum called visible light."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Finding the invisible",
+   "text": [
+    "In 1800, William Herschel spread sunlight into its colors and put thermometers in them. Just past red, where he couldn't see any light, it was even warmer. Something invisible was landing there, and we now call it infrared.",
+    "Past the other end, just beyond violet, there's ultraviolet. You can't see that either, but bumblebees can."
+   ],
+   "photo": {
+    "file": "light-thermal.jpg",
+    "alt": "A steam locomotive glowing orange and purple",
+    "shows": "Infrared image of a steam locomotive. The colors are added to show warmth, since your eye can't see infrared.",
+    "by": "Jagokogo",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:ParowozIR.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Infrared Waves",
+     "url": "https://science.nasa.gov/ems/07_infraredwaves/",
+     "quote": "In 1800, William Herschel conducted an experiment measuring the difference in temperature between the colors in the visible spectrum."
+    },
+    {
+     "name": "NASA Science, Infrared Waves",
+     "url": "https://science.nasa.gov/ems/07_infraredwaves/",
+     "quote": "He placed thermometers within each color of the visible spectrum."
+    },
+    {
+     "name": "NASA Science, Infrared Waves",
+     "url": "https://science.nasa.gov/ems/07_infraredwaves/",
+     "quote": "When he noticed an even warmer temperature measurement just beyond the red end of the visible spectrum, Herschel had discovered infrared light!"
+    },
+    {
+     "name": "ESA, Caroline and William Herschel: Revealing the invisible",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Herschel/Caroline_and_William_Herschel_Revealing_the_invisible",
+     "quote": "In 1800, Herschel described how the various coloured filters through which he observed the Sun allowed different levels of heat to pass."
+    },
+    {
+     "name": "ESA, Caroline and William Herschel: Revealing the invisible",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Herschel/Caroline_and_William_Herschel_Revealing_the_invisible",
+     "quote": "he split the sunlight with a glass prism into its different constituent colours and measured the temperature of each colour"
+    },
+    {
+     "name": "ESA, Caroline and William Herschel: Revealing the invisible",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Herschel/Caroline_and_William_Herschel_Revealing_the_invisible",
+     "quote": "Herschel also measured temperatures in the region just beyond the red colour where no light was visible and, to his surprise, recorded an even higher temperature there."
+    },
+    {
+     "name": "ESA, Caroline and William Herschel: Revealing the invisible",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Herschel/Caroline_and_William_Herschel_Revealing_the_invisible",
+     "quote": "He deduced the presence of invisible 'calorific' rays, now called 'infrared' radiation"
+    },
+    {
+     "name": "NASA Science, Ultraviolet Waves",
+     "url": "https://science.nasa.gov/ems/10_ultravioletwaves/",
+     "quote": "Ultraviolet (UV) light has shorter wavelengths than visible light."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "The region just below the visible in wavelength is called the near ultraviolet."
+    },
+    {
+     "name": "ESA/Hubble, Frequently Asked Questions",
+     "url": "https://esahubble.org/about/faq/",
+     "quote": "we can not accurately represent those colours invisible to the human eye, such as infrared and ultraviolet light"
+    },
+    {
+     "name": "NASA Science, Ultraviolet Waves",
+     "url": "https://science.nasa.gov/ems/10_ultravioletwaves/",
+     "quote": "some insects, such as bumblebees, can see them."
+    },
+    {
+     "name": "PLOS One, Photoreceptor Spectral Sensitivity in the Bumblebee, Bombus impatiens",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0012049",
+     "quote": "for UV, blue and green receptors, respectively, suggesting that this species is a UV-blue-green trichromat"
+    },
+    {
+     "name": "PLOS One, Photoreceptor Spectral Sensitivity in the Bumblebee, Bombus impatiens",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0012049",
+     "quote": "most known bee species are trichromatic, with photoreceptor spectral sensitivity peaks in the UV, blue and green regions of the spectrum"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "light-spectrum-3"
+  },
+  {
+   "do": "ask",
+   "q": "light-spectrum-2"
+  },
+  {
+   "do": "order",
+   "ask": "Put these in order by wavelength.",
+   "first": "Longest waves",
+   "last": "Shortest waves",
+   "items": [
+    {
+     "name": "Radio waves",
+     "value": "longest"
+    },
+    {
+     "name": "Infrared",
+     "value": "just past red"
+    },
+    {
+     "name": "Visible light",
+     "value": "what you see"
+    },
+    {
+     "name": "Ultraviolet",
+     "value": "just past violet"
+    },
+    {
+     "name": "X-rays",
+     "value": "tiny"
+    }
+   ],
+   "why": "As you go from radio to X-rays, the waves get shorter, and the light you can see falls between infrared and ultraviolet.",
+   "sources": [
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "From long to short wavelength, the EM spectrum includes radio waves, microwaves, infrared, visible light, ultraviolet, x-rays and gamma rays."
+    },
+    {
+     "name": "NASA Science, Radio Waves",
+     "url": "https://science.nasa.gov/ems/05_radiowaves/",
+     "quote": "Radio waves have the longest wavelengths in the electromagnetic spectrum."
+    },
+    {
+     "name": "NASA Science, Infrared Waves",
+     "url": "https://science.nasa.gov/ems/07_infraredwaves/",
+     "quote": "Infrared waves have longer wavelengths than visible light"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "extending up the the low frequency (red) end of the visible spectrum"
+    },
+    {
+     "name": "NASA Science, Ultraviolet Waves",
+     "url": "https://science.nasa.gov/ems/10_ultravioletwaves/",
+     "quote": "Ultraviolet (UV) light has shorter wavelengths than visible light."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "The region just below the visible in wavelength is called the near ultraviolet."
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "X-rays have much higher energy and much shorter wavelengths than ultraviolet light"
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "x-rays have very small wavelengths, between 0.03 and 3 nanometers"
+    },
+    {
+     "name": "ESA, The electromagnetic spectrum",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Integral/The_electromagnetic_spectrum",
+     "quote": "X-rays (wavelengths between 0.01 – 10 nanometres)"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "light-spectrum-4"
+  },
+  {
+   "do": "read",
+   "title": "Short waves, more energy",
+   "text": [
+    "Light comes in packets, and the shorter its waves, the more energy each packet carries. X-rays have very short waves, and they can go right through your skin, but bone stops more of them. That leaves a shadow of the bones, which is what you're seeing in this early X-ray of a hand.",
+    "Earth's air stops X-rays from space as well, so they don't reach the ground. Visible light mostly gets through."
+   ],
+   "photo": {
+    "file": "light-xray.jpg",
+    "alt": "The bones of a hand with a ring",
+    "shows": "One of the first X-ray pictures, the hand of Anna Bertha Ludwig, 1895",
+    "by": "Wilhelm Röntgen",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "energy increases as the wavelength shortens"
+    },
+    {
+     "name": "ESA, Energy=light=radiation=temperature?",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Energy_light_radiation_temperature",
+     "quote": "The longer the wavelength, the less the energy, and vice versa."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Interaction of Radiation with Matter",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/mod4.html",
+     "quote": "radiation in the visible or longer wavelength range does not have sufficient quantum energy to ionize an atom"
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "X-rays have much higher energy and much shorter wavelengths than ultraviolet light"
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "radio waves, which have the longest wavelengths; microwaves; infrared; visible light; ultraviolet; x-rays; and finally gamma rays, which have the shortest wavelengths"
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "Because bones are dense and absorb more x-rays than skin does, shadows of the bones are left on the x-ray film while the skin appears transparent."
+    },
+    {
+     "name": "Nobel Prize, Physics 1901, Speed read",
+     "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/",
+     "quote": "could pass through materials such as cardboard, wood and aluminum unimpeded, but not denser materials such as lead and, perhaps more notably, bone"
+    },
+    {
+     "name": "Nobel Prize, Physics 1901, Perspectives",
+     "url": "https://www.nobelprize.org/prizes/physics/1901/perspectives/",
+     "quote": "the shadow shows the bones darkly with only faint outlines of the surrounding tissues"
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "Since Earth's atmosphere blocks x-ray radiation, telescopes with x-ray detectors must be positioned above Earth's absorbing atmosphere."
+    },
+    {
+     "name": "ESA, Observing the Universe in X-ray light",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Observing_the_Universe_in_X-ray_light",
+     "quote": "The atmosphere prevents us from seeing X-rays from space with telescopes on Earth."
+    },
+    {
+     "name": "ESA, Observing the Universe in X-ray light",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Observing_the_Universe_in_X-ray_light",
+     "quote": "Earth's atmosphere fortunately protects us from dangerous X-rays coming from space."
+    },
+    {
+     "name": "NASA Science, Introduction to the Electromagnetic Spectrum",
+     "url": "https://science.nasa.gov/ems/01_intro/",
+     "quote": "Some radiation, such as visible light, largely passes (is transmitted) through the atmosphere."
+    },
+    {
+     "name": "ESA, The electromagnetic spectrum",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Integral/The_electromagnetic_spectrum",
+     "quote": "Earth's atmosphere hides most electromagnetic radiation from space except visible light, certain infrared frequencies and radio waves."
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "X-rays were first observed and documented in 1895 by German scientist Wilhelm Conrad Roentgen."
+    },
+    {
+     "name": "Indian Journal of Ophthalmology, Wilhelm Conrad Röntgen: Finding X",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8597495/",
+     "quote": "On December 22, 1895, he placed his wife, Anna Bertha's hand on the photographic plate and let the rays pass through it."
+    },
+    {
+     "name": "Nobel Prize, Wilhelm Conrad Röntgen photo gallery",
+     "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/photo-gallery/?gallery_style=page",
+     "quote": "It shows the left hand of his wife, Anna Bertha Ludwig"
+    },
+    {
+     "name": "Nobel Prize, Wilhelm Conrad Röntgen photo gallery",
+     "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/photo-gallery/?gallery_style=page",
+     "quote": "one of the first of Wilhelm Röntgen's X-ray photographs."
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Light is made of discrete packets of energy called photons."
+    },
+    {
+     "name": "Chandra X-ray Center, Smithsonian Astrophysical Observatory, X-Rays: Another Form of Light",
+     "url": "https://chandra.harvard.edu/xray_astro/xrays.html",
+     "quote": "they produce bundles of energy called photons"
+    },
+    {
+     "name": "NASA, Imagine the Universe, The Electromagnetic Spectrum",
+     "url": "https://imagine.gsfc.nasa.gov/science/toolbox/emspectrum1.html",
+     "quote": "Radio waves have photons with low energies, microwave photons have a little more energy than radio waves, infrared photons have still more, then visible, ultraviolet, X-rays, and, the most energetic of all, gamma-rays."
+    },
+    {
+     "name": "Chandra X-ray Center, Smithsonian Astrophysical Observatory, X-Rays: Another Form of Light",
+     "url": "https://chandra.harvard.edu/xray_astro/xrays.html",
+     "quote": "Radio waves are composed of low energy photons."
+    },
+    {
+     "name": "Chandra X-ray Center, Smithsonian Astrophysical Observatory, X-Rays: Another Form of Light",
+     "url": "https://chandra.harvard.edu/xray_astro/xrays.html",
+     "quote": "The energies of X-ray photons range from hundreds to thousands of times higher than that of optical photons."
+    },
+    {
+     "name": "NASA, Imagine the Universe, X-ray and Gamma-ray Astronomy Observing Platforms",
+     "url": "https://imagine.gsfc.nasa.gov/observatories/technology/observing_platforms1.html",
+     "quote": "the Earth's atmosphere is thick enough that virtually none are able to penetrate from outer space all the way to the Earth's surface"
+    },
+    {
+     "name": "Chandra X-ray Center, Smithsonian Astrophysical Observatory, X-Ray Absorption",
+     "url": "https://chandra.harvard.edu/xray_astro/absorption.html",
+     "quote": "Even though the atoms in the atmosphere are widely spaced, the total thickness of the atmosphere is large and the total number of atoms is enormous."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "light-spectrum-5"
+  },
+  {
+   "do": "ask",
+   "q": "light-spectrum-6"
+  },
+  {
+   "do": "sort",
+   "ask": "Longer or shorter waves than the light you can see?",
+   "bins": [
+    "Longer than visible",
+    "Shorter than visible"
+   ],
+   "items": [
+    {
+     "name": "Microwaves",
+     "bin": 0,
+     "why": "Between radio and infrared"
+    },
+    {
+     "name": "X-rays",
+     "bin": 1,
+     "why": "Far past violet"
+    },
+    {
+     "name": "Infrared",
+     "bin": 0,
+     "why": "Just past red"
+    },
+    {
+     "name": "Gamma rays",
+     "bin": 1,
+     "why": "The shortest of all"
+    },
+    {
+     "name": "Ultraviolet",
+     "bin": 1,
+     "why": "Just past violet"
+    },
+    {
+     "name": "Radio waves",
+     "bin": 0,
+     "why": "The longest of all"
+    }
+   ],
+   "why": "Red has the longest waves you can see, so infrared, microwaves, and radio are all longer still. Past violet they keep getting shorter, from ultraviolet to X-rays to gamma rays.",
+   "sources": [
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "From long to short wavelength, the EM spectrum includes radio waves, microwaves, infrared, visible light, ultraviolet, x-rays and gamma rays."
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "radio waves, which have the longest wavelengths; microwaves; infrared; visible light; ultraviolet; x-rays; and finally gamma rays, which have the shortest wavelengths"
+    },
+    {
+     "name": "NASA Science, Gamma Rays",
+     "url": "https://science.nasa.gov/ems/12_gammarays/",
+     "quote": "Gamma rays have the smallest wavelengths and the most energy of any wave in the electromagnetic spectrum."
+    },
+    {
+     "name": "NASA Science, Radio Waves",
+     "url": "https://science.nasa.gov/ems/05_radiowaves/",
+     "quote": "Radio waves have the longest wavelengths in the electromagnetic spectrum."
+    },
+    {
+     "name": "NASA Science, Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/",
+     "quote": "Violet has the shortest wavelength, at around 380 nanometers, and red has the longest wavelength, at around 700 nanometers."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "extending up the the low frequency (red) end of the visible spectrum"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "between shorter infrared and longer radio regions in the electromagnetic spectrum"
+    }
+   ]
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "One family, many sizes",
+   "text": [
+    "All light is the same kind of wave in different sizes. Radio waves are the longest, and X-rays are tiny. Your eyes only respond to a small range of sizes somewhere in between, and that range is what we call visible light."
+   ],
+   "photo": {
+    "file": "light-chart.jpg",
+    "alt": "A chart running from radio waves on the left to gamma rays on the right",
+    "shows": "Diagram: the kinds of light, longest waves on the left, shortest on the right",
+    "by": "NASA",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Electromagnetic_spectrum,_NASA_illustration.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "The terms light, electromagnetic waves, and radiation all refer to the same physical phenomenon: electromagnetic energy."
+    },
+    {
+     "name": "ESA, The electromagnetic spectrum",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Integral/The_electromagnetic_spectrum",
+     "quote": "Light, or electromagnetic radiation, comes in many forms."
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "Like all waves, an EM wave is characterised by its wavelength"
+    },
+    {
+     "name": "NASA Science, Radio Waves",
+     "url": "https://science.nasa.gov/ems/05_radiowaves/",
+     "quote": "Radio waves have the longest wavelengths in the electromagnetic spectrum."
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "radio waves, which have the longest wavelengths; microwaves; infrared; visible light; ultraviolet; x-rays; and finally gamma rays, which have the shortest wavelengths"
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "X-rays have much higher energy and much shorter wavelengths than ultraviolet light"
+    },
+    {
+     "name": "NASA Science, Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/",
+     "quote": "The visible light spectrum is the segment of the electromagnetic spectrum that the human eye can view."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Propagation of Light",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/cspeed.html",
+     "quote": "Visible light is a narrow part of the electromagnetic spectrum"
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "x-rays have very small wavelengths, between 0.03 and 3 nanometers"
+    },
+    {
+     "name": "ESA, The electromagnetic spectrum",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Integral/The_electromagnetic_spectrum",
+     "quote": "X-rays (wavelengths between 0.01 – 10 nanometres)"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Past the edges",
+   "text": [
+    "Just past red is infrared, and just past violet is ultraviolet. Your eyes miss both, but other things can pick them up.",
+    "The photo shows sunscreen on someone's back. It's faint in ordinary light, but in the ultraviolet picture it looks dark, because sunscreen soaks up ultraviolet light before it gets to your skin."
+   ],
+   "photo": {
+    "file": "light-sunscreen.jpg",
+    "alt": "A person's back shown twice, with a sunscreen smiley face that's faint in the first picture and dark in the second",
+    "shows": "The same back in visible light (left) and ultraviolet (right), where the sunscreen drawing shows up dark",
+    "by": "Andrew Steele",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunscreen_on_back_under_normal_and_UV_light.jpg"
+   },
+   "sources": [
+    {
+     "name": "NASA Science, Infrared Waves",
+     "url": "https://science.nasa.gov/ems/07_infraredwaves/",
+     "quote": "Infrared waves have longer wavelengths than visible light"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "extending up the the low frequency (red) end of the visible spectrum"
+    },
+    {
+     "name": "NASA Science, Ultraviolet Waves",
+     "url": "https://science.nasa.gov/ems/10_ultravioletwaves/",
+     "quote": "Ultraviolet (UV) light has shorter wavelengths than visible light."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "The region just below the visible in wavelength is called the near ultraviolet."
+    },
+    {
+     "name": "NASA Science, Infrared Waves",
+     "url": "https://science.nasa.gov/ems/07_infraredwaves/",
+     "quote": "Our eyes cannot see these infrared waves but instruments that can sense infrared energy"
+    },
+    {
+     "name": "NASA Science, Ultraviolet Waves",
+     "url": "https://science.nasa.gov/ems/10_ultravioletwaves/",
+     "quote": "Although UV waves are invisible to the human eye"
+    },
+    {
+     "name": "ESA/Hubble, Frequently Asked Questions",
+     "url": "https://esahubble.org/about/faq/",
+     "quote": "we can not accurately represent those colours invisible to the human eye, such as infrared and ultraviolet light"
+    },
+    {
+     "name": "Royal Society of Chemistry, Sunscreen and UV light",
+     "url": "https://edu.rsc.org/primary-science/sunscreen-and-uv-light/1212.article",
+     "quote": "sunscreen contains chemicals that absorb the UV light and stop it getting to your skin."
+    },
+    {
+     "name": "PLOS ONE, Sunscreen use optimized by two consecutive applications",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193916",
+     "quote": "Sunscreens absorb black light, and as a result skin covered with sunscreen appear darker in black light than skin not covered with sunscreen"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "light-spectrum-1",
+   "type": "pick",
+   "ask": "A music station's radio signal reaches your car. What is it, on its way there?",
+   "options": [
+    "A kind of light that your eyes can't see",
+    "A sound too low or high for you to hear",
+    "A stream of tiny bits of the singer's air",
+    "A shaking of the ground and the air"
+   ],
+   "answer": 0,
+   "why": "You hear music, so sound is the tempting answer. But your radio makes that sound after the signal arrives. What crossed the air to your car was light with very long waves.",
+   "sources": [
+    {
+     "name": "NASA Science, Radio Waves",
+     "url": "https://science.nasa.gov/ems/05_radiowaves/",
+     "quote": "The radio \"receives\" these electromagnetic radio waves and converts them to mechanical vibrations in the speaker to create the sound waves you can hear."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, AM Transmission",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/amtran.html",
+     "quote": "The electromagnetic waves, transmitted at the speed of light, are received by metallic antennae on the radio receivers."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Broadcast Signals",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Audio/bcast.html",
+     "quote": "At the receiver end in the detection process, that image is stripped back off the carrier and turned back into sound by a loudspeaker."
+    },
+    {
+     "name": "ESA, The electromagnetic spectrum",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Integral/The_electromagnetic_spectrum",
+     "quote": "Light, or electromagnetic radiation, comes in many forms. There are radio waves, microwaves, infrared light, visible light, ultraviolet light, X-rays and gamma rays"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "The terms light, electromagnetic waves, and radiation all refer to the same physical phenomenon: electromagnetic energy."
+    }
+   ]
+  },
+  {
+   "id": "light-spectrum-2",
+   "type": "recall",
+   "say": false,
+   "ask": "Radio waves and visible light are the same kind of thing. What's different about them, and what's the same in empty space?",
+   "answer": "They differ in wavelength and frequency, with radio waves much longer. In empty space both travel at the same speed, the speed of light.",
+   "ideas": [
+    {
+     "text": "Different wavelength or frequency",
+     "words": [
+      "wavelength|frequenc|length|longer|shorter"
+     ]
+    },
+    {
+     "text": "Same speed",
+     "words": [
+      "speed|\\bfast|velocity|same rate"
+     ]
+    }
+   ],
+   "why": "Every kind of light has the same speed in empty space. So when the waves are longer, fewer of them go by each second.",
+   "sources": [
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "In a vacuum, all EM waves travel at the same speed"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Propagation of Light",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/cspeed.html",
+     "quote": "in a vacuum all electromagnetic radiation travels at the speed of light"
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "Like all waves, an EM wave is characterised by its wavelength"
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "Light with the lowest frequencies and longest wavelengths"
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "radio waves, which have the longest wavelengths"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Photons carry momentum, have no mass, and travel at the speed of light."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/wavrel.html",
+     "quote": "Wave velocity = frequency x wavelength"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/wavrel.html",
+     "quote": "This is a general wave relationship which applies to sound and light waves"
+    }
+   ]
+  },
+  {
+   "id": "light-spectrum-3",
+   "type": "recall",
+   "say": true,
+   "ask": "How could William Herschel tell there was light where he saw none?",
+   "answer": "He spread sunlight into colors and put a thermometer just past the red end. It warmed up, so something invisible from the Sun was landing there.",
+   "ideas": [
+    {
+     "text": "A thermometer past the red end",
+     "words": [
+      "thermometer|temperature",
+      "\\bred\\b"
+     ]
+    },
+    {
+     "text": "It warmed up where nothing was visible",
+     "words": [
+      "\\bwarm|\\bheat|\\bhot|\\brose|increas|went up|higher|\\brise|\\brising"
+     ]
+    }
+   ],
+   "why": "There was nothing to see in that spot, so the warming was his only clue that energy was arriving.",
+   "sources": [
+    {
+     "name": "NASA Science, Infrared Waves",
+     "url": "https://science.nasa.gov/ems/07_infraredwaves/",
+     "quote": "When he noticed an even warmer temperature measurement just beyond the red end of the visible spectrum, Herschel had discovered infrared light!"
+    },
+    {
+     "name": "ESA, Caroline and William Herschel: Revealing the invisible",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Herschel/Caroline_and_William_Herschel_Revealing_the_invisible",
+     "quote": "he split the sunlight with a glass prism into its different constituent colours and measured the temperature of each colour"
+    },
+    {
+     "name": "ESA, Caroline and William Herschel: Revealing the invisible",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Herschel/Caroline_and_William_Herschel_Revealing_the_invisible",
+     "quote": "Herschel also measured temperatures in the region just beyond the red colour where no light was visible and, to his surprise, recorded an even higher temperature there."
+    }
+   ]
+  },
+  {
+   "id": "light-spectrum-4",
+   "type": "pick",
+   "ask": "A new detector picks up waves a bit shorter than violet light, but longer than X-rays. What are they?",
+   "options": [
+    "Ultraviolet",
+    "Infrared",
+    "Microwaves",
+    "Gamma rays"
+   ],
+   "answer": 0,
+   "why": "Just past violet, on the short side, is ultraviolet. Infrared is at the other end, past red, and gamma rays are even shorter than X-rays.",
+   "sources": [
+    {
+     "name": "NASA Science, Ultraviolet Waves",
+     "url": "https://science.nasa.gov/ems/10_ultravioletwaves/",
+     "quote": "Ultraviolet (UV) light has shorter wavelengths than visible light."
+    },
+    {
+     "name": "NASA Science, Universe glossary",
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "X-rays have shorter wavelengths than ultraviolet light but longer wavelengths than gamma rays"
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "From long to short wavelength, the EM spectrum includes radio waves, microwaves, infrared, visible light, ultraviolet, x-rays and gamma rays."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Electromagnetic Spectrum",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/ems3.html",
+     "quote": "The region just below the visible in wavelength is called the near ultraviolet."
+    }
+   ]
+  },
+  {
+   "id": "light-spectrum-5",
+   "type": "pick",
+   "ask": "Light comes in packets. Which kind has the most energy in each packet?",
+   "options": [
+    "X-rays",
+    "Radio waves",
+    "Visible red light",
+    "Infrared"
+   ],
+   "answer": 0,
+   "why": "Each packet's energy goes up as the waves get shorter, and X-rays are the shortest ones here. Radio waves can be huge, but that means their packets carry less energy.",
+   "sources": [
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "energy increases as the wavelength shortens"
+    },
+    {
+     "name": "ESA, Energy=light=radiation=temperature?",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Energy_light_radiation_temperature",
+     "quote": "The longer the wavelength, the less the energy, and vice versa."
+    },
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "X-rays have much higher energy and much shorter wavelengths than ultraviolet light"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Interaction of Radiation with Matter",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/mod4.html",
+     "quote": "radiation in the visible or longer wavelength range does not have sufficient quantum energy to ionize an atom"
+    },
+    {
+     "name": "ESA, Observing the Universe in X-ray light",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Observing_the_Universe_in_X-ray_light",
+     "quote": "They have a lot of energy and can easily pass through all kinds of material."
+    },
+    {
+     "name": "ESA/Hubble, Electromagnetic spectrum",
+     "url": "https://esahubble.org/wordbank/electromagnetic-spectrum/",
+     "quote": "radio waves, which have the longest wavelengths; microwaves; infrared; visible light; ultraviolet; x-rays; and finally gamma rays, which have the shortest wavelengths"
+    },
+    {
+     "name": "NASA Science, Anatomy of an Electromagnetic Wave",
+     "url": "https://science.nasa.gov/ems/02_anatomy/",
+     "quote": "Light is made of discrete packets of energy called photons."
+    },
+    {
+     "name": "Chandra X-ray Center, Smithsonian Astrophysical Observatory, X-Rays: Another Form of Light",
+     "url": "https://chandra.harvard.edu/xray_astro/xrays.html",
+     "quote": "they produce bundles of energy called photons"
+    },
+    {
+     "name": "NASA, Imagine the Universe, The Electromagnetic Spectrum",
+     "url": "https://imagine.gsfc.nasa.gov/science/toolbox/emspectrum1.html",
+     "quote": "Radio waves have photons with low energies, microwave photons have a little more energy than radio waves, infrared photons have still more, then visible, ultraviolet, X-rays, and, the most energetic of all, gamma-rays."
+    },
+    {
+     "name": "Chandra X-ray Center, Smithsonian Astrophysical Observatory, X-Rays: Another Form of Light",
+     "url": "https://chandra.harvard.edu/xray_astro/xrays.html",
+     "quote": "Radio waves are composed of low energy photons."
+    },
+    {
+     "name": "Chandra X-ray Center, Smithsonian Astrophysical Observatory, X-Rays: Another Form of Light",
+     "url": "https://chandra.harvard.edu/xray_astro/xrays.html",
+     "quote": "The energies of X-ray photons range from hundreds to thousands of times higher than that of optical photons."
+    }
+   ]
+  },
+  {
+   "id": "light-spectrum-6",
+   "type": "recall",
+   "say": true,
+   "ask": "Why do X-ray telescopes have to be in space?",
+   "answer": "Earth's atmosphere blocks X-rays, so they never reach the ground. A telescope has to be above the air to catch them.",
+   "ideas": [
+    {
+     "text": "The atmosphere blocks X-rays",
+     "words": [
+      "atmosphere|\\bair\\b",
+      "block|absorb|\\bstop"
+     ]
+    },
+    {
+     "text": "So the telescope goes above it",
+     "words": [
+      "above|space|orbit"
+     ]
+    }
+   ],
+   "why": "The same air that keeps X-rays off you keeps them off a telescope on the ground, so there'd be nothing for it to catch.",
+   "sources": [
+    {
+     "name": "NASA Science, X-Rays",
+     "url": "https://science.nasa.gov/ems/11_xrays/",
+     "quote": "Since Earth's atmosphere blocks x-ray radiation, telescopes with x-ray detectors must be positioned above Earth's absorbing atmosphere."
+    },
+    {
+     "name": "ESA, Observing the Universe in X-ray light",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Observing_the_Universe_in_X-ray_light",
+     "quote": "The atmosphere prevents us from seeing X-rays from space with telescopes on Earth."
+    },
+    {
+     "name": "ESA, Observing the Universe in X-ray light",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Observing_the_Universe_in_X-ray_light",
+     "quote": "The flipside of this is that we must go to space if we want to study cosmic objects in X-ray light."
+    },
+    {
+     "name": "ESA, Observing the Universe in X-ray light",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Observing_the_Universe_in_X-ray_light",
+     "quote": "Earth's atmosphere fortunately protects us from dangerous X-rays coming from space."
+    },
+    {
+     "name": "NASA Science, Introduction to the Electromagnetic Spectrum",
+     "url": "https://science.nasa.gov/ems/01_intro/",
+     "quote": "the Earth's atmosphere protects us from exposure to a range of higher energy waves that can be harmful to life"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

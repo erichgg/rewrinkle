@@ -1,0 +1,35 @@
+{
+ "id": "cell",
+ "name": "Inside a cell",
+ "subject": "Life",
+ "order": 5,
+ "about": "You'll understand what a cell is, how it runs itself, and how cells work together to keep you alive.",
+ "photo": {
+  "file": "cell-paramecium.jpg",
+  "alt": "A slipper-shaped single cell with bubbles inside",
+  "shows": "A paramecium, a whole living thing made of one cell, through a light microscope.",
+  "by": "Barfooz",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Paramecium.jpg"
+ },
+ "units": [
+  {
+   "name": "What's in there",
+   "lessons": [
+    "cell-size",
+    "cell-border",
+    "cell-power",
+    "cell-dna"
+   ]
+  },
+  {
+   "name": "Cells at work",
+   "lessons": [
+    "cell-protein",
+    "cell-divide",
+    "cell-signals",
+    "cell-defense"
+   ]
+  }
+ ]
+}

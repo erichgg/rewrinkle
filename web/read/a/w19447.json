@@ -6,7 +6,7 @@
  "hook": "In mathematics, a group is a set with an operation that combines any two elements of the set to produce a third element within the same set.",
  "hook_from": "first sentence",
  "words": 370,
- "intro_words": 370,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "19447.jpg",
   "small": "19447-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "c4e1c5b5f4ce27b3209e37d05800108f1fbfcf5e5b90b0931a314b63a8d50df5",
   "small_sha256": "dff04e905c79b8c869218921e7c7b2eb4b6509111e74936b341b35da5f2a54c3"
  },
+ "intro_words": 370,
  "ideas": [
   "In mathematics, a group is a set with an operation that combines any two elements of the set to produce a third element within the same set.",
   "The concept of a group was elaborated for handling, in a unified way, many mathematical structures such as numbers, geometric shapes and polynomial roots.",
@@ -40,7 +41,6 @@
   "quality": "Featured",
   "topic": "mathematics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "b1c2340e1543cb3c45ac346476d7d24f56e89679fa16ab63f2a9554d8842c9ac",
  "described": "Set with associative invertible operation",
  "intro": [

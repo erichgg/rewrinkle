@@ -5,9 +5,8 @@
  "kind": "quadrilateral",
  "hook": "Did you know that ten-sided gaming dice have kite-shaped faces?",
  "hook_from": "Did you know",
- "hook_date": "4 November 2022",
- "words": 891,
- "intro_words": 215,
+ "words": 886,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "84840.jpg",
   "small": "84840-s.jpg",
@@ -21,6 +20,8 @@
   "sha256": "8ad08b54a97b91e463864b8f3187d9f31c214af10de7b0cbe9f6f3b4ded8e524",
   "small_sha256": "dd1b8df7eb176694a5ae719ba37e5b782513b8c37fc5290ca702e836dffdf8cb"
  },
+ "hook_date": "4 November 2022",
+ "intro_words": 215,
  "ideas": [
   "In Euclidean geometry, a kite is a quadrilateral with reflection symmetry across a diagonal.",
   "Every kite is an orthodiagonal quadrilateral (its diagonals are at right angles) and, when convex, a tangential quadrilateral (its sides are tangent to an inscribed circle).",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "mathematics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "aa799b8bc1759e7efe50f87e497576754cfe41c9aec3c07ada60a2ffc9c26f91",
  "described": "Quadrilateral symmetric across a diagonal",
  "intro": [

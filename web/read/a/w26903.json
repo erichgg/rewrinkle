@@ -6,7 +6,7 @@
  "hook": "The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one.",
  "hook_from": "first sentence",
  "words": 754,
- "intro_words": 620,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "26903.jpg",
   "small": "26903-s.jpg",
@@ -21,6 +21,7 @@
   "small_sha256": "131f3e13ec884d0cd815b67810461f336084be48c44b432df0db7c2193de0aa4",
   "drawn": true
  },
+ "intro_words": 620,
  "ideas": [
   "The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one.",
   "The Sun accounts for 99.86% of the Solar System's total mass.",
@@ -42,7 +43,6 @@
   "quality": "Featured",
   "topic": "space"
  },
- "pulled": "2026-12-26",
  "fingerprint": "75214dc48691811abf8455d2d65ec561b2a329f8d559de14061ae107e97c7112",
  "described": "Planetary system consisting of the Sun and objects orbiting it",
  "intro": [

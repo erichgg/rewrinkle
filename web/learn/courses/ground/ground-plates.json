@@ -1,0 +1,765 @@
+{
+ "id": "ground-plates",
+ "name": "The pieces under your feet",
+ "hook": "Earth's outer shell is broken into pieces, and you're riding on one right now.",
+ "photo": {
+  "file": "ground-platemap.jpg",
+  "alt": "World map with each plate in a different color",
+  "shows": "Diagram: the major tectonic plates",
+  "by": "USGS",
+  "license": "Public domain",
+  "url": "https://pubs.usgs.gov/gip/dynamic/slabs.html"
+ },
+ "guess": "ground-plates-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "ground-plates-1"
+  },
+  {
+   "do": "read",
+   "title": "A broken shell",
+   "text": [
+    "The ground under you is the top of a plate, so you're standing on one.",
+    "A plate is the crust plus the stiff top part of the mantle, moving together as one slab. That stiff layer is called the lithosphere, and it's usually around 100 kilometers thick, though it varies a lot. The rock below it is hotter and weaker, so it can slowly flow."
+   ],
+   "photo": {
+    "file": "ground-cutaway.jpg",
+    "alt": "A wedge cut out of the Earth showing its layers",
+    "shows": "Diagram: Earth's layers, with depths in kilometers",
+    "by": "USGS",
+    "license": "Public domain",
+    "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+   },
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The crust and outermost rigid mantle together make up the lithosphere."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "tectonic plates that move in different directions on Earth’s surface"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The plates include the crust and part of the upper mantle"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "the upper approximately 100 km of the Earth is known as the lithosphere"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: What is a tectonic plate?",
+     "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+     "quote": "Plate thickness also varies greatly, ranging from less than 15 km for young oceanic lithosphere to about 200 km or more for ancient continental lithosphere"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "This zone is composed of hot, semi-solid material, which can soften and flow after being subjected to high temperature and pressure over geologic time."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 9.1",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/9-1-understanding-earth-through-seismology/",
+     "quote": "that part of the mantle is close to it’s melting point"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "Averaging at least 80 km in thickness over much of the Earth, the lithosphere"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "ground-plates-1"
+  },
+  {
+   "do": "ask",
+   "q": "ground-plates-2"
+  },
+  {
+   "do": "read",
+   "title": "Big plates and small ones",
+   "text": [
+    "There are a few very big plates and many smaller ones, and they fit together like the pieces of a jigsaw puzzle. The pieces don't match the continents, though, because many plates carry land and ocean floor together.",
+    "The North American Plate, for example, holds most of North America, but it keeps going under the sea until the middle of the Atlantic."
+   ],
+   "photo": {
+    "file": "ground-platemap.jpg",
+    "alt": "World map with each plate in a different color",
+    "shows": "Diagram: the major tectonic plates",
+    "by": "USGS",
+    "license": "Public domain",
+    "url": "https://pubs.usgs.gov/gip/dynamic/slabs.html"
+   },
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "There are also numerous small plates"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: What is a tectonic plate?",
+     "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+     "quote": "Plate size can vary greatly, from a few hundred to thousands of kilometers across"
+    },
+    {
+     "name": "US National Park Service, Plate Tectonics",
+     "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+     "quote": "fit together like pieces to a puzzle"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "about twelve plates, which contain combinations of continents and ocean basins"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "the North American Plate includes most of North America, plus half of the northern Atlantic Ocean"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "splitting along the spreading center between the North American and Eurasian"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "it’s important to point out that there are never gaps between plates"
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "Each dot is an earthquake. Tap the plate edge in the middle of the Atlantic, level with the bulge of West Africa.",
+   "photo": {
+    "file": "ground-quakemap.jpg",
+    "alt": "World map with earthquakes as black dots forming lines",
+    "shows": "Diagram: where 358,214 earthquakes struck, 1963 to 1998",
+    "by": "NASA, DTAM project team",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Quake_epicenters_1963-98.png"
+   },
+   "x": 0.3725,
+   "y": 0.42,
+   "w": 0.04,
+   "h": 0.136,
+   "why": "That thin line of quakes is where two plates meet. Earthquakes bunch up along plate edges, so if you plot enough of them, the dots draw the plates for you.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 11.2",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/11-2-earthquakes-and-plate-tectonics/",
+     "quote": "earthquakes are common, but restricted to a narrow zone close to the ridge"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: What is a tectonic plate?",
+     "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+     "quote": "Earthquake and volcanic activity is concentrated near these boundaries."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "ground-plates-3"
+  },
+  {
+   "do": "read",
+   "title": "Where they meet",
+   "text": [
+    "At their edges, plates pull apart, push together, or slide past each other. When they pull apart, melted rock rises into the gap and becomes new crust. When they push together, one often dives under the other, or the crust crumples up into mountains.",
+    "You can see the third kind in this photo. Along the San Andreas Fault in California, one plate is sliding past another.",
+    "Iceland sits on the Mid-Atlantic Ridge, where plates pull apart. But off the west coast of South America, the Nazca Plate dives beneath South America, which lifts the Andes."
+   ],
+   "photo": {
+    "file": "ground-sanandreas.jpg",
+    "alt": "A long straight scar running across a dry plain",
+    "shows": "The San Andreas Fault in the Carrizo Plain, California, from the air",
+    "by": "Ikluft",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kluft-photo-Carrizo-Plain-Nov-2007-Img_0327.jpg"
+   },
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "Divergent boundaries are spreading boundaries, where new oceanic crust is created"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "creation of mountains from that rock"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "caused the Indian and Eurasian Plates to crumple up along the collision zone"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "Transform boundaries exist where one plate slides past another"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "An example is the San Andreas Fault"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "where new crust is generated as the plates pull away from each other"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "where crust is destroyed as one plate dives under another"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "where crust is neither produced nor destroyed as the plates slide horizontally past each other"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "Boundaries between the plates are of three types: divergent (i.e., moving apart), convergent (i.e., moving together), and transform (moving side by side)."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "new crust is created by magma pushing up from the mantle"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "Magma from the mantle pushing up to fill the voids left by divergence of the two plates"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "one of the plates (oceanic crust and lithospheric mantle) is pushed, or subducted, under the other"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "Along it, the Pacific Plate has been grinding horizontally past the North American Plate"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "The volcanic country of Iceland, which straddles the Mid-Atlantic Ridge"
+    },
+    {
+     "name": "NASA Earth Observatory, The Land of Ice and Fire",
+     "url": "https://science.nasa.gov/earth/earth-observatory/the-land-of-ice-and-fire-1830/",
+     "quote": "located on the northern edge of the Mid-Atlantic ridge"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "subduction of the Nazca Plate under South America (which has created the Andes Range)"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "is being lifted up, creating the towering Andes mountains"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "the oceanic Nazca Plate is pushing into and being subducted under the continental part of the South American Plate"
+    }
+   ]
+  },
+  {
+   "do": "bet",
+   "ask": "The Atlantic spreads at a few centimeters a year. Guess the average for the Mid-Atlantic Ridge.",
+   "unit": "centimeters",
+   "low": 0.1,
+   "high": 1000,
+   "log": true,
+   "answer": 2.5,
+   "shown": "about 2.5 centimeters",
+   "why": "It averages about an inch a year, which you'd never notice. But when it goes on for millions of years, you get an ocean.",
+   "sources": [
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "The rate of spreading along the Mid-Atlantic Ridge averages about 2.5 centimeters per year"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "Spreading rates vary considerably, from 2 cm/y to 6 cm/y in the Atlantic"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "Seafloor spreading over the past 100 to 200 million years has caused the Atlantic Ocean to grow from a tiny inlet"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "the Atlantic Ocean began to open up between northern Africa and North America"
+    }
+   ]
+  },
+  {
+   "do": "sort",
+   "ask": "Pulling apart or pushing together?",
+   "bins": [
+    "Pulling apart",
+    "Pushing together"
+   ],
+   "items": [
+    {
+     "name": "Middle of the Atlantic",
+     "bin": 0,
+     "why": "New sea floor forms there"
+    },
+    {
+     "name": "Iceland",
+     "bin": 0,
+     "why": "It sits on the Atlantic split"
+    },
+    {
+     "name": "West coast of South America",
+     "bin": 1,
+     "why": "Ocean floor dives under the land"
+    },
+    {
+     "name": "The Andes mountains",
+     "bin": 1,
+     "why": "Lifted as one plate pushes under"
+    }
+   ],
+   "why": "Where plates spread apart, new sea floor forms. Where they push together, old floor gets forced down or rock piles up.",
+   "sources": [
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "Divergent boundaries occur along spreading centers where plates are moving apart"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "The volcanic country of Iceland, which straddles the Mid-Atlantic Ridge"
+    },
+    {
+     "name": "NASA Earth Observatory, The Land of Ice and Fire",
+     "url": "https://science.nasa.gov/earth/earth-observatory/the-land-of-ice-and-fire-1830/",
+     "quote": "located on the northern edge of the Mid-Atlantic ridge"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "subduction of the Nazca Plate under South America (which has created the Andes Range)"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "is being lifted up, creating the towering Andes mountains"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "where crust is destroyed as one plate dives under another"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "creation of mountains from that rock"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "Perhaps the best known of the divergent boundaries is the Mid-Atlantic Ridge."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 11.2",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/11-2-earthquakes-and-plate-tectonics/",
+     "quote": "Along divergent boundaries like the mid-Atlantic ridge and the East Pacific Rise"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "the oceanic Nazca Plate is pushing into and being subducted under the continental part of the South American Plate"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "new crust is created by magma pushing up from the mantle"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "Divergent boundaries are spreading boundaries, where new oceanic crust is created"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "ground-plates-4"
+  },
+  {
+   "do": "ask",
+   "q": "ground-plates-5"
+  },
+  {
+   "do": "ask",
+   "q": "ground-plates-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "A cracked eggshell",
+   "text": [
+    "Earth's stiff outside is like the shell of an egg that's been cracked all over. Each piece is a plate, and the ground you stand on is its top. The difference is that these pieces keep moving, by a few centimeters every year."
+   ],
+   "photo": {
+    "file": "ground-platemap.jpg",
+    "alt": "World map with each plate in a different color",
+    "shows": "Diagram: the major tectonic plates",
+    "by": "USGS",
+    "license": "Public domain",
+    "url": "https://pubs.usgs.gov/gip/dynamic/slabs.html"
+   },
+   "sources": [
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "the Earth's crust is brittle and can break"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "has been broken up into the moving plates that contain the world's continents"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The lithosphere is divided into about 20 tectonic plates that move in different directions on Earth’s surface."
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "at very slow rates of a few centimeters per year"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "Rates of motions of the major plates range from less than 1 cm/y to over 10 cm/y."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Watch the edges",
+   "text": [
+    "Iceland sits on a crack between two plates. The one on the west side carries North America and the one on the east carries Europe, and they're slowly pulling away from each other."
+   ],
+   "photo": {
+    "file": "ground-midatlantic.jpg",
+    "alt": "Map of Iceland split by a ridge, with arrows pointing apart",
+    "shows": "Diagram: the Mid-Atlantic Ridge running through Iceland",
+    "by": "USGS",
+    "license": "Public domain",
+    "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+   },
+   "sources": [
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "splitting along the spreading center between the North American and Eurasian"
+    },
+    {
+     "name": "NASA Earth Observatory, The Land of Ice and Fire",
+     "url": "https://science.nasa.gov/earth/earth-observatory/the-land-of-ice-and-fire-1830/",
+     "quote": "at the intersection of the North American and Eurasian plates"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "as North America moves westward relative to Eurasia"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "North and South America, Europe, and Africa are moving with their respective portions of the Atlantic Ocean"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ground-plates-1",
+   "type": "pick",
+   "ask": "What is a tectonic plate?",
+   "options": [
+    "A stiff slab of Earth's outside, with the ground as its top",
+    "A layer of rock buried deep, well below the ground we see",
+    "A continent that floats around on top of the ocean water",
+    "A pool of melted rock that sits just beneath the crust"
+   ],
+   "answer": 0,
+   "why": "The ground and the sea floor are the tops of plates, so they aren't buried out of sight. A plate can carry a continent, but it's more than the continent, and it isn't melted.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The crust and outermost rigid mantle together make up the lithosphere."
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The plates include the crust and part of the upper mantle"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: What is a tectonic plate?",
+     "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+     "quote": "A tectonic plate (also called lithospheric plate) is a massive, irregularly shaped slab of solid rock, generally composed of both continental and oceanic lithosphere."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "tectonic plates that move in different directions on Earth’s surface"
+    }
+   ]
+  },
+  {
+   "id": "ground-plates-2",
+   "type": "recall",
+   "say": false,
+   "ask": "Which two parts of Earth make up a plate?",
+   "answer": "The crust and the stiff top part of the mantle.",
+   "ideas": [
+    {
+     "text": "The crust",
+     "words": [
+      "crust"
+     ]
+    },
+    {
+     "text": "The top of the mantle",
+     "words": [
+      "mantle"
+     ]
+    }
+   ],
+   "why": "The very top of the mantle is stiff, like the crust, so the two move as one slab.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The crust and outermost rigid mantle together make up the lithosphere."
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The plates include the crust and part of the upper mantle"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "The outermost part of the mantle is rigid."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Inside the Earth",
+     "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+     "quote": "in many ways, it behaves like the overlying crust"
+    }
+   ]
+  },
+  {
+   "id": "ground-plates-3",
+   "type": "pick",
+   "ask": "Why does a map of earthquakes show the outlines of the plates?",
+   "options": [
+    "Quakes bunch up where plates meet and move against each other",
+    "Quakes only happen under the ocean, and plates end at the coast",
+    "Quakes are spread evenly, and the plates were drawn to match",
+    "Quakes happen in the middle of plates, where the rock is thinnest"
+   ],
+   "answer": 0,
+   "why": "Plates grind against each other at their edges, so that's where most quakes are. They happen on land as well as at sea, but they're far from evenly spread.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 11.2",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/11-2-earthquakes-and-plate-tectonics/",
+     "quote": "It is relatively easy to see the relationships between earthquakes and the plate boundaries."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 11.2",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/11-2-earthquakes-and-plate-tectonics/",
+     "quote": "Shallow earthquakes are also common along transform faults, such as the San Andreas Fault."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: What is a tectonic plate?",
+     "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+     "quote": "Earthquake and volcanic activity is concentrated near these boundaries."
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The edges of the plates are marked by concentrations of earthquakes and volcanoes."
+    },
+    {
+     "name": "USGS, Earthquakes: Where Earthquakes Occur",
+     "url": "https://pubs.usgs.gov/gip/earthq1/where.html",
+     "quote": "Most earthquakes occur at the boundaries where the plates meet."
+    },
+    {
+     "name": "US National Park Service, Plate Tectonics: The Unifying Theory of Geology",
+     "url": "https://www.nps.gov/subjects/geology/plate-tectonics-the-unifying-theory-of-geology.htm",
+     "quote": "Earthquakes, mountain building and volcanic activity occur mostly at the boundaries of the moving plates."
+    }
+   ]
+  },
+  {
+   "id": "ground-plates-4",
+   "type": "pick",
+   "ask": "A crack across an island gets a little wider over the years, and melted rock wells up into it. What's happening?",
+   "options": [
+    "Two plates are pulling apart",
+    "One plate is diving under another",
+    "Two plates are sliding past each other",
+    "The island is crumpling into mountains"
+   ],
+   "answer": 0,
+   "why": "If a gap keeps widening and new rock keeps filling it, the plates are separating. Plates that push together dive or crumple, and plates that slide past each other don't open a gap.",
+   "sources": [
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "new crust is created by magma pushing up from the mantle"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "new lithosphere forms (at ocean ridges), and the plates move apart"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "slides past another without production or destruction of crustal material"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "where crust is destroyed as one plate dives under another"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 1.5",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/1-5-fundamentals-of-plate-tectonics/",
+     "quote": "one plate will be subducted (pushed down) into the mantle beneath the other"
+    }
+   ]
+  },
+  {
+   "id": "ground-plates-5",
+   "type": "recall",
+   "say": true,
+   "ask": "What is a plate made of, and why is it wrong to say it's just a continent?",
+   "answer": "A plate is a slab of crust and upper mantle that often carries ocean floor as well as land. The North American Plate reaches the middle of the Atlantic.",
+   "ideas": [
+    {
+     "text": "Plates include ocean floor too",
+     "words": [
+      "ocean|\\bseas?\\b|seafloor|seabed|atlantic"
+     ]
+    },
+    {
+     "text": "A plate is a slab of crust and upper mantle",
+     "words": [
+      "crust|mantle|\\bslabs?\\b"
+     ]
+    }
+   ],
+   "why": "Continents ride on plates, so a plate's edge is often far out under the sea and nowhere near the coast.",
+   "sources": [
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "about twelve plates, which contain combinations of continents and ocean basins"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "the North American Plate includes most of North America, plus half of the northern Atlantic Ocean"
+    },
+    {
+     "name": "USGS, The Interior of the Earth",
+     "url": "https://pubs.usgs.gov/gip/interior/",
+     "quote": "The plates include the crust and part of the upper mantle"
+    },
+    {
+     "name": "USGS, This Dynamic Earth: What is a tectonic plate?",
+     "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+     "quote": "Most of the boundaries between individual plates cannot be seen, because they are hidden beneath the oceans."
+    }
+   ]
+  },
+  {
+   "id": "ground-plates-6",
+   "type": "pick",
+   "ask": "Part of California sits on the Pacific Plate and the rest on the North American Plate. The two slide past each other. What would you expect there?",
+   "options": [
+    "Earthquakes along the line where they meet",
+    "A new ocean floor spreading out from the line",
+    "A deep trench where one plate dives under",
+    "No movement at all, since neither plate is lost"
+   ],
+   "answer": 0,
+   "why": "Plates grind as they slide, and that gives you earthquakes. They aren't pulling apart, so no new floor forms, and neither one is diving, so none gets destroyed.",
+   "sources": [
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "Transform boundaries exist where one plate slides past another without production or destruction of crustal material."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "a few occur on land, for example the San Andreas fault zone in California."
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 11.2",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/11-2-earthquakes-and-plate-tectonics/",
+     "quote": "Shallow earthquakes are also common along transform faults, such as the San Andreas Fault."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "Along it, the Pacific Plate has been grinding horizontally past the North American Plate"
+    },
+    {
+     "name": "BCcampus, Physical Geology, section 10.4",
+     "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-4-plate-plate-motions-and-plate-boundary-processes/",
+     "quote": "The part of California west of the San Andreas Fault and all of Baja California are on the Pacific Plate."
+    },
+    {
+     "name": "USGS, This Dynamic Earth: Understanding plate motions",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "quote": "They commonly offset the active spreading ridges, producing zig-zag plate margins, and are generally defined by shallow earthquakes."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

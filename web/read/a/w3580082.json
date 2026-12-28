@@ -5,10 +5,9 @@
  "kind": "attraction",
  "hook": "Did you know that there is a \"desert\" in Maine?",
  "hook_from": "Did you know",
- "hook_date": "12 April 2023",
  "odd": true,
  "words": 582,
- "intro_words": 62,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "3580082.jpg",
   "small": "3580082-s.jpg",
@@ -22,6 +21,8 @@
   "sha256": "6355d6c22b11cf36023d20a356f9304f477609c6ca89650f89dec0ec6b8294ce",
   "small_sha256": "ec18d308c7c8f464665e4adef77973af55452c9eff99c916903cbe1be869db3d"
  },
+ "hook_date": "12 April 2023",
+ "intro_words": 62,
  "ideas": [
   "The Desert of Maine is a natural curiosity and privately owned tourist attraction whose main feature is a 20-acre (8.1 ha) expanse of barren glacial sand in the town of Freeport, Maine, United States.",
   "The area was de‑vegetated by poor farming practices in the 19th century.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "earth-and-environment"
  },
- "pulled": "2026-12-26",
  "fingerprint": "4a77444f4a44955a18d8c5394bc42e857461772d94c39f1d513387f40a9d5206",
  "described": "Tourist attraction in Freeport, Maine, United States",
  "intro": [

@@ -6,7 +6,7 @@
  "hook": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping.",
  "hook_from": "first sentence",
  "words": 783,
- "intro_words": 474,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "4650.jpg",
   "small": "4650-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "2a7b7101771b7a5ece3de7b18dad4ba7c577adf35c32625f28651d843cc65734",
   "small_sha256": "aef7f3c407d0fefc05fb98cbd586ddbb7e9f4ff187fd26c063cc2633bd5ea06a"
  },
+ "intro_words": 474,
  "ideas": [
   "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping.",
   "Objects whose gravitational fields are too strong for light to escape were first considered in the 18th century.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "physics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "6b3e4105058e8458239619628a410cdf01245a149b2dfc6c5eeb9b8c96758109",
  "described": "Compact astronomical body",
  "intro": [

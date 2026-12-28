@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1150,
- "intro_words": 522,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "1461.jpg",
   "small": "1461-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "2a1134f01bd11a8109d39635fa1bad9be0d745ca7692ae8ff05878b55a43b612",
   "small_sha256": "1795410930338ec9c0acb7f5744605ee3ae2b8e228ede907e41451b4be4ae2ff"
  },
+ "intro_words": 522,
  "ideas": [
   "The Apollo program, also known as Project Apollo, was a United States human spaceflight program led by NASA that landed the first humans on the Moon in 1969.",
   "Apollo ran from 1961 to 1972, with the first crewed flight in 1968.",
@@ -42,7 +43,6 @@
   "quality": "Good",
   "topic": "space"
  },
- "pulled": "2026-12-26",
  "fingerprint": "74510892281066f20fbf22da3ed0998f410e834482ff7149fb8fc7b024d43cc8",
  "described": "1961–1972 American crewed lunar exploration program",
  "intro": [

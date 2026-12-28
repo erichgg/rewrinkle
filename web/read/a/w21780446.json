@@ -6,7 +6,7 @@
  "hook": "A species (pl. species) is the basic unit of classification and a taxonomic rank of an organism, as well as a unit of biodiversity.",
  "hook_from": "first sentence",
  "words": 1638,
- "intro_words": 475,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "21780446.jpg",
   "small": "21780446-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "bd6c1fa77a25d5e120b1079c3a76f0d7c1c65bfb9a843326aa7fc7591045059e",
   "small_sha256": "d1457ce980aa01e361db814f9a879f63914f111ab48b841ab26400127ad2ed35"
  },
+ "intro_words": 475,
  "ideas": [
   "A species (pl. species) is the basic unit of classification and a taxonomic rank of an organism, as well as a unit of biodiversity.",
   "For example, the boundaries between closely related species become unclear with hybridisation, in a species complex of hundreds of similar microspecies, and in a ring species.",
@@ -39,7 +40,6 @@
   "quality": "Good",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "b2883f41eec5652f195cb8fafe30b10b54894bed435f4fa9718e6a6d1e56d479",
  "described": "Basic unit of taxonomic classification, below genus",
  "intro": [

@@ -5,10 +5,9 @@
  "kind": "claim",
  "hook": "Did you know that Australia took Japan to the International Court of Justice for its whaling activities near the Australian Antarctic Territory?",
  "hook_from": "Did you know",
- "hook_date": "13 June 2026",
  "odd": true,
  "words": 1465,
- "intro_words": 154,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "242046.jpg",
   "small": "242046-s.jpg",
@@ -22,6 +21,8 @@
   "sha256": "f6d4be31a9a9fd700bb9ab4cfd8440053784a940e088e8227e4838b32fbc96db",
   "small_sha256": "cd5e8e99c5ce46f9273e075e134caf593012c0c7b1256ad0b52e252fcea33c13"
  },
+ "hook_date": "13 June 2026",
+ "intro_words": 154,
  "ideas": [
   "The Australian Antarctic Territory (AAT) is a region of East Antarctica claimed by Australia as an external territory.",
   "It is the largest sector of Antarctica by area claimed by any country; and the claim was transferred to Australia from the United Kingdom in 1933.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "geographical"
  },
- "pulled": "2026-12-26",
  "fingerprint": "6943004e853f6a98be7434d8f3e354d90b5391d1c68ffce352e2c15cb91aa248",
  "described": "Australian territorial claim on East Antarctica",
  "intro": [

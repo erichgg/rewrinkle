@@ -16,9 +16,11 @@ There's no account, no ads, and no subscription. Your progress stays on your dev
 
 ![The Learn screen: nine tall photos, one for each subject from math to writing](docs/learn.jpg)
 
-Math, biology, chemistry, physics, Earth and space, geography, history, reading, and writing. Eight of them are laid out in five levels, from kindergarten to college, in `web/learn/subjects/`. Each unit says what you'll be able to do and what helps to know first. Math's outline is still being put in order.
+Math, biology, chemistry, physics, Earth and space, geography, history, reading, and writing. Each one is laid out in five levels, from kindergarten to college, in `web/learn/subjects/`. Each unit says what you'll be able to do and what helps to know first.
 
-The first lessons are in, on stars, atoms, waves, nerve cells, and the inside of the Earth. Most units don't have lessons yet, and they go in as they pass these checks:
+Math is open from counting to calculus, with 128 skills in 34 units. Each skill starts with a worked example, then gives you fresh questions that get harder as you get them right.
+
+The first lessons are in, on stars, atoms, light, waves, cells, and the inside of the Earth. Outside math, most units don't have lessons yet, and they go in as they pass these checks:
 
 - Every fact has two trusted sources from different organizations (`web/learn/trusted.json`), and the lesson links to them.
 - Each lesson is checked against those sources twice before it shows. The app hides any lesson with fewer.

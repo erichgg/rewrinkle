@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1546,
- "intro_words": 407,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "4165.jpg",
   "small": "4165-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "dcb1167123e530aaff9877398d451a80f157a40045dd4afdb7f41d0d1e7d2cd5",
   "small_sha256": "886fd50ac78772a5ce7fc1ec4d43ba1d686f08da40063bef836d8d5f9eb91458"
  },
+ "intro_words": 407,
  "ideas": [
   "The Boeing 767 is an American wide-body airliner developed and manufactured by Boeing Commercial Airplanes.",
   "Designed to complement the larger 747, it has a seven-abreast cross-section accommodating smaller LD2 ULD cargo containers.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "engineering"
  },
- "pulled": "2026-12-26",
  "fingerprint": "c982fefcc7294bb83178064681c0d0f73577a1f3c41ed39e8446687cceec094c",
  "described": "Twin-aisle airliner family",
  "intro": [

@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 684,
- "intro_words": 449,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "9736.jpg",
   "small": "9736-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "4c0e9c4909a876b085fb57a721e75ad2963772088eac291780767dd8a168a382",
   "small_sha256": "fff13f2f17c76c68b14fd77bde046fd3e2b75aede62d719938d57b9de4006242"
  },
+ "intro_words": 449,
  "ideas": [
   "The Empire State Building is a 102-story, supertall skyscraper in the Midtown South neighborhood of Manhattan, New York City, United States.",
   "The site of the Empire State Building, on the west side of Fifth Avenue between West 33rd and 34th Streets, was developed in 1893 as the Waldorf-Astoria Hotel.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "architecture"
  },
- "pulled": "2026-12-26",
  "fingerprint": "e92c6da36c41559a0a926a3279326ad7de1bb7c3f757b3b8cbf6014252fb50f1",
  "described": "Office skyscraper in Manhattan, New York",
  "intro": [

@@ -138,6 +138,7 @@ export const WORDS = {
   level: ['Level', 'Levels run from 1 to 20. Right answers raise your level and wrong ones lower it.'],
   due: ['Due', 'Time to answer it again. A question comes back just before you\'d likely forget it.'],
   mastered: ['Mastered', 'Right on three different days, one of them at least three weeks after the first.'],
+  unitDone: ['Units mastered', 'You finished the unit, and passed its mixed check two days or more after.'],
   review: ['Review', 'Questions from what you\'ve learned, asked again from memory so they stick.'],
   grade: ['Grades', 'The school years this level matches. Each subject runs from kindergarten to college.'],
 };

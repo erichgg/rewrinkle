@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 1157,
- "intro_words": 247,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "9550.jpg",
   "small": "9550-s.jpg",
@@ -22,6 +22,7 @@
   "sha256": "9e949bfc7d4b00c70137b3a53cf4346146538f228f19c852b17beead2393f56d",
   "small_sha256": "b8a93bad7ab3e21d14a869cea2100a291213bdec19fa4e070aa5273fb6527790"
  },
+ "intro_words": 247,
  "ideas": [
   "Electricity is physical phenomena associated with the presence and motion of electrically charged matter.",
   "The presence of either a positive or negative electric charge produces an electric field.",
@@ -42,7 +43,6 @@
   "quality": "Good",
   "topic": "physics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "31a81f02070c9df738f50bc4dbccf5fbdf8e983e5dded96e7f54affb4ca3d891",
  "described": "Phenomena related to electric charge",
  "intro": [

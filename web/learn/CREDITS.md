@@ -14,20 +14,36 @@
 - `brain-purkinje.jpg`: Lennart Rikk, CC0, https://commons.wikimedia.org/wiki/File:Neurons_(Purkinje_cells).jpg
 - `brain-spike.jpg`: Gb Kim, the Explorer's Guide to Biology, CC BY 4.0, https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Action_Potential.png
 - `brain-synapse-fig.jpg`: Curtis Neveu, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Synapse_figure.png
-- `cell-moss.jpg`: Des_Callaghan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells.jpg
+- `cell-cork.jpg`: Nicola Angeli/MUSE, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cork_1000x_-_SEM_MUSE.tif
+- `cell-crossing.jpg`: BruceBlaus, Blausen.com, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Blausen_0213_CellularDiffusion.png
+- `cell-diffusion.jpg`: BruceBlaus, Blausen.com, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Blausen_0315_Diffusion.png
+- `cell-monocyte.jpg`: Makysm, CC0, https://commons.wikimedia.org/wiki/File:Monocyte_(cell).jpg
+- `cell-moss.jpg` and its small copy `subject-biology-s.jpg`: Des_Callaghan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells.jpg
+- `cell-paramecium.jpg`: Barfooz, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Paramecium.jpg
+- `cell-redcells.jpg`: John Alan Elson, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Humanrbc1000x.jpg
+- `cell-rhoeo-salt.jpg`: Mnolf, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rhoeo_Discolor_-_Plasmolysis.jpg
+- `cell-rhoeo.jpg`: Mnolf, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rhoeo_Discolor_epidermis.jpg
 - `ground-core.jpg`: B.W. Hallett, V. F. Paskevich, L.J. Poppe, S.G. Brand, and D.S. Blackwood, Public domain, https://commons.wikimedia.org/wiki/File:Granite_69mw1543.jpg
 - `ground-cutaway.jpg`: USGS, Public domain, https://pubs.usgs.gov/gip/dynamic/inside.html
-- `ground-earth.jpg`: Harrison Schmitt / Apollo 17, Public domain, https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg
+- `ground-earth.jpg` and its small copy `subject-space-s.jpg`: Harrison Schmitt / Apollo 17, Public domain, https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg
+- `ground-midatlantic.jpg`: USGS, Public domain, https://pubs.usgs.gov/gip/dynamic/understanding.html
+- `ground-platemap.jpg`: USGS, Public domain, https://pubs.usgs.gov/gip/dynamic/slabs.html
+- `ground-quakemap.jpg`: NASA, DTAM project team, Public domain, https://commons.wikimedia.org/wiki/File:Quake_epicenters_1963-98.png
+- `ground-sanandreas.jpg`: Ikluft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kluft-photo-Carrizo-Plain-Nov-2007-Img_0327.jpg
 - `ground-seismogram.jpg`: Z22, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG
 - `light-buoy.jpg`: W.carter, CC0, https://commons.wikimedia.org/wiki/File:Orange_buoy_in_water.jpg
+- `light-chart.jpg`: NASA, Public domain, https://commons.wikimedia.org/wiki/File:Electromagnetic_spectrum,_NASA_illustration.jpg
 - `light-earthrise.jpg`: Bill Anders, NASA, Public domain, https://commons.wikimedia.org/wiki/File:Earth-moon.jpg
-- `light-prism.jpg`: Kelvinsong, CC0, https://commons.wikimedia.org/wiki/File:Dispersive_prism.png
+- `light-prism.jpg` and its small copy `subject-physics-s.jpg`: Kelvinsong, CC0, https://commons.wikimedia.org/wiki/File:Dispersive_prism.png
 - `light-ripples.jpg`: Roger McLassus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2006-01-14_Surface_waves.jpg
 - `light-spring.jpg`: Roger McLassus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg
 - `light-striders.jpg`: Brocken Inaglory, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Surface_waves_and_water_striders.JPG
+- `light-sunscreen.jpg`: Andrew Steele, CC0, https://commons.wikimedia.org/wiki/File:Sunscreen_on_back_under_normal_and_UV_light.jpg
+- `light-thermal.jpg`: Jagokogo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ParowozIR.jpg
+- `light-xray.jpg`: Wilhelm Röntgen, Public domain, https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg
 - `matter-colloid.jpg`: Kumarbarc, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gold_Colloid_of_varying_size.jpg
 - `matter-corral.jpg`: Joseph A. Stroscio, Robert J. Celotta, Steven R. Blankenship, and Frank M. Hess, NIST, Public domain, https://commons.wikimedia.org/wiki/File:Co_ellipse.png
-- `matter-crystals.jpg`: Alchemist-hp, www.pse-mendelejew.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg
+- `matter-crystals.jpg` and its small copy `subject-chemistry-s.jpg`: Alchemist-hp, www.pse-mendelejew.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg
 - `matter-nistatoms.jpg`: Joseph Stroscio and Robert Celotta, NIST, Public domain, https://commons.wikimedia.org/wiki/File:NIST_HipHopAtomLogo.jpg
 - `matter-nugget.jpg`: James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg
 - `matter-rail.jpg`: Rwendland, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Expansion_joint,_Hayle.jpg
@@ -39,8 +55,8 @@
 - `stars-rainbow.jpg`: NASA/Ben Smegelsky, Not copyrighted in the US, https://images.nasa.gov/details/KSC-20220612-PH-JBS01_0008
 - `stars-sun.jpg`: NASA/GSFC/Solar Dynamics Observatory, Not copyrighted in the US, https://images.nasa.gov/details/PIA26681
 - `stars-westerlund.jpg`: NASA, ESA, the Hubble Heritage Team (STScI/AURA), A. Nota, and the Westerlund 2 Science Team, Not copyrighted in the US, https://images.nasa.gov/details/GSFC_20171208_Archive_e000743
-- `subject-geography.jpg`: NASA Earth Observatory, Public domain, https://commons.wikimedia.org/wiki/File:The_Strait_of_Gibraltar,_April_2023.jpg
-- `subject-history.jpg`: Dennis G. Jarvis, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Peru-190_(2217899833).jpg
-- `subject-math.jpg`: Unknown photographer, Public domain, https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg
-- `subject-reading.jpg`: Diliff, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg
-- `subject-writing.jpg`: British Library, Public domain, https://commons.wikimedia.org/wiki/File:Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg
+- `subject-geography.jpg` and its small copy `subject-geography-s.jpg`: NASA Earth Observatory, Public domain, https://commons.wikimedia.org/wiki/File:The_Strait_of_Gibraltar,_April_2023.jpg
+- `subject-history.jpg` and its small copy `subject-history-s.jpg`: Dennis G. Jarvis, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Peru-190_(2217899833).jpg
+- `subject-math.jpg` and its small copy `subject-math-s.jpg`: Unknown photographer, Public domain, https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg
+- `subject-reading.jpg` and its small copy `subject-reading-s.jpg`: Diliff, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg
+- `subject-writing.jpg` and its small copy `subject-writing-s.jpg`: British Library, Public domain, https://commons.wikimedia.org/wiki/File:Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg

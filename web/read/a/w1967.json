@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 894,
- "intro_words": 413,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "1967.jpg",
   "small": "1967-s.jpg",
@@ -22,6 +22,7 @@
   "sha256": "bb6657b945b3615539135507ada366b0e8118a0ff2c3ac7b4a49145dbe9c8572",
   "small_sha256": "7997060e742c8076b974c642a1e148bc6980197a37c462e56b480965ad4a1bca"
  },
+ "intro_words": 413,
  "ideas": [
   "Apollo 12 (November 14–24, 1969) was the sixth crewed flight in the United States Apollo program and the second to land on the Moon.",
   "Apollo 12 would have attempted the first lunar landing had Apollo 11 failed, but after the success of the earlier mission, Apollo 12 was postponed by two months, and other Apollo missions also put on a more relaxed schedule.",
@@ -42,7 +43,6 @@
   "quality": "Featured",
   "topic": "space"
  },
- "pulled": "2026-12-26",
  "fingerprint": "23f9fc187b7320fb021cce16767f956b2169403d7c9281f0f3fbe1272f6c14dd",
  "described": "Second crewed Moon landing",
  "intro": [

@@ -6,7 +6,7 @@
  "hook": "Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia.",
  "hook_from": "first sentence",
  "words": 1475,
- "intro_words": 501,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "11039790.jpg",
   "small": "11039790-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "eb8c6d85b05fd3684bd080cd5f611375bd3d44472555a2cc7f9d80a9e1adcdc2",
   "small_sha256": "6218654ce4bd04f330d0becd260f1e22d7f750da1e90ed19241ecf37f7736a1a"
  },
+ "intro_words": 501,
  "ideas": [
   "Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia.",
   "The animal kingdom is divided into five major clades, namely Porifera, Ctenophora, Placozoa, Cnidaria and Bilateria.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
  "fingerprint": "a8573932a6d80510aa7521200dbb60eef51149203f31e60b8d4f931980ebfc30",
  "described": "Biological kingdom",
  "intro": [

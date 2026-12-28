@@ -6,7 +6,7 @@
  "hook": "Danish is a North Germanic language from the Indo-European language family spoken by about 5.5 million people, principally in and around Denmark.",
  "hook_from": "first sentence",
  "words": 1067,
- "intro_words": 502,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "8227.jpg",
   "small": "8227-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "e6cfca2ee21ce92413233528bdd0df91dbc3068173fb788624149ddfefca313d",
   "small_sha256": "6c7da8f56979c61b450f48f415b5c4487a2545d9be576acc44fc3ddd72a658de"
  },
+ "intro_words": 502,
  "ideas": [
   "Danish is a North Germanic language from the Indo-European language family spoken by about 5.5 million people, principally in and around Denmark.",
   "Along with the other North Germanic languages, Danish is a descendant of Old Norse, the common language of the Germanic peoples who lived in Scandinavia during the Viking Era.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "linguistics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "a960786fffec29df3d69e70eca60175558abf12e07ff2f2d2047e2eabef6c831",
  "described": "North Germanic language",
  "intro": [

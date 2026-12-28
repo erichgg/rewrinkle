@@ -5,9 +5,8 @@
  "kind": "bearer",
  "hook": "Did you know that philosophers discuss whether propositions exist outside space and time?",
  "hook_from": "Did you know",
- "hook_date": "6 December 2026",
  "words": 942,
- "intro_words": 348,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "81094.jpg",
   "small": "81094-s.jpg",
@@ -21,6 +20,8 @@
   "sha256": "b98b515bbf8c6c23385428a3031cffeddde3903f2660147a7452f5ff29ffcfe8",
   "small_sha256": "497e7c0a99a6afebd222a98e67db20e5b633fbdaae44af85996dd20697a68eb5"
  },
+ "hook_date": "6 December 2026",
+ "intro_words": 348,
  "ideas": [
   "Propositions are the meanings of declarative sentences, objects of beliefs, and bearers of truth values.",
   "Many theories of the nature and roles of propositions have been proposed.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "linguistics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "fe99b7e4a770ca7cec021f139f70f73582da153e994aff9ed714570c78ab61ae",
  "described": "Bearer of truth values",
  "intro": [

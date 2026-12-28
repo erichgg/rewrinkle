@@ -6,7 +6,7 @@
  "hook": "The electron (e⁻, or β⁻ in nuclear reactions) is a subatomic particle whose electric charge is negative one elementary charge.",
  "hook_from": "first sentence",
  "words": 1585,
- "intro_words": 250,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "9476.jpg",
   "small": "9476-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "f4cde61473bea87afea033a98333b7af9d9931a76fc4fb9de75642de2136b770",
   "small_sha256": "f08464f34555c307b63469001f46b292f790d2fc87a11e3bb144e8a6761472b8"
  },
+ "intro_words": 250,
  "ideas": [
   "The electron (e⁻, or β⁻ in nuclear reactions) is a subatomic particle whose electric charge is negative one elementary charge.",
   "All atoms are composed of electrons, as well as varying numbers of protons and neutrons, but the electrons have almost 2,000 times less mass than the other two constituents.",
@@ -40,7 +41,6 @@
   "quality": "Featured",
   "topic": "physics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "0ddd156eea9b58f088c25d519a039b9aab52796b83bc3f4258cd587ce2d56914",
  "described": "Elementary particle with negative charge",
  "intro": [

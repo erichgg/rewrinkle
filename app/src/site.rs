@@ -71,7 +71,7 @@ impl Site {
         }
     }
 
-    /// Only a link that's written in a lesson, a subject's photo credit, or a pulled article can be opened, in the normal browser.
+    /// Only a link that's written in a lesson, a math rule, a subject's photo credit, or a pulled article can be opened, in the normal browser.
     /// This is Rewrinkle's one door to the internet.
     fn open(&self, body: &[u8]) -> Res<()> {
         let ask: Value = serde_json::from_slice(body)?;
@@ -95,10 +95,11 @@ fn holds(v: &Value, url: &str) -> bool {
     }
 }
 
-/// Whether a link is written in the subjects file or in a pulled article. A file that's missing or broken holds nothing.
+/// Whether a link is written in the subjects file, a math rule's sources, or a pulled article. A file that's missing or broken holds nothing.
 fn written(web: &Path, url: &str) -> bool {
     let file = |p: std::path::PathBuf| fs::read(p).ok().and_then(|b| serde_json::from_slice::<Value>(&b).ok());
     file(web.join("learn/subjects.json")).is_some_and(|v| holds(&v, url))
+        || file(web.join("learn/math-rules.json")).is_some_and(|v| holds(&v, url))
         || file(web.join("read/index.json")).is_some_and(|v| holds(&v, url))
         || fs::read_dir(web.join("read/a")).into_iter().flatten().flatten().any(|f| file(f.path()).is_some_and(|v| holds(&v, url)))
 }
@@ -145,12 +146,14 @@ mod tests {
         let _ = fs::remove_dir_all(&web);
         fs::create_dir_all(web.join("learn")).unwrap();
         fs::create_dir_all(web.join("read/a")).unwrap();
+        fs::write(web.join("learn/math-rules.json"), r#"{ "rules": [{ "id": "a", "sources": [{ "url": "https://example.org/rule" }] }] }"#).unwrap();
         fs::write(web.join("learn/subjects.json"), r#"[{ "photo": { "url": "https://example.org/photo" } }]"#).unwrap();
         fs::write(web.join("read/index.json"), r#"{ "articles": [{ "photo": { "by": "Someone" } }] }"#).unwrap();
         fs::write(web.join("read/a/w1.json"), r#"{ "source": { "url": "https://example.org/article" } }"#).unwrap();
         fs::write(web.join("read/a/w2.json"), "not json").unwrap();
         assert!(written(&web, "https://example.org/photo"));
         assert!(written(&web, "https://example.org/article"));
+        assert!(written(&web, "https://example.org/rule"));
         assert!(!written(&web, "https://example.org/"));
         assert!(!written(&web.join("nowhere"), "https://example.org/photo"));
         let _ = fs::remove_dir_all(&web);

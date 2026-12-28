@@ -5,9 +5,8 @@
  "kind": "study",
  "hook": "Did you know that history has a history?",
  "hook_from": "Did you know",
- "hook_date": "15 March 2025",
  "words": 1157,
- "intro_words": 297,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "10772350.jpg",
   "small": "10772350-s.jpg",
@@ -21,6 +20,8 @@
   "sha256": "5fc08dcb750c593a316292b77ad8143ebf603186766d7da7d16b569256013544",
   "small_sha256": "f7321da805c2b001a8a71308c1b9f3edc7464f5820c77f81bb7bb034666e98a2"
  },
+ "hook_date": "15 March 2025",
+ "intro_words": 297,
  "ideas": [
   "History is the systematic study of the past, focusing primarily on the human past.",
   "Historical research relies on primary and secondary sources to reconstruct past events and validate interpretations.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "history"
  },
- "pulled": "2026-12-26",
  "fingerprint": "3ce8d6239cfb1ce5cf6f53cecab795f2d29a22da24cee35f004de5857b26b55a",
  "described": "Study of the past",
  "intro": [

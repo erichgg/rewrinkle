@@ -5,9 +5,8 @@
  "kind": "structure",
  "hook": "Did you know that cables of large suspension bridges can reach over 1 metre (3.3 ft) in diameter and weigh more than 20,000 tonnes?",
  "hook_from": "Did you know",
- "hook_date": "24 November 2025",
  "words": 1457,
- "intro_words": 395,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "3397.jpg",
   "small": "3397-s.jpg",
@@ -21,6 +20,8 @@
   "sha256": "c1216428277305191409630556ec0ee461b9273c07a68beb5488e7bd0f9180f4",
   "small_sha256": "b355f765012d3f127971393dea8c6b123cb3e9d3ce91e1bfb15cf040c5b086b1"
  },
+ "hook_date": "24 November 2025",
+ "intro_words": 395,
  "ideas": [
   "A bridge is a structure designed to span an obstacle, such as a river or railway, allowing vehicles, pedestrians, and other loads to pass across.",
   "Bridges can be constructed in a wide variety of forms, determined by the location, intended purpose, and available construction technologies.",
@@ -42,7 +43,6 @@
   "quality": "Featured",
   "topic": "architecture"
  },
- "pulled": "2026-12-26",
  "fingerprint": "8e545191c2baaec5aa1992acb2c4d643bb7ed9309ab7d175bac64dc801db74b0",
  "described": "Structure built to span physical obstacles",
  "intro": [

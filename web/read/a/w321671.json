@@ -6,7 +6,7 @@
  "hook": "A tessellation or tiling is the covering of a surface, often a plane, using one or more geometric shapes, called tiles, with no overlaps and no gaps.",
  "hook_from": "first sentence",
  "words": 1280,
- "intro_words": 263,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "321671.jpg",
   "small": "321671-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "c41185e335c37b9155f349b309fab882a6ad00c801f6768d63608082f73c72f6",
   "small_sha256": "1a33e15c5fd765a633bf04d065a20a543f71b09d7b31954ed2c4bc97c70fbf8b"
  },
+ "intro_words": 263,
  "ideas": [
   "A tessellation or tiling is the covering of a surface, often a plane, using one or more geometric shapes, called tiles, with no overlaps and no gaps.",
   "A periodic tiling has a repeating pattern.",
@@ -40,7 +41,6 @@
   "quality": "Good",
   "topic": "mathematics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "cc30ca21e5e2c987f153a8526c21ee72233e3a608d0af70c4dee77970c0d06d7",
  "described": "Covering by shapes without overlaps or gaps",
  "intro": [

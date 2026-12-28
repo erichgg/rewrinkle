@@ -5,10 +5,9 @@
  "kind": "collection",
  "hook": "Did you know that a NASA essay collection said ancient carvings \"might have been made by aliens\"?",
  "hook_from": "Did you know",
- "hook_date": "1 April 2022",
  "odd": true,
  "words": 1515,
- "intro_words": 222,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "69265240.jpg",
   "small": "69265240-s.jpg",
@@ -22,6 +21,8 @@
   "sha256": "3974d44bd68ea591ca331859d38dcc00bdd8249d0f13ea96f76e73d70d596414",
   "small_sha256": "b547e76984cb6feaa071006fd95a5c4a6f708d38fe631b97c1b5d733c19f9be1"
  },
+ "hook_date": "1 April 2022",
+ "intro_words": 222,
  "ideas": [
   "Archaeology, Anthropology, and Interstellar Communication is a 2014 collection of essays edited by Douglas Vakoch and published by NASA.",
   "Originally scheduled for publication in June 2014, a PDF of Archaeology, Anthropology, and Interstellar Communication was accidentally released a month before the intended date and reviewed by Gizmodo.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "literature"
  },
- "pulled": "2026-12-26",
  "fingerprint": "ca316ef47539be0a9fcbd4fd03e116207ee102e32ee64af247b84d7a7c11848f",
  "described": "2014 essay collection",
  "intro": [

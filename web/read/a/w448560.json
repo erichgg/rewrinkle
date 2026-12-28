@@ -6,7 +6,7 @@
  "hook": "The Georgian scripts are the three writing systems used to write the Georgian language: Asomtavruli, Nuskhuri and Mkhedruli.",
  "hook_from": "first sentence",
  "words": 1285,
- "intro_words": 290,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "448560.jpg",
   "small": "448560-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "84da316c0b80c479f20728274f4033b70dedc1d466485de4cbf5ab1247b8f864",
   "small_sha256": "9d1871306508f76c9ee4f14c2b9de07e3c8ad4a3d84349301a097fbe4cb7746b"
  },
+ "intro_words": 290,
  "ideas": [
   "The Georgian scripts are the three writing systems used to write the Georgian language: Asomtavruli, Nuskhuri and Mkhedruli.",
   "Georgian scripts are unique in their appearance and their exact origin has never been established; however, in strictly structural terms, their alphabetical order largely corresponds to the Greek alphabet, with the exception of letters denoting uniquely Georgian sounds, which are grouped at the end.",
@@ -39,7 +40,6 @@
   "quality": "Good",
   "topic": "linguistics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "ee710b68397848b215bbac0711523a5bd3c284dcf0c8aa4cda363918538f434d",
  "described": "Three related alphabets used to write Georgian",
  "intro": [

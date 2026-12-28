@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 709,
- "intro_words": 426,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "23084.jpg",
   "small": "23084-s.jpg",
@@ -22,6 +22,7 @@
   "sha256": "74cbed7ec4742c3944b209ac5c395352ef3acebf36b222692dac8a09c8306334",
   "small_sha256": "00dd7d42b3eef368ae061548c5a4de101b85009a628b3531d10cabf7b9950d74"
  },
+ "intro_words": 426,
  "ideas": [
   "Paleontology or palaeontology is the scientific study of the life of the past, mainly but not exclusively through the study of fossils.",
   "Paleontology overlaps the most with the fields of geology and biology.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "earth-and-environment"
  },
- "pulled": "2026-12-26",
  "fingerprint": "6b4da19300a267c7a343c0f3c471018460709c3f12dd0cb3668ab80f164222f8",
  "described": "Study of past life through fossils",
  "intro": [

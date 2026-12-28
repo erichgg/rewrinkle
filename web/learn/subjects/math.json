@@ -1,0 +1,1124 @@
+{
+  "id": "math",
+  "name": "Math",
+  "based": "The order is our own, checked against the Math Coherence Map wherever it covers a skill. Up to grade 12, each unit is matched to England's national curriculum or its A level content, with Australia's curriculum, version 9, as a second source where it has the topic. College is ours, compared with the A level content for ages 16 to 18.",
+  "levels": [
+    {
+      "id": "k-2",
+      "units": [
+        {
+          "id": "math-counting",
+          "name": "Counting and place value",
+          "about": "You'll be able to count a group of things, say what comes next, and tell which of two numbers is bigger.",
+          "needs": [],
+          "matches": "England, Year 2 mathematics: Number - number and place value",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Year 1 mathematics: Number - number and place value",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 1 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "count",
+            "count-on",
+            "place-value",
+            "compare-numbers"
+          ],
+          "plan": [
+            "How to count a pile without losing your place",
+            "What comes after 9, 99, and 999",
+            "What the 4 in 46 is worth",
+            "Which is bigger, 78 or 87?"
+          ]
+        },
+        {
+          "id": "math-add-subtract-20",
+          "name": "Adding and taking away to 20",
+          "about": "You'll be able to add and take away small numbers in your head, and fill in a missing number.",
+          "needs": [
+            "math-counting"
+          ],
+          "matches": "England, Year 1 mathematics: Number - addition and subtraction",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 1 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "add-small",
+            "subtract-small"
+          ],
+          "plan": [
+            "What adding does to a pile",
+            "How making a ten makes adding easier",
+            "How taking away undoes adding",
+            "What number is missing?"
+          ]
+        },
+        {
+          "id": "math-add-subtract-big",
+          "name": "Adding and taking away big numbers",
+          "about": "You'll be able to add and take away numbers with two, three, or four digits.",
+          "needs": [
+            "math-add-subtract-20"
+          ],
+          "matches": "England, Year 3 mathematics: Number - addition and subtraction",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Year 4 mathematics: Number - addition and subtraction",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 3 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "add",
+            "subtract"
+          ],
+          "plan": [
+            "Why you line up the ones and the tens",
+            "What to do when the ones add up to more than 9",
+            "How to take 8 from 3 by breaking up a ten",
+            "How to check a take-away by adding"
+          ]
+        },
+        {
+          "id": "math-time-money",
+          "name": "Clocks and coins",
+          "about": "You'll be able to read a clock with hands and count up a handful of coins.",
+          "needs": [
+            "math-add-subtract-big"
+          ],
+          "matches": "England, Year 2 mathematics: Measurement",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 3 mathematics: Measurement",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "clock",
+            "money"
+          ],
+          "plan": [
+            "What the short hand and the long hand tell you",
+            "Why the 3 on a clock also means 15 minutes",
+            "How to count mixed coins, biggest first",
+            "How to write 311 cents as dollars"
+          ]
+        },
+        {
+          "id": "math-shapes",
+          "name": "Sides and corners",
+          "about": "You'll be able to name a shape by counting its sides and corners.",
+          "needs": [
+            "math-counting"
+          ],
+          "matches": "England, Year 2 mathematics: Geometry - properties of shapes",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 2 mathematics: Space",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "shapes"
+          ],
+          "plan": [
+            "What makes a triangle a triangle",
+            "Is a square still a square when it's tilted?",
+            "What to call a shape with five, six, or eight sides"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "units": [
+        {
+          "id": "math-times-tables",
+          "name": "Times tables and factors",
+          "about": "You'll be able to multiply and divide small numbers from memory, and find the numbers that multiply to make another.",
+          "needs": [
+            "math-add-subtract-big"
+          ],
+          "matches": "England, Year 4 mathematics: Number - multiplication and division",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 4 mathematics: Algebra",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "times-tables",
+            "division-facts",
+            "factors"
+          ],
+          "plan": [
+            "What 6 times 4 looks like in rows",
+            "How one fact gives you three more",
+            "Why dividing undoes multiplying",
+            "How to find every factor of a number"
+          ]
+        },
+        {
+          "id": "math-rounding-measuring",
+          "name": "Rounding, time, and units",
+          "about": "You'll be able to round a number, work out how long something takes, and change feet to inches or hours to minutes.",
+          "needs": [
+            "math-time-money",
+            "math-times-tables"
+          ],
+          "matches": "England, Year 4 mathematics: Number - number and place value, and Measurement",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 4 mathematics: Number, and Measurement",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "round",
+            "elapsed-time",
+            "convert-units"
+          ],
+          "plan": [
+            "Which hundred is 278 closest to?",
+            "When a rounded number is good enough",
+            "How long is it from 3:25 to 4:10?",
+            "Why a smaller unit gives a bigger number"
+          ]
+        },
+        {
+          "id": "math-multiply-divide",
+          "name": "Multiplying and dividing big numbers",
+          "about": "You'll be able to multiply and divide big numbers on paper, say what's left over, and know which step comes first.",
+          "needs": [
+            "math-times-tables"
+          ],
+          "matches": "England, Year 5 mathematics: Number - multiplication and division",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Year 6 mathematics: Number - addition, subtraction, multiplication and division",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 5 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "multiply",
+            "multiply-big",
+            "divide",
+            "remainder",
+            "order"
+          ],
+          "plan": [
+            "How to break 23 times 4 into two easy parts",
+            "Why multiplying by a two-digit number takes two rows",
+            "How to divide by taking out big chunks",
+            "What a remainder means when you're packing boxes",
+            "Why 2 + 3 times 4 isn't 20"
+          ]
+        },
+        {
+          "id": "math-area-boxes",
+          "name": "Area and boxes",
+          "about": "You'll be able to work out how much floor a room has, how far it is around the edge, and how much a box holds.",
+          "needs": [
+            "math-multiply-divide"
+          ],
+          "matches": "England, Year 5 mathematics: Measurement",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Year 6 mathematics: Measurement",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 6 mathematics: Measurement",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "rectangle",
+            "box-volume"
+          ],
+          "plan": [
+            "What a square foot is",
+            "Why area is width times length",
+            "What's the difference between the edge and the inside?",
+            "How to find a missing side",
+            "How many small cubes fill a box?"
+          ]
+        },
+        {
+          "id": "math-fractions-meaning",
+          "name": "What a fraction is",
+          "about": "You'll be able to say what a fraction means, spot two that are equal, and tell which of two is bigger.",
+          "needs": [
+            "math-multiply-divide"
+          ],
+          "matches": "England, Year 5 mathematics: Number - fractions (including decimals and percentages)",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Year 3 mathematics: Number - fractions",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 5 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "fraction-parts",
+            "equivalent-fractions",
+            "simplify",
+            "compare-fractions",
+            "mixed-numbers"
+          ],
+          "plan": [
+            "What the top and bottom numbers mean",
+            "Why 1/2 and 2/4 are the same amount",
+            "How to write a fraction with the smallest numbers",
+            "Which is bigger, 5/9 or 5/12?",
+            "How 7/4 and 1 3/4 say the same thing"
+          ]
+        },
+        {
+          "id": "math-fractions",
+          "name": "Working with fractions",
+          "about": "You'll be able to add, take away, multiply, and divide fractions.",
+          "needs": [
+            "math-fractions-meaning"
+          ],
+          "matches": "England, Year 6 mathematics: Number - Fractions (including decimals and percentages)",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 6 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "gcf",
+            "lcm",
+            "add-like",
+            "add-fractions",
+            "subtract-fractions",
+            "multiply-fractions",
+            "divide-fractions"
+          ],
+          "plan": [
+            "What's the biggest number that goes into both?",
+            "Why you can't add thirds to fourths until the pieces match",
+            "How to take a fraction from a mixed number",
+            "Why half of a third is a sixth",
+            "Why dividing by 1/5 makes a number bigger"
+          ]
+        },
+        {
+          "id": "math-decimals",
+          "name": "Decimals",
+          "about": "You'll be able to read, compare, and round decimals, and do all four kinds of sums with them.",
+          "needs": [
+            "math-rounding-measuring",
+            "math-fractions-meaning"
+          ],
+          "matches": "England, Year 6 mathematics: Number - Fractions (including decimals and percentages)",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Year 5 mathematics: Number - fractions (including decimals and percentages)",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 6 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "decimal-fractions",
+            "compare-decimals",
+            "round-decimals",
+            "decimals",
+            "powers-of-ten",
+            "multiply-decimals",
+            "divide-decimals"
+          ],
+          "plan": [
+            "What the digits after the point are worth",
+            "Why 3.8 is bigger than 3.24",
+            "Why you line up the points to add",
+            "What happens when you multiply by 10",
+            "Where the point goes when you multiply two decimals",
+            "How to divide by a decimal"
+          ]
+        },
+        {
+          "id": "math-graphs",
+          "name": "Bar graphs and grids",
+          "about": "You'll be able to read a bar graph and find a point on a grid.",
+          "needs": [
+            "math-add-subtract-big"
+          ],
+          "matches": "England, Year 4 mathematics: Geometry - position and direction, and Statistics",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 4 mathematics: Statistics",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            },
+            {
+              "who": "Australia, Year 5 mathematics: Space",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "bar-graph",
+            "coordinates"
+          ],
+          "plan": [
+            "How to read a bar that stops between two lines",
+            "How many more people picked dogs than birds?",
+            "Why the across number comes first",
+            "How to get from one point to another"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6-8",
+      "units": [
+        {
+          "id": "math-ratios-rates",
+          "name": "Ratios and rates",
+          "about": "You'll be able to compare two amounts, scale a recipe, and find the price of one.",
+          "needs": [
+            "math-fractions",
+            "math-decimals"
+          ],
+          "matches": "England, Key Stage 3 mathematics: Ratio, proportion and rates of change",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            },
+            {
+              "who": "Australia, Year 8 mathematics: Measurement",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "ratios",
+            "unit-rate"
+          ],
+          "plan": [
+            "What 3 to 2 means",
+            "How to scale a recipe without spoiling it",
+            "How to share an amount in a ratio",
+            "Which pack is the better buy?",
+            "How far you'll get at the same speed"
+          ]
+        },
+        {
+          "id": "math-percents",
+          "name": "Percents",
+          "about": "You'll be able to find a percent of something, a sale price, a tip, and how much a price went up or down.",
+          "needs": [
+            "math-decimals"
+          ],
+          "matches": "England, Key Stage 3 mathematics: Ratio, proportion and rates of change",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Year 6 mathematics: Ratio and proportion",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 7 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "to-percent",
+            "percent-of",
+            "discount",
+            "percent-change"
+          ],
+          "plan": [
+            "What percent really means",
+            "How to turn 21 out of 140 into a percent",
+            "How to find 15% in your head",
+            "Why 25% off, then 5% tax, isn't 20% off",
+            "How to find the price before it went up"
+          ]
+        },
+        {
+          "id": "math-negative-numbers",
+          "name": "Negative numbers",
+          "about": "You'll be able to put numbers below zero in order, and add, take away, multiply, and divide them.",
+          "needs": [
+            "math-decimals"
+          ],
+          "matches": "England, Key Stage 3 mathematics: Number",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            },
+            {
+              "who": "Australia, Year 8 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "compare-signed",
+            "absolute-value",
+            "signed-add",
+            "signed-multiply"
+          ],
+          "plan": [
+            "Which is colder, -6 or -16?",
+            "How far a number is from zero",
+            "Why taking away a negative adds",
+            "Why a negative times a negative is positive"
+          ]
+        },
+        {
+          "id": "math-equations",
+          "name": "Expressions and equations",
+          "about": "You'll be able to use a letter for a number you don't know yet, and work out what it has to be.",
+          "needs": [
+            "math-ratios-rates",
+            "math-negative-numbers"
+          ],
+          "matches": "England, Key Stage 3 mathematics: Algebra",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 mathematics: Algebra",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            },
+            {
+              "who": "Australia, Year 8 mathematics: Algebra",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "evaluate",
+            "like-terms",
+            "distribute",
+            "one-step",
+            "proportion",
+            "two-step",
+            "equation-story",
+            "inequality",
+            "both-sides"
+          ],
+          "plan": [
+            "What a letter is doing in math",
+            "Which parts you can add together, and which you can't",
+            "Why you do the same thing to both sides",
+            "How to turn a story into an equation",
+            "Why the sign flips when you divide by a negative",
+            "What to do when x is on both sides"
+          ]
+        },
+        {
+          "id": "math-exponents-roots",
+          "name": "Exponents and roots",
+          "about": "You'll be able to work with powers and square roots, and write very big and very small numbers the short way.",
+          "needs": [
+            "math-equations"
+          ],
+          "matches": "England, Key Stage 3 mathematics: Number",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 4 mathematics: Number",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 8 mathematics: Number",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "square-roots",
+            "powers",
+            "scientific-notation",
+            "roots"
+          ],
+          "plan": [
+            "What squaring has to do with squares",
+            "Why you add the powers when you multiply",
+            "What a negative power means",
+            "How to write 0.000067 without the zeros",
+            "How to simplify the square root of 18"
+          ]
+        },
+        {
+          "id": "math-angles-triangles",
+          "name": "Angles, circles, and right triangles",
+          "about": "You'll be able to find a missing angle, the area of a circle, and the straight-line distance between two places.",
+          "needs": [
+            "math-area-boxes",
+            "math-graphs",
+            "math-exponents-roots"
+          ],
+          "matches": "England, Key Stage 3 mathematics: Geometry and measures",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 mathematics: Measurement",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            },
+            {
+              "who": "Australia, Year 8 mathematics: Measurement",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "triangle-area",
+            "angle-facts",
+            "angles",
+            "circle",
+            "cylinder",
+            "pythagorean",
+            "distance"
+          ],
+          "plan": [
+            "Why a triangle is half a rectangle",
+            "What the angles on a straight line add up to",
+            "Why a triangle's angles always add up to 180 degrees",
+            "What pi is",
+            "How much a can holds",
+            "How to find the long side of a right triangle"
+          ]
+        },
+        {
+          "id": "math-lines",
+          "name": "Lines and slope",
+          "about": "You'll be able to say how steep a line is, write its equation, and find where two lines meet.",
+          "needs": [
+            "math-graphs",
+            "math-equations"
+          ],
+          "matches": "England, Key Stage 3 mathematics: Algebra",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 4 mathematics: Algebra",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 9 mathematics: Algebra",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "slope",
+            "line",
+            "line-graph",
+            "systems"
+          ],
+          "plan": [
+            "What slope measures",
+            "What the two numbers in a line's equation tell you",
+            "How to read a line's equation off its graph",
+            "How to find a line from two points",
+            "Where two lines meet, and what that answers"
+          ]
+        },
+        {
+          "id": "math-averages-chance",
+          "name": "Averages and chance",
+          "about": "You'll be able to sum up a list of numbers, and say how likely something is.",
+          "needs": [
+            "math-fractions"
+          ],
+          "matches": "England, Key Stage 3 mathematics: Probability, and Statistics",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 7 mathematics: Statistics, and Probability",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "mean",
+            "median",
+            "mode",
+            "range",
+            "probability",
+            "two-picks"
+          ],
+          "plan": [
+            "What an average tells you",
+            "When the middle number is fairer than the mean",
+            "How spread out are the numbers?",
+            "How to put a number on a chance",
+            "What changes when you don't put the first marble back"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9-12",
+      "units": [
+        {
+          "id": "math-quadratics",
+          "name": "Quadratics",
+          "about": "You'll be able to multiply out, factor, and solve equations with an x squared in them.",
+          "needs": [
+            "math-exponents-roots"
+          ],
+          "matches": "England, Key Stage 4 mathematics: Algebra",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "Australia, Year 9 mathematics: Algebra",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "expand",
+            "factor",
+            "quadratic-factor",
+            "quadratic-formula"
+          ],
+          "plan": [
+            "What happens when you multiply two brackets",
+            "How to run that backward",
+            "Why one equation can have two answers",
+            "What the quadratic formula does when factoring won't work"
+          ]
+        },
+        {
+          "id": "math-functions",
+          "name": "Functions",
+          "about": "You'll be able to read f(x), feed one function into another, and undo one.",
+          "needs": [
+            "math-exponents-roots"
+          ],
+          "matches": "England, Key Stage 4 mathematics: Algebra",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, AS and A level mathematics (ages 16 to 18): Algebra and functions",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "function-value",
+            "composition",
+            "inverse"
+          ],
+          "plan": [
+            "What f(x) is asking",
+            "What happens when one function feeds another",
+            "How to undo a function"
+          ]
+        },
+        {
+          "id": "math-patterns-growth",
+          "name": "Patterns and growth",
+          "about": "You'll be able to find any term in a pattern, and work out where doubling, halving, or interest ends up.",
+          "needs": [
+            "math-percents",
+            "math-exponents-roots"
+          ],
+          "matches": "England, Key Stage 4 mathematics: Algebra, and Ratio, proportion and rates of change",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, AS and A level mathematics (ages 16 to 18): Sequences and series",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf"
+            },
+            {
+              "who": "Australia, Year 10 mathematics: Algebra",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "arithmetic-sequence",
+            "geometric-sequence",
+            "growth"
+          ],
+          "plan": [
+            "How to find term 60 without writing the first 59",
+            "What changes when a pattern multiplies instead of adds",
+            "Why doubling gets out of hand so fast",
+            "How interest earns interest"
+          ]
+        },
+        {
+          "id": "math-geometry-reasons",
+          "name": "Matching shapes and many sides",
+          "about": "You'll be able to find a height you can't reach from a shadow, and any angle in a shape with many sides.",
+          "needs": [
+            "math-angles-triangles"
+          ],
+          "matches": "England, Key Stage 4 mathematics: Geometry and measures",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, Key Stage 3 mathematics: Geometry and measures",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            },
+            {
+              "who": "Australia, Year 9 mathematics: Measurement",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "polygon-angles",
+            "similar-triangles"
+          ],
+          "plan": [
+            "Why every extra side adds 180 degrees",
+            "What it takes for two triangles to have the same shape",
+            "How to measure a tree with its shadow",
+            "How to give a reason for every step"
+          ]
+        },
+        {
+          "id": "math-trigonometry",
+          "name": "Trigonometry",
+          "about": "You'll be able to use an angle and one side of a triangle to find the rest.",
+          "needs": [
+            "math-geometry-reasons"
+          ],
+          "matches": "England, Key Stage 4 mathematics: Geometry and measures",
+          "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+          "also": [
+            {
+              "who": "England, AS and A level mathematics (ages 16 to 18): Trigonometry",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf"
+            },
+            {
+              "who": "Australia, Year 10 mathematics: Measurement",
+              "source": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/mathematics/mathematics-scope-and-sequence-f-10-v9.docx"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "trig-ratios",
+            "radians",
+            "special-angles",
+            "trig-side",
+            "law-of-cosines"
+          ],
+          "plan": [
+            "What sine, cosine, and tangent compare",
+            "Why mathematicians measure angles in radians",
+            "Why the sine of 30 degrees is exactly a half",
+            "How high is the kite?",
+            "What to do when there's no right angle"
+          ]
+        },
+        {
+          "id": "math-logarithms",
+          "name": "Logarithms",
+          "about": "You'll be able to find the power that turns one number into another, and use the rules that come with it.",
+          "needs": [
+            "math-functions"
+          ],
+          "matches": "England, AS and A level mathematics (ages 16 to 18): Exponentials and logarithms",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf",
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "logs",
+            "log-rules"
+          ],
+          "plan": [
+            "What question a logarithm answers",
+            "How a logarithm undoes a power",
+            "Why logs turn multiplying into adding",
+            "How to solve for a power"
+          ]
+        },
+        {
+          "id": "math-counting-spread",
+          "name": "Counting choices and spread",
+          "about": "You'll be able to count how many ways something can happen, and measure how spread out a set of numbers is.",
+          "needs": [
+            "math-exponents-roots",
+            "math-averages-chance"
+          ],
+          "matches": "England, AS and A level mathematics (ages 16 to 18): Data presentation and interpretation",
+          "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf",
+          "also": [
+            {
+              "who": "England, Key Stage 4 mathematics: Number",
+              "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "counting",
+            "deviation"
+          ],
+          "plan": [
+            "How many lunches can you make from the menu?",
+            "Why picking a group isn't the same as picking an order",
+            "What standard deviation measures",
+            "Why a sample gets divided by one less"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "units": [
+        {
+          "id": "math-limits",
+          "name": "Limits",
+          "about": "You'll be able to say what a function gets close to, even where it has no value.",
+          "needs": [
+            "math-quadratics",
+            "math-functions"
+          ],
+          "matches": "ours",
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "limit",
+            "limit-infinity"
+          ],
+          "plan": [
+            "What a function gets close to, and why that isn't always its value",
+            "What to do when you get zero over zero",
+            "What happens far out, as x grows without end"
+          ]
+        },
+        {
+          "id": "math-derivatives",
+          "name": "Derivatives",
+          "about": "You'll be able to find the rate at which almost any everyday function changes.",
+          "needs": [
+            "math-trigonometry",
+            "math-logarithms"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level mathematics (ages 16 to 18): Differentiation",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "power-rule",
+            "exp-trig",
+            "product-rule",
+            "quotient-rule",
+            "chain-rule"
+          ],
+          "plan": [
+            "How to find the slope of a curve",
+            "Why the power comes down in front",
+            "The function that's its own derivative",
+            "What to do when two functions are multiplied or divided",
+            "How to handle a function inside a function"
+          ]
+        },
+        {
+          "id": "math-using-derivatives",
+          "name": "Using derivatives",
+          "about": "You'll be able to find where something peaks, how fast it's moving, and the line that just touches a curve.",
+          "needs": [
+            "math-lines",
+            "math-quadratics",
+            "math-derivatives"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level mathematics (ages 16 to 18): Differentiation, and Kinematics",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "slope-at-point",
+            "tangent-line",
+            "minimum",
+            "motion"
+          ],
+          "plan": [
+            "What the derivative tells you at one point",
+            "How to find the line that just touches a curve",
+            "How to find the highest and lowest points",
+            "How speed and acceleration come from position"
+          ]
+        },
+        {
+          "id": "math-integrals",
+          "name": "Integrals",
+          "about": "You'll be able to undo a derivative, and find the area under a curve.",
+          "needs": [
+            "math-derivatives"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level mathematics (ages 16 to 18): Integration",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "antiderivative",
+            "definite-integral",
+            "u-substitution"
+          ],
+          "plan": [
+            "How to run a derivative backward",
+            "Where the + C comes from",
+            "Why undoing a derivative gives you an area",
+            "How to undo the chain rule"
+          ]
+        },
+        {
+          "id": "math-distributions",
+          "name": "Expected values and distributions",
+          "about": "You'll be able to say what a game pays on average, and how unusual a result is.",
+          "needs": [
+            "math-counting-spread"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level mathematics (ages 16 to 18): Statistical distributions",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "expected-value",
+            "binomial",
+            "z-score"
+          ],
+          "plan": [
+            "Is the scratch card worth it?",
+            "How likely are exactly 4 heads in 5 flips?",
+            "How far from normal is this score?",
+            "How to compare scores on two different tests"
+          ]
+        },
+        {
+          "id": "math-vectors-matrices",
+          "name": "Vectors and matrices",
+          "about": "You'll be able to add, scale, and measure arrows with numbers, and multiply grids of numbers.",
+          "needs": [
+            "math-angles-triangles"
+          ],
+          "matches": "ours",
+          "also": [
+            {
+              "who": "England, AS and A level mathematics (ages 16 to 18): Vectors",
+              "source": "https://assets.publishing.service.gov.uk/media/5a7f273a40f0b62305b85670/GCE_AS_and_A_level_subject_content_for_mathematics_with_appendices.pdf"
+            },
+            {
+              "who": "England, AS and A level further mathematics (ages 16 to 18): Matrices, and Further vectors",
+              "source": "https://assets.publishing.service.gov.uk/media/5a8185ebe5274a2e8ab54725/GCE_AS_and_A_level_subject_content_for_further_mathematics_with_appendices.pdf"
+            }
+          ],
+          "checked": "2026-12-28",
+          "lessons": [],
+          "skills": [
+            "vector-add",
+            "vector-length",
+            "dot-product",
+            "determinant",
+            "matrix-multiply"
+          ],
+          "plan": [
+            "What a vector is, and how two add up",
+            "How long is a vector?",
+            "How to tell when two vectors are at right angles",
+            "What a matrix does to a vector",
+            "What a determinant measures"
+          ]
+        }
+      ]
+    }
+  ]
+}

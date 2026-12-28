@@ -1,0 +1,1014 @@
+{
+ "id": "cell-border",
+ "name": "How a cell guards its border",
+ "hook": "A skin two molecules thick decides what gets into a cell. How does it choose?",
+ "photo": {
+  "file": "cell-rhoeo-salt.jpg",
+  "alt": "Plant cells whose pink contents have shrunk away from their walls",
+  "shows": "The same kind of Rhoeo cells after they've lost water to a strong solution.",
+  "by": "Mnolf",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Rhoeo_Discolor_-_Plasmolysis.jpg"
+ },
+ "guess": "cell-border-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "cell-border-1"
+  },
+  {
+   "do": "read",
+   "title": "A skin two molecules thick",
+   "text": [
+    "The membrane is built around phospholipids, which have a head that's drawn to water and two oily tails that avoid it. Since there's water both inside and outside the cell, they line up in a double layer.",
+    "Some small molecules, such as oxygen and carbon dioxide, slip through the oily middle because they're nonpolar. Ions, which are atoms or molecules that carry an electric charge, mostly can't, so they go through proteins set in the membrane. Some of those are channels that ions flow through, and others are pumps that spend energy."
+   ],
+   "photo": {
+    "file": "cell-crossing.jpg",
+    "alt": "A double layer of molecules with a protein channel through it",
+    "shows": "Diagram: two ways across the membrane, straight through it or through a protein channel.",
+    "by": "BruceBlaus, Blausen.com",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Blausen_0213_CellularDiffusion.png"
+   },
+   "sources": [
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Membranes",
+     "url": "https://learn.genetics.utah.edu/content/cells/membranes/",
+     "quote": "Phospholipids provide the framework for all membranes in the cell."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "The cell membrane is composed of a double layer of phospholipids"
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Membranes",
+     "url": "https://learn.genetics.utah.edu/content/cells/membranes/",
+     "quote": "The head end is attracted to water, while the tail end moves away from water."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Cell membrane",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_4/C1_4.html",
+     "quote": "Note the charged head of the molecule and the two long hydrophobic tails."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Phospholipids",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Organic/phoslip.html",
+     "quote": "This sketch of a phospholipid molecule shows two fatty acids and a phosphate group attached to a glycerol backbone."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "the hydrophobic lipid tails are oriented inwards and the hydrophilic phosphate groups are aligned so they face outwards, either toward the aqueous cytosol of the cell or the outside environment."
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Membranes",
+     "url": "https://learn.genetics.utah.edu/content/cells/membranes/",
+     "quote": "The head regions move toward the outside of the bilayer where they contact the surrounding water molecules."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "Small molecules, such as oxygen, carbon dioxide, and water, are able to pass freely across the membrane"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Membrane transport",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_5/C1_5.html",
+     "quote": "Oxygen, carbon dioxide, fatty acids and steroid hormones are all examples of nonpolar molecules that diffuse easily through the lipid domains of membranes."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Cell membrane",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_4/C1_4.html",
+     "quote": "Ions will not partition into the bilayer from the aqueous phase and cannot normally cross the membrane."
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "would not pass through a human cell membrane because of their size (such as cornstarch) or their charge (such as Na+ and Cl- from the salt)"
+    },
+    {
+     "name": "Queensland Brain Institute, Molecular \"sheep\" could open a scientific gateway",
+     "url": "https://qbi.uq.edu.au/article/2016/08/molecular-sheep-could-open-scientific-gateway",
+     "quote": "ions – charged atoms or molecules needed for many physiological functions – were central to the process"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Channels",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_6/C1_6.html",
+     "quote": "Ion channels are integral membrane proteins with a central pore that can shield the charged ions from the hydrophobic lipid bilayer as the ions cross the cell membrane."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Membrane transport",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_5/C1_5.html",
+     "quote": "Many abundant charged ions can move across the cell membrane through specific ion channels down their electrochemical potential gradients."
+    },
+    {
+     "name": "Nobel Prize, chemistry 2003, popular information",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2003/popular-information/",
+     "quote": "The ion channel permits passage of potassium ions but not sodium ions."
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Membranes",
+     "url": "https://learn.genetics.utah.edu/content/cells/membranes/",
+     "quote": "Membrane proteins that contact the spaces on both sides of the membrane are the gate keepers of cellular compartments."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "either acting as channels or active transport molecules"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Membrane transport",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_5/C1_5.html",
+     "quote": "Pumps use metabolic energy in the form of ATP to move solutes (typically ions) up a concentration gradient."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Active transport uses energy stored by the cell and is accomplished by proteins embedded in the cell membrane."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-border-2"
+  },
+  {
+   "do": "sort",
+   "ask": "Can it cross the oily layer on its own?",
+   "bins": [
+    "Slips through",
+    "Needs a protein"
+   ],
+   "items": [
+    {
+     "name": "Oxygen",
+     "bin": 0,
+     "why": "Small, no charge"
+    },
+    {
+     "name": "Carbon dioxide",
+     "bin": 0,
+     "why": "Small, no charge"
+    },
+    {
+     "name": "Sodium ion",
+     "bin": 1,
+     "why": "Charged"
+    },
+    {
+     "name": "Potassium ion",
+     "bin": 1,
+     "why": "Charged"
+    },
+    {
+     "name": "Chloride ion",
+     "bin": 1,
+     "why": "Charged"
+    }
+   ],
+   "why": "Charge is what stops an ion, even when it's very small.",
+   "sources": [
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "Small molecules, such as oxygen, carbon dioxide, and water, are able to pass freely across the membrane"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Non-polar molecules like carbon dioxide (CO2) and oxygen gas (O2) pass through the cell membrane easily through diffusion."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Cell membrane",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_4/C1_4.html",
+     "quote": "It is essentially impossible for a charged molecule to cross the lipid bilayer because the core of the bilayer does not readily polarize."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Membrane transport",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_5/C1_5.html",
+     "quote": "For these polar or charged molecules the lipid bilayer represents an almost complete barrier to passive diffusion and a membrane protein intermediary is required in order for these solutes to cross the membrane."
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "would not pass through a human cell membrane because of their size (such as cornstarch) or their charge (such as Na+ and Cl- from the salt)"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-border-3"
+  },
+  {
+   "do": "read",
+   "title": "Downhill for free",
+   "text": [
+    "Molecules jiggle around at random, so where they're crowded, more of them wander out than wander in, and they spread. That's called diffusion, and it costs the cell nothing.",
+    "Once the dye has spread evenly, it looks as if everything stopped, but the jiggling goes on. On average, the same number move each way, so you don't see any change.",
+    "A pump costs energy. Facing inside, it takes up three sodium ions, uses ATP to change shape, and releases them outside. Then it brings two potassium ions in."
+   ],
+   "photo": {
+    "file": "cell-diffusion.jpg",
+    "alt": "Four beakers in which a drop of purple dye spreads until the water is evenly colored",
+    "shows": "Diagram: dye spreading through still water.",
+    "by": "BruceBlaus, Blausen.com",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Blausen_0315_Diffusion.png"
+   },
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, Active Transport Across Cell Membranes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actran.html",
+     "quote": "Molecules at normal temperatures have very high speeds and random motions."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Diffusion is driven by thermal energy, which causes movement through random vibration of molecules"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Active Transport Across Cell Membranes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actran.html",
+     "quote": "This motion from areas of high concentration to low is called diffusion."
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Diffusion occurs when molecules in an area of higher concentration move to an area of lower concentration."
+    },
+    {
+     "name": "Royal Society of Chemistry, Rate of passive diffusion",
+     "url": "https://edu.rsc.org/download?ac=12618",
+     "quote": "since the rate depends on the concentration of solute, the rate from A to B is faster than B to A"
+    },
+    {
+     "name": "Royal Society of Chemistry, Why passive diffusion happens",
+     "url": "https://edu.rsc.org/download?ac=12601",
+     "quote": "This happens spontaneously. No energy is required."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Diffusion and Osmosis",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/diffus.html",
+     "quote": "are sometimes called passive transport since they do not require any active role for the membrane"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Transporters",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_7/C1_7.html",
+     "quote": "These membrane proteins transport solutes down their concentration gradients. They do not require any input of energy."
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "While random molecular motion will cause individual molecules to continue moving back and forth across the membrane, the overall concentration on each side will remain in equilibrium, with equal concentrations on both sides."
+    },
+    {
+     "name": "Royal Society of Chemistry, Rate of passive diffusion",
+     "url": "https://edu.rsc.org/download?ac=12618",
+     "quote": "Solute particles continue to move from A to B and from B to A, but now they do so at the same rate so the concentrations do not change."
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport through plants and plant cells",
+     "url": "https://edu.rsc.org/download?ac=12606",
+     "quote": "No extra energy is required, as the molecules and ions move at random, eventually evening themselves out, so as many move in one direction as in the opposite direction."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "Three sodium ions and ATP bind to the interior surface."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "whereupon the ADP is liberated and the enzyme changes form so that the sodium ions are transported to the outside. Here they are released and two potassium ions attach instead."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "the potassium ions are transported into the cell"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "Autophosphorylation of the E1 state (E1P) is coupled to the binding of three sodium ions to specific sites within the channel."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "In the E2 state the ion binding sites have reduced affinity for the sodium ions and the outer gate is now open. The sodium ions diffuse out of the channel."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "Two K+ ions from outside the cell are exchanged for three Na+ ions from inside the cell during one cycle of the pump which results in the hydrolysis of one ATP molecule"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Sodium-Potassium Pump",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/nakpump.html",
+     "quote": "It accomplishes the transport of three Na+ to the outside of the cell and the transport of two K+ ions to the inside."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Sodium-Potassium Pump",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/nakpump.html",
+     "quote": "the ATP interactions phosphorylates the transport protein and causes a change in its conformation"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "A cycle of phosphorylation and subsequent dephosphorylation drives the cycle of conformational change responsible for ion transport."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "Within the cells the sodium concentration is lower and the potassium concentration higher than in the liquid outside."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "The Na,K-ATPase pump actively pumps Na+ ions out of the cell, against their concentration gradient."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "ATP functions as a carrier of energy in all living organisms"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Sodium-Potassium Pump",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/nakpump.html",
+     "quote": "active transport process involving the hydrolysis of ATP to provide the necessary energy"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-border-4"
+  },
+  {
+   "do": "order",
+   "ask": "Start with the empty pump facing inside. A pump pushes sodium out, where there's already more of it, and brings potassium in. Put one turn of it in order.",
+   "first": "First",
+   "last": "Last",
+   "items": [
+    {
+     "name": "Grabs 3 sodium ions inside the cell",
+     "value": "facing in"
+    },
+    {
+     "name": "Spends ATP, the cell's energy molecule",
+     "value": "gets powered"
+    },
+    {
+     "name": "Changes shape and lets the sodium go outside",
+     "value": "facing out"
+    },
+    {
+     "name": "Picks up 2 potassium ions and carries them in",
+     "value": "faces in again"
+    }
+   ],
+   "why": "Each turn moves 3 sodium out and 2 potassium in. The ATP makes the protein change shape, which is how it carries them across.",
+   "sources": [
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "Three sodium ions and ATP bind to the interior surface."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "whereupon the ADP is liberated and the enzyme changes form so that the sodium ions are transported to the outside. Here they are released and two potassium ions attach instead."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "the potassium ions are transported into the cell"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "Autophosphorylation of the E1 state (E1P) is coupled to the binding of three sodium ions to specific sites within the channel."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "In the E2 state the ion binding sites have reduced affinity for the sodium ions and the outer gate is now open. The sodium ions diffuse out of the channel."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "Two K+ ions from outside the cell are exchanged for three Na+ ions from inside the cell during one cycle of the pump which results in the hydrolysis of one ATP molecule"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Sodium-Potassium Pump",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/nakpump.html",
+     "quote": "It accomplishes the transport of three Na+ to the outside of the cell and the transport of two K+ ions to the inside."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Sodium-Potassium Pump",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/nakpump.html",
+     "quote": "the ATP interactions phosphorylates the transport protein and causes a change in its conformation"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "A cycle of phosphorylation and subsequent dephosphorylation drives the cycle of conformational change responsible for ion transport."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "Within the cells the sodium concentration is lower and the potassium concentration higher than in the liquid outside."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "The Na,K-ATPase pump actively pumps Na+ ions out of the cell, against their concentration gradient."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "ATP functions as a carrier of energy in all living organisms"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Sodium-Potassium Pump",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/nakpump.html",
+     "quote": "active transport process involving the hydrolysis of ATP to provide the necessary energy"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-border-5"
+  },
+  {
+   "do": "read",
+   "title": "Water follows",
+   "text": [
+    "Water gets through the membrane too. At equal pressure, if water can cross but the dissolved particles can't, water moves overall toward the more concentrated solution, which is called osmosis.",
+    "The plant cells in this photo are full of water. Each has a stiff wall outside its membrane, which holds its shape. A red blood cell has no wall, so if too much water enters, it can swell and burst."
+   ],
+   "photo": {
+    "file": "cell-rhoeo.jpg",
+    "alt": "Plant cells filled edge to edge with pink",
+    "shows": "Skin cells of a Rhoeo plant, through a light microscope. The pink fills each cell.",
+    "by": "Mnolf",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rhoeo_Discolor_epidermis.jpg"
+   },
+   "sources": [
+    {
+     "name": "Stony Brook University, neurotext, Regulation of cell volume",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_10/C1_10.html",
+     "quote": "The cell membrane is highly permeant to water molecules."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "Small molecules, such as oxygen, carbon dioxide, and water, are able to pass freely across the membrane"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Water will diffuse across a membrane from an area of low solute concentration to an area of high solute concentration through a process called osmosis."
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "Movement of a solvent (such as water) across a semipermeable membrane from a less concentrated solution to a more concentrated one is called osmosis."
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "If the solute concentration is high, then the water concentration will be low by comparison."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Regulation of cell volume",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_10/C1_10.html",
+     "quote": "As a consequence, the concentration of water molecules in a sugar solution is lower than it is in pure water."
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport through plants and plant cells",
+     "url": "https://edu.rsc.org/download?ac=12606",
+     "quote": "It is the diffusion of water molecules from a region of higher water concentration to one of lower water concentration through a partially permeable membrane."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Cell walls surround the cell membrane and provide protection and structural stability for the organism"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "In prokaryotes and plants, the plasma membrane is an inner layer of protection since a rigid cell wall forms the outside boundary for their cells."
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport in flowering plants",
+     "url": "https://edu.rsc.org/download?ac=12605",
+     "quote": "The shape of plant cells is defined by their cell wall."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "will increase in size and be in danger of rupturing and dying"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Regulation of cell volume",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_10/C1_10.html",
+     "quote": "In this case the cell rapidly expands and dies, because the osmolarity inside the cell is much higher than outside and water flows rapidly into the cell, down its concentration gradient."
+    },
+    {
+     "name": "PLOS One, Lyophilized powder of calf bone marrow hydrolysate liposomes improved renal anemia",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0314811",
+     "quote": "If the osmotic pressure decreases, the water will infiltrate into the cells, causing the red blood cells to expand, rupture and lead to hemolysis."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Consider a human blood cell, a type of eukaryotic cell without a cell wall."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Animal Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/animalcell.html",
+     "quote": "Unlike the eukaryotic cells of plants and fungi, animal cells do not have a cell wall."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "because the rigid cell wall pushes back as water flows into the cells"
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport in flowering plants",
+     "url": "https://edu.rsc.org/download?ac=12605",
+     "quote": "In a solution of higher water potential, cells will take up water, the cell wall will stretch and the cell will become turgid."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Bacteria Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/bacteriacell.html",
+     "quote": "The strength of the wall is responsible for keeping the cell from bursting when there are large differences in osmotic pressure between the cytoplasm and the environment."
+    }
+   ]
+  },
+  {
+   "do": "find",
+   "ask": "These cells lost water. Find the cell in the top middle, and tap the clear gap under its pink contents.",
+   "photo": {
+    "file": "cell-rhoeo-salt.jpg",
+    "alt": "Plant cells whose pink contents have shrunk away from their walls",
+    "shows": "The same kind of Rhoeo cells after they've lost water to a strong solution.",
+    "by": "Mnolf",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rhoeo_Discolor_-_Plasmolysis.jpg"
+   },
+   "x": 0.3,
+   "y": 0.455,
+   "w": 0.27,
+   "h": 0.1,
+   "also": [
+    {
+     "x": 0.57,
+     "y": 0.41,
+     "w": 0.11,
+     "h": 0.085
+    },
+    {
+     "x": 0.4,
+     "y": 0.555,
+     "w": 0.11,
+     "h": 0.025
+    }
+   ],
+   "why": "The pink contents shrank as water left, but the stiff wall stayed where it was, and that's what opened the clear gap between them.",
+   "sources": [
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "In the case of a hypertonic solution, water leaves the cell. The cell membrane will pull away from the cell wall"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Plasmolysis is the term used to describe the process of cells losing water in a hypertonic solution."
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport in flowering plants",
+     "url": "https://edu.rsc.org/download?ac=12605",
+     "quote": "After this further water loss causes the cell vacuole to shrink and to pull the cell membrane away from the cell wall."
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport in flowering plants",
+     "url": "https://edu.rsc.org/download?ac=12605",
+     "quote": "The shape of plant cells is defined by their cell wall."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-border-1"
+  },
+  {
+   "do": "ask",
+   "q": "cell-border-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Two rooms",
+   "text": [
+    "Say two rooms are joined by an open door, and people wander through it at random. The fuller room loses more people than it gains, until the two even out.",
+    "Water does the same. In salty water, some of the room is taken up by salt, so less water wanders out of the salty side than wanders into it."
+   ],
+   "photo": {
+    "file": "cell-diffusion.jpg",
+    "alt": "Four beakers in which a drop of purple dye spreads until the water is evenly colored",
+    "shows": "Diagram: dye spreading through still water.",
+    "by": "BruceBlaus, Blausen.com",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Blausen_0315_Diffusion.png"
+   },
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, Active Transport Across Cell Membranes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actran.html",
+     "quote": "This motion from areas of high concentration to low is called diffusion."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Molecules generally travel from areas of high concentration to areas of low concentration"
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "While random molecular motion will cause individual molecules to continue moving back and forth across the membrane, the overall concentration on each side will remain in equilibrium, with equal concentrations on both sides."
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "If the solute concentration is high, then the water concentration will be low by comparison."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Regulation of cell volume",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_10/C1_10.html",
+     "quote": "As a consequence, the concentration of water molecules in a sugar solution is lower than it is in pure water."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Regulation of cell volume",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_10/C1_10.html",
+     "quote": "Water can flow down its concentration gradient across the cell membrane, just like membrane permeable solutes."
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Which way it goes",
+   "text": [
+    "If the water outside is saltier than the cell, water leaves and the cell shrinks. If the water outside is pure, water comes in and the cell swells."
+   ],
+   "photo": {
+    "file": "cell-rhoeo-salt.jpg",
+    "alt": "Plant cells whose pink contents have shrunk away from their walls",
+    "shows": "The same kind of Rhoeo cells after they've lost water to a strong solution.",
+    "by": "Mnolf",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rhoeo_Discolor_-_Plasmolysis.jpg"
+   },
+   "sources": [
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Through osmosis, water will move out of the cell, and the cell will shrink"
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "Eggs submerged in corn syrup will have lost considerable mass and have the appearance of flabby sacks."
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport in flowering plants",
+     "url": "https://edu.rsc.org/download?ac=12605",
+     "quote": "After this further water loss causes the cell vacuole to shrink and to pull the cell membrane away from the cell wall."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "will increase in size and be in danger of rupturing and dying"
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "Eggs soaked in distilled water will gain mass and appear dramatically swollen."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Regulation of cell volume",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_10/C1_10.html",
+     "quote": "In this case the cell rapidly expands and dies, because the osmolarity inside the cell is much higher than outside and water flows rapidly into the cell, down its concentration gradient."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "cell-border-1",
+   "type": "pick",
+   "ask": "You drop a living plant cell into very salty water. What happens to it?",
+   "options": [
+    "Its insides swell and press on the wall",
+    "Salt rushes in and fills up the cell",
+    "Its insides shrink away from the wall",
+    "Nothing, since the membrane seals it"
+   ],
+   "answer": 2,
+   "why": "Water leaves the cell for the saltier side, so the insides shrink. The membrane isn't a seal, but it lets water through far more easily than salt, which is why salt doesn't just pour in.",
+   "sources": [
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "In the case of a hypertonic solution, water leaves the cell. The cell membrane will pull away from the cell wall"
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport in flowering plants",
+     "url": "https://edu.rsc.org/download?ac=12605",
+     "quote": "After this further water loss causes the cell vacuole to shrink and to pull the cell membrane away from the cell wall."
+    },
+    {
+     "name": "Nobel Prize, chemistry 2003, popular information",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2003/popular-information/",
+     "quote": "If the membrane does not admit macromolecules or salts that are in higher concentrations on one side of the membrane, the small molecules (water) will cross to this side"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Regulation of cell volume",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_10/C1_10.html",
+     "quote": "The cell membrane is highly permeant to water molecules."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Cell membrane",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_4/C1_4.html",
+     "quote": "Ions will not partition into the bilayer from the aqueous phase and cannot normally cross the membrane."
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "would not pass through a human cell membrane because of their size (such as cornstarch) or their charge (such as Na+ and Cl- from the salt)"
+    }
+   ]
+  },
+  {
+   "id": "cell-border-2",
+   "type": "recall",
+   "say": false,
+   "ask": "The membrane is a double layer of molecules, each with a head and tails. Which way do the heads and tails point, and why?",
+   "answer": "The heads face outward toward the water on both sides, and the tails face each other in the middle, away from water.",
+   "ideas": [
+    {
+     "text": "Heads face the water",
+     "words": [
+      "\\bheads?(?:\\W+(?!tail|\\baway|\\bin|\\bnot|\\bhid)\\w+){0,5}?\\W+(?:out|water)"
+     ]
+    },
+    {
+     "text": "Tails hide in the middle",
+     "words": [
+      "\\btails?(?:\\W+(?!head|\\bout|water)\\w+){0,5}?\\W+(?:middle|inward|inside|each other|one another|\\baway|\\bin\\b|together|center|\\bhid|centre)"
+     ]
+    }
+   ],
+   "why": "The heads are drawn to water and the tails avoid it, so in water they line up into two layers on their own.",
+   "sources": [
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Membranes",
+     "url": "https://learn.genetics.utah.edu/content/cells/membranes/",
+     "quote": "The water-fearing tail regions clump together on the inside of the bilayer"
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Membranes",
+     "url": "https://learn.genetics.utah.edu/content/cells/membranes/",
+     "quote": "The head regions move toward the outside of the bilayer where they contact the surrounding water molecules."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "the hydrophobic lipid tails are oriented inwards and the hydrophilic phosphate groups are aligned so they face outwards, either toward the aqueous cytosol of the cell or the outside environment."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Cell membrane",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_4/C1_4.html",
+     "quote": "In this arrangement the hydrophobic tails point in towards the center of the bilayer, minimizing their interaction with water molecules."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "Phospholipids tend to spontaneously aggregate by this mechanism whenever they are exposed to water."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Phospholipids",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Organic/phoslip.html",
+     "quote": "Phospholipids tend to arrange themselves into double-layered membranes with the water-soluble phosphate ends on the outside"
+    }
+   ]
+  },
+  {
+   "id": "cell-border-3",
+   "type": "pick",
+   "ask": "Which of these slips straight through the membrane's oily middle with no help?",
+   "options": [
+    "A sodium ion",
+    "An oxygen molecule",
+    "A potassium ion",
+    "A chloride ion"
+   ],
+   "answer": 1,
+   "why": "Oxygen is small and has no charge, so it can pass between the tails. The other three are ions, and their charge keeps them out of the oily middle.",
+   "sources": [
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "Small molecules, such as oxygen, carbon dioxide, and water, are able to pass freely across the membrane"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Non-polar molecules like carbon dioxide (CO2) and oxygen gas (O2) pass through the cell membrane easily through diffusion."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Membrane transport",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_5/C1_5.html",
+     "quote": "Oxygen, carbon dioxide, fatty acids and steroid hormones are all examples of nonpolar molecules that diffuse easily through the lipid domains of membranes."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Cell membrane",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_4/C1_4.html",
+     "quote": "It is essentially impossible for a charged molecule to cross the lipid bilayer because the core of the bilayer does not readily polarize."
+    },
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "would not pass through a human cell membrane because of their size (such as cornstarch) or their charge (such as Na+ and Cl- from the salt)"
+    }
+   ]
+  },
+  {
+   "id": "cell-border-4",
+   "type": "pick",
+   "ask": "A drop of dye has spread evenly through a glass of water. What are the dye molecules doing now?",
+   "options": [
+    "They've stopped where they are",
+    "Moving, with no overall drift",
+    "Drifting back to where they began",
+    "Sinking slowly toward the bottom"
+   ],
+   "answer": 1,
+   "why": "They look settled because the color stops changing. But they still move at random, and as many go one way as the other.",
+   "sources": [
+    {
+     "name": "Exploratorium, Naked Egg",
+     "url": "https://www.exploratorium.edu/snacks/naked-egg",
+     "quote": "While random molecular motion will cause individual molecules to continue moving back and forth across the membrane, the overall concentration on each side will remain in equilibrium, with equal concentrations on both sides."
+    },
+    {
+     "name": "Royal Society of Chemistry, Rate of passive diffusion",
+     "url": "https://edu.rsc.org/download?ac=12618",
+     "quote": "Solute particles continue to move from A to B and from B to A, but now they do so at the same rate so the concentrations do not change."
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport through plants and plant cells",
+     "url": "https://edu.rsc.org/download?ac=12606",
+     "quote": "No extra energy is required, as the molecules and ions move at random, eventually evening themselves out, so as many move in one direction as in the opposite direction."
+    }
+   ]
+  },
+  {
+   "id": "cell-border-5",
+   "type": "recall",
+   "say": true,
+   "ask": "The cell has to spend energy to pump sodium out. Why doesn't the sodium just go by itself?",
+   "answer": "There's more sodium outside. With a sodium channel open, sodium tends to move in. Pumping it out against that gradient takes energy.",
+   "ideas": [
+    {
+     "text": "There's more sodium outside already",
+     "words": [
+      "(?:more|higher|concentrat)\\w*(?:\\W+(?!in)\\w+){0,4}?\\W+outside|outside(?:\\W+(?!in)\\w+){0,4}?\\W+(?:more|higher|concentrat)|lower.{0,25}inside|inside.{0,25}lower"
+     ]
+    },
+    {
+     "text": "Moving against that difference costs energy",
+     "words": [
+      "against|uphill|low to high|lower to higher|less to more"
+     ]
+    }
+   ],
+   "why": "Left alone, things spread from crowded to less crowded. A pump works against that, so the cell has to pay for it with ATP, its energy molecule.",
+   "sources": [
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "Within the cells the sodium concentration is lower and the potassium concentration higher than in the liquid outside."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Sodium-Potassium Pump",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/nakpump.html",
+     "quote": "This process is responsible for maintaining the large excessof Na+ outside the cell and the large excess of K+ ions on the inside."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Ion pumps",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_8/C1_8.html",
+     "quote": "The Na,K-ATPase pump actively pumps Na+ ions out of the cell, against their concentration gradient."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Molecules generally travel from areas of high concentration to areas of low concentration"
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Active Transport Across Cell Membranes",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/actran.html",
+     "quote": "If a molecule is to be transported from an area of low concentration to an area of high concentration, work must be done to overcome the influences of diffusion and osmosis."
+    },
+    {
+     "name": "Stony Brook University, neurotext, Membrane transport",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_5/C1_5.html",
+     "quote": "Movement of solutes up a concentration gradient requires the expenditure of energy."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, The Sodium-Potassium Pump",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/nakpump.html",
+     "quote": "active transport process involving the hydrolysis of ATP to provide the necessary energy"
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 1997",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+     "quote": "ATP functions as a carrier of energy in all living organisms"
+    }
+   ]
+  },
+  {
+   "id": "cell-border-6",
+   "type": "pick",
+   "ask": "A red blood cell is put into pure water. What's most likely to happen?",
+   "options": [
+    "It shrivels as its water drains out",
+    "It swells and may burst open",
+    "It stays exactly the same size",
+    "It pumps the water away and rests"
+   ],
+   "answer": 1,
+   "why": "The cell holds far more dissolved stuff than pure water does, so water moves in. A plant cell has a stiff wall to push against, but a red blood cell doesn't.",
+   "sources": [
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "will increase in size and be in danger of rupturing and dying"
+    },
+    {
+     "name": "Stony Brook University, neurotext, Regulation of cell volume",
+     "url": "https://neurotext.library.stonybrook.edu/C1/C1_10/C1_10.html",
+     "quote": "In this case the cell rapidly expands and dies, because the osmolarity inside the cell is much higher than outside and water flows rapidly into the cell, down its concentration gradient."
+    },
+    {
+     "name": "PLOS One, Lyophilized powder of calf bone marrow hydrolysate liposomes improved renal anemia",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0314811",
+     "quote": "If the osmotic pressure decreases, the water will infiltrate into the cells, causing the red blood cells to expand, rupture and lead to hemolysis."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Consider a human blood cell, a type of eukaryotic cell without a cell wall."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Animal Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/animalcell.html",
+     "quote": "Unlike the eukaryotic cells of plants and fungi, animal cells do not have a cell wall."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "because the rigid cell wall pushes back as water flows into the cells"
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport in flowering plants",
+     "url": "https://edu.rsc.org/download?ac=12605",
+     "quote": "The shape of plant cells is defined by their cell wall."
+    },
+    {
+     "name": "Royal Society of Chemistry, Transport in flowering plants",
+     "url": "https://edu.rsc.org/download?ac=12605",
+     "quote": "In a solution of higher water potential, cells will take up water, the cell wall will stretch and the cell will become turgid."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Bacteria Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/bacteriacell.html",
+     "quote": "The strength of the wall is responsible for keeping the cell from bursting when there are large differences in osmotic pressure between the cytoplasm and the environment."
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

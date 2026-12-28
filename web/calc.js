@@ -33,11 +33,12 @@ const SIGNS = { '*': '×', '-': '−', '<=': '≤', '>=': '≥', '!=': '≠', '-
 export function set(text) {
   const t = text.match(/\s+|\d+(?:[.,]\d+)*|\.\d+|[a-z]+|[^\W\d_]+|<=|>=|!=|->|\+-|[^\s]/gi) || []; let i = 0;
   const space = () => { while (t[i] !== undefined && !t[i].trim()) i++; };
-  const bare = m => m.startsWith('<mrow class="par">') ? m.replace('<mrow class="par"><mo>(</mo>', '<mrow>').replace(/<mo>\)<\/mo><\/mrow>$/, '</mrow>') : m;
+  const bare = m => m.startsWith('<mrow class="par">') ? m.replace(/^<mrow class="par"><mo[^>]*>\(<\/mo>/, '<mrow>').replace(/<mo[^>]*>\)<\/mo><\/mrow>$/, '</mrow>') : m;
   const atom = () => {
     const k = t[i++];
     if (k === undefined) return '<mspace width=".5em"/>';
-    if (k === '(') { const inner = row(true); if (t[i] === ')') { i++; return `<mrow class="par"><mo>(</mo>${inner}<mo>)</mo></mrow>`; } return `<mrow><mo>(</mo>${inner}</mrow>`; }
+    // Brackets only grow around something tall. The growing kind leave a gap on the inside.
+    if (k === '(') { const inner = row(true); if (t[i] === ')') { i++; const s = /<m(frac|sup|sqrt)/.test(inner) ? '' : ' stretchy="false"'; return `<mrow class="par"><mo${s}>(</mo>${inner}<mo${s}>)</mo></mrow>`; } return `<mrow><mo>(</mo>${inner}</mrow>`; }
     if (/^[\d.]/.test(k)) return `<mn>${k}</mn>`;
     const low = k.toLowerCase();
     if (low === 'sqrt' || k === '√') { space(); return `<msqrt>${t[i] === undefined ? '<mspace width=".5em"/>' : bare(raised())}</msqrt>`; }
@@ -48,10 +49,12 @@ export function set(text) {
   };
   const raised = () => { let m = atom(); while (t[i] === '^') { i++; const neg = t[i] === '-' ? (i++, '<mo>−</mo>') : ''; m = `<msup><mrow>${m}</mrow><mrow>${neg}${bare(atom())}</mrow></msup>`; } return m; };
   const row = inside => {
-    let out = '';
+    // A sign like + or = already carries its own space, so a typed space beside one isn't added to it. A minus with nothing before it, as in (−4, hugs its number.
+    const infix = k => k !== undefined && /^([-+=×÷*<>≤≥≠±−→]|<=|>=|!=|->|\+-)$/.test(k); let out = '', after = 'start';
     while (i < t.length && !(inside && t[i] === ')')) {
-      if (!t[i].trim()) { out += '<mspace width=".3em"/>'; i++; continue; }
-      let m = raised();
+      if (!t[i].trim()) { i++; if (after !== 'sign' && after !== 'start' && !infix(t[i])) out += '<mspace width=".3em"/>'; continue; }
+      const sign = infix(t[i]); if (sign && after !== 'thing' && /^[-+−±]$|^\+-$/.test(t[i])) { out += `<mo form="prefix" lspace="0" rspace="0">${SIGNS[t[i]] || t[i]}</mo>`; i++; after = 'sign'; continue; }
+      after = sign ? 'sign' : t[i] === '|' && after !== 'thing' ? 'start' : t[i] === ',' ? 'comma' : 'thing'; let m = raised();
       // A fraction is a slash right after a number, letter, or bracket. "and/or" keeps its slash.
       for (;;) { const at = i; space(); if (t[i] === '/' && !/^<m(o|text)>/.test(m)) { i++; space(); m = `<mfrac><mrow>${bare(m)}</mrow><mrow>${bare(raised())}</mrow></mfrac>`; } else { i = at; break; } }
       out += m;

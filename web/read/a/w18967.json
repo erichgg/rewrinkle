@@ -5,8 +5,8 @@
  "kind": "plant",
  "hook": "Flowering plants are plants that bear flowers and fruits, and form the clade Angiospermae or Magnoliophyta.",
  "hook_from": "first sentence",
- "words": 1244,
- "intro_words": 272,
+ "words": 1245,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "18967.jpg",
   "small": "18967-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "b093679b7acd624060ba84fb00fa4895a601080e6d228df5c1242f7b2f292dd7",
   "small_sha256": "7c9782cf4f03038585b048c54a42293b1241a8f52e56b7cd9bc8525576d75686"
  },
+ "intro_words": 272,
  "ideas": [
   "Flowering plants are plants that bear flowers and fruits, and form the clade Angiospermae or Magnoliophyta.",
   "Angiosperms are by far the most diverse group of land plants with 64 orders, 416 families, approximately 13,000 known genera and 300,000 known species.",
@@ -39,8 +40,7 @@
   "quality": "Good",
   "topic": "biology"
  },
- "pulled": "2026-12-26",
- "fingerprint": "492754306282bc2beb8282296ce241ddb79ec5e86ca98037f84aeec8b423fcbc",
+ "fingerprint": "ac20534f81f3142aaf3ae3b5c137a4e623f22e6587c3768847e45827df15a715",
  "described": "Clade of seed plants that produce flowers",
  "intro": [
   "Flowering plants are plants that bear flowers and fruits, and form the clade Angiospermae or Magnoliophyta. The term angiosperm is derived from the Greek words ἀγγεῖον (angeion: 'container, vessel') and σπέρμα (sperma; 'seed'), meaning that the seeds are enclosed within a fruit.",
@@ -64,7 +64,7 @@
    "h": "Evolution",
    "text": [
     "The botanical term \"angiosperm\", from Greek words angeíon (ἀγγεῖον 'bottle, vessel') and spérma (σπέρμα 'seed'), was coined in the form \"Angiospermae\" by Paul Hermann in 1690, including only flowering plants whose seeds were enclosed in capsules. The term angiosperm fundamentally changed in meaning in 1827 with Robert Brown, when angiosperm came to mean a seed plant with enclosed ovules. In 1851, with Wilhelm Hofmeister's work on embryo-sacs, Angiosperm came to have its modern meaning of all the flowering plants including Dicotyledons and Monocotyledons.",
-    "From 1998, the Angiosperm Phylogeny Group (APG) has reclassified the angiosperms, with updates in the APG II system in 2003, the APG III system in 2009, and the APG IV system in 2016.The APG system treats the flowering plants as an unranked clade without a formal Latin name (angiosperms). A formal classification was published alongside the 2009 revision in which the flowering plants rank as the subclass Magnoliidae.",
+    "From 1998, the Angiosperm Phylogeny Group (APG) has reclassified the angiosperms, with updates in the APG II system in 2003, the APG III system in 2009, and the APG IV system in 2016. The APG system treats the flowering plants as an unranked clade without a formal Latin name (angiosperms). A formal classification was published alongside the 2009 revision in which the flowering plants rank as the subclass Magnoliidae.",
     "The evolutionary success and rapid diversification of angiosperms are largely attributed to their coevolutionary relationships with animal pollinators, particularly insects, birds, and bats. Unlike gymnosperms, which rely primarily on wind for pollen dispersal, flowering plants developed specialized traits—such as nectar production, vivid pigmentations, and complex volatile scents—to attract specific floral visitors. This mutualism often leads to pollination syndromes, where the morphology of a flower evolves to match the anatomy and sensory capabilities of its primary pollinator. For example, tube-shaped flowers often coevolve with long-tongued insects or hummingbirds, ensuring high pollination efficiency through physical \"fit.\" This specialized relationship acts as a driver for reproductive isolation, as minor changes in floral structure can shift a plant's pollinator reliance, leading to the formation of new species and contributing to the immense taxonomic diversity of the clade.",
     "In 2024, Alexandre R. Zuntini and colleagues constructed a tree of some 6,000 flowering plant genera, representing some 60% of the existing genera, on the basis of analysis of 353 nuclear genes in each specimen. Much of the existing phylogeny is confirmed; the rosid phylogeny is revised.",
     "Fossilised spores suggest that land plants (embryophytes) have existed for at least 475 million years. However, angiosperms appeared suddenly and rapidly diversified during the Early Cretaceous (beginning ~130 mya), much later than other major plant groups. Claimed records of flowering plants prior to this are not widely accepted, as all supposed pre-Cretaceous \"flowers\" can be explained through being misidentifications of other seed plants. Furthermore, almost all of these controversial fossils are described in papers co-authored by the researcher Xin Wang, such as the particularly debated Nanjinganthus. Molecular evidence suggests that the ancestors of angiosperms diverged from the gymnosperms during the late Devonian to early Carboniferous, around 371-338 million years ago. The origin time of the crown group of flowering plants remains contentious. By the Late Cretaceous, angiosperms appear to have dominated environments formerly occupied by ferns and gymnosperms. Large canopy-forming trees replaced conifers as the dominant trees close to the end of the Cretaceous, 66 million years ago. The radiation of herbaceous angiosperms occurred much later. Fossils from the Dakota Formation in Kansas suggest that beetles had already developed a symbiotic relationship with flowering plants such as Archaeanthus by the late-Albian."

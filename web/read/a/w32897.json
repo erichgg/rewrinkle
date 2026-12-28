@@ -6,7 +6,7 @@
  "hook": "William Shakespeare (c. 23 April 1564 – 23 April 1616) was an English playwright, poet and actor.",
  "hook_from": "first sentence",
  "words": 1528,
- "intro_words": 419,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "32897.jpg",
   "small": "32897-s.jpg",
@@ -21,6 +21,7 @@
   "sha256": "2947bbce6ddc40b39e014d318f8a9c7e79c066e1012f39d26177cc07f5d03cdf",
   "small_sha256": "0fff9a83be3f8d4654646808fc05f307717cfd5b5b4ae5dc560d27b634edcfe1"
  },
+ "intro_words": 419,
  "ideas": [
   "William Shakespeare (c. 23 April 1564 – 23 April 1616) was an English playwright, poet and actor.",
   "Shakespeare was born and raised in Stratford-upon-Avon, Warwickshire.",
@@ -41,7 +42,6 @@
   "quality": "Featured",
   "topic": "literature"
  },
- "pulled": "2026-12-26",
  "fingerprint": "d2624072a58203ec9eb5f0bff260272e607686916c27fa881b18dfa702fcf87b",
  "described": "English playwright and poet (1564–1616)",
  "intro": [

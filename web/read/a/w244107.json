@@ -5,9 +5,8 @@
  "kind": "treatise",
  "hook": "Did you know that Euclid's Elements has been estimated to be second only to the Bible in its number of published editions?",
  "hook_from": "Did you know",
- "hook_date": "23 October 2025",
  "words": 1046,
- "intro_words": 182,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "244107.jpg",
   "small": "244107-s.jpg",
@@ -22,6 +21,8 @@
   "sha256": "f32d41a4464b4c66da2bbfec85fe2c6bc742c37a79ec01b2e1eec1fc88f12166",
   "small_sha256": "d1520a32b5f0648a613d43872e7ce966e6fd25f17253bbdf6889ad8e6ea3a6d9"
  },
+ "hook_date": "23 October 2025",
+ "intro_words": 182,
  "ideas": [
   "The Elements (Ancient Greek: Στοιχεῖα Stoikheîa) is a mathematical treatise written c. 300 BC by the Ancient Greek mathematician Euclid.",
   "The Elements is the oldest extant large-scale deductive treatment of mathematics.",
@@ -41,7 +42,6 @@
   "quality": "Good",
   "topic": "mathematics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "8a2df4f531bff0e1dd4a8de697c753d197f0c86d5f962e1918d4c156dad3cc91",
  "described": "Mathematical treatise by Euclid",
  "intro": [

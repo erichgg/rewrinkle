@@ -1,0 +1,991 @@
+{
+ "id": "cell-size",
+ "name": "What a cell is",
+ "hook": "You're built from trillions of cells. How small is one, and why don't they just grow?",
+ "photo": {
+  "file": "cell-cork.jpg",
+  "alt": "A gray honeycomb of thin walls around empty spaces",
+  "shows": "Cork under a scanning electron microscope.",
+  "by": "Nicola Angeli/MUSE",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cork_1000x_-_SEM_MUSE.tif"
+ },
+ "guess": "cell-size-1",
+ "steps": [
+  {
+   "do": "guess",
+   "q": "cell-size-1"
+  },
+  {
+   "do": "read",
+   "title": "The basic unit of life",
+   "text": [
+    "A cell is a tiny bag of watery fluid wrapped in a thin skin called a membrane. Every living thing is made of cells, and new cells come from older ones.",
+    "A bacterium is a single cell. It has DNA but no nucleus around it. A typical human cell keeps most of its DNA in a nucleus and has other membrane-wrapped parts, including mitochondria. Both bacteria and typical human cells use ribosomes to build proteins."
+   ],
+   "photo": {
+    "file": "cell-moss.jpg",
+    "alt": "Rows of six-sided cells packed with round green dots",
+    "shows": "Leaf cells of a moss, seen through a light microscope.",
+    "by": "Des_Callaghan",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Human Genome Research Institute, Cytoplasm",
+     "url": "https://www.genome.gov/genetics-glossary/Cytoplasm",
+     "quote": "Cytoplasm is the gelatinous liquid that fills the inside of a cell."
+    },
+    {
+     "name": "National Human Genome Research Institute, Cytoplasm",
+     "url": "https://www.genome.gov/genetics-glossary/Cytoplasm",
+     "quote": "It is composed of water, salts, and various organic molecules."
+    },
+    {
+     "name": "National Human Genome Research Institute, Cell Membrane",
+     "url": "https://www.genome.gov/genetics-glossary/Cell-Membrane",
+     "quote": "The cell membrane, also called the plasma membrane, is found in all cells and separates the interior of the cell from the outside environment."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "All living cells, prokaryotic and eukaryotic, have a plasma membrane that encloses their contents"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Structure of Cells and Viruses",
+     "url": "https://micro.magnet.fsu.edu/cells/index.html",
+     "quote": "In 1839, they proposed that all living things are made up of cells, the theory that gave rise to modern biology."
+    },
+    {
+     "name": "National Institute of General Medical Sciences, Cell Day 2016",
+     "url": "https://www.nigms.nih.gov/biobeat/2016/12/youve-got-questions-weve-got-answers-cell-day-2016",
+     "quote": "which means all cells come from pre-existing cells"
+    },
+    {
+     "name": "Nobel Prize, press release, medicine 2001",
+     "url": "https://www.nobelprize.org/prizes/medicine/2001/press-release/",
+     "quote": "All organisms consist of cells that multiply through cell division."
+    },
+    {
+     "name": "National Human Genome Research Institute, Cell",
+     "url": "https://www.genome.gov/genetics-glossary/Cell",
+     "quote": "A cell is the basic building block of living things."
+    },
+    {
+     "name": "National Human Genome Research Institute, Bacteria",
+     "url": "https://www.genome.gov/genetics-glossary/Bacteria",
+     "quote": "Bacteria are small single-celled organisms."
+    },
+    {
+     "name": "National Human Genome Research Institute, Cell",
+     "url": "https://www.genome.gov/genetics-glossary/Cell",
+     "quote": "A eukaryote has a nucleus and membrane-bound organelles, while a prokaryote does not."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Bacteria Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/bacteriacell.html",
+     "quote": "bacteria do not have a membrane enclosed nucleus"
+    },
+    {
+     "name": "National Human Genome Research Institute, Nucleus",
+     "url": "https://www.genome.gov/genetics-glossary/Nucleus",
+     "quote": "A nucleus, as related to genomics, is the membrane-enclosed organelle within a cell that contains the chromosomes."
+    },
+    {
+     "name": "National Human Genome Research Institute, Ribosome",
+     "url": "https://www.genome.gov/genetics-glossary/Ribosome",
+     "quote": "it is the site of protein synthesis in the cell"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Animal Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/animalcell.html",
+     "quote": "All living cells contain ribosomes, tiny organelles"
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 2009",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+     "quote": "Ribosomes produce proteins, which in turn control the chemistry in all living organisms."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 2009",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+     "quote": "Without functional ribosomes, bacteria cannot survive."
+    },
+    {
+     "name": "National Human Genome Research Institute, Cell",
+     "url": "https://www.genome.gov/genetics-glossary/Cell",
+     "quote": "An adult human body is estimated to contain between 10 and 100 trillion cells."
+    },
+    {
+     "name": "Nobel Prize, press release, medicine 2001",
+     "url": "https://www.nobelprize.org/prizes/medicine/2001/press-release/",
+     "quote": "An adult human being has approximately 100 000 billion cells"
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 2009",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+     "quote": "Inside every cell in all organisms, there are DNA molecules."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Bacteria Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/bacteriacell.html",
+     "quote": "with chromosomes composed of a single closed DNA circle"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "In prokaryotes, their DNA is contained within a single, circular chromosome inside the cytoplasm."
+    },
+    {
+     "name": "National Human Genome Research Institute, Mitochondria",
+     "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+     "quote": "Mitochondria are membrane-bound cell organelles (mitochondrion, singular) that generate most of the chemical energy needed to power the cell's biochemical reactions."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Animal Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/animalcell.html",
+     "quote": "In the animal cell, they are the main power generators, converting oxygen and nutrients into energy."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-size-2"
+  },
+  {
+   "do": "sort",
+   "ask": "Do bacteria have it too, or just cells like yours?",
+   "bins": [
+    "Bacteria and you",
+    "You, not bacteria"
+   ],
+   "items": [
+    {
+     "name": "Membrane",
+     "bin": 0,
+     "why": "Every cell has one"
+    },
+    {
+     "name": "DNA",
+     "bin": 0,
+     "why": "The instructions"
+    },
+    {
+     "name": "Ribosomes",
+     "bin": 0,
+     "why": "They build proteins"
+    },
+    {
+     "name": "Nucleus",
+     "bin": 1,
+     "why": "Bacteria have none"
+    },
+    {
+     "name": "Mitochondria",
+     "bin": 1,
+     "why": "A wrapped-up part"
+    }
+   ],
+   "why": "The shared parts are the basics for staying alive. Bacteria have neither a nucleus nor mitochondria. Mitochondria help your cells release energy from food.",
+   "sources": [
+    {
+     "name": "National Human Genome Research Institute, Cell Membrane",
+     "url": "https://www.genome.gov/genetics-glossary/Cell-Membrane",
+     "quote": "The cell membrane, also called the plasma membrane, is found in all cells"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "All living cells, prokaryotic and eukaryotic, have a plasma membrane that encloses their contents"
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 2009",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+     "quote": "Inside every cell in all organisms, there are DNA molecules."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Bacteria Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/bacteriacell.html",
+     "quote": "with chromosomes composed of a single closed DNA circle"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "In prokaryotes, their DNA is contained within a single, circular chromosome inside the cytoplasm."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Animal Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/animalcell.html",
+     "quote": "All living cells contain ribosomes, tiny organelles"
+    },
+    {
+     "name": "National Human Genome Research Institute, Ribosome",
+     "url": "https://www.genome.gov/genetics-glossary/Ribosome",
+     "quote": "it is the site of protein synthesis in the cell"
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 2009",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+     "quote": "Ribosomes produce proteins, which in turn control the chemistry in all living organisms."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 2009",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+     "quote": "Without functional ribosomes, bacteria cannot survive."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Bacteria Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/bacteriacell.html",
+     "quote": "lacking well-defined nuclei and membrane-bound organelles"
+    },
+    {
+     "name": "National Human Genome Research Institute, Cell",
+     "url": "https://www.genome.gov/genetics-glossary/Cell",
+     "quote": "A eukaryote has a nucleus and membrane-bound organelles, while a prokaryote does not."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Prokaryotes do not have a nucleus or any other membrane-bound organelles."
+    },
+    {
+     "name": "National Human Genome Research Institute, Mitochondria",
+     "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+     "quote": "Mitochondria are membrane-bound cell organelles (mitochondrion, singular) that generate most of the chemical energy needed to power the cell's biochemical reactions."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Animal Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/animalcell.html",
+     "quote": "In the animal cell, they are the main power generators, converting oxygen and nutrients into energy."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-size-3"
+  },
+  {
+   "do": "find",
+   "ask": "Tap the nucleus of the big white blood cell.",
+   "photo": {
+    "file": "cell-monocyte.jpg",
+    "alt": "A large cell with a purple folded center, surrounded by smaller round red cells",
+    "shows": "A stained white blood cell (a monocyte) among red blood cells, through a light microscope.",
+    "by": "Makysm",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monocyte_(cell).jpg"
+   },
+   "x": 0.42,
+   "y": 0.37,
+   "w": 0.13,
+   "h": 0.23,
+   "also": [
+    {
+     "x": 0.37,
+     "y": 0.47,
+     "w": 0.05,
+     "h": 0.12
+    },
+    {
+     "x": 0.55,
+     "y": 0.385,
+     "w": 0.035,
+     "h": 0.1
+    }
+   ],
+   "why": "The dark purple shape is the nucleus, where the cell keeps its DNA.",
+   "sources": [
+    {
+     "name": "National Human Genome Research Institute, Nucleus",
+     "url": "https://www.genome.gov/genetics-glossary/Nucleus",
+     "quote": "the membrane-enclosed organelle within a cell that contains the chromosomes"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Cell Nucleus",
+     "url": "https://micro.magnet.fsu.edu/cells/nucleus/nucleus.html",
+     "quote": "it stores the cell's hereditary material, or DNA"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "How small is small",
+   "text": [
+    "The pink discs in this photo are red blood cells, seen through a microscope. A real one is 7 to 8 micrometers wide, and since a micrometer is a thousandth of a millimeter, that's far too small to see with your eyes alone.",
+    "An ordinary light microscope can separate points about 200 nanometers apart, but a cell membrane is only about 5 to 10 nanometers thick. So more zoom can enlarge a blur without showing new detail. An electron microscope can show much finer detail."
+   ],
+   "photo": {
+    "file": "cell-redcells.jpg",
+    "alt": "Dozens of small pink discs with pale centers",
+    "shows": "Human red blood cells, magnified 1,000 times.",
+    "by": "John Alan Elson",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Humanrbc1000x.jpg"
+   },
+   "sources": [
+    {
+     "name": "Harvard Medical School, BioNumbers 100509, Diameter of erythrocytes",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100509",
+     "quote": "Diameters of hb AA erythrocytes in top and bottom density gradient fractions are 8.11±0.6µm and 7.53±0.53µm, respectively."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, SQUID Magnetometer",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Solids/Squid2.html",
+     "quote": "through a single human red blood cell (diameter about 7 microns)"
+    },
+    {
+     "name": "National Institute of General Medical Sciences, Take a Tour of Your Cells' Organelles",
+     "url": "https://www.nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+     "quote": "a micrometer is 1/1,000th of a millimeter"
+    },
+    {
+     "name": "NASA, Webb Space Telescope, frequently asked questions",
+     "url": "https://science.nasa.gov/mission/webb/faqs-full/",
+     "quote": "A micrometer, also called a micron, is a millionth of a meter, or a thousandth of a millimeter."
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Size and Scale",
+     "url": "https://learn.genetics.utah.edu/content/cells/scale/",
+     "quote": "The smallest objects that the unaided human eye can see are about 0.1 mm long."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Diffraction of Light",
+     "url": "https://micro.magnet.fsu.edu/optics/lightandcolor/diffraction.html",
+     "quote": "0.1 millimeters is a more realistic number under normal circumstances"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Animal Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/animalcell.html",
+     "quote": "range in size between 1 and 100 micrometers and are thus visible only with the aid of a microscope"
+    },
+    {
+     "name": "Nobel Prize, chemistry 2014, popular information",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/",
+     "quote": "the resolution can never get better than 0.2 micrometres"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Linear Measurements (Micrometry)",
+     "url": "https://micro.magnet.fsu.edu/primer/anatomy/measurementshome.html",
+     "quote": "Horizontal distances below 0.2 micrometers are beneath the resolving power of the microscope"
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Size and Scale",
+     "url": "https://learn.genetics.utah.edu/content/cells/scale/",
+     "quote": "The power of a light microscope is limited by the wavelength of visible light, which is about 500 nm."
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Size and Scale",
+     "url": "https://learn.genetics.utah.edu/content/cells/scale/",
+     "quote": "To see anything smaller than 500 nm, you will need an electron microscope."
+    },
+    {
+     "name": "Harvard Medical School, BioNumbers 103944, Cell membrane thickness",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=103944",
+     "quote": "Range 5-10 nm Organism Bacteria Escherichia coli"
+    },
+    {
+     "name": "PLOS One, 3D membrane segmentation and quantification of intact thick cells",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0174324",
+     "quote": "The cell membranes of almost all living organisms and many viruses are made of two layers of lipid molecules (a bilayer) containing various types of protein molecules, which are typically 5–10nm in thickness."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Structure of Cells and Viruses",
+     "url": "https://micro.magnet.fsu.edu/cells/index.html",
+     "quote": "Electron microscopes, invented in the mid-twentieth century, made it possible to detect even tinier objects than light microscopes, including smaller molecules, viruses, and DNA."
+    },
+    {
+     "name": "PLOS One, 3D membrane segmentation and quantification of intact thick cells",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0174324",
+     "quote": "Electron microscopy (EM) offers nanometer resolution similar to the width of a lipid bilayer"
+    },
+    {
+     "name": "Nobel Prize, chemistry 2014, popular information",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/",
+     "quote": "an optical microscope can never yield a resolution better than 0.2 micrometres"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Magnification",
+     "url": "https://micro.magnet.fsu.edu/primer/anatomy/magnification.html",
+     "quote": "empty magnification, a situation where the image is enlarged, but no additional detail is resolved"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-size-1"
+  },
+  {
+   "do": "order",
+   "ask": "Put these in order of size.",
+   "first": "Smallest",
+   "last": "Biggest",
+   "items": [
+    {
+     "name": "Thickness of a cell membrane",
+     "value": "5 to 10 nanometers"
+    },
+    {
+     "name": "A red blood cell",
+     "value": "7 to 8 micrometers wide"
+    },
+    {
+     "name": "The smallest thing your eyes can see",
+     "value": "about a tenth of a millimeter"
+    }
+   ],
+   "why": "The membrane is so thin that about a thousand of them would fit across one red blood cell.",
+   "sources": [
+    {
+     "name": "Harvard Medical School, BioNumbers 103944, Cell membrane thickness",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=103944",
+     "quote": "Range 5-10 nm Organism Bacteria Escherichia coli"
+    },
+    {
+     "name": "PLOS One, 3D membrane segmentation and quantification of intact thick cells",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0174324",
+     "quote": "The cell membranes of almost all living organisms and many viruses are made of two layers of lipid molecules (a bilayer) containing various types of protein molecules, which are typically 5–10nm in thickness."
+    },
+    {
+     "name": "Harvard Medical School, BioNumbers 100509, Diameter of erythrocytes",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100509",
+     "quote": "Diameters of hb AA erythrocytes in top and bottom density gradient fractions are 8.11±0.6µm and 7.53±0.53µm, respectively."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, SQUID Magnetometer",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Solids/Squid2.html",
+     "quote": "through a single human red blood cell (diameter about 7 microns)"
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Size and Scale",
+     "url": "https://learn.genetics.utah.edu/content/cells/scale/",
+     "quote": "The smallest objects that the unaided human eye can see are about 0.1 mm long."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Diffraction of Light",
+     "url": "https://micro.magnet.fsu.edu/optics/lightandcolor/diffraction.html",
+     "quote": "0.1 millimeters is a more realistic number under normal circumstances"
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-size-7"
+  },
+  {
+   "do": "read",
+   "title": "Why stay small",
+   "text": [
+    "Food and oxygen get into a cell through its surface, but it's the inside that uses them up. That becomes a problem as a cell grows.",
+    "Take a cube and make it twice as wide. It now has 4 times the surface but 8 times the space inside, so each bit of the inside gets half as much surface to supply it. That's why cells tend to stay small or change shape."
+   ],
+   "photo": {
+    "file": "cell-paramecium.jpg",
+    "alt": "A slipper-shaped single cell with bubbles inside",
+    "shows": "A paramecium through a light microscope.",
+    "by": "Barfooz",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Paramecium.jpg"
+   },
+   "sources": [
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Anything that comes into a cell (such as oxygen and food) or goes out of it (such as waste) must travel across the cell membrane."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "The volume of resources that are transferred across a cell membrane are related to the amount of surface area shown by an organism."
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Larger cells must still transport materials across their membranes, but have a larger volume to supply and a proportionately smaller surface area through which to do so."
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "when the cube doubles from a length of 1 cm to a length of 2 cm, the surface area increase by a factor of four"
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "The volume, though, increases by a factor of eight"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "the surface area increases by the square of the radius while the volume increases by the cube of the radius"
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Because the volume is increasing at a greater factor than the surface area, the surface-area-to-volume ratio decreases."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "as an organism grows, its volume increases at a faster rate than its surface area"
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Even with these strategies, though, there are upper limits to cell size."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "However, there are not large unicellular organisms because they are still very constrained."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "For example a diatom has a flat cell shape which increases relative surface area."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Microvilli",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/micvil.html",
+     "quote": "The microscopic microvilli effectively increase the surface area of the cell and are useful for absorption and secretion functions."
+    }
+   ]
+  },
+  {
+   "do": "ask",
+   "q": "cell-size-5"
+  },
+  {
+   "do": "ask",
+   "q": "cell-size-6"
+  }
+ ],
+ "again": [
+  {
+   "do": "read",
+   "title": "Everything comes through the edge",
+   "text": [
+    "Whatever a cell needs has to come in across its membrane. A bigger cell does have more membrane, but it has even more inside waiting to be fed, so each part gets less."
+   ],
+   "photo": {
+    "file": "cell-paramecium.jpg",
+    "alt": "A slipper-shaped single cell with bubbles inside",
+    "shows": "A paramecium through a light microscope.",
+    "by": "Barfooz",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Paramecium.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Human Genome Research Institute, Cell Membrane",
+     "url": "https://www.genome.gov/genetics-glossary/Cell-Membrane",
+     "quote": "separates the interior of the cell from the outside environment"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "serves as a semi-porous barrier to the outside environment"
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Anything that comes into a cell (such as oxygen and food) or goes out of it (such as waste) must travel across the cell membrane."
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Larger cells must still transport materials across their membranes, but have a larger volume to supply and a proportionately smaller surface area through which to do so."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "as an organism grows, its volume increases at a faster rate than its surface area"
+    }
+   ]
+  },
+  {
+   "do": "read",
+   "title": "Count the cubes",
+   "text": [
+    "One small cube has 6 faces, and they're all on the outside, so its one block of inside has 6 faces to feed it.",
+    "Stack 8 of those cubes into a bigger one and half of the faces get hidden. Only 24 still show, which leaves 3 for each block."
+   ],
+   "photo": {
+    "file": "cell-moss.jpg",
+    "alt": "Rows of six-sided cells packed with round green dots",
+    "shows": "Leaf cells of a moss, seen through a light microscope.",
+    "by": "Des_Callaghan",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells.jpg"
+   },
+   "sources": [
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "going from 6 cm2 (1 cm x 1 cm x 6 sides) to 24 cm2 (2 cm x 2 cm x 6 sides)"
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "increasing from 1 cm3 (1cm x 1 cm x 1 cm) to 8 cm3 (2 cm x 2 cm x 2 cm)"
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Because the volume is increasing at a greater factor than the surface area, the surface-area-to-volume ratio decreases."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "the surface area increases by the square of the radius while the volume increases by the cube of the radius"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "cell-size-1",
+   "type": "pick",
+   "ask": "About how wide is one of your red blood cells?",
+   "options": [
+    "7 to 8 millionths of a millimeter",
+    "7 to 8 thousandths of a millimeter",
+    "7 to 8 hundredths of a millimeter",
+    "7 to 8 tenths of a millimeter"
+   ],
+   "answer": 1,
+   "why": "That's 7 to 8 micrometers, since a micrometer is a thousandth of a millimeter. Millionths of a millimeter is the scale of the cell's membrane, which is far thinner.",
+   "sources": [
+    {
+     "name": "Harvard Medical School, BioNumbers 100509, Diameter of erythrocytes",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100509",
+     "quote": "Diameters of hb AA erythrocytes in top and bottom density gradient fractions are 8.11±0.6µm and 7.53±0.53µm, respectively."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, SQUID Magnetometer",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Solids/Squid2.html",
+     "quote": "through a single human red blood cell (diameter about 7 microns)"
+    },
+    {
+     "name": "National Institute of General Medical Sciences, Take a Tour of Your Cells' Organelles",
+     "url": "https://www.nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+     "quote": "a micrometer is 1/1,000th of a millimeter"
+    },
+    {
+     "name": "NASA, Webb Space Telescope, frequently asked questions",
+     "url": "https://science.nasa.gov/mission/webb/faqs-full/",
+     "quote": "A micrometer, also called a micron, is a millionth of a meter, or a thousandth of a millimeter."
+    },
+    {
+     "name": "Harvard Medical School, BioNumbers 103944, Cell membrane thickness",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=103944",
+     "quote": "Range 5-10 nm Organism Bacteria Escherichia coli"
+    },
+    {
+     "name": "PLOS One, 3D membrane segmentation and quantification of intact thick cells",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0174324",
+     "quote": "The cell membranes of almost all living organisms and many viruses are made of two layers of lipid molecules (a bilayer) containing various types of protein molecules, which are typically 5–10nm in thickness."
+    }
+   ]
+  },
+  {
+   "id": "cell-size-2",
+   "type": "recall",
+   "say": false,
+   "ask": "Cell theory makes two big claims about living things and where cells come from. What are they?",
+   "answer": "All living things are made of cells, and new cells come only from cells that already exist.",
+   "ideas": [
+    {
+     "text": "Living things are made of cells",
+     "words": [
+      "(?:made of|made up of|composed of|consists? of|built from|built of)\\W+(?:(?:one or more|\\bmany|\\btiny|living|little)\\W+)*cell"
+     ]
+    },
+    {
+     "text": "New cells come from existing cells",
+     "words": [
+      "from (?:(?:other|existing|pre-?existing|preexisting|older|parent|living|earlier|previous)\\W+)*cells|cells? divid|cell division|by dividing|from (?:a |an )?(?:parent|existing|older|pre-existing|previous) cell|from another cell"
+     ]
+    }
+   ],
+   "why": "Cells are the basic unit of life, and each new one comes from an earlier cell.",
+   "sources": [
+    {
+     "name": "Florida State University, Molecular Expressions, Structure of Cells and Viruses",
+     "url": "https://micro.magnet.fsu.edu/cells/index.html",
+     "quote": "In 1839, they proposed that all living things are made up of cells, the theory that gave rise to modern biology."
+    },
+    {
+     "name": "National Institute of General Medical Sciences, Cell Day 2016",
+     "url": "https://www.nigms.nih.gov/biobeat/2016/12/youve-got-questions-weve-got-answers-cell-day-2016",
+     "quote": "which means all cells come from pre-existing cells"
+    },
+    {
+     "name": "Nobel Prize, press release, medicine 2001",
+     "url": "https://www.nobelprize.org/prizes/medicine/2001/press-release/",
+     "quote": "All organisms consist of cells that multiply through cell division."
+    },
+    {
+     "name": "National Human Genome Research Institute, Cell",
+     "url": "https://www.genome.gov/genetics-glossary/Cell",
+     "quote": "A cell is the basic building block of living things."
+    }
+   ]
+  },
+  {
+   "id": "cell-size-3",
+   "type": "pick",
+   "ask": "Which of these does one of your liver cells have that a bacterium doesn't?",
+   "options": [
+    "An outer membrane",
+    "DNA with instructions",
+    "A nucleus around its DNA",
+    "Ribosomes to build proteins"
+   ],
+   "answer": 2,
+   "why": "A bacterium has DNA too, but there's no nucleus around it. It shares the membrane and the ribosomes with your cells, because every cell needs those.",
+   "sources": [
+    {
+     "name": "Florida State University, Molecular Expressions, Bacteria Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/bacteriacell.html",
+     "quote": "lacking well-defined nuclei and membrane-bound organelles"
+    },
+    {
+     "name": "National Human Genome Research Institute, Cell",
+     "url": "https://www.genome.gov/genetics-glossary/Cell",
+     "quote": "A eukaryote has a nucleus and membrane-bound organelles, while a prokaryote does not."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "Prokaryotes do not have a nucleus or any other membrane-bound organelles."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Bacteria Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/bacteriacell.html",
+     "quote": "with chromosomes composed of a single closed DNA circle"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of aquatic plants and algae",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/aquatic-plants-and-algae/structure-and-function",
+     "quote": "In prokaryotes, their DNA is contained within a single, circular chromosome inside the cytoplasm."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Plasma Membrane",
+     "url": "https://micro.magnet.fsu.edu/cells/plasmamembrane/plasmamembrane.html",
+     "quote": "All living cells, prokaryotic and eukaryotic, have a plasma membrane that encloses their contents"
+    },
+    {
+     "name": "National Human Genome Research Institute, Cell Membrane",
+     "url": "https://www.genome.gov/genetics-glossary/Cell-Membrane",
+     "quote": "The cell membrane, also called the plasma membrane, is found in all cells"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Animal Cell",
+     "url": "https://micro.magnet.fsu.edu/cells/animalcell.html",
+     "quote": "All living cells contain ribosomes, tiny organelles"
+    },
+    {
+     "name": "National Human Genome Research Institute, Ribosome",
+     "url": "https://www.genome.gov/genetics-glossary/Ribosome",
+     "quote": "it is the site of protein synthesis in the cell"
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 2009",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+     "quote": "Ribosomes produce proteins, which in turn control the chemistry in all living organisms."
+    },
+    {
+     "name": "Nobel Prize, press release, chemistry 2009",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/press-release/",
+     "quote": "Without functional ribosomes, bacteria cannot survive."
+    }
+   ]
+  },
+  {
+   "id": "cell-size-5",
+   "type": "recall",
+   "say": true,
+   "ask": "Why can't a cell just keep growing bigger and bigger?",
+   "answer": "Its volume grows faster than its surface. Everything has to get in and out through the surface, so a big cell has too little surface to supply its insides.",
+   "ideas": [
+    {
+     "text": "Volume grows faster than surface",
+     "words": [
+      "(?:volume|insides?)\\W+(?:\\w+\\W+){0,3}?(?:faster|quicker|more)|surface\\W+(?:\\w+\\W+){0,4}?(?:slower|\\bless|keep up|too little|not enough|behind)|surface.*volume.*(?:decreas|\\bdrop|\\bfall|shrink)",
+      "volume|inside",
+      "surface|membrane|outside|\\bskin"
+     ]
+    },
+    {
+     "text": "Supplies and waste have to cross the surface",
+     "words": [
+      "in and out|\\bcross|diffus|gets? in|\\benter|through|transport|\\bpass|\\breach",
+      "\\bfood|nutrient|oxygen|waste|suppl|\\bfeed|everything|material|stuff|things|surface|membrane|\\bskin"
+     ]
+    }
+   ],
+   "why": "Doubling a cube's width gives it 4 times the surface but 8 times the inside, so the membrane can't keep up.",
+   "sources": [
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Larger cells must still transport materials across their membranes, but have a larger volume to supply and a proportionately smaller surface area through which to do so."
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "Anything that comes into a cell (such as oxygen and food) or goes out of it (such as waste) must travel across the cell membrane."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "as an organism grows, its volume increases at a faster rate than its surface area"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "The volume of resources that are transferred across a cell membrane are related to the amount of surface area shown by an organism."
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "when the cube doubles from a length of 1 cm to a length of 2 cm, the surface area increase by a factor of four"
+    },
+    {
+     "name": "Exploratorium, Agar Cell Diffusion",
+     "url": "https://www.exploratorium.edu/snacks/agar-cell-diffusion",
+     "quote": "The volume, though, increases by a factor of eight"
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "the surface area increases by the square of the radius while the volume increases by the cube of the radius"
+    }
+   ]
+  },
+  {
+   "id": "cell-size-6",
+   "type": "pick",
+   "ask": "A cell in your gut needs to soak up more food without getting much bigger inside. Which change would help most?",
+   "options": [
+    "Round itself into a tidy ball",
+    "Fold its surface into tiny fingers",
+    "Merge with the cell next to it",
+    "Pack more DNA into its nucleus"
+   ],
+   "answer": 1,
+   "why": "Folds add surface, and the surface is where food gets in. Gut cells really do have slender extensions like this, called microvilli.",
+   "sources": [
+    {
+     "name": "Georgia State University, HyperPhysics, Microvilli",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/micvil.html",
+     "quote": "Cells may have slender extensions of the cell membrane to form cilia or the smaller extensions called microvilli."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Microvilli",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/micvil.html",
+     "quote": "The microscopic microvilli effectively increase the surface area of the cell and are useful for absorption and secretion functions."
+    },
+    {
+     "name": "Georgia State University, HyperPhysics, Microvilli",
+     "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Biology/micvil.html",
+     "quote": "those cells have many microvilli to even further increase the available surface area for the digestion process"
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Virtual Microscope",
+     "url": "https://learn.genetics.utah.edu/content/cells/microscope/",
+     "quote": "Microvilli on these cells make the intestine 600 times more absorbent than it would be without them."
+    },
+    {
+     "name": "University of Hawaii, Exploring Our Fluid Earth, Structure and Function of invertebrates",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/structure-and-function",
+     "quote": "The volume of resources that are transferred across a cell membrane are related to the amount of surface area shown by an organism."
+    }
+   ]
+  },
+  {
+   "id": "cell-size-7",
+   "type": "recall",
+   "say": true,
+   "ask": "A classmate says a school microscope will show the fine layers of a cell's membrane if you zoom in enough. Why won't it?",
+   "answer": "An ordinary light microscope can't separate details closer together than a few hundred nanometers, and the membrane is far thinner than that. An electron microscope can show those layers.",
+   "ideas": [
+    {
+     "text": "A light microscope has a limit on detail",
+     "words": [
+      "resol|separat|detail|\\bblur|wavelength|tell apart"
+     ]
+    },
+    {
+     "text": "The membrane is much smaller than that limit",
+     "words": [
+      "(?:membrane|layer)s?\\W+(?:\\w+\\W+){0,4}?(?:thin\\b|thinner|small|\\btiny|narrow|nanomet|below|beyond|under)"
+     ]
+    }
+   ],
+   "why": "A membrane is only 5 to 10 nanometers thick, and an ordinary light microscope can't separate two points closer than a few hundred. Zooming in more just gives you a bigger blur.",
+   "sources": [
+    {
+     "name": "Nobel Prize, chemistry 2014, popular information",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/",
+     "quote": "the resolution can never get better than 0.2 micrometres"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Linear Measurements (Micrometry)",
+     "url": "https://micro.magnet.fsu.edu/primer/anatomy/measurementshome.html",
+     "quote": "Horizontal distances below 0.2 micrometers are beneath the resolving power of the microscope"
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Size and Scale",
+     "url": "https://learn.genetics.utah.edu/content/cells/scale/",
+     "quote": "The power of a light microscope is limited by the wavelength of visible light, which is about 500 nm."
+    },
+    {
+     "name": "University of Utah, Genetic Science Learning Center, Cell Size and Scale",
+     "url": "https://learn.genetics.utah.edu/content/cells/scale/",
+     "quote": "To see anything smaller than 500 nm, you will need an electron microscope."
+    },
+    {
+     "name": "Harvard Medical School, BioNumbers 103944, Cell membrane thickness",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=103944",
+     "quote": "Range 5-10 nm Organism Bacteria Escherichia coli"
+    },
+    {
+     "name": "PLOS One, 3D membrane segmentation and quantification of intact thick cells",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0174324",
+     "quote": "The cell membranes of almost all living organisms and many viruses are made of two layers of lipid molecules (a bilayer) containing various types of protein molecules, which are typically 5–10nm in thickness."
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Structure of Cells and Viruses",
+     "url": "https://micro.magnet.fsu.edu/cells/index.html",
+     "quote": "Electron microscopes, invented in the mid-twentieth century, made it possible to detect even tinier objects than light microscopes, including smaller molecules, viruses, and DNA."
+    },
+    {
+     "name": "PLOS One, 3D membrane segmentation and quantification of intact thick cells",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0174324",
+     "quote": "Electron microscopy (EM) offers nanometer resolution similar to the width of a lipid bilayer"
+    },
+    {
+     "name": "Nobel Prize, chemistry 2014, popular information",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2014/popular-information/",
+     "quote": "an optical microscope can never yield a resolution better than 0.2 micrometres"
+    },
+    {
+     "name": "Florida State University, Molecular Expressions, Magnification",
+     "url": "https://micro.magnet.fsu.edu/primer/anatomy/magnification.html",
+     "quote": "empty magnification, a situation where the image is enlarged, but no additional detail is resolved"
+    }
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "by": "first reader",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "second reader",
+   "date": "2026-12-28"
+  }
+ ]
+}

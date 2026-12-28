@@ -7,7 +7,7 @@
  "hook_from": "first sentence",
  "odd": true,
  "words": 672,
- "intro_words": 672,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "17524.jpg",
   "small": "17524-s.jpg",
@@ -20,8 +20,10 @@
   "license": "CC BY 2.0",
   "url": "https://commons.wikimedia.org/wiki/File:Tepantitla_mural,_Ballplayer_A_(Daquella_manera).jpg",
   "sha256": "ffde95b4afbae0db2c1f184ac67743cc6ea18e562bb8eae1b9370c8aa0312c27",
-  "small_sha256": "4eac695a030374b22e168c8e7001da6acb532fdffe996e095f658287e72b4e99"
+  "small_sha256": "4eac695a030374b22e168c8e7001da6acb532fdffe996e095f658287e72b4e99",
+  "drawn": true
  },
+ "intro_words": 672,
  "ideas": [
   "Language is a structured system of communication that consists of grammar and vocabulary.",
   "A 2026 estimate of the number of \"spoken or signed\" languages remaining was around 7,500 (half of which are described as \"endangered\"), representing an estimated ninety-percent reduction over the past several thousand years.",
@@ -43,7 +45,6 @@
   "quality": "Good",
   "topic": "linguistics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "0781126f02ac2e4337582868b37113a4c8fe7cf51beffef0ab28820bf0d6ec95",
  "described": "Structured system of communication",
  "intro": [

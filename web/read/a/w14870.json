@@ -5,8 +5,8 @@
  "kind": "communication",
  "hook": "The International Union of Pure and Applied Chemistry is an international federation of National Adhering Organizations working for the advancement of the chemical sciences, especially by developing nomenclature and terminology.",
  "hook_from": "first sentence",
- "words": 952,
- "intro_words": 260,
+ "words": 953,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "14870.jpg",
   "small": "14870-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "f4f1bcb667769e64149954f384a1448ed1e718399e1f97c40fbb835190952ac1",
   "small_sha256": "807488663c57ba9b7fd337f971c7513b77cb183bd18dde8b1ce5316d9a791283"
  },
+ "intro_words": 260,
  "ideas": [
   "The International Union of Pure and Applied Chemistry is an international federation of National Adhering Organizations working for the advancement of the chemical sciences, especially by developing nomenclature and terminology.",
   "IUPAC was established in 1919 as the successor of the International Congress of Applied Chemistry for the advancement of chemistry.",
@@ -39,8 +40,7 @@
   "quality": "Good",
   "topic": "chemistry"
  },
- "pulled": "2026-12-26",
- "fingerprint": "791ff9602170a07ac27a53c1ef943e2d8b3ca1ef278582cb3f592366b058441b",
+ "fingerprint": "89c60c4b96a6e8a14d063da5a206e9130d8a525f7adb95816fb830c1564328f7",
  "described": "NGO enabling communication about chemistry",
  "intro": [
   "The International Union of Pure and Applied Chemistry is an international federation of National Adhering Organizations working for the advancement of the chemical sciences, especially by developing nomenclature and terminology. It is a member of the International Science Council (ISC). IUPAC is registered in Zürich, Switzerland, and its administrative office, known as the \"IUPAC Secretariat\", is in Research Triangle Park, North Carolina, United States.",
@@ -51,7 +51,7 @@
   {
    "h": "Creation and history",
    "text": [
-    "The need for an international standard for chemistry was first addressed in 1860 by a committee headed by German scientist Friedrich August Kekulé von Stradonitz. This committee was the first international conference to create an international naming system for organic compounds. The ideas that were formulated at that conference evolved into the official IUPAC nomenclature of organic chemistry. IUPAC is a legacy of this meeting, making it one of the most important historical international collaborations of chemistry societies. IUPAC as such was established in 1919.Since this time, IUPAC has been the official organization with the responsibility of updating and maintaining official organic nomenclature.",
+    "The need for an international standard for chemistry was first addressed in 1860 by a committee headed by German scientist Friedrich August Kekulé von Stradonitz. This committee was the first international conference to create an international naming system for organic compounds. The ideas that were formulated at that conference evolved into the official IUPAC nomenclature of organic chemistry. IUPAC is a legacy of this meeting, making it one of the most important historical international collaborations of chemistry societies. IUPAC as such was established in 1919. Since this time, IUPAC has been the official organization with the responsibility of updating and maintaining official organic nomenclature.",
     "One notable country excluded from early IUPAC was Germany. Germany's exclusion was a result of prejudice towards it by the Allied powers after World War I. Germany was finally admitted into IUPAC in 1929. However, Nazi Germany was removed from IUPAC during World War II. At this time, IUPAC was affiliated with the Allied powers, but had little involvement with the war effort itself. East and West Germany were only readmitted to IUPAC in 1973. Since World War II, IUPAC has focused on standardizing nomenclature and methods in science.",
     "In 2016, IUPAC denounced the use of chlorine as a chemical weapon. In a letter to Ahmet Üzümcü, director of the Organisation for the Prohibition of Chemical Weapons (OPCW), the organization pointed out their concerns in regards to chlorine weapon usage in the Syrian civil war and other places. The letter stated, \"Our organizations deplore the use of chlorine in this manner. The indiscriminate attacks, possibly carried out by a member state of the Chemical Weapons Convention (CWC), are of concern to chemical scientists and engineers around the globe and we stand ready to support your mission of implementing the CWC.\" According to the CWC, \"the use, stockpiling, distribution, development or storage of any chemical weapons is forbidden by any of the 192 state party signatories.\""
    ]

@@ -6,7 +6,7 @@
  "hook": "The International Mathematical Olympiad (IMO) is an annual mathematical competition for pre-university students, and is the oldest of the International Science Olympiads.",
  "hook_from": "first sentence",
  "words": 1202,
- "intro_words": 149,
+ "pulled": "2026-12-26",
  "photo": {
   "file": "82208.jpg",
   "small": "82208-s.jpg",
@@ -20,6 +20,7 @@
   "sha256": "32680030682e111604449d5dd64b2a570111757f218f6736865311f1064bd250",
   "small_sha256": "5ff497573f7391b2dad52589e074e02c5a2f2e47ce03e0e11d3c7572ea69d494"
  },
+ "intro_words": 149,
  "ideas": [
   "The International Mathematical Olympiad (IMO) is an annual mathematical competition for pre-university students, and is the oldest of the International Science Olympiads.",
   "It is widely regarded as the most prestigious mathematical competition in the world.",
@@ -39,7 +40,6 @@
   "quality": "Good",
   "topic": "mathematics"
  },
- "pulled": "2026-12-26",
  "fingerprint": "79db951586c32b6721cbbd9979310c013cde3586dde57d8d8678ecaf335c09ab",
  "described": "Annual high school maths competition",
  "intro": [
