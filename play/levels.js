@@ -65,7 +65,7 @@ export function nextUp(m) {
   const n = s.at.parts.findIndex(p => !p.done), p = s.at.parts[n], about = nine.find(x => x.id === s.id), all = s.at.parts.length;
   const where = { where: about.name, unit: s.at.unit.name, n, all };
   if (p.lesson) { const l = lessonOf(p.lesson); return content.courses.some(c => m.want(c.subject) && c.lessons.includes(l)) ? { ...where, id: l.id, photo: l.photo, title: l.name, text: l.hook, go: 'Start the lesson', act: () => lesson(l.id) } : null; }
-  return to.practice ? { ...where, id: p.skill, photo: about.photo, title: skillName(p.skill), text: s.at.unit.about, go: p.t ? 'Carry on' : 'Start', act: () => to.practice(p.skill) } : null;
+  return to.practice ? { ...where, skill: true, id: p.skill, photo: about.photo, title: skillName(p.skill), text: s.at.unit.about, go: p.t ? 'Carry on' : 'Start', act: () => to.practice(p.skill) } : null;
 }
 
 /* A subject: its five levels, the units in the one you're looking at, and beside them the unit you picked. */

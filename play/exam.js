@@ -19,7 +19,7 @@ const PACE = { math: 95, words: 71, data: 60 };
 const long = k => Object.entries(KINDS[k].plan).reduce((s, [a, n]) => s + PACE[a] * n, 0) * (state.settings.relaxed ? 2 : 1);
 const clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const mark = '<svg viewBox="0 0 16 20" class="bm" aria-hidden="true"><path d="M2 2h12v16l-6-5-6 5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
-const load = async () => { bank ||= (await Promise.all(['math', 'words', 'data'].map(f => fetch(`test/${f}.json`).then(r => r.json())))).flat(); return bank; };
+const load = async () => { bank ||= (await Promise.all(['math', 'words', 'data'].map(f => fetch(`test/${f}.json`).then(r => r.ok ? r.json() : Promise.reject(Error(r.status)))))).flat(); return bank; };
 
 // New questions first, then the ones you saw longest ago. Topics spread out, and it gets harder as you go.
 function choose(kind) {
@@ -39,8 +39,9 @@ function choose(kind) {
 }
 
 export async function exam() {
-  await load(); stop();
+  const ready = await load().catch(() => null); stop();
   showing(exam);
+  if (!ready) { frame('test', '<main class="page"><h1>The questions didn\'t load</h1><div class="actions"><button class="go" id="retry">Try again</button></div></main>'); app.querySelector('#retry').onclick = exam; return; }
   const past = [...state.tests].reverse(), date = t => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   frame('test', `<main class="page exam-start"><section><h1>Ten questions</h1><p class="lead">SAT and ACT style. Pick what kind.</p><div class="kinds">${Object.entries(KINDS).map(([k, v]) => { const best = Math.max(-1, ...past.filter(t => t.kind === k).map(t => t.right)); return `<button data-kind="${k}"><h2>${v.name}</h2><p>${v.about}</p>${paced() ? `<span>${Math.round(long(k) / 60)} minutes</span>` : ''}${best >= 0 ? `<b>Best ${best} of 10</b>` : ''}</button>`; }).join('')}</div><div class="setting"><span>Exam pace<small>${paced() ? 'There\'s a time limit, and the clock\'s in view' : 'Off, so there\'s no clock and no time limit'}</small></span><button class="switch" role="switch" id="paced" aria-checked="${paced()}" aria-label="Exam pace"></button></div><p class="mute">None of these are copied from a real test. The math and data answers are checked by a program, and the reading and writing ones were also solved without the answer key. There's no SAT or ACT score, because these questions haven't been tried against the real tests.</p></section>
     <section class="panel history"><h2>${past.length ? 'Your tests' : 'No tests yet'}</h2>${past.length ? `<ul>${past.slice(0, 12).map((t, i) => `<li><button data-past="${past.length - 1 - i}"><b>${t.right}</b><span>${KINDS[t.kind].name}<small>${date(t.t)}${timed(t) ? `, ${clock(t.seconds)}` : ''}</small></span><i class="pips">${t.qs.map(q => `<i class="${q.ok ? 'yes' : ''}"></i>`).join('')}</i></button></li>`).join('')}</ul>` : '<p class="mute">Your scores show up here, and you can look back over any test.</p>'}</section></main>`);
@@ -88,7 +89,7 @@ function ask() {
   // The passage stays readable while you use the pad, because the pad sits under it.
   if (side === 'given') tool.innerHTML = `<div class="stuff">${q.passage ? `<p class="passage">${esc(q.passage)}</p>` : ''}${picture(q)}</div>`;
   else if (side === 'calc') { calculator(tool, run.calc); tool.querySelectorAll('[data-key]').forEach(b => { const k = KEYS[b.dataset.key]; if (k) { b.dataset.what = k[0]; b.dataset.tip = k[1]; } }); tool.querySelectorAll('[data-zoom]').forEach(b => { b.dataset.what = b.ariaLabel; b.dataset.tip = b.dataset.zoom < 1 ? 'Shows less of the graph, bigger.' : 'Shows more of the graph, smaller.'; }); }
-  else { if (!math && given) tool.innerHTML = `<div class="stuff brief">${q.passage ? `<p class="passage">${esc(q.passage)}</p>` : ''}${picture(q)}</div><div class="under"></div>`; pad(tool.querySelector('.under') || tool, run.pads[run.at] ||= [], { sums: math }); }
+  else { if (!math && given) tool.innerHTML = `<div class="stuff brief">${q.passage ? `<p class="passage">${esc(q.passage)}</p>` : ''}${picture(q)}</div><div class="under"></div>`; pad(tool.querySelector('.under') || tool, run.pads[run.at] ||= []); }
   app.querySelectorAll('[data-at]').forEach(b => b.onclick = () => { run.at = +b.dataset.at; ask(); });
   app.querySelectorAll('[data-side]').forEach(b => b.onclick = () => { run.side = b.dataset.side; ask(); });
   app.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => { const i = +b.dataset.pick; run.given[run.at] = run.given[run.at] === i ? undefined : i; if (run.crossed[run.at]) delete run.crossed[run.at][i]; light(); });

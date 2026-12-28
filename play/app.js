@@ -1,7 +1,7 @@
 import { GAMES, SKILLS, picture, shuffle, example, rulesAt, rangeAt, stepsFor } from './games.js';
 import { day, overall, rank, nextRank, awards, recap } from './stats.js';
-import { app, layer, esc, testing, whole, back, go, state, screen, showing, load, save, theme, sound, modal, closeModal, inModal, hideTip, hint, term, WORDS, findable, frame, streak, online, backup, restore } from './core.js';
-import { learn, views, learning, content, pulled, nine, load as loadLearn, picture as mindNow, upNext, reading, article, review, img as pic, nextDue, RECALL } from './learn.js';
+import { app, layer, esc, testing, whole, back, go, state, screen, showing, load, save, theme, sound, modal, closeModal, inModal, hideTip, hint, term, WORDS, findable, frame, streak, online, backup, restore, AGAIN } from './core.js';
+import { learn, views, learning, content, pulled, nine, load as loadLearn, picture as mindNow, upNext, reading, article, review, img as pic, nextDue } from './learn.js';
 import { subject, standing } from './levels.js';
 import './drill.js';
 import { exam, examining } from './exam.js';
@@ -59,41 +59,53 @@ function onColor(svg) {
   }
   const b = svg.getBBox(); svg.setAttribute('viewBox', `${b.x} ${b.y} ${b.width} ${b.height}`);
 }
-const boards = () => app.querySelectorAll('.stage svg, .act svg, .hero svg').forEach(onColor);
+// Home's boards sit on a pale ground in light, which is what the pictures were drawn for, and on a deep one in dark.
+const boards = () => app.querySelectorAll(`.act svg, .hero svg${document.documentElement.dataset.theme === 'dark' ? ', .stage svg' : ''}`).forEach(onColor);
 
-/* Home: the next lesson, an article, review, the test, and today's five games, with all nine subjects along the bottom. */
+/* Home: each kind of thing looks like what it is. The lesson is a photo, the article a page, review a stack of cards, the test a question with bubbles, the games their boards, and the subjects photos down the side. */
 // Where a game goes back to: the screen it was started from.
 let base = () => home();
-let shelves = null;
-const gather = async () => { const [, bank] = await Promise.all([loadLearn().catch(() => null), fetch('test/math.json').then(r => r.json()).catch(() => [])]); shelves = { pulled, nine, bank }; };
+let shelves = null, marked = {};
+const gather = async () => { const [, bank] = await Promise.all([loadLearn().catch(() => null), fetch('test/math.json').then(r => r.json()).then(b => Array.isArray(b) ? b : []).catch(() => [])]); shelves = { pulled, nine, bank }; };
 function home() {
   showing(home); base = home;
   if (!shelves) { frame('home', '<main class="home"></main>'); gather().then(() => { if (screen === home) home(); }); return; }
   const plan = workout(), left = plan.filter(id => !doneToday(id)), m = content && mindNow(), turn = Math.floor(back(0) / 864e5);
   const reads = reading(m);
   const up = m && upNext(m), from = a => a.pulled ? 'From Wikipedia' : esc(a.subject);
-  // The big panel: the next lesson if there is one, else today's article, else the next game.
+  // The big photo: the next lesson if there is one, else today's article, else the next game.
   let lead, tall = reads[0];
-  if (up) lead = { ...up, kick: `${esc(up.where)}${up.all > 1 ? `<span class="steps">${Array.from({ length: up.all }, (_, i) => `<u class="${i < up.n ? 'y' : ''}"></u>`).join('')}</span>${up.n + 1} of ${up.all}` : ''}<i>${esc(up.unit)}</i>` };
-  else if (tall) { lead = { photo: tall.photo, kick: `Today's article<i>${from(tall)}</i>`, title: tall.title, text: tall.hook, go: 'Read it', act: (a => () => article(a.id, null, home))(tall) }; tall = reads[1]; }
-  else if (plan.length) { const id = left[0] || plan[0]; lead = { game: id, kick: `${SKILLS[GAMES[id].skill].name}<i>${levelText(id)}</i>`, title: GAMES[id].name, text: SAY[id], go: left.length ? 'Play' : 'Play again', act: () => begin(id, left.length > 0) }; }
-  const due = m?.reviewsLeft, first = m?.queue[0], asks = shelves.bank.filter(q => q.ask.length < 80 && !q.table && !q.chart && !q.passage && !/^Which/.test(q.ask));
-  const again = due ? `<button class="again" id="again"><span class="kick">Review<i>${due} ${term('due', 'due', true)}</i></span><b>${esc(first.q.ask)}</b><small>${RECALL.split('. ')[0]}.</small></button>` : m?.memory.length ? `<button class="again" id="again"><span class="kick">Review<i>Nothing ${term('due', 'due', true)}</i></span><b>You're caught up. The next ones come back ${nextDue(m)}.</b></button>` : '';
-  const by = p => !p.by ? '' : `<span class="credit" ${hint('Photo', `${p.shows ? p.shows.replace(/\.$/, '') + '. ' : ''}${p.drawn ? 'Drawn, not a photo. ' : ''}By ${p.by}, ${p.license}.`)}>${esc(p.by.length > 34 ? p.by.split(/[,(/]/)[0].trim() : p.by)}</span>`;
-  // With no review beside it, the test tile is tall, so it shows the choices too.
-  const pool = again ? asks : asks.filter(q => q.options), ask = pool[turn % (pool.length || 1)];
-  frame('home', `<main class="home ${tall ? '' : 'no-read'} ${again ? '' : 'no-again'}">
-    <section class="hero" ${lead?.game ? `style="${paint(GAMES[lead.game].skill)}"` : ''}>${lead?.game ? picture(lead.game) : lead ? `${pic(lead.photo, '(max-width: 800px) 100vw, 60vw')}${by(lead.photo)}` : ''}
-      ${lead ? `<div class="slab"><div class="kicker">${lead.kick}</div><h1 class="${lead.title.length > 26 ? 'wordy' : ''}">${esc(lead.title)}</h1><p>${esc(lead.text)}</p><button class="go" id="lead">${lead.go}</button></div>` : ''}</section>
-    ${tall ? `<button class="read ${tall.photo ? '' : 'bare'}" id="read">${tall.photo ? pic(tall.photo, '(max-width: 800px) 100vw, 25vw') : ''}<span class="kick">${up ? 'Today\'s article' : 'Another article'}<i>${from(tall)}</i></span><b>${esc(tall.title)}</b><span class="hook">${esc(tall.hook)}</span>${tall.photo ? by(tall.photo) : ''}</button>` : ''}
-    ${again}<button class="testq" data-go="test"><span class="kick">Test<i>10 questions</i></span>${ask ? `<b>${esc(ask.ask)}</b>${again ? '' : `<span class="picks">${ask.options.map((o, i) => `<span><i>${'ABCD'[i]}</i>${esc(o)}</span>`).join('')}</span>`}` : '<b>SAT and ACT style</b>'}</button>
-    <section class="five"><div class="opener"><h2>${left.length ? `Today's ${['', 'one', 'two', 'three', 'four', 'five'][plan.length]}` : 'All done today'}</h2><p>${left.length === plan.length ? 'One game for each skill' : left.length ? `${plan.length - left.length} of ${plan.length} done` : 'New ones tomorrow'}</p>${left.length ? `<button class="white" id="start">${left.length === plan.length ? 'Play' : 'Keep going'}</button>` : '<button class="white" id="week">See your week</button>'}</div>
-      ${plan.map(id => `<button class="stage ${doneToday(id) ? 'done' : ''}" style="${paint(GAMES[id].skill)}" data-play="${id}"><span class="lab">${GAMES[id].name}<i>${doneToday(id) ? 'Done' : levelText(id)}</i></span>${picture(id)}</button>`).join('')}</section>
-    </main><nav class="nine" aria-label="Subjects">${shelves.nine.map(s => { const at = standing(s.id); return `<button class="sub" data-subject="${s.id}" style="--c:var(--${s.id})" ${hint(s.name, `${s.photo.shows}. Photo by ${s.photo.by}, ${s.photo.license}.`)}><span class="pic">${pic(s.photo, '(max-width: 800px) 110px, 12vw')}</span><span class="bands">${at.bands.map(v => `<u><i style="width:${v * 100}%"></i></u>`).join('')}</span><span class="n"><b>${esc(s.name)}</b><i>${at.at}</i></span></button>`; }).join('')}</nav>`);
+  if (up) lead = { ...up, where: `${esc(up.where)}${up.all > 1 ? `, ${up.skill ? 'skill' : 'lesson'} ${up.n + 1} of ${up.all}${up.unit ? `<span> in ${esc(up.unit)}</span>` : ''}` : ''}` };
+  else if (tall) { lead = { photo: tall.photo, where: `Today's article, ${tall.pulled ? 'from Wikipedia' : esc(tall.subject)}`, title: tall.title, text: tall.hook, go: 'Read it', act: (a => () => article(a.id, null, home))(tall) }; tall = reads[1]; }
+  else if (plan.length) { const id = left[0] || plan[0]; lead = { game: id, where: `${SKILLS[GAMES[id].skill].name}, ${levelText(id).toLowerCase()}`, title: GAMES[id].name, text: SAY[id], go: left.length ? 'Play' : 'Play again', act: () => begin(id, left.length > 0) }; }
+  const due = m?.reviewsLeft, first = m?.queue[0], old = m?.memory.filter(c => !c.flagged).length;
+  const made = p => hint('Photo', `${p.shows ? p.shows.replace(/\.$/, '') + '. ' : ''}${p.drawn ? 'Drawn, not a photo. ' : ''}By ${p.by}, ${p.license}.`);
+  const by = p => !p.by ? '' : `<span class="credit" ${made(p)}>${esc(p.by.length > 34 ? p.by.split(/[,(/]/)[0].trim() : p.by)}</span>`;
+  // One real test question, short enough to answer right here.
+  const asks = shelves.bank.filter(q => q.options && !m?.flagged.has(q.id) && q.ask.length < 80 && q.why.length < 100 && !q.table && !q.chart && !q.passage && !/^Which/.test(q.ask) && q.options.join('').length < 13 && !q.ask.includes('^')), ask = asks[turn % (asks.length || 1)];
+  const pile = !old ? '' : `<button class="pile" id="again" ${hint(...WORDS.review)}>${'<i></i>'.repeat(Math.min(due, 4) - 1 > 0 ? Math.min(due, 4) - 1 : 0)}<span class="face"><b>${due ? esc(first.q.ask) : `You're caught up. The next ones come back ${nextDue(m)}.`}</b><span>${due ? `${due} ${due === 1 ? 'card' : 'cards'} to go over` : 'What you\'ve learned'}${AGAIN}</span></span></button>`;
+  frame('home', `<main class="home">
+    <section class="hero ${lead?.game ? 'game' : ''}" ${lead?.game ? `style="${paint(GAMES[lead.game].skill)}"` : ''}>${lead?.game ? picture(lead.game) : lead?.photo?.by ? `${pic(lead.photo, '(max-width: 800px) 100vw, 50vw')}${by(lead.photo)}` : ''}
+      ${lead ? `<div class="lead-words"><p class="lead-at" ${lead.unit ? hint(lead.unit, 'The unit this is part of.') : ''}>${lead.where}</p><h1 class="${lead.title.length > 34 ? 'wordy' : ''}">${esc(lead.title)}</h1><p class="hook">${esc(lead.text)}</p><button class="go" id="lead">${lead.go}</button></div>` : ''}</section>
+    <div class="todo">${tall ? `<button class="tale ${tall.photo?.by ? '' : 'bare'}" id="read" aria-label="Keep reading: ${esc(tall.title)}">${tall.photo?.by ? `<span class="shot" ${made(tall.photo)}>${pic(tall.photo, '(max-width: 800px) 30vw, 12vw')}</span>` : ''}<span class="lines"><b>${esc(tall.title)}</b><span class="hook">${esc(tall.hook)}</span><span class="more"><u>Keep reading</u><i>${from(tall)}</i></span></span></button>` : ''}${pile}
+      <section class="sheet"><button class="sheet-top" data-go="test">Test yourself<i>10 questions</i></button>${ask ? `<p>${esc(ask.ask)}</p><p class="why" role="status"></p><div class="bubbles">${ask.options.map((o, i) => `<button data-bubble="${i}"><i>${'ABCD'[i]}</i>${esc(o)}</button>`).join('')}</div>` : '<p>SAT and ACT style, with the reasons after.</p>'}</section></div>
+    <section class="five"><div class="five-top"><h2>${left.length ? `Today's ${['', 'one', 'two', 'three', 'four', 'five'][plan.length]} games` : 'All done today'}</h2><p>${left.length === plan.length ? plan.length === 5 ? 'One for each skill' : '' : left.length ? `${plan.length - left.length} of ${plan.length} done` : 'New ones tomorrow'}</p>${left.length ? `<button id="start">${left.length === plan.length ? 'Play them all' : 'Keep going'}</button>` : '<button id="week">See your week</button>'}</div>
+      <div class="stages">${plan.map(id => `<button class="stage ${doneToday(id) ? 'done' : ''}" style="${paint(GAMES[id].skill)}" data-play="${id}"><span class="ground">${picture(id)}</span><span class="lab">${GAMES[id].name}<i>${doneToday(id) ? 'Done' : levelText(id)}</i></span></button>`).join('')}</div></section>
+    <nav class="nine" aria-label="Subjects">${shelves.nine.map(s => { const at = standing(s.id); return `<button class="sub" data-subject="${s.id}" style="--c:var(--${s.id})" ${hint(s.name, `${s.photo.shows}. Photo by ${s.photo.by}, ${s.photo.license}.`)}><span class="n"><b>${esc(s.name)}</b><i>${at.at}</i><span class="bands">${at.bands.map(v => `<u><i style="width:${v * 100}%"></i></u>`).join('')}</span></span><span class="pic">${pic(s.photo, '(max-width: 800px) 40vw, 10vw')}</span></button>`; }).join('')}</nav></main>`);
   boards();
   const on = (x, f) => { const b = document.getElementById(x); if (b) b.onclick = f; };
   on('lead', lead?.act); on('read', () => article(tall.id, null, home)); on('again', due ? review : () => views('learning')); on('start', () => begin(left[0])); on('week', progress);
+  // Marking a bubble answers it on the spot. It's a taste of the test, so nothing is saved.
+  const sheet = app.querySelector('.bubbles');
+  const mark = n => {
+    const ok = n === ask.answer; marked = { id: ask.id, n }; sheet.dataset.over = 1;
+    sheet.querySelectorAll('button').forEach((x, i) => { x.disabled = true; x.classList.toggle('was-right', i === ask.answer); x.classList.toggle('was-wrong', i === n && !ok); });
+    app.querySelector('.sheet .why').textContent = `${ok ? 'Right.' : `It's ${'ABCD'[ask.answer]}.`} ${ask.why}`;
+  };
+  if (sheet) { sheet.onclick = e => { const b = e.target.closest('[data-bubble]'); if (b && !b.disabled) mark(+b.dataset.bubble); }; if (marked.id === ask.id) mark(marked.n); }
 }
+// Light and dark set the boards differently. Only they get drawn again, so nothing you've marked or typed is lost.
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (screen !== home) return; app.querySelectorAll('.stage').forEach(b => { b.querySelector('.ground').innerHTML = picture(b.dataset.play); if (document.documentElement.dataset.theme === 'dark') onColor(b.querySelector('svg')); }); });
 
 /* Games: today's five on their skills' colors, and all 30 by skill. */
 function games(show) {

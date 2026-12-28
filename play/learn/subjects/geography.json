@@ -14,7 +14,12 @@
           "matches": "England, Key Stage 1 geography: Geographical skills and fieldwork",
           "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
           "checked": "2026-12-26",
-          "lessons": [],
+          "lessons": [
+            "maps-above",
+            "maps-symbols",
+            "maps-north",
+            "maps-route"
+          ],
           "skills": [],
           "plan": [
             "Why a map looks straight down from above",

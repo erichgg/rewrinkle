@@ -20,7 +20,12 @@
             }
           ],
           "checked": "2026-12-26",
-          "lessons": [],
+          "lessons": [
+            "passages-who",
+            "passages-order",
+            "passages-when",
+            "passages-evidence"
+          ],
           "skills": [],
           "plan": [
             "How to find who did what in a short passage",

@@ -224,7 +224,13 @@
             }
           ],
           "checked": "2026-12-26",
-          "lessons": [],
+          "lessons": [
+            "particles-ice",
+            "particles-air",
+            "particles-smell",
+            "particles-tire",
+            "particles-single"
+          ],
           "skills": [],
           "plan": [
             "Why ice melts",

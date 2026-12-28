@@ -23,7 +23,12 @@
             }
           ],
           "checked": "2026-12-26",
-          "lessons": [],
+          "lessons": [
+            "time-units",
+            "time-line",
+            "time-lifetime",
+            "time-long-ago"
+          ],
           "skills": [],
           "plan": [
             "What a decade, a century, and a thousand years are",
